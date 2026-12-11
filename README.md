@@ -1,1 +1,74 @@
-# kids-yt-anti-slop
+# Kids Video (working name)
+
+A free, open-source web app that gives kids aged 10 to 14 a calm, reviewed alternative to YouTube.
+Kids pick a short session of 2 to 4 videos from topic rooms, take an optional puzzle break between
+videos, and finish on a clear end screen. Parents control everything from a PIN-locked settings screen.
+
+- No ads, no accounts, no tracking. Everything stays on the device.
+- No autoplay, no recommendations, no endless feed, no streaks.
+- Works without reading: speaker buttons, icons and pictures on every kid screen.
+- Videos play in YouTube's own embedded player (privacy-enhanced mode). The project hosts only a
+  reviewed list of video IDs.
+
+**Status:** Milestone 1. The catalog has sample entries only (marked `"sample": true`), which play a
+stand-in instead of a real video. See [docs/adding-a-video.md](docs/adding-a-video.md) to add real ones.
+
+## What's where
+
+| Folder | What it holds |
+| --- | --- |
+| `apps/web/` | The kid and parent app (React + TypeScript, Vite, installable PWA) |
+| `packages/shared/` | Types, session rules, puzzle logic, PIN hashing and the catalog checker, with unit tests |
+| `catalog/rooms.json` | Rooms: names, blurbs, icons, try-this challenges, and games for Game Design |
+| `catalog/channels/` | One file per reviewed channel |
+| `catalog/videos/` | One file per room, listing its reviewed videos |
+| `catalog/schema/` | JSON Schemas for the files above |
+| `pipeline/` | Ingest and review scripts (Milestone 3, not built yet) |
+| `docs/` | Guides for contributors |
+
+## Run it
+
+You need [Node.js](https://nodejs.org) 20 or newer and [pnpm](https://pnpm.io) 10.
+
+```sh
+pnpm install
+pnpm dev                # app at http://localhost:5173, also reachable from a tablet on the same Wi-Fi
+```
+
+Other commands:
+
+```sh
+pnpm validate-catalog   # check every catalog file
+pnpm lint               # lint and typecheck
+pnpm test               # unit tests (session and puzzle logic)
+pnpm e2e                # browser tests: a full session, limits, quiet hours, accessibility
+pnpm build              # production build in apps/web/dist
+```
+
+The first time you run `pnpm e2e` outside this setup you may need `pnpm --filter web exec playwright install chromium`.
+
+## Deploying
+
+`.github/workflows/deploy.yml` publishes `apps/web/dist` to GitHub Pages on every push to `main`.
+Turn it on once in the repo's Settings → Pages → Source: **GitHub Actions**. The build uses relative
+paths, so the same files also work on Cloudflare Pages (build command `pnpm build`, output
+`apps/web/dist`).
+
+## Ground rules
+
+These are product rules, not style preferences:
+
+- No data collection: no analytics, tracking pixels, crash reporters or third-party SDKs beyond the video embed.
+- Follow YouTube's API terms: never block or hide YouTube ads, never download or re-host video, use the
+  official embedded player, show that the app uses YouTube's API and link Google's privacy policy.
+- No engagement traps: no autoplay, countdowns, streaks, login rewards, random rewards, notifications or
+  suggested videos.
+- The session always ends. Puzzles count within the session.
+- Kid screens work without reading.
+- Accessible by default: real buttons and labels, 44 px targets, 4.5:1 contrast.
+- No secrets in the client.
+
+## License
+
+Not chosen yet (AGPL or MIT is an open decision for the project owner). Until a license is added, all
+rights are reserved.

@@ -1,0 +1,106 @@
+# Adding a video by hand
+
+You don't need to be a developer. You can do all of this on github.com, even from a phone.
+
+## 1. Check the channel is in the catalog
+
+Every video belongs to a channel, and every channel was reviewed by people first.
+Look in `catalog/channels/` for a file for the channel. If there isn't one, add a channel file
+(see "Adding a channel" below) before adding its videos.
+
+## 2. Find the video's ID
+
+Open the video on YouTube. The ID is the 11 characters after `v=` in the link:
+
+    https://www.youtube.com/watch?v=dQw4w9WgXcQ
+                                    ^^^^^^^^^^^ this part
+
+For a `youtu.be/...` link, it's the part after the slash.
+
+## 3. Add an entry to the room's file
+
+Open the file for the room in `catalog/videos/` (for example `space.json`), tap the pencil to edit,
+and add an entry inside the `"videos": [ ... ]` list. Copy this and fill it in:
+
+```json
+{
+  "id": "yt:VIDEO_ID_HERE",
+  "source": "youtube",
+  "channel": "yt:UC_CHANNEL_ID_FROM_THE_CHANNEL_FILE",
+  "title": "Calm title, about 8 words",
+  "summary": "One neutral sentence you write yourself. Never copy the video's description.",
+  "duration_s": 960,
+  "rooms": ["space"],
+  "age_fit": "10+",
+  "depth": "curious",
+  "stimulation": "calm",
+  "sponsor_segments": [],
+  "made_for_kids": false,
+  "decision": "approved",
+  "decided_by": ["your-github-name"],
+  "decided_at": "2026-12-10"
+}
+```
+
+Put a comma between entries. What each field means:
+
+| Field | What to put |
+| --- | --- |
+| `id` | `yt:` plus the 11-character video ID |
+| `channel` | The `id` from the channel's file in `catalog/channels/` |
+| `title` | A calm title for kids, not the clickbait one. At most 60 characters |
+| `summary` | One plain sentence about what happens in the video |
+| `duration_s` | Length in seconds (16 minutes = 960). Must be at least 180 |
+| `rooms` | Room ids from `catalog/rooms.json`. The first one should match this file |
+| `age_fit` | How safe it is: `10+`, `12+`, or `excluded` (never shown) |
+| `depth` | How much it assumes kids already know: `intro`, `curious` or `deep` |
+| `stimulation` | `calm`, `lively`, or `intense` (never shown) |
+| `sponsor_segments` | Sponsor reads, like `[{ "start_s": 95, "end_s": 160 }]`, or `[]` |
+| `made_for_kids` | YouTube's "Made for Kids" setting, `true` or `false`. It isn't shown on the watch page; YouTube's Data API reports it, and the review pipeline (Milestone 3) will fill it in automatically. Until then, use `false` unless you know otherwise |
+| `decision` | `approved` to show it. `pending` or `rejected` keep it hidden |
+| `decided_by` | Your GitHub name |
+| `decided_at` | Today's date, as `YYYY-MM-DD` |
+| `game` | Only for Game Design videos about one game, like `"minecraft"` |
+
+Age fit and depth are separate on purpose: a video can be advanced (`deep`) and still fine for a 10-year-old (`10+`).
+
+## 4. Save as a pull request
+
+Commit the change to a new branch and open a pull request. The automatic checks will tell you
+if anything is wrong, in plain words, like:
+
+    catalog/videos/space.json: videos[4] (yt:abc...): channel "yt:UC..." has no file in catalog/channels
+
+Fix it in the same pull request until the checks pass. Merging the pull request is the decision log.
+
+## Replacing a sample
+
+The starter catalog has entries marked `"sample": true` with ids like `yt:SAMPLE-space-1`.
+They show a stand-in player instead of a real video. To swap one for a real video, replace the whole
+entry with a real one as above and remove the `"sample": true` line. When a room has real videos,
+delete the samples left in it.
+
+## Adding a channel
+
+Create a new file in `catalog/channels/`, named after the channel (for example `catalog/channels/real-engineering.json`):
+
+```json
+{
+  "id": "yt:UC_CHANNEL_ID",
+  "source": "youtube",
+  "name": "Channel name",
+  "rooms": ["engineering"],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "What the reviewers checked and found, in a sentence or two.",
+  "last_reviewed": "2026-12-10"
+}
+```
+
+The channel ID starts with `UC` and is 24 characters long. On the channel's page, open the
+channel description ("more"), then "Share channel" → "Copy channel ID". New channels start on `probation`.
+
+## Checking on your computer (optional)
+
+    pnpm install
+    pnpm validate-catalog
