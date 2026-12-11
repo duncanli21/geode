@@ -80,4 +80,11 @@ Security problems go through [SECURITY.md](SECURITY.md), not public issues.
 
 ## License
 
-Not chosen yet; the owner is deciding. Until a LICENSE file is added, all rights are reserved.
+- **Code:** [GNU Affero General Public License v3.0 or later](LICENSE). You can use, change and share
+  Geode, including running it as a website, as long as you share your changes under the same license.
+- **Catalog:** everything in [`catalog/`](catalog/) and the research and review notes in
+  [`docs/research/`](docs/research/) and [`docs/review/`](docs/review/) are under
+  [Creative Commons Attribution 4.0](catalog/LICENSE). Reuse the lists and reviews anywhere, with credit
+  to "the Geode contributors".
+
+Video titles and channel names belong to their creators; the catalog only lists and links to them.

@@ -1,4 +1,4 @@
-import { APP_NAME } from '@geode/shared';
+import { APP_NAME, SOURCE_URL } from '@geode/shared';
 import { Icon } from '../components/Icon';
 import { YouTubeNotice } from '../components/YouTubeNotice';
 import { catalog } from '../catalog';
@@ -31,6 +31,16 @@ export function About({ onBack }: { onBack: () => void }) {
       <section className="section">
         <h2>The catalog</h2>
         <p>Videos are hand-picked and listed in the project’s public catalog.{samples ? ` Right now ${samples} entries are samples: placeholders until real reviewed videos are added.` : ''}</p>
+      </section>
+      <section className="section">
+        <h2>Open source</h2>
+        <p>
+          {APP_NAME} is free software under the GNU Affero General Public License, version 3 or later. The catalog of
+          videos and reviews is shared under Creative Commons Attribution 4.0.
+        </p>
+        <p>
+          <a href={SOURCE_URL} target="_blank" rel="noreferrer">Get the source code and the catalog</a>
+        </p>
       </section>
       <button type="button" className="btn btn-big" onClick={onBack}>Back</button>
     </main>

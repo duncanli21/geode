@@ -43,6 +43,12 @@ Before opening a pull request, run `pnpm check` and `pnpm e2e`. CI runs both.
 - Write any words kids see plainly and calmly, and give fixed lines an id in
   `apps/web/src/lines.ts` so they can be read aloud.
 
+## Licensing your contribution
+
+By contributing, you agree that your code is shared under the project's
+[AGPL-3.0-or-later](LICENSE) license, and catalog entries and reviews under
+[CC BY 4.0](catalog/LICENSE).
+
 ## Code of conduct
 
 Everyone taking part agrees to the [code of conduct](CODE_OF_CONDUCT.md).

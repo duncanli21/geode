@@ -3,8 +3,11 @@
 Everything in the repository is ready to be public: no secrets or API keys anywhere in its history,
 and commits use GitHub's no-reply email. These steps need a computer and the repo owner's account.
 
-1. **Add a license.** Pick one (see the decisions log), then on github.com: Add file → Create new
-   file → name it `LICENSE` → "Choose a license template". Or ask Claude to add it.
+Licenses are in place: AGPL-3.0-or-later for the code (`LICENSE`) and CC BY 4.0 for the catalog
+(`catalog/LICENSE`).
+
+1. **Check the source link.** If you rename the repo, update `SOURCE_URL` in
+   `packages/shared/src/defaults.ts` (the About screen links to it).
 2. **Make the repo public.** Settings → General → Danger Zone → Change visibility → Public.
 3. **Turn on private security reports.** Settings → Security → Advisories →
    "Private vulnerability reporting" → Enable. SECURITY.md points people there.

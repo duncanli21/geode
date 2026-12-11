@@ -3,6 +3,9 @@ import type { Settings } from './types';
 /** The project's name. Change it only here (and in apps/web/index.html's <title>). */
 export const APP_NAME = 'Geode';
 
+/** Where anyone can get the source code, as the AGPL asks of a running copy. Update it if the repo moves. */
+export const SOURCE_URL = 'https://github.com/duncanli21/kids-yt-anti-slop';
+
 /**
  * 2: sponsor skipping turned on by default.
  * 3: settings remember which rooms existed, so new rooms turn on by themselves.
