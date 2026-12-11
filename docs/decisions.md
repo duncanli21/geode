@@ -5,6 +5,7 @@ fixed spec; when a decision here differs from it, this log wins.
 
 | Date | Decision | Notes |
 | --- | --- | --- |
+| 2026-12-11 | The shortlist tool looks for **videos up to 40 minutes** by default | Set with `--max-minutes`. It searches YouTube's "medium" and "long" length groups when the limit is over 20 minutes, and keeps the 3-minute minimum. 40 minutes fits the default 45-minute session. The add-a-video tool never had a length limit, so it has no flag. |
 | 2026-12-11 | **Watch history**, on the device only | Watched videos move to the end of their room with a "Watched" mark, so nothing repeats by accident and rooms never run dry. The kid gets a Watched shelf on the home screen to pick favourites again. Parents see every watch with its date in settings, and can clear it. A video counts as watched when it ends or the kid stops it, not when it fails to play. |
 | 2026-12-11 | The 108 approvals were made **without watching** | The owner approved them from Claude's drafts, which came from titles, descriptions and channel research. Watching each one from start to finish is the next step, and contributors can help (docs/adding-a-video.md). The docs and the app say "approved", not "reviewed", until that is done. |
 | 2026-12-11 | Headings switch to **Bricolage Grotesque** | The wordmark face, in ExtraBold. Text stays in Inter. See docs/brand.md. |

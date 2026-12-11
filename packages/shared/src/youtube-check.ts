@@ -62,6 +62,8 @@ export interface ApiVideo {
   };
   status?: { privacyStatus?: string; embeddable?: boolean; madeForKids?: boolean };
   liveStreamingDetails?: object;
+  /** Asked for by the shortlist tool, to put the most-watched videos first. */
+  statistics?: { viewCount?: string };
 }
 
 export interface VideoCheck {
@@ -100,6 +102,34 @@ export function checkVideo(v: ApiVideo, link: ParsedLink): VideoCheck {
 }
 
 const TITLE_MAX = 60;
+
+/**
+ * The longest video the shortlist tool looks for unless told otherwise (--max-minutes).
+ * Anything up to 40 minutes fits in the default 45-minute session.
+ */
+export const DEFAULT_MAX_MINUTES = 40;
+
+/** YouTube's search splits videos into length groups: 'medium' is 4 to 20 minutes, 'long' is over 20. */
+export type SearchLength = 'medium' | 'long';
+
+/** Reads the --max-minutes flag. Gives the default when it is missing, and null when it isn't a sensible number. */
+export function readMaxMinutes(text: string | undefined): number | null {
+  if (text === undefined) return DEFAULT_MAX_MINUTES;
+  const n = Number(text);
+  // Below 4 minutes YouTube's length groups have nothing to offer, since Geode's minimum is 3.
+  if (!Number.isInteger(n) || n < 4) return null;
+  return n;
+}
+
+/** Which of YouTube's length groups to search for videos up to `maxMinutes` long. */
+export function searchLengths(maxMinutes: number): SearchLength[] {
+  return maxMinutes > 20 ? ['medium', 'long'] : ['medium'];
+}
+
+/** Whether a video is no longer than `maxMinutes`. (The 3-minute minimum is checked by checkVideo.) */
+export function fitsMaxMinutes(durationS: number | null, maxMinutes: number): boolean {
+  return durationS !== null && durationS <= maxMinutes * 60;
+}
 
 /** Placeholder text a person must replace. The tool reports entries that still contain it. */
 export const NEEDS_SUMMARY = 'TODO: one plain sentence about the video, written by a person.';

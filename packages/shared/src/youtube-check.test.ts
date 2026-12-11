@@ -2,9 +2,13 @@ import { describe, expect, it } from 'vitest';
 import {
   channelFileName,
   checkVideo,
+  DEFAULT_MAX_MINUTES,
   draftEntry,
+  fitsMaxMinutes,
   parseIsoDuration,
   parseYouTubeLink,
+  readMaxMinutes,
+  searchLengths,
   shortTitle,
   type ApiVideo,
 } from './youtube-check';
@@ -105,5 +109,34 @@ describe('drafts', () => {
   it('names channel files safely', () => {
     expect(channelFileName('Practical Engineering!', 'UCabc')).toBe('practical-engineering.json');
     expect(channelFileName('日本', 'UCabc')).toBe('ucabc.json');
+  });
+});
+
+describe('the shortlist length limit', () => {
+  it('defaults to 40 minutes and refuses nonsense', () => {
+    expect(readMaxMinutes(undefined)).toBe(DEFAULT_MAX_MINUTES);
+    expect(DEFAULT_MAX_MINUTES).toBe(40);
+    expect(readMaxMinutes('90')).toBe(90);
+    expect(readMaxMinutes('abc')).toBeNull();
+    expect(readMaxMinutes('2')).toBeNull();
+    expect(readMaxMinutes('12.5')).toBeNull();
+  });
+
+  it('searches the long group too only when the limit is over 20 minutes', () => {
+    expect(searchLengths(20)).toEqual(['medium']);
+    expect(searchLengths(15)).toEqual(['medium']);
+    expect(searchLengths(21)).toEqual(['medium', 'long']);
+    expect(searchLengths(40)).toEqual(['medium', 'long']);
+  });
+
+  it('keeps videos up to the limit, including one exactly at it', () => {
+    expect(fitsMaxMinutes(40 * 60, 40)).toBe(true);
+    expect(fitsMaxMinutes(40 * 60 + 1, 40)).toBe(false);
+    expect(fitsMaxMinutes(null, 40)).toBe(false);
+  });
+
+  it('still refuses videos under 3 minutes, whatever the limit', () => {
+    const short = { ...ok, contentDetails: { duration: 'PT2M59S' } };
+    expect(checkVideo(short, link).blockers.join(' ')).toMatch(/at least 3 minutes/);
   });
 });

@@ -39,10 +39,20 @@ The key is read from the environment only. Never put it in a file in the repo.
 
     YOUTUBE_API_KEY=your-key pnpm shortlist --per-channel 3
 
-For every real channel in the catalog, this adds its most-watched videos that are 4 to 20 minutes
-long and pass the same checks, all as pending. It costs about 101 of the 10,000 free daily API units
-per channel. Use `--channel yt:UC...` for one channel and `--report file.json` to save the YouTube
-titles and descriptions for drafting.
+For every real channel in the catalog, this adds its most-watched videos that are 3 to 40 minutes
+long and pass the same checks, all as pending. Use `--channel yt:UC...` for one channel and
+`--report file.json` to save the YouTube titles and descriptions for drafting.
+
+`--max-minutes` sets the longest video it looks for. The default, 40, fits the default 45-minute
+session. For longer videos, such as full documentaries, use a bigger number:
+
+    YOUTUBE_API_KEY=your-key pnpm shortlist --channel yt:UC... --max-minutes 90
+
+YouTube's search only sorts videos into length groups: "medium" (4 to 20 minutes) and "long" (over
+20 minutes). With a limit over 20 minutes the tool searches both and drops anything over the limit.
+That costs about 201 of the 10,000 free daily API units per channel; with `--max-minutes 20` or
+less it searches only "medium", for about 101. The 3-minute minimum always holds. A video over 30
+minutes gets parts drafted for it (see "Long videos in parts" below).
 
 ## By hand
 
