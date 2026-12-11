@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCO_DaPp4ifhMAmiyybSLx9w",
+  "source": "youtube",
+  "name": "BBC Earth Kids",
+  "rooms": [
+    "animals"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Suggested 10+. Why kids like it: Animal facts, close-up clips and drawing tips from the BBC's nature team, made for children. Watch for: May feel young for 13 and up; likely marked 'made for kids'; some creepy-crawly videos. Channel checked with the YouTube API: @BBCEarthKids, 340,000 subscribers.",
+  "last_reviewed": "2026-12-11"
+}

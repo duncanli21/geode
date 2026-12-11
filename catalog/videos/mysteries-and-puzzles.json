@@ -111,6 +111,138 @@
         "add-video-tool"
       ],
       "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:mmkCS5eA4f8",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "The wizard standoff riddle",
+      "summary": "A three-way wizard duel puzzle: choose a wand and a plan that is sure to win.",
+      "duration_s": 326,
+      "rooms": [
+        "mysteries-and-puzzles"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:LKvjIsyYng8",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "The three gods riddle",
+      "summary": "A logic puzzle: win over the three alien rulers of a planet to get your crew home.",
+      "duration_s": 294,
+      "rooms": [
+        "mysteries-and-puzzles"
+      ],
+      "age_fit": "10+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:1rDVz_Fb6HQ",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "Einstein's riddle",
+      "summary": "A logic puzzle with a long list of clues: work out which suspect took a stolen fish.",
+      "duration_s": 313,
+      "rooms": [
+        "mysteries-and-puzzles"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:Mc6VA7Q1vXQ",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "The pirate riddle",
+      "summary": "Five pirates must share 100 gold coins by the pirate code: what should the captain propose?",
+      "duration_s": 324,
+      "rooms": [
+        "mysteries-and-puzzles"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:vIdStMTgNl0",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "The prisoner boxes riddle",
+      "summary": "A band must find their lost instruments in a set of boxes, using a plan that beats the odds.",
+      "duration_s": 292,
+      "rooms": [
+        "mysteries-and-puzzles"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:nSbvlktToSY",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "The temple riddle",
+      "summary": "An escape puzzle: use maths to get your expedition out of an ancient temple in time.",
+      "duration_s": 253,
+      "rooms": [
+        "mysteries-and-puzzles"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
     }
   ]
 }

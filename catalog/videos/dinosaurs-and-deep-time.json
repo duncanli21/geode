@@ -155,6 +155,160 @@
         "add-video-tool"
       ],
       "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:ldLBoErAhz4",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
+      "title": "The last time the world warmed",
+      "summary": "A look at a time long ago when the world warmed so much that rainforest grew in the Arctic.",
+      "duration_s": 654,
+      "rooms": [
+        "dinosaurs-and-deep-time"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:rWp5ZpJAIAE",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
+      "title": "A short history of geologic time",
+      "summary": "How geologists read layers of rock to divide the story of life on Earth into chapters.",
+      "duration_s": 728,
+      "rooms": [
+        "dinosaurs-and-deep-time"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:JDnQmBFxIfE",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
+      "title": "How pictures of dinosaurs have changed",
+      "summary": "How 350 years of dinosaur art shows what scientists have learned about dinosaurs.",
+      "duration_s": 740,
+      "rooms": [
+        "dinosaurs-and-deep-time"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:ZW7p1Qb-1F4",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCOh5Ht3eB4914hMUfJkKa9g",
+      "title": "How spiders evolved",
+      "summary": "How spiders came to be so different from insects and other arthropods.",
+      "duration_s": 517,
+      "rooms": [
+        "dinosaurs-and-deep-time"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:hO5N70tUfvM",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCOh5Ht3eB4914hMUfJkKa9g",
+      "title": "The mammal relatives before the dinosaurs",
+      "summary": "Meet dimetrodon and other animals that lived before the dinosaurs and had features mammals still have.",
+      "duration_s": 426,
+      "rooms": [
+        "dinosaurs-and-deep-time"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:whtxvHYmbXE",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCOh5Ht3eB4914hMUfJkKa9g",
+      "title": "How turtles evolved",
+      "summary": "Why turtle fossils have puzzled scientists, and what is known so far about where turtles came from.",
+      "duration_s": 590,
+      "rooms": [
+        "dinosaurs-and-deep-time"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:ZzXGSFVbVvU",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCwmZiChSryoWQCZMIQezgTg",
+      "title": "Five dinosaur attack scenes",
+      "summary": "A compilation of dinosaur attack scenes from the BBC's archive.",
+      "duration_s": 1109,
+      "rooms": [
+        "dinosaurs-and-deep-time"
+      ],
+      "age_fit": "12+",
+      "depth": "intro",
+      "stimulation": "intense",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
     }
   ]
 }

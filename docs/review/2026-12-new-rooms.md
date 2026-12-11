@@ -1,20 +1,27 @@
 # New rooms shortlist review, December 2026
 
-This is the second batch. 21 new channels were added from the [new rooms research](../research/2026-12-new-rooms.csv),
+This is the second batch. 23 new channels were added from the [new rooms research](../research/2026-12-new-rooms.csv),
 all on probation and not yet reviewed. The `pnpm shortlist` tool then picked each one's most-watched videos that are
-4 to 20 minutes long and passed the checks (public, embeddable, not live, not age-restricted): 90 videos. Claude
+4 to 20 minutes long and passed the checks (public, embeddable, not live, not age-restricted): 114 videos. Claude
 drafted the calm titles, summaries, age fit, depth and energy level from YouTube's title and the first 600 characters
 of the description only, **without watching**. Some descriptions are nothing but links, so a few drafts rest on the
 title alone; the notes say where. Every one is still `pending`, so none show in the app. Nothing here has been
 approved.
 
 Recommendations: **ok** means nothing in the title or description is a concern; **skip** gives the reason.
-76 are marked ok and 14 skip.
+95 are marked ok and 19 skip.
 
-Six videos were moved out of the room the tool put them in, because the channel covers more than its first room:
+Seven videos were moved out of the room the tool put them in, because the channel covers more than its first room:
 three Primal Space videos (to Engineering, History, and Vehicles and Machines), two Crash Course Kids videos (to How
-Things Work) and one Moth Light Media video (to Animals). Each is listed under its new room, and those rooms were
-added to the channel's file.
+Things Work), one Moth Light Media video (to Animals) and one BBC Earth video (to Dinosaurs and Deep Time). Each is
+listed under its new room, and those rooms were added to the channel's file.
+
+A top-up followed on the same day. BBC Earth and BBC Earth Kids were added at the owner's request, with six videos
+each, and searches of PBS Eons, Moth Light Media and TED-Ed added six more each for Dinosaurs and Deep Time and for
+Mysteries and Puzzles. YouTube's search is loose, so five TED-Ed results that were not riddles (on lying, glue and
+tape, dividing by zero, critical thinking and the history of cats) were taken back out and are not listed here.
+Four of BBC Earth's six most-watched videos are hunts, fights or attack compilations; they are marked skip and set to
+`intense`, which is never shown.
 
 ## Space
 
@@ -113,6 +120,13 @@ added to the channel's file.
 | ok | [When fungus grew as tall as trees](https://www.youtube.com/watch?v=v3ZJdgXV4fk) (9 min, 10+, calm) | Moth Light Media |  |
 | ok | [How squid evolved](https://www.youtube.com/watch?v=Ywzqs5qbgWE) (11 min, 10+, calm) | Moth Light Media |  |
 | ok | [How bears evolved](https://www.youtube.com/watch?v=IzzrddQm_OM) (10 min, 10+, calm) | Moth Light Media |  |
+| ok | [The last time the world warmed](https://www.youtube.com/watch?v=ldLBoErAhz4) (11 min, 10+, calm) | PBS Eons | Sponsor is a streaming service; check the sponsor bit. Ancient climate, with a nod to warming today. |
+| ok | [A short history of geologic time](https://www.youtube.com/watch?v=rWp5ZpJAIAE) (12 min, 10+, calm) | PBS Eons |  |
+| ok | [How pictures of dinosaurs have changed](https://www.youtube.com/watch?v=JDnQmBFxIfE) (12 min, 10+, calm) | PBS Eons |  |
+| ok | [How spiders evolved](https://www.youtube.com/watch?v=ZW7p1Qb-1F4) (9 min, 10+, calm) | Moth Light Media | Spiders up close; may feel creepy. |
+| ok | [The mammal relatives before the dinosaurs](https://www.youtube.com/watch?v=hO5N70tUfvM) (7 min, 10+, calm) | Moth Light Media |  |
+| ok | [How turtles evolved](https://www.youtube.com/watch?v=whtxvHYmbXE) (10 min, 10+, calm) | Moth Light Media |  |
+| **skip** | [Five dinosaur attack scenes](https://www.youtube.com/watch?v=ZzXGSFVbVvU) (18 min, 12+, intense) | BBC Earth | Moved from Animals. A compilation of animated dinosaur attacks; set to intense, which is never shown. |
 
 ## Vehicles and Machines
 
@@ -141,6 +155,12 @@ added to the channel's file.
 | ok | [The infinite hotel paradox](https://www.youtube.com/watch?v=Uj3_KqkI9Zo) (6 min, 10+, calm) | TED-Ed |  |
 | ok | [The green-eyed logic puzzle](https://www.youtube.com/watch?v=98TQv5IAtY8) (5 min, 10+, calm) | TED-Ed | Very hard; the story has a dictator and prisoners. |
 | ok | [The virus riddle](https://www.youtube.com/watch?v=ZKh6z0X6KRw) (5 min, 10+, calm) | TED-Ed | The story is about stopping a deadly virus; may worry some kids. |
+| ok | [The wizard standoff riddle](https://www.youtube.com/watch?v=mmkCS5eA4f8) (5 min, 10+, calm) | TED-Ed | The story is a "deadly duel" where wands turn people into fish or statues; playful. Promotes a paid learning site. |
+| ok | [The three gods riddle](https://www.youtube.com/watch?v=LKvjIsyYng8) (5 min, 10+, calm) | TED-Ed | Called the hardest logic puzzle ever; depth set to deep. |
+| ok | [Einstein's riddle](https://www.youtube.com/watch?v=1rDVz_Fb6HQ) (5 min, 10+, calm) | TED-Ed |  |
+| ok | [The pirate riddle](https://www.youtube.com/watch?v=Mc6VA7Q1vXQ) (5 min, 10+, calm) | TED-Ed | The captain's life depends on the vote; playful. |
+| ok | [The prisoner boxes riddle](https://www.youtube.com/watch?v=vIdStMTgNl0) (5 min, 10+, calm) | TED-Ed | Despite the title, the story is about a band and its instruments. |
+| ok | [The temple riddle](https://www.youtube.com/watch?v=nSbvlktToSY) (4 min, 10+, calm) | TED-Ed | The story has a countdown and shaking walls; playful. |
 
 ## Engineering
 
@@ -160,11 +180,22 @@ added to the channel's file.
 | | Video | Channel | Note |
 | --- | --- | --- | --- |
 | ok | [What happens when a whale dies](https://www.youtube.com/watch?v=LUFKzP8ql_A) (6 min, 10+, calm) | Moth Light Media | Moved from Dinosaurs: about the sea today, not deep time. Death in nature. |
+| ok | [Tiger cubs meet a grown tiger](https://www.youtube.com/watch?v=_UbDeqPdUek) (4 min, 10+, calm) | BBC Earth | Cubs raised in a keeper's home; check how the adult tiger treats them. |
+| ok | [Twin tiger cubs are born](https://www.youtube.com/watch?v=SR6X-j55eEA) (4 min, 12+, calm) | BBC Earth | Shows a birth, with a tense wait for a cub to breathe; set to 12+. |
+| ok | [A lion cub falls in the water](https://www.youtube.com/watch?v=3zkEG40pKBs) (7 min, 10+, calm) | BBC Earth Kids | Marked "made for kids" on YouTube, like all six from this channel. Check the cub is fine in the end. |
+| ok | [How big is a blue whale?](https://www.youtube.com/watch?v=mdCa20EKTcY) (5 min, 10+, lively) | BBC Earth Kids | A fast fact show. |
+| ok | [All about gorillas](https://www.youtube.com/watch?v=Kren4c_a3gc) (6 min, 10+, lively) | BBC Earth Kids | A fast fact show. |
+| ok | [All about penguins](https://www.youtube.com/watch?v=QGlAtxe3GAA) (5 min, 10+, lively) | BBC Earth Kids | A fast fact show. |
+| ok | [Hermit crabs line up to swap shells](https://www.youtube.com/watch?v=zpjklLt1qWk) (4 min, 10+, calm) | BBC Earth Kids |  |
+| **skip** | [A crocodile ambush at the river](https://www.youtube.com/watch?v=XNTMfax5Q5w) (4 min, 12+, intense) | BBC Earth | A crocodile attacks wildebeest; likely shows a kill. |
+| **skip** | [A baby iguana runs from snakes](https://www.youtube.com/watch?v=el4CQj-TCbA) (4 min, 12+, intense) | BBC Earth | A famous chase, but it is a hunt built for tension; the description does not say how it ends. |
+| **skip** | [Animals fighting over family and territory](https://www.youtube.com/watch?v=Ss5S3yiGxg8) (16 min, 12+, intense) | BBC Earth | A 16-minute compilation of animal fights. |
+| **skip** | [A giant millipede on a presenter's face](https://www.youtube.com/watch?v=kfSXaQbM65U) (9 min, 10+, lively) | BBC Earth Kids | A celebrity dare show built on squealing; off-brand. |
 
 ## Rooms after this batch
 
 A room appears for a kid once it has 8 videos they could watch. This table counts the videos already approved plus
-the 76 marked ok above, **if the owner approves them all**. It follows the app's rules: ages 10–11 see only
+the 95 marked ok above, **if the owner approves them all**. It follows the app's rules: ages 10–11 see only
 `10+` videos, ages 12–14 see `10+` and `12+`, and `intense` videos are never shown. It assumes the parent has left
 depth on "all" and Minecraft on. Bold means 8 or more.
 
@@ -172,7 +203,7 @@ depth on "all" and Minecraft on. Bold means 8 or more.
 | --- | --- | --- | --- |
 | Engineering | **18** (was 17) | **24** (was 23) | Yes |
 | Space | **14** (was 5) | **16** (was 7) | Yes (new) |
-| Animals | **15** (was 14) | **15** (was 14) | Yes |
+| Animals | **21** (was 14) | **22** (was 14) | Yes |
 | Outdoors | **16** (was 16) | **16** (was 16) | Yes |
 | How Things Work | **19** (was 17) | **28** (was 26) | Yes |
 | History | **8** (was 3) | **17** (was 11) | Yes (new for 10–11) |
@@ -185,16 +216,18 @@ depth on "all" and Minecraft on. Bold means 8 or more.
 | Sports and Movement | 0 (was 0) | 0 (was 0) | No videos yet |
 | World and Cultures | 0 (was 0) | 0 (was 0) | No videos yet |
 | Jobs and Careers | 0 (was 0) | 0 (was 0) | No videos yet |
-| Mysteries and Puzzles | 5 (was 0) | 5 (was 0) | No: 3 short |
-| Dinosaurs and Deep Time | 7 (was 0) | 7 (was 0) | No: 1 short |
+| Mysteries and Puzzles | **11** (was 0) | **11** (was 0) | Yes (new), once a parent turns it on |
+| Dinosaurs and Deep Time | **13** (was 0) | **13** (was 0) | Yes (new), once a parent turns it on |
 
 - **Space and History** would appear for ages 10–11 for the first time. History only just makes it, with exactly 8.
 - **Life Skills and Art and Drawing** would appear for both age bands. They are on by default.
 - **Vehicles and Machines** would have enough for both age bands, but it is off by default, so a parent has to turn
   it on.
-- **Dinosaurs and Deep Time** would be one short, with 7. The eighth candidate, about what happens when a whale dies,
-  is about the sea today, so it went to Animals. One more PBS Eons or Moth Light Media video would open the room.
-- **Mysteries and Puzzles** would be three short, with 5, all from TED-Ed. It needs a second channel.
+- **Dinosaurs and Deep Time** would have 13 for both age bands, after the top-up from PBS Eons and Moth Light Media.
+  That is 5 to spare. Like Mysteries and Puzzles, it is off by default, so a parent has to turn it on.
+- **Mysteries and Puzzles** would have 11 for both age bands, 3 to spare. All 11 are from TED-Ed, and 9 are riddles in
+  the same style, so it still needs a second channel.
+- **Animals** gains 6 for ages 10–11 and 7 for ages 12–14 from BBC Earth Kids and BBC Earth.
 - If a parent sets depth to leave out `deep` videos, the counts drop a little, but the same rooms still reach 8
   (History stays at 8 for ages 10–11).
 - The baking videos are in Life Skills only. Food and Cooking has no videos yet.

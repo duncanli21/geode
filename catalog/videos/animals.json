@@ -499,6 +499,248 @@
         "add-video-tool"
       ],
       "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:_UbDeqPdUek",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCwmZiChSryoWQCZMIQezgTg",
+      "title": "Tiger cubs meet a grown tiger",
+      "summary": "Two hand-raised tiger cubs are introduced to an adult tiger for the first time.",
+      "duration_s": 251,
+      "rooms": [
+        "animals"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:SR6X-j55eEA",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCwmZiChSryoWQCZMIQezgTg",
+      "title": "Twin tiger cubs are born",
+      "summary": "A keeper stands by as a tiger gives birth to her first cubs, ready to help if one does not breathe.",
+      "duration_s": 251,
+      "rooms": [
+        "animals"
+      ],
+      "age_fit": "12+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:XNTMfax5Q5w",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCwmZiChSryoWQCZMIQezgTg",
+      "title": "A crocodile ambush at the river",
+      "summary": "Wildebeest come to drink at a river where a hungry crocodile is waiting.",
+      "duration_s": 247,
+      "rooms": [
+        "animals"
+      ],
+      "age_fit": "12+",
+      "depth": "intro",
+      "stimulation": "intense",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:el4CQj-TCbA",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCwmZiChSryoWQCZMIQezgTg",
+      "title": "A baby iguana runs from snakes",
+      "summary": "A newly hatched iguana is chased by a den of hunting snakes.",
+      "duration_s": 267,
+      "rooms": [
+        "animals"
+      ],
+      "age_fit": "12+",
+      "depth": "intro",
+      "stimulation": "intense",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:Ss5S3yiGxg8",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCwmZiChSryoWQCZMIQezgTg",
+      "title": "Animals fighting over family and territory",
+      "summary": "A compilation of monkeys, guanacos and kangaroos fighting their rivals.",
+      "duration_s": 963,
+      "rooms": [
+        "animals"
+      ],
+      "age_fit": "12+",
+      "depth": "intro",
+      "stimulation": "intense",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:3zkEG40pKBs",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCO_DaPp4ifhMAmiyybSLx9w",
+      "title": "A lion cub falls in the water",
+      "summary": "A pride of lions crosses some water, and one curious cub takes the game too far.",
+      "duration_s": 400,
+      "rooms": [
+        "animals"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": true,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:mdCa20EKTcY",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCO_DaPp4ifhMAmiyybSLx9w",
+      "title": "How big is a blue whale?",
+      "summary": "Facts about blue whales, the biggest animals that have ever lived, and other whales.",
+      "duration_s": 311,
+      "rooms": [
+        "animals"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "lively",
+      "sponsor_segments": [],
+      "made_for_kids": true,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:Kren4c_a3gc",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCO_DaPp4ifhMAmiyybSLx9w",
+      "title": "All about gorillas",
+      "summary": "Facts about gorillas, the great apes that share most of their DNA with us.",
+      "duration_s": 338,
+      "rooms": [
+        "animals"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "lively",
+      "sponsor_segments": [],
+      "made_for_kids": true,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:QGlAtxe3GAA",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCO_DaPp4ifhMAmiyybSLx9w",
+      "title": "All about penguins",
+      "summary": "Facts about penguins, from their waddle on land to their speed in the water.",
+      "duration_s": 324,
+      "rooms": [
+        "animals"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "lively",
+      "sponsor_segments": [],
+      "made_for_kids": true,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:kfSXaQbM65U",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCO_DaPp4ifhMAmiyybSLx9w",
+      "title": "A giant millipede on a presenter's face",
+      "summary": "A presenter reads out bug facts while a giant African millipede crawls over his face.",
+      "duration_s": 524,
+      "rooms": [
+        "animals"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "lively",
+      "sponsor_segments": [],
+      "made_for_kids": true,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:zpjklLt1qWk",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCO_DaPp4ifhMAmiyybSLx9w",
+      "title": "Hermit crabs line up to swap shells",
+      "summary": "A group of hermit crabs lines up so that each one can swap into a new shell.",
+      "duration_s": 245,
+      "rooms": [
+        "animals"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": true,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
     }
   ]
 }

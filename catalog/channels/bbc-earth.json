@@ -1,0 +1,14 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCwmZiChSryoWQCZMIQezgTg",
+  "source": "youtube",
+  "name": "BBC Earth",
+  "rooms": [
+    "animals",
+    "dinosaurs-and-deep-time"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Suggested 10+, video by video. Why kids like it: Clips from Planet Earth, Blue Planet and other BBC nature series, many narrated by David Attenborough. Watch for: Predators hunting and animals dying, so each video needs a check; clips promote BBC series and streaming. Channel checked with the YouTube API: @bbcearth, 14,600,000 subscribers.",
+  "last_reviewed": "2026-12-11"
+}
