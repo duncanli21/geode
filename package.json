@@ -16,6 +16,8 @@
     "validate-catalog": "tsx packages/shared/scripts/validate-catalog.ts",
     "add-video": "tsx packages/shared/scripts/add-video.ts",
     "shortlist": "tsx packages/shared/scripts/shortlist.ts",
+    "make-icons": "node apps/web/scripts/make-icons.mjs",
+    "make-banner": "node apps/web/scripts/make-readme-banner.mjs",
     "check": "pnpm validate-catalog && pnpm lint && pnpm test"
   },
   "devDependencies": {
