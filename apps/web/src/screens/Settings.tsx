@@ -86,7 +86,7 @@ function WatchHistory({ history, onClear }: { history: WatchRecord[]; onClear: (
       ) : null}
       {confirming ? (
         <div className="row gap-12 wrap center-y">
-          <span>Clear all {history.length} watches? Rooms will show every video as new.</span>
+          <span>Clear all {history.length} watches? Rooms will show every video as new, and videos stopped partway start from the top.</span>
           <button type="button" className="btn btn-primary" onClick={() => { onClear(); setConfirming(false); }}>Yes, clear</button>
           <button type="button" className="btn btn-quiet" onClick={() => setConfirming(false)}>Cancel</button>
         </div>
@@ -239,7 +239,8 @@ export function SettingsScreen({ settings: s, usage, history, onChange, onGiveBa
       <Section title="Watch history">
         <p className="muted small">
           What your kid watched on this device, newest first. It never leaves the device. Watched videos show
-          after new ones in each room, and on the kid’s Watched shelf.
+          after new ones in each room, and on the kid’s Watched shelf. A video stopped partway carries on from
+          that place next time. Clearing the history forgets those places too.
         </p>
         <WatchHistory history={history} onClear={onClearHistory} />
       </Section>

@@ -104,8 +104,12 @@ function GeodeApp() {
   if (session?.phase === 'playing') {
     kid = (
       <PlayerScreen
+        key={`${session.startedAt}-${session.index}`}
         session={session}
         settings={settings}
+        resume={app.resume}
+        onRemember={app.rememberStop}
+        onForget={app.forgetStop}
         onEnded={(watched) => {
           if (watched) app.recordWatched(session.videoIds[session.index]!);
           app.applySession(finishVideo(session));

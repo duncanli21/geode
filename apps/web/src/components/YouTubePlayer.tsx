@@ -10,7 +10,7 @@ import { loadYouTubeApi, YT_STATE, type YTPlayer } from '../youtube';
  * `start` and `end` play only part of the video, using the player's own start and end times.
  * Reaching `end` counts as the video ending.
  */
-export function YouTubePlayer({ videoId, start, end, captions, skipSegments, onEnded, onError, onSkip }: {
+export function YouTubePlayer({ videoId, start, end, captions, skipSegments, onEnded, onError, onSkip, onProgress }: {
   videoId: string;
   /** Where to start, in seconds. */
   start?: number;
@@ -22,11 +22,13 @@ export function YouTubePlayer({ videoId, start, end, captions, skipSegments, onE
   onEnded: () => void;
   onError: (code: number | 'load') => void;
   onSkip?: () => void;
+  /** Where playback is now, in seconds, reported about twice a second while playing. */
+  onProgress?: (seconds: number) => void;
 }) {
   const holder = useRef<HTMLDivElement>(null);
   const [ready, setReady] = useState(false);
-  const cb = useRef({ onEnded, onError, onSkip });
-  cb.current = { onEnded, onError, onSkip };
+  const cb = useRef({ onEnded, onError, onSkip, onProgress });
+  cb.current = { onEnded, onError, onSkip, onProgress };
 
   useEffect(() => {
     let player: YTPlayer | undefined;
@@ -70,24 +72,25 @@ export function YouTubePlayer({ videoId, start, end, captions, skipSegments, onE
             onError: (e) => cb.current.onError(e.data),
           },
         });
-        if (skipSegments.length || end) {
-          poll = setInterval(() => {
-            const p = player;
-            if (!p || p.getPlayerState() !== YT_STATE.PLAYING) return;
-            const now = p.getCurrentTime();
-            // The end of a part: stop here, before the next part can start playing.
-            if (end && now >= end - 0.25) {
-              p.pauseVideo();
-              finish();
-              return;
-            }
-            const target = sponsorSkipTarget(now, skipSegments);
-            if (target !== null) {
-              p.seekTo(target, true);
-              cb.current.onSkip?.();
-            }
-          }, 500);
-        }
+        // Twice a second while playing: report the place, stop at the end of a part, and jump
+        // past sponsor segments.
+        poll = setInterval(() => {
+          const p = player;
+          if (!p || p.getPlayerState() !== YT_STATE.PLAYING) return;
+          const now = p.getCurrentTime();
+          cb.current.onProgress?.(now);
+          // The end of a part: stop here, before the next part can start playing.
+          if (end && now >= end - 0.25) {
+            p.pauseVideo();
+            finish();
+            return;
+          }
+          const target = sponsorSkipTarget(now, skipSegments);
+          if (target !== null) {
+            p.seekTo(target, true);
+            cb.current.onSkip?.();
+          }
+        }, 500);
       })
       .catch(() => !cancelled && cb.current.onError('load'));
 

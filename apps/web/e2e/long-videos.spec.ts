@@ -94,3 +94,51 @@ test('each part of a long video is its own card, plays only its section, and is 
   await typePin(page, '2580');
   await expect(page.locator('.history-list li').first()).toContainText('Planet of the seas, part 2 of 3');
 });
+
+test('a video stopped partway carries on from there, with Start over, and Clear history forgets the place', async ({ page }) => {
+  await setUp(page, '1470');
+  const octopus = 'How octopuses change color';
+  const cats = 'Why cats land on their feet';
+
+  // Session 1: stop the octopus video halfway (6:30 of 13:00).
+  await page.getByRole('button', { name: /^Animals/ }).click();
+  await page.getByRole('button', { name: `Add: ${octopus}` }).click();
+  await page.getByRole('button', { name: /^Start/ }).click();
+  await expect(page.getByTestId('sample-position')).toHaveText('At 0:00');
+  await expect(page.getByRole('button', { name: 'Start over' })).toHaveCount(0);
+  await page.getByRole('button', { name: 'Skip to the middle' }).click();
+  await page.getByRole('button', { name: 'Stop video' }).click();
+  await expect(page.getByRole('heading', { name: 'Session complete' })).toBeVisible();
+  await expect.poll(() => stored(page, 'resume')).toEqual({ 'yt:SAMPLE-animals-1': expect.objectContaining({ s: 390 }) });
+  await page.getByRole('button', { name: 'Done' }).click();
+
+  // Session 2: it carries on from 6:30, and Start over goes back to the top.
+  await page.getByRole('button', { name: /^Animals/ }).click();
+  await page.getByRole('button', { name: `Add: ${octopus}` }).click();
+  await page.getByRole('button', { name: `Add: ${cats}` }).click();
+  await page.getByRole('button', { name: /^Start/ }).click();
+  await expect(page.getByText('Carrying on from 6:30')).toBeVisible();
+  await expect(page.getByTestId('sample-position')).toHaveText('At 6:30');
+  await checkA11y(page, 'player carrying on');
+  await page.getByRole('button', { name: 'Start over' }).click();
+  await expect(page.getByTestId('sample-position')).toHaveText('At 0:00');
+  await expect(page.getByText(/Carrying on from/)).toHaveCount(0);
+  await expect.poll(() => stored(page, 'resume')).toEqual({});
+
+  // Watching to the end leaves nothing to carry on from.
+  await page.getByRole('button', { name: 'Finish sample' }).click();
+  await expect.poll(() => stored(page, 'resume')).toEqual({});
+  await page.getByRole('button', { name: 'Watch next' }).click();
+
+  // Stopping the cats video halfway remembers it, until a parent clears the history.
+  await page.getByRole('button', { name: 'Skip to the middle' }).click();
+  await page.getByRole('button', { name: 'Stop video' }).click();
+  await expect.poll(() => stored(page, 'resume')).toEqual({ 'yt:SAMPLE-animals-3': expect.objectContaining({ s: 270 }) });
+  await page.getByRole('button', { name: 'Done' }).click();
+  await page.getByRole('button', { name: 'Parent settings' }).click();
+  await typePin(page, '1470');
+  await page.getByRole('button', { name: 'Clear history' }).click();
+  await page.getByRole('button', { name: 'Yes, clear' }).click();
+  await expect(page.getByText('Nothing watched yet.')).toBeVisible();
+  await expect.poll(() => stored(page, 'resume')).toEqual({});
+});
