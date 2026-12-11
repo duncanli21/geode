@@ -55,24 +55,15 @@ December 2026.
 
 ### Videos
 - **Mark watched videos in the catalog,** so the app can tell watched videos from approved ones.
-- **Fill Life Skills and Art and Drawing.** Both are on by default, but have no videos yet.
+- **Turn on the rooms that are now full.** Vehicles and Machines, Mysteries and Puzzles, and
+  Dinosaurs and Deep Time are off by default but now have well over 8 videos each. Decide whether
+  they should be on for every kid.
 
 ## Later
 
 ### Puzzles
 - Night Sky, One Line, then the other ideas from the brainstorm.
 - Chess puzzles ("checkmate in one or two"), instead of full chess games.
-
-### Rooms
-These rooms exist in the catalog but are off by default and have no videos yet:
-- Vehicles and Machines
-- Music
-- Food and Cooking
-- Sports and Movement
-- World and Cultures
-- Jobs and Careers
-- Mysteries and Puzzles
-- Dinosaurs and Deep Time
 
 ### More kinds of things to watch
 - Audio, read-alongs and live events. The catalog already gives every item a `type` for this. First
@@ -84,6 +75,9 @@ These rooms exist in the catalog but are off by default and have no videos yet:
 ### Review pipeline
 - Run AI review drafts as part of the pipeline, once who pays is decided. Transcripts aren't
   available within YouTube's terms, so it stays on metadata and creator-published transcripts.
+- Make the [comment review](review/2026-12-comment-review.md) a repeatable tool, and run it on new
+  videos before they're approved. It was done once by hand in December 2026. Videos made for kids
+  have comments turned off, so they get no signal from it.
 
 ## Not doing
 

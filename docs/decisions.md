@@ -34,7 +34,7 @@ fixed spec; when a decision here differs from it, this log wins.
 
 | Question | Blocks |
 | --- | --- |
-| Who watches the 108 approved videos, and how a watched video is marked in the catalog | Calling the catalog "reviewed" |
+| Who watches the approved videos, and how a watched video is marked in the catalog | Calling the catalog "reviewed" |
 | Keep loading video thumbnails from YouTube's image server (i.ytimg.com), or use local stills? Thumbnails mean the room screen contacts YouTube before any video plays | The privacy wording in the README and the About screen |
 | Who records the fixed voice lines | Replacing synthetic speech |
 | **Transcripts:** not available within YouTube's terms; AI review uses metadata and creator-published transcripts only. | Nothing now. `pnpm ai-review` (docs/adding-a-video.md) works this way |

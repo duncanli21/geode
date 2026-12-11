@@ -11,8 +11,8 @@ video in it, though most were approved without being watched yet
 - **Report a video.** If something in Geode isn't right for kids, use the "Report a video" form.
   Please don't include anything about your child.
 - **Watch an approved video and tell us what you found.** This is the most useful help right now.
-  The 108 approved videos were approved from their titles, descriptions and research on their
-  channels. They have not yet been watched from start to finish for Geode. Pick one, watch it, and
+  The approved videos were approved from their titles, descriptions, viewer comments and research on
+  their channels, mostly with an AI first pass. None has yet been watched from start to finish for Geode. Pick one, watch it, and
   use the "I watched a video" form. See
   [Watching an approved video](docs/adding-a-video.md#watching-an-approved-video).
 - **Add videos.** See [docs/adding-a-video.md](docs/adding-a-video.md). It works from github.com on
