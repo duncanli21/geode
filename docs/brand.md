@@ -12,6 +12,9 @@ A cracked-open stone (a geode) with a crystal inside that is also a play button,
   `apps/web/scripts/make-icons.mjs`. To change them, edit that script and run
   `node apps/web/scripts/make-icons.mjs` from the repo root.
 - The rim is dark (#241C2E) on light backgrounds and stone (#EDE6DA) on dark ones.
+- README banner: `docs/assets/readme-banner-light.png` and `-dark.png`, drawn by
+  `apps/web/scripts/make-readme-banner.mjs` (run `node apps/web/scripts/make-readme-banner.mjs`).
+  Both scripts share the mark in `apps/web/scripts/mark.mjs`.
 
 ## Colours
 

@@ -1,4 +1,9 @@
-# Geode
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme-banner-dark.png">
+    <img alt="Geode: crack open the good stuff. Reviewed videos for kids aged 10 to 14, in sessions that end." src="docs/assets/readme-banner-light.png" width="720">
+  </picture>
+</h1>
 
 A free, open-source web app that gives kids aged 10 to 14 a calm, reviewed alternative to YouTube.
 Kids pick a short session of 2 to 4 videos from topic rooms, take an optional puzzle break between
@@ -10,11 +15,12 @@ videos, and finish on a clear end screen. Parents control everything from a PIN-
 - Videos play in YouTube's own embedded player (privacy-enhanced mode). The project hosts only a
   reviewed list of video IDs. Creators' sponsor segments listed in the catalog are skipped; YouTube's
   own ads are never touched.
-- Light and dark modes, and colour themes (Calm, Ocean, Sunset, Galaxy) a kid can pick for fun.
+- Light and dark modes, and colour themes a kid can pick for fun: Geode (the default), Calm, Ocean,
+  Sunset and Galaxy.
   New themes go in `apps/web/src/palettes.ts` and must pass the accessibility tests in both modes.
 
-**Status:** Milestone 1. The catalog has sample entries only (marked `"sample": true`), which play a
-stand-in instead of a real video. See [docs/adding-a-video.md](docs/adding-a-video.md) to add real ones.
+**Status:** Milestone 1. The catalog has 108 approved videos from 47 reviewed channels, with more
+waiting for review. See [docs/adding-a-video.md](docs/adding-a-video.md) to add more.
 
 ## What's where
 
@@ -72,6 +78,18 @@ These are product rules, not style preferences:
 - Kid screens work without reading.
 - Accessible by default: real buttons and labels, 44 px targets, 4.5:1 contrast.
 - No secrets in the client.
+
+## Brand
+
+The mark is a cracked-open stone with a play-button crystal inside. The wordmark is Bricolage Grotesque
+ExtraBold in lowercase, and the text face is Inter.
+
+| Basalt | Amethyst | Lilac | Amber | Stone |
+| --- | --- | --- | --- | --- |
+| `#15111A` | `#6D3FE0` | `#B79CF0` | `#FFB340` | `#EDE6DA` |
+
+The app icons and this banner are drawn by scripts, so they stay in step with the logo. See
+[docs/brand.md](docs/brand.md) for how each colour is used and how to redraw them.
 
 ## Contributing
 
