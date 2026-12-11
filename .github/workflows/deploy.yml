@@ -40,7 +40,7 @@ jobs:
       )
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           # The exact commit CI tested (or, when run by hand, the latest main).
           ref: ${{ github.event.workflow_run.head_sha || github.sha }}
