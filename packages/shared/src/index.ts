@@ -8,3 +8,4 @@ export * from './session';
 export * from './hanoi';
 export * from './pin';
 export * from './history';
+export * from './parts';

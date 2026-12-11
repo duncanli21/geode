@@ -48,3 +48,46 @@ describe('watch history', () => {
     expect(watchedShelf(h, [v('a'), v('b'), v('c')]).map((x) => x.id)).toEqual(['b', 'a']);
   });
 });
+
+describe('watch history with parts', () => {
+  // A video in three parts, and a whole video. Part ids are the video id plus "#n".
+  const parts = [v('yt:sea#1'), v('yt:sea#2'), v('yt:sea#3')];
+  const allowed = [...parts, v('yt:cats')];
+
+  it('records each part on its own', () => {
+    let h: WatchRecord[] = [];
+    h = recordWatch(h, 'yt:sea#2', at(1));
+    expect(watchedIds(h).has('yt:sea#2')).toBe(true);
+    expect(watchedIds(h).has('yt:sea#1')).toBe(false);
+    expect(watchedIds(h).has('yt:sea')).toBe(false);
+  });
+
+  it('keeps part ids when cleaning storage', () => {
+    expect(cleanHistory([{ id: 'yt:sea#2', at: 1 }])).toEqual([{ id: 'yt:sea#2', at: 1 }]);
+  });
+
+  it('puts unwatched parts first in a room', () => {
+    expect(unwatchedFirst(allowed, watchedIds([{ id: 'yt:sea#1', at: 1 }])).map((x) => x.id))
+      .toEqual(['yt:sea#2', 'yt:sea#3', 'yt:cats', 'yt:sea#1']);
+  });
+
+  it('shows a partly watched video\'s next unwatched part first on the shelf', () => {
+    const h: WatchRecord[] = [{ id: 'yt:cats', at: 3 }, { id: 'yt:sea#1', at: 2 }];
+    expect(watchedShelf(h, allowed).map((x) => x.id)).toEqual(['yt:cats', 'yt:sea#2', 'yt:sea#1']);
+  });
+
+  it('offers the part after the furthest one watched, or else the first not watched', () => {
+    expect(watchedShelf([{ id: 'yt:sea#2', at: 1 }], allowed).map((x) => x.id)).toEqual(['yt:sea#3', 'yt:sea#2']);
+    expect(watchedShelf([{ id: 'yt:sea#3', at: 2 }, { id: 'yt:sea#2', at: 1 }], allowed).map((x) => x.id))
+      .toEqual(['yt:sea#1', 'yt:sea#3', 'yt:sea#2']);
+  });
+
+  it('lists only watched parts once a whole video is watched', () => {
+    const h: WatchRecord[] = [{ id: 'yt:sea#3', at: 3 }, { id: 'yt:sea#1', at: 2 }, { id: 'yt:sea#2', at: 1 }];
+    expect(watchedShelf(h, allowed).map((x) => x.id)).toEqual(['yt:sea#3', 'yt:sea#1', 'yt:sea#2']);
+  });
+
+  it('never offers a part the kid may not see', () => {
+    expect(watchedShelf([{ id: 'yt:sea#1', at: 1 }], [v('yt:sea#1'), v('yt:cats')]).map((x) => x.id)).toEqual(['yt:sea#1']);
+  });
+});

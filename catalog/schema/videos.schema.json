@@ -161,6 +161,40 @@
         "sample": {
           "type": "boolean",
           "description": "Placeholder entry with no real video behind it."
+        },
+        "parts": {
+          "type": "array",
+          "minItems": 2,
+          "description": "Optional. Splits a long video into parts, each its own card. In order, no overlaps, covering the whole video, each 3 to 30 minutes.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "title",
+              "start_s",
+              "end_s"
+            ],
+            "properties": {
+              "title": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 60,
+                "description": "A short, calm name for this part."
+              },
+              "start_s": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "end_s": {
+                "type": "integer",
+                "minimum": 1
+              }
+            }
+          }
+        },
+        "review_notes": {
+          "type": "string",
+          "description": "Notes for reviewers. Never sent to tablets. An approved video's notes can't say TODO."
         }
       }
     }

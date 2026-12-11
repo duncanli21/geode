@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { dayNumber, localDay, minutesOf } from './time';
+import { dayNumber, formatPosition, localDay, minutesOf } from './time';
 
 describe('localDay', () => {
   it('uses the device calendar, padding months and days', () => {
@@ -45,5 +45,13 @@ describe('minutesOf', () => {
     expect(minutesOf(29)).toBe(1);
     expect(minutesOf(90)).toBe(2);
     expect(minutesOf(600)).toBe(10);
+  });
+});
+
+describe('formatPosition', () => {
+  it('writes a place in a video like YouTube does', () => {
+    expect(formatPosition(0)).toBe('0:00');
+    expect(formatPosition(905)).toBe('15:05');
+    expect(formatPosition(3723)).toBe('1:02:03');
   });
 });

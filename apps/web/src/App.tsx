@@ -3,9 +3,9 @@ import {
   clampLevel,
   endSession,
   finishVideo,
+  itemsForRoom,
   sessionsLeft,
   unwatchedFirst,
-  videosForRoom,
   visibleRooms,
   watchedIds,
   watchedShelf,
@@ -91,10 +91,11 @@ function GeodeApp() {
   const left = sessionsLeft(settings.sessionsPerDay, usage.sessions);
 
   // Watched videos go after unwatched ones in each room, and on the kid's Watched shelf, which
-  // only lists videos from rooms the kid can open right now.
+  // only lists videos from rooms the kid can open right now. A long video with parts is picked
+  // part by part, and each part counts as watched on its own.
   const watched = watchedIds(app.history);
   const rooms = visibleRooms(catalog, settings);
-  const shelf = watchedShelf(app.history, rooms.flatMap((r) => videosForRoom(catalog, settings, r.id)));
+  const shelf = watchedShelf(app.history, rooms.flatMap((r) => itemsForRoom(catalog, settings, r.id)));
   /** A session started from the shelf belongs to the first video's room (for its try-this challenge). */
   const shelfRoomFor = (videoId: string) =>
     rooms.find((r) => videoById(videoId)?.rooms.includes(r.id))?.id ?? rooms[0]!.id;
@@ -130,7 +131,7 @@ function GeodeApp() {
     kid = (
       <RoomScreen
         room={roomById(view.roomId)!}
-        videos={unwatchedFirst(videosForRoom(catalog, settings, view.roomId), watched)}
+        videos={unwatchedFirst(itemsForRoom(catalog, settings, view.roomId), watched)}
         watched={watched}
         settings={settings}
         onBack={() => setView({ name: 'home' })}
@@ -142,7 +143,7 @@ function GeodeApp() {
       <RoomScreen
         room={WATCHED_SHELF}
         videos={shelf}
-        watched={new Set()}
+        watched={watched}
         settings={settings}
         onBack={() => setView({ name: 'home' })}
         onStart={(ids) => app.startRoomSession(shelfRoomFor(ids[0]!), ids)}

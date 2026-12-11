@@ -4,6 +4,7 @@
  * No network code here, so it is easy to test.
  */
 import type { Channel, VideoEntry } from './types';
+import { draftParts } from './part-drafts';
 
 const ID = /^[A-Za-z0-9_-]{11}$/;
 
@@ -54,6 +55,8 @@ export interface ApiVideo {
     channelId?: string;
     channelTitle?: string;
     liveBroadcastContent?: string;
+    /** Read for the creator's chapter list, when the video needs parts. */
+    description?: string;
   };
   contentDetails?: {
     duration?: string;
@@ -146,9 +149,10 @@ export function shortTitle(title: string): string {
 /**
  * A pending entry for the room file. Pending entries never show in the app; a person edits the
  * title, summary, age fit, depth and stimulation, then changes the decision to approved.
+ * A video over 30 minutes gets parts drafted from its chapters (see draftParts), with a review note.
  */
 export function draftEntry(v: ApiVideo, check: VideoCheck, room: string, today: string): VideoEntry {
-  return {
+  const entry: VideoEntry = {
     id: `yt:${v.id}`,
     type: 'video',
     source: 'youtube',
@@ -166,6 +170,12 @@ export function draftEntry(v: ApiVideo, check: VideoCheck, room: string, today: 
     decided_by: ['add-video-tool'],
     decided_at: today,
   };
+  const drafted = draftParts(entry.duration_s, v.snippet?.description ?? '');
+  if (drafted) {
+    entry.parts = drafted.parts;
+    entry.review_notes = drafted.note;
+  }
+  return entry;
 }
 
 /** A new channel file, on probation until a person reviews the channel. */

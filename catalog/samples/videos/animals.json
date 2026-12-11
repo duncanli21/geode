@@ -185,6 +185,46 @@
       ],
       "decided_at": "2026-12-10",
       "sample": true
+    },
+    {
+      "id": "yt:SAMPLE-animals-seas",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:SAMPLE-animals-channel",
+      "title": "Planet of the seas",
+      "summary": "A long documentary about ocean life, from the sunlit surface down to the deep sea.",
+      "duration_s": 2700,
+      "rooms": [
+        "animals"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "sample"
+      ],
+      "decided_at": "2026-12-11",
+      "sample": true,
+      "parts": [
+        {
+          "title": "The open ocean",
+          "start_s": 0,
+          "end_s": 900
+        },
+        {
+          "title": "Coral reefs",
+          "start_s": 900,
+          "end_s": 1800
+        },
+        {
+          "title": "Into the deep",
+          "start_s": 1800,
+          "end_s": 2700
+        }
+      ]
     }
   ]
 }

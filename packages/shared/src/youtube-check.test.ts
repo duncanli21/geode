@@ -140,3 +140,22 @@ describe('the shortlist length limit', () => {
     expect(checkVideo(short, link).blockers.join(' ')).toMatch(/at least 3 minutes/);
   });
 });
+
+describe('drafting a long video', () => {
+  it('drafts parts from the chapters for a video over 30 minutes', () => {
+    const long: ApiVideo = {
+      ...ok,
+      snippet: { ...ok.snippet, description: '0:00 Open ocean\n12:00 Coral reefs\n24:00 The deep' },
+      contentDetails: { duration: 'PT36M' },
+    };
+    const entry = draftEntry(long, checkVideo(long, link), 'animals', '2026-12-11');
+    expect(entry.parts?.map((p) => p.title)).toEqual(['Open ocean', 'Coral reefs']);
+    expect(entry.review_notes).toMatch(/chapters/);
+  });
+
+  it('leaves a video of 30 minutes or less whole', () => {
+    const entry = draftEntry(ok, checkVideo(ok, link), 'animals', '2026-12-11');
+    expect(entry.parts).toBeUndefined();
+    expect(entry.review_notes).toBeUndefined();
+  });
+});

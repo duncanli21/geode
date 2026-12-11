@@ -1,4 +1,5 @@
 import type { AgeBand, AgeFit, Catalog, Room, Settings, VideoEntry } from './types';
+import { playItems, splitItemId, type PlayItem } from './parts';
 
 const AGE_FITS_FOR_BAND: Record<AgeBand, AgeFit[]> = {
   '10-11': ['10+'],
@@ -67,7 +68,20 @@ export function videosForRoom(
   });
 }
 
-/** "yt:abc123" → "abc123". */
+/**
+ * What a kid can pick in a room: each video from videosForRoom, with a video that has parts
+ * offered as one item per part instead (see parts.ts).
+ */
+export function itemsForRoom(
+  catalog: Catalog,
+  settings: Pick<Settings, 'ageBand' | 'depth' | 'games' | 'rooms'>,
+  roomId: string,
+): PlayItem[] {
+  return videosForRoom(catalog, settings, roomId).flatMap(playItems);
+}
+
+/** "yt:abc123" → "abc123". A part's id ("yt:abc123#2") gives its video's YouTube id too. */
 export function youtubeId(entryId: string): string {
-  return entryId.startsWith('yt:') ? entryId.slice(3) : entryId;
+  const { videoId } = splitItemId(entryId);
+  return videoId.startsWith('yt:') ? videoId.slice(3) : videoId;
 }

@@ -5,6 +5,7 @@ export interface YTPlayer {
   getCurrentTime(): number;
   seekTo(seconds: number, allowSeekAhead: boolean): void;
   getPlayerState(): number;
+  pauseVideo(): void;
 }
 
 interface YTNamespace {

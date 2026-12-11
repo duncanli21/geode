@@ -53,6 +53,16 @@ export interface SponsorSegment {
   end_s: number;
 }
 
+/**
+ * One part of a long video, played with the official player's start and end times. Parts let a
+ * kid watch a video that is longer than their session, one part per pick.
+ */
+export interface VideoPart {
+  title: string;
+  start_s: number;
+  end_s: number;
+}
+
 export interface VideoEntry {
   id: string;
   /** What kind of item this is. Only video exists so far; audio, read-alongs and live events come later. */
@@ -73,6 +83,14 @@ export interface VideoEntry {
   decided_at: string;
   /** Which game the video is about, for the Game Design room. */
   game?: string;
+  /**
+   * Splits a long video into parts. Each part is its own card in a room, and the whole video is
+   * never offered. Parts are in order, don't overlap, cover the whole video, and each is 3 to 30
+   * minutes long (see checkParts).
+   */
+  parts?: VideoPart[];
+  /** Notes for reviewers, like "check the part breaks". Never sent to tablets. */
+  review_notes?: string;
   /** Placeholder entry: there is no real video behind it. */
   sample?: boolean;
 }
