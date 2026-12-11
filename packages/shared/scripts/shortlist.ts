@@ -12,7 +12,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { checkVideo, draftEntry, type ApiVideo } from '../src/youtube-check';
+import { checkVideo, draftEntry, type ApiVideo } from '@geode/shared/tools';
 import { localDay } from '../src/time';
 import type { Channel, RoomsFile, VideoEntry, VideosFile } from '../src/types';
 
