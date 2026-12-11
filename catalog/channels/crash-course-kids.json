@@ -5,7 +5,15 @@
   "name": "Crash Course Kids",
   "rooms": [
     "space",
-    "how-things-work"
+    "how-things-work",
+    "animals",
+    "art-and-drawing",
+    "engineering",
+    "game-design",
+    "life-skills",
+    "mysteries-and-puzzles",
+    "outdoors",
+    "vehicles-and-machines"
   ],
   "age_band": "10-11",
   "trust_tier": "probation",

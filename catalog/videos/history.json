@@ -562,6 +562,966 @@
         "add-video-tool"
       ],
       "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:P5e7cl19Ha0",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "A day in the life of a Roman soldier",
+      "summary": "Describes daily life for a soldier in the Roman army.",
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 300,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:RQMgLxVxsrw",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "Four sisters in ancient Rome",
+      "summary": "Sketches the domestic life of young wealthy women in ancient Rome.",
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "duration_s": 519,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:A9fQPzZ1-hg",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "The rise and fall of the Berlin Wall",
+      "summary": "Covers how the Berlin Wall was built, lasted and came down.",
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "12+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 386,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:Hhk4N9A0oCA",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "What makes a hero?",
+      "summary": "Explores the steps that shape a hero in stories, based on the hero's journey.",
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "duration_s": 274,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:may2s9j4RLk",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "The myth behind the Chinese zodiac",
+      "summary": "Retells the myth that explains the Chinese zodiac animals.",
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "duration_s": 263,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:pMdJxVjZMRI",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "The myth of Pandora's box",
+      "summary": "Retells the Greek myth of Pandora and her box.",
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "duration_s": 250,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:O3YJMaL55TM",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "Mansa Musa, one of the wealthiest people who ever lived",
+      "summary": "Covers the wealth and reign of Mansa Musa of the Mali Empire.",
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "duration_s": 235,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:e6XeP9gQPmg",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "The myth of Thor's journey to the land of giants",
+      "summary": "Retells a Norse myth of Thor and the giants.",
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "duration_s": 318,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:nn8YGPZdCvA",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "The myth of King Midas and his golden touch",
+      "summary": "Retells the myth of King Midas and his golden touch.",
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "duration_s": 305,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:Okph9wt8I0A",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "The rise and fall of the Byzantine Empire",
+      "summary": "Traces the history of the Byzantine Empire.",
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "12+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 321,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:0dYk99S98Jc",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "A brief history of toilets",
+      "summary": "Traces the history of toilets and waste systems.",
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "duration_s": 322,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:lGH4MK9O2J0",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
+      "title": "When we tamed fire",
+      "summary": "Explores when and how early humans began using fire and what it changed for them.",
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "duration_s": 777,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:xmboVmtqNJc",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
+      "title": "When we took over the world",
+      "summary": "Traces the spread of early humans from Africa across the world.",
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "duration_s": 763,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:FFI50iSPWeI",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
+      "title": "When we first made tools",
+      "summary": "Looks at the earliest tools made by human ancestors and what they reveal.",
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "duration_s": 610,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:o0A9M5wHBA4",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
+      "title": "A Roman shipwreck and the early universe",
+      "summary": "A look at a two-thousand-year-old Roman shipwreck and why astrophysicists studied its lead.",
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 1875,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:kBTa41cK4wM",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
+      "title": "The first ancient city",
+      "summary": "Archaeologists debate where and when the first cities were built.",
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 1517,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:Ar7CNsJUm58",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
+      "title": "The history of Arabic numerals",
+      "summary": "How the numbers we use today spread around the world.",
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 282,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:hmpBODRtwfw",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
+      "title": "Skills humans have lost",
+      "summary": "Ancient skills, such as Roman concrete, that people have forgotten.",
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 695,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:kMf8hFBJylA",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
+      "title": "How Leonardo da Vinci changed the world",
+      "summary": "A look at the work and influence of Leonardo da Vinci.",
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "duration_s": 561,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:ZOmt0GFXjzg",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
+      "title": "The longest experiments ever",
+      "summary": "Six of the longest-running experiments ever conducted.",
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 624,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:mjiJrZD6_qY",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCWqPRUsJlZaDp-PVbqEch9g",
+      "title": "Egyptologists open a newly found pyramid",
+      "summary": "Archaeologists explore a newly found pyramid at Dahshur in Egypt.",
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 221,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:6HH0EOsscVg",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCWqPRUsJlZaDp-PVbqEch9g",
+      "title": "A royal documentary pulled from TV",
+      "summary": "A 1969 fly-on-the-wall documentary about the royal family was withdrawn.",
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "12+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 216,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:qm2dCDUcQ9o",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCWqPRUsJlZaDp-PVbqEch9g",
+      "title": "Ancient Egyptian discoveries",
+      "summary": "A long compilation of facts about ancient Egypt.",
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "duration_s": 2285,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:r5jUHCDF3MM",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCWqPRUsJlZaDp-PVbqEch9g",
+      "title": "A beached submarine and a maritime archaeologist",
+      "summary": "A maritime archaeologist studies a rusted submarine found on a beach.",
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 189,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:m68zyXyeYG0",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCWqPRUsJlZaDp-PVbqEch9g",
+      "title": "How the Great Wall of China was built",
+      "summary": "A look at the construction of the Great Wall and its role in defence.",
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 293,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:-7aYij-RuBU",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCWqPRUsJlZaDp-PVbqEch9g",
+      "title": "Possibly the world's first city",
+      "summary": "Spy satellite images help reveal Tell Brak, an ancient city in Syria.",
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 228,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:wEKXMHIGmrQ",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCWqPRUsJlZaDp-PVbqEch9g",
+      "title": "The first self-made female millionaire",
+      "summary": "Madam C.J. Walker builds a hair product business in the early 1900s.",
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 278,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:jJzhR2u34r4",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCWqPRUsJlZaDp-PVbqEch9g",
+      "title": "An American family and British society",
+      "summary": "A New York stock-market winner tries to join British high society.",
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "12+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 260,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:Bvj2URpgRc8",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCWqPRUsJlZaDp-PVbqEch9g",
+      "title": "Mount Rushmore's original design",
+      "summary": "The Mount Rushmore sculptors changed the design during carving.",
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "duration_s": 238,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:FcgL0Is-pVU",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCWqPRUsJlZaDp-PVbqEch9g",
+      "title": "The Great Sphinx's head",
+      "summary": "Archaeologists debate why the Sphinx's head looks small for its body.",
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 222,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:mywcfs5sF3U",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCWqPRUsJlZaDp-PVbqEch9g",
+      "title": "Barbara Hutton's fortune",
+      "summary": "The life of an heiress who inherited a large fortune at age 12.",
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "12+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 211,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:C-otxvT5BCs",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCWqPRUsJlZaDp-PVbqEch9g",
+      "title": "The pharaoh who found the Sphinx",
+      "summary": "The legend of Thutmose IV and the Great Sphinx.",
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 261,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:5M3zrltqZjY",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCWqPRUsJlZaDp-PVbqEch9g",
+      "title": "The Queen Mother's debts",
+      "summary": "The Queen Mother's extravagant spending and unpaid bills.",
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "12+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "duration_s": 205,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:1Mqsd0ru_pc",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
+      "title": "Apollo 15 and the first Moon rover",
+      "summary": "The Apollo 15 crew drives the Lunar Roving Vehicle across the Moon's surface.",
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "lively",
+      "duration_s": 308,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:l7MMTm1-DAA",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
+      "title": "Apollo 14 and the Moon",
+      "summary": "The story of Apollo 14, the third crewed landing on the Moon.",
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 311,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:Rq8cyvmJMNQ",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
+      "title": "Apollo 10 and the Moon rehearsal",
+      "summary": "The story of Apollo 10, a full crewed rehearsal of a Moon landing without landing.",
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 241,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:PTeM4ZqEKR4",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
+      "title": "LRO photographs Apollo landing sites",
+      "summary": "NASA's LRO orbiter captures close images of Apollo landing sites on the Moon.",
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "duration_s": 220,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:nJhJyZo6h38",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
+      "title": "From Apollo to Artemis",
+      "summary": "NASA reflects on Apollo and the return to the Moon as Orion sets a deep-space distance record.",
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "duration_s": 199,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:OfIlau2VVp4",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
+      "title": "Apollo 8 Christmas around the Moon",
+      "summary": "The story of Apollo 8's Christmas Eve orbit around the Moon.",
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 421,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:hG6lWYAFeCQ",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
+      "title": "Apollo 9 tests the Moon lander",
+      "summary": "Apollo 9 tests the Moon landing spacecraft in Earth orbit.",
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "duration_s": 255,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
     }
   ]
 }

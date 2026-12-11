@@ -4,7 +4,11 @@
   "source": "youtube",
   "name": "Deep Look",
   "rooms": [
-    "animals"
+    "animals",
+    "engineering",
+    "how-things-work",
+    "mysteries-and-puzzles",
+    "outdoors"
   ],
   "age_band": "10-11",
   "trust_tier": "probation",

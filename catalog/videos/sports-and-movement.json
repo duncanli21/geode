@@ -1,0 +1,102 @@
+{
+  "$schema": "../schema/videos.schema.json",
+  "room": "sports-and-movement",
+  "videos": [
+    {
+      "id": "yt:2tM1LFFxeKg",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "What makes muscles grow",
+      "summary": "Explains how sleep, nutrition and exercise help muscles grow.",
+      "rooms": [
+        "sports-and-movement"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 260,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:g1pb2aK2we4",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "How stretching changes your muscles",
+      "summary": "Explains what stretching does to muscles and how to improve flexibility.",
+      "rooms": [
+        "sports-and-movement"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 303,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:eEWa7cpiyD8",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "Do you really need 10,000 steps a day?",
+      "summary": "Explains the health benefits of walking and how many steps are useful.",
+      "rooms": [
+        "sports-and-movement"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "duration_s": 326,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:wUEl8KrMz14",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "Why sitting is bad for you",
+      "summary": "Explains the health risks of sitting for long periods.",
+      "rooms": [
+        "sports-and-movement"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "duration_s": 305,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    }
+  ]
+}

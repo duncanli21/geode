@@ -640,6 +640,582 @@
         "add-video-tool"
       ],
       "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:dDsmbwOrHJs",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UC-3SbfTPJsL8fJAPKiVqBLg",
+      "title": "Tiny swarming robots",
+      "summary": "Kilobots are tiny robots that coordinate without a leader, like natural swarms.",
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "10+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "duration_s": 225,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:owHF9iLyxic",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
+      "title": "What engineers do",
+      "summary": "Introduces engineers and the many kinds of work they do.",
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "duration_s": 270,
+      "made_for_kids": true,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:fxJWin195kU",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
+      "title": "The engineering process",
+      "summary": "Walks through the steps engineers follow to solve a problem in order.",
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "10+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "duration_s": 317,
+      "made_for_kids": true,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:OyTEfLaRn98",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
+      "title": "Defining an engineering problem",
+      "summary": "Explains how engineers identify and define the problem they need to solve.",
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 220,
+      "made_for_kids": true,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:DkJLbCCI6Zs",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
+      "title": "Architecture and building structures",
+      "summary": "Introduces architecture and how buildings are designed to stand up.",
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 267,
+      "made_for_kids": true,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:gnnUid8Hof0",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
+      "title": "Planning a city",
+      "summary": "Walks through a city-planning challenge using engineering steps.",
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 253,
+      "made_for_kids": true,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:XyFUqFQfl30",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
+      "title": "How engineers know a problem is solved",
+      "summary": "Explains how to decide what success looks like for a solution.",
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "10+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "duration_s": 239,
+      "made_for_kids": true,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:TcUX6eNT2j4",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
+      "title": "Learning from failure",
+      "summary": "Explains why engineers test for failure to improve designs.",
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "10+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "duration_s": 246,
+      "made_for_kids": true,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:BXFU86GNmrg",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
+      "title": "Isolating variables",
+      "summary": "Shows how changing one variable at a time gives reliable test results.",
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "lively",
+      "duration_s": 278,
+      "made_for_kids": true,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:WGESd7O4_Uk",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
+      "title": "Finding multiple solutions",
+      "summary": "Explains that a problem can have more than one solution and how to find them.",
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 241,
+      "made_for_kids": true,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:3X9lnUAjlGM",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
+      "title": "Using trials to improve solutions",
+      "summary": "Explains how repeated trials help when a first solution does not work.",
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 181,
+      "made_for_kids": true,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:s__sgOHWNIA",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
+      "title": "Season review",
+      "summary": "Reviews the main ideas of the season and how they connect.",
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "10+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "duration_s": 264,
+      "made_for_kids": true,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:eB7GTjAFaE4",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
+      "title": "Designing trials",
+      "summary": "Explains how to design trials that reveal failure points.",
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 275,
+      "made_for_kids": true,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:2GaKPMlkdO4",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
+      "title": "Variables and what-ifs",
+      "summary": "Introduces variables and how controlled and uncontrolled conditions affect results.",
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 235,
+      "made_for_kids": true,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:0OtbV8-Mdr4",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
+      "title": "Fixing failure points",
+      "summary": "Shows how to use models and trials to find and fix failure points.",
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 242,
+      "made_for_kids": true,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:8Uznr8uiVh0",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
+      "title": "Testing with what you have",
+      "summary": "Shows how to run tests when you lack the ideal materials and how to isolate variables.",
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 284,
+      "made_for_kids": true,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:zz6v6OfoQvs",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
+      "title": "The deepest hole in the world",
+      "summary": "A look at Russia's Kola Superdeep Borehole, who dug it, and what scientists learned from it.",
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 241,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:az6oYcd-SfU",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
+      "title": "Nine materials of the future",
+      "summary": "New building materials, including aerogels and self-healing concrete.",
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "duration_s": 516,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:OoetqEJafy0",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
+      "title": "The future of supersonic flight",
+      "summary": "How supersonic travel works and where it may be headed.",
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "duration_s": 497,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:llbIzbOStt4",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
+      "title": "A tour inside the SpaceX Crew Dragon",
+      "summary": "NASA astronauts show the inside of the Crew Dragon spacecraft before their trip to the station.",
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 507,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:m1wwzwvfsC0",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
+      "title": "How astronauts use the shuttle toilet",
+      "summary": "Astronaut Mike Massimino explains how the shuttle toilet works and how crews train for it.",
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "lively",
+      "duration_s": 463,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:Gc_XtRnVLQ8",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
+      "title": "How the Artemis I rocket was built",
+      "summary": "A documentary on assembling the Space Launch System rocket.",
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 793,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:rlG7W0gkjjE",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
+      "title": "The Space Shuttle, narrated by William Shatner",
+      "summary": "A narrated history of the space shuttle's design and flights.",
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 849,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:25Jhy_0fowo",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
+      "title": "The Orion spacecraft for Artemis I",
+      "summary": "A documentary on the Orion spacecraft being prepared for the Artemis I flight.",
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 634,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
     }
   ]
 }

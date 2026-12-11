@@ -547,6 +547,150 @@
         "add-video-tool"
       ],
       "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:9HVSgmD72Mo",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCO_DaPp4ifhMAmiyybSLx9w",
+      "title": "Wildlife of the Mario games",
+      "summary": "A presenter looks at the real animals that inspired characters in the Mario games.",
+      "rooms": [
+        "game-design"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 540,
+      "made_for_kids": true,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:UTnRjFs_-Jk",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCO_DaPp4ifhMAmiyybSLx9w",
+      "title": "Animals of Pokemon",
+      "summary": "A presenter looks at which Pokemon are based on real animals and how evolution works in the games.",
+      "rooms": [
+        "game-design"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "duration_s": 346,
+      "made_for_kids": true,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:8Qhol9AN13M",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCO_DaPp4ifhMAmiyybSLx9w",
+      "title": "Wildlife of Planet Zoo",
+      "summary": "A presenter tests how lifelike the animals in a zoo simulator are.",
+      "rooms": [
+        "game-design"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 455,
+      "made_for_kids": true,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:n8xKxQOuWFQ",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCO_DaPp4ifhMAmiyybSLx9w",
+      "title": "Playing as animals in games",
+      "summary": "A presenter explores how games like Lost Ember and Shelter let you play as animals.",
+      "rooms": [
+        "game-design"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 496,
+      "made_for_kids": true,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:4TYLXqrdUMw",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
+      "title": "How games teach engineering",
+      "summary": "Shows how solving a game or puzzle uses the same variable-testing skills as engineering.",
+      "rooms": [
+        "game-design"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "lively",
+      "duration_s": 198,
+      "made_for_kids": true,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:MHS-htjGgSY",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
+      "title": "Game theory and decision making",
+      "summary": "How game theory uses mathematics to study the choices people make when they interact.",
+      "rooms": [
+        "game-design"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "lively",
+      "duration_s": 590,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
     }
   ]
 }

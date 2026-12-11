@@ -265,6 +265,102 @@
         "add-video-tool"
       ],
       "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:mFYlNiAbIrY",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCO_DaPp4ifhMAmiyybSLx9w",
+      "title": "How to draw a raccoon",
+      "summary": "A step-by-step drawing of a raccoon.",
+      "rooms": [
+        "art-and-drawing"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "duration_s": 353,
+      "made_for_kids": true,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:PMerSm2ToFY",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "The unexpected math behind Van Gogh's Starry Night",
+      "summary": "Explains the swirling patterns in Starry Night through turbulence and maths.",
+      "rooms": [
+        "art-and-drawing"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "duration_s": 279,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:klu7TNy-7qw",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
+      "title": "Poetry explained",
+      "summary": "Explores how poems work, using the poems of a verse novel as examples.",
+      "rooms": [
+        "art-and-drawing"
+      ],
+      "age_fit": "10+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "duration_s": 396,
+      "made_for_kids": true,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:IplXimG5nUc",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCWqPRUsJlZaDp-PVbqEch9g",
+      "title": "The woman who inspired artists in Paris",
+      "summary": "Sara Murphy and the artists she inspired in 1920s Paris.",
+      "rooms": [
+        "art-and-drawing"
+      ],
+      "age_fit": "12+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 265,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
     }
   ]
 }

@@ -4,7 +4,11 @@
   "source": "youtube",
   "name": "PBS Eons",
   "rooms": [
-    "dinosaurs-and-deep-time"
+    "dinosaurs-and-deep-time",
+    "animals",
+    "history",
+    "how-things-work",
+    "space"
   ],
   "age_band": "10-11",
   "trust_tier": "probation",

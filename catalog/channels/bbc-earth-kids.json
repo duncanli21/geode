@@ -4,7 +4,13 @@
   "source": "youtube",
   "name": "BBC Earth Kids",
   "rooms": [
-    "animals"
+    "animals",
+    "art-and-drawing",
+    "dinosaurs-and-deep-time",
+    "game-design",
+    "how-things-work",
+    "outdoors",
+    "space"
   ],
   "age_band": "10-11",
   "trust_tier": "probation",

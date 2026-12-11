@@ -514,6 +514,1374 @@
         "add-video-tool"
       ],
       "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:bIbwUKL1ZZQ",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCO_DaPp4ifhMAmiyybSLx9w",
+      "title": "How to build a solar system to scale",
+      "summary": "A demonstration of how far apart the planets are when the solar system is shown to scale.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "duration_s": 447,
+      "made_for_kids": true,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:7TfE35Fr_00",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCO_DaPp4ifhMAmiyybSLx9w",
+      "title": "How to find a meteorite",
+      "summary": "Meteorites are explained and how to search for them is shown.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "duration_s": 308,
+      "made_for_kids": true,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:D89ngRr4uZg",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "Newton's three-body problem explained",
+      "summary": "Explains why predicting the motion of three bodies under gravity is so hard.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 331,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:kF4ju6j6aLE",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "String theory",
+      "summary": "Explains superstring theory and its ideas about extra dimensions.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "12+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "duration_s": 1150,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:AUAEBjlROWQ",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
+      "title": "Where did Earth's water come from?",
+      "summary": "Explains possible sources of Earth's water, including meteorites and space dust.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "duration_s": 729,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:70Qi4Nk3aJc",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
+      "title": "A natural history of Mars",
+      "summary": "Traces Mars's history and the search for signs of past life there.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "duration_s": 747,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:b25g4nZTHvM",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
+      "title": "Why we have seasons",
+      "summary": "Explains that seasons come from the tilt of Earth's axis, not distance from the Sun.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 237,
+      "made_for_kids": true,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:6FB0rDsR_rc",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
+      "title": "How the Sun's energy reaches us",
+      "summary": "Explains how energy from the Sun travels to Earth as heat and light.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "duration_s": 184,
+      "made_for_kids": true,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:1SN1BOpLZAs",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
+      "title": "Why shadows change length",
+      "summary": "Explains how the Sun's position changes the length of shadows over the day.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "duration_s": 293,
+      "made_for_kids": true,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:MZffhapfOgg",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
+      "title": "What constellations are",
+      "summary": "Explains constellations as groups of stars that people have named.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "duration_s": 299,
+      "made_for_kids": true,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:eBIS17Va9sA",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
+      "title": "The zodiac constellations",
+      "summary": "Introduces the zodiac constellations and their place in the sky.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 249,
+      "made_for_kids": true,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:BbzCA0Lgf3Y",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
+      "title": "Constellation locations",
+      "summary": "Explains why a constellation can be visible in one part of the world but not another.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 229,
+      "made_for_kids": true,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:WoPtsnIcSv8",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
+      "title": "Weather on gas giants",
+      "summary": "Describes the weather on the gas giant planets, Jupiter, Saturn, Uranus and Neptune.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 283,
+      "made_for_kids": true,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:Zo-sKzMWYFA",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
+      "title": "Why some stars look brighter",
+      "summary": "Explains that a star's brightness depends on more than how close it is.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 310,
+      "made_for_kids": true,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:Dvhl891zGqU",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
+      "title": "Weather on rocky planets",
+      "summary": "Describes how weather differs on rocky planets because of their atmospheres.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 356,
+      "made_for_kids": true,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:M41yLjQ2ot0",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
+      "title": "Red giants and main sequence stars",
+      "summary": "Introduces main sequence stars and red giants as stages of stars.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 395,
+      "made_for_kids": true,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:U9TYRSf3xiQ",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
+      "title": "How big the universe is",
+      "summary": "Gives a sense of scale for the universe using light years and distances.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 310,
+      "made_for_kids": true,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:Y0_GLKU0NEY",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
+      "title": "Why orbits happen",
+      "summary": "Explains how gravity and velocity keep the Moon and planets in orbit.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 266,
+      "made_for_kids": true,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:vwfbdPyzgDo",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
+      "title": "Escaping Earth's gravity",
+      "summary": "Explains escape velocity and why it is hard to leave Earth for space.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 235,
+      "made_for_kids": true,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:aGVXyCrpUn8",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
+      "title": "Orbits in the galaxy",
+      "summary": "Describes orbits at a larger scale, including the black hole at the center of the galaxy.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 271,
+      "made_for_kids": true,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:8gHDCOSI5Es",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
+      "title": "Life on other planets",
+      "summary": "Asks what alien life might look like and how it might find food.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 268,
+      "made_for_kids": true,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:2PO_jMgmLvs",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
+      "title": "Star types and personalities",
+      "summary": "Describes how stars differ in color, size and type.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 266,
+      "made_for_kids": true,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:vYxps00Ap9s",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
+      "title": "The ecliptic",
+      "summary": "Explains the ecliptic and how the Sun's path relates to the zodiac.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 210,
+      "made_for_kids": true,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:DUrJvJc5XX0",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
+      "title": "Plant life on other planets",
+      "summary": "Asks what plant life could look like on other planets.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 280,
+      "made_for_kids": true,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:gWy2-o9uwrc",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
+      "title": "Getting into space",
+      "summary": "Explains why it is hard to escape Earth and reach space.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 240,
+      "made_for_kids": true,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:RrJ1-YofCaA",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
+      "title": "Air resistance experiment",
+      "summary": "Uses an astronaut-style experiment to show how air resistance works.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "lively",
+      "duration_s": 241,
+      "made_for_kids": true,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:W-FqE81rhqA",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
+      "title": "Pushing matter to extreme pressure",
+      "summary": "Scientists use extreme pressure to study how materials behave, such as at planet cores.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "12+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "duration_s": 417,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:5ABgp2QomQA",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
+      "title": "Five mysteries about the universe",
+      "summary": "Five unsolved questions in physics and astronomy.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 607,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:OD3S-khg9r0",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
+      "title": "The Kardashev scale",
+      "summary": "The Kardashev scale for ranking civilizations by energy use.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 835,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:WCN01j6sBKA",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
+      "title": "The most habitable places in space",
+      "summary": "Where life is most likely to exist in the universe, from planets to galaxies.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 484,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:w2ILA2P_n6M",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
+      "title": "The four greatest mysteries of physics",
+      "summary": "Four open problems in physics.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "12+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "duration_s": 665,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:L8GCR88T3fE",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
+      "title": "What Stephen Hawking said about black holes",
+      "summary": "An explanation of a recent claim attributed to Stephen Hawking about black holes.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "12+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 268,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:Xg0FfxHPGXs",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCWqPRUsJlZaDp-PVbqEch9g",
+      "title": "Riding an amateur rocket into space",
+      "summary": "An amateur rocket team tries to break a record set in 2004.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "lively",
+      "duration_s": 261,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:4czjS9h4Fpg",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
+      "title": "Perseverance lands on Mars",
+      "summary": "Footage from the Perseverance rover's cameras during its descent and touchdown in Jezero Crater.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "lively",
+      "duration_s": 206,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:vl6jn-DdafM",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
+      "title": "We are going back to the Moon",
+      "summary": "NASA's animated plan to return people to the Moon and stay, narrated by William Shatner.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "duration_s": 228,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:doN4t5NKW-k",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
+      "title": "A tour of the space station laboratory",
+      "summary": "Sunita Williams films a tour of the orbiting lab before she leaves the station.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "duration_s": 1505,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:FdQA-pE2luQ",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
+      "title": "Waking, working and sleeping in zero gravity",
+      "summary": "Astronaut Cady Coleman explains daily life aboard the space station in a TV interview.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 1030,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:CRu_hG3X3bI",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
+      "title": "What the Sun sounds like",
+      "summary": "NASA heliophysicist Alex Young explains how sound waves from the Sun are recorded and played back.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 183,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:DIkqs9_FK28",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
+      "title": "What astronauts see looking down at Earth",
+      "summary": "Astronauts describe the view of Earth from the International Space Station.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 1742,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:IfRqrrBbT-Y",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
+      "title": "Artemis II Moon mission complete",
+      "summary": "NASA summarizes the Artemis II mission, which carried crew around the Moon.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "duration_s": 213,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:fkWrjrdT3Zg",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
+      "title": "Flying through the Orion Nebula",
+      "summary": "A 3D visualization of the Orion Nebula built from Hubble and Spitzer data.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 185,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:lPyl6d2FJGw",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
+      "title": "Meet the Artemis II astronauts",
+      "summary": "Introduces the four astronauts chosen to fly around the Moon on Artemis II.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "duration_s": 200,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:nmBbcNTUkOg",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
+      "title": "A walking tour of the space station",
+      "summary": "Astronauts film a point-of-view tour of the International Space Station.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "duration_s": 897,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:h73EYcyszf8",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
+      "title": "Crew talks to Earth by ham radio",
+      "summary": "Commander Doug Wheelock tours the Russian segment and shows the station's ham radio.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 1228,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:5b3n-u_0QAI",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
+      "title": "Planetary Defenders documentary",
+      "summary": "A documentary on how NASA and partners responded to a newly found asteroid threat.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "lively",
+      "duration_s": 1215,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:wXU0dseMe0s",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
+      "title": "Inside the International Space Station, 2014",
+      "summary": "A TV show look at life, science and adventure aboard the International Space Station.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "duration_s": 1059,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:zUIa685ETgo",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
+      "title": "Commander answers student questions",
+      "summary": "Expedition 35 commander Chris Hadfield answers student questions during an in-flight education event.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "duration_s": 1109,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:Wfd0oC3eFWw",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
+      "title": "Apollo 8 around the Moon and back",
+      "summary": "The story of Apollo 8's first crewed trip around the Moon and back.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 347,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:JgBgmw-2U8c",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
+      "title": "Tour of the space station, part I",
+      "summary": "Astronaut Mike Fincke tours the International Space Station.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "duration_s": 584,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:MVt2139voxk",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
+      "title": "For Earth, with love: Artemis II",
+      "summary": "A short tribute to the Artemis II flight around the Moon.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "duration_s": 203,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:0ZOhJe_7GrE",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
+      "title": "What is an exoplanet?",
+      "summary": "NASA explains what exoplanets are and why scientists study them.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "duration_s": 275,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:-1OTSbIzcwI",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
+      "title": "Tour of the station's modules",
+      "summary": "Flight engineer Michael Barratt narrates a tour of the station's pressurized modules.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "duration_s": 1701,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:bfw4G59j9uw",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
+      "title": "Moonbound: charting the course",
+      "summary": "The first episode of NASA's Moonbound series on how Artemis II was prepared.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 1336,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:BxewkRwY_uY",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
+      "title": "Bright explosion on the Moon",
+      "summary": "NASA researchers detect the brightest meteoroid impact in their Moon monitoring program.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "duration_s": 241,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:nttnecwEku8",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
+      "title": "Curiosity lands on Mars",
+      "summary": "William Shatner narrates the Curiosity rover's trip through the Martian atmosphere to landing.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "lively",
+      "duration_s": 253,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:_V7J05fK5e0",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
+      "title": "Kepler's legacy: more planets than stars",
+      "summary": "NASA ends Kepler's science work after finding thousands of planets.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 277,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+    },
+    {
+      "id": "yt:ttiLcMUQq80",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
+      "title": "Moonbound episode 2",
+      "summary": "The second Moonbound episode explores the training for Artemis II.",
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "duration_s": 2203,
+      "made_for_kids": false,
+      "sponsor_segments": [],
+      "decision": "pending",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
     }
   ]
 }

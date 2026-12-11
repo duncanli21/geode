@@ -4,7 +4,12 @@
   "source": "youtube",
   "name": "NASA",
   "rooms": [
-    "space"
+    "space",
+    "engineering",
+    "history",
+    "jobs-and-careers",
+    "music",
+    "mysteries-and-puzzles"
   ],
   "age_band": "10-11",
   "trust_tier": "probation",

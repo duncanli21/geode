@@ -6,6 +6,7 @@
 | [Starter creators](research/starter-creators.csv) | The researched list the first channel files came from |
 | [Shortlist review, Dec 2026](review/2026-12-shortlist.md) | The first 141 candidate videos, with recommendations |
 | [New rooms shortlist review, Dec 2026](review/2026-12-new-rooms.md) | 90 more candidate videos for the newer rooms, with recommendations |
+| [Deep pull review, Dec 2026](review/2026-12-deep-pull.md) | 717 videos from nine large channels, AI first pass, all pending |
 | [New rooms research](research/2026-12-new-rooms.csv) | The researched creators behind the 21 newer channels, and those left out |
 | [Roadmap](roadmap.md) | What we plan to build, now, next and later |
 | [Decisions log](decisions.md) | What the owner has decided, and what's still open |

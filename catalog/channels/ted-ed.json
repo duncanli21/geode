@@ -5,7 +5,16 @@
   "name": "TED-Ed",
   "rooms": [
     "history",
-    "mysteries-and-puzzles"
+    "mysteries-and-puzzles",
+    "animals",
+    "art-and-drawing",
+    "food-and-cooking",
+    "how-things-work",
+    "life-skills",
+    "music",
+    "space",
+    "sports-and-movement",
+    "world-and-cultures"
   ],
   "age_band": "10-11",
   "trust_tier": "probation",

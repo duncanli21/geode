@@ -4,7 +4,19 @@
   "source": "youtube",
   "name": "SciShow",
   "rooms": [
-    "how-things-work"
+    "how-things-work",
+    "animals",
+    "dinosaurs-and-deep-time",
+    "engineering",
+    "food-and-cooking",
+    "game-design",
+    "history",
+    "life-skills",
+    "music",
+    "mysteries-and-puzzles",
+    "outdoors",
+    "space",
+    "world-and-cultures"
   ],
   "age_band": "10-11",
   "trust_tier": "probation",

@@ -4,7 +4,13 @@
   "source": "youtube",
   "name": "Smithsonian Channel",
   "rooms": [
-    "animals"
+    "animals",
+    "art-and-drawing",
+    "dinosaurs-and-deep-time",
+    "history",
+    "space",
+    "vehicles-and-machines",
+    "world-and-cultures"
   ],
   "age_band": "10-11",
   "trust_tier": "probation",

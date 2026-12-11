@@ -5,7 +5,9 @@
   "name": "BBC Earth",
   "rooms": [
     "animals",
-    "dinosaurs-and-deep-time"
+    "dinosaurs-and-deep-time",
+    "how-things-work",
+    "outdoors"
   ],
   "age_band": "10-11",
   "trust_tier": "probation",
