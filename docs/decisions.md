@@ -14,7 +14,7 @@ fixed spec; when a decision here differs from it, this log wins.
 | 2026-12-11 | The repo will be **public** | No secrets or API keys are in its history. |
 | 2026-12-11 | 108 recommended videos approved | On the owner's go-ahead, from Claude's drafts (docs/review/2026-12-shortlist.md). The suggested skips stay pending. |
 | 2026-12-11 | An **Outdoors** room | Camping, cabins, hiking and wilderness skills. Primitive Technology moved here from Engineering. New rooms turn on by themselves on tablets set up earlier; a room a parent turned off stays off. |
-| 2026-12-11 | The project is named **Geode** | Replaces the working names "Kids Video" and "Curio". The GitHub repo is to be renamed `geode` by the owner. |
+| 2026-12-11 | The project is named **Geode** | Replaces the working names "Kids Video" and "Curio". The GitHub repo was renamed from `kids-yt-anti-slop` to `geode` on 2026-12-11; old links redirect. |
 | 2026-12-11 | Sponsor segments are skipped by default | Only creators' own sponsor reads listed in the catalog. YouTube's ads are never blocked or hidden. Parents can turn it off. |
 | 2026-12-11 | Colour themes for fun: Calm, Ocean, Sunset, Galaxy | Geode joined them later as the default (see above). Kids pick from the home screen; parents can choose for them and hide the button. All available from the start; never earned or unlocked. |
 | 2026-12-11 | Light and dark mode | Follows the device by default; parents can force either. |

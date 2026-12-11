@@ -9,16 +9,16 @@ keep them watching. Geode keeps the good videos and leaves out the feed. Every v
 a person, and every session ends.
 
 **Try it.** Geode isn't online yet. It's coming soon at
-<https://duncanli21.github.io/kids-yt-anti-slop/>, once hosting is turned on. Until then you can
+<https://duncanli21.github.io/geode/>, once hosting is turned on. Until then you can
 [run it on your own computer](#run-it).
 
 **Help without coding.** You can do all of these from a phone:
 
-- [Suggest a creator](https://github.com/duncanli21/kids-yt-anti-slop/issues/new?template=suggest-a-creator.yml)
+- [Suggest a creator](https://github.com/duncanli21/geode/issues/new?template=suggest-a-creator.yml)
   whose videos would suit kids aged 10 to 14.
-- [Report a video](https://github.com/duncanli21/kids-yt-anti-slop/issues/new?template=report-a-video.yml)
+- [Report a video](https://github.com/duncanli21/geode/issues/new?template=report-a-video.yml)
   that isn't right for kids.
-- [Watch a video and tell us what you found](https://github.com/duncanli21/kids-yt-anti-slop/issues/new?template=watched-a-video.yml).
+- [Watch a video and tell us what you found](https://github.com/duncanli21/geode/issues/new?template=watched-a-video.yml).
   This is the most useful help right now. The next paragraph says why.
 
 **Where things stand (December 2026).** Early days. The catalog has 108 approved videos from 47
