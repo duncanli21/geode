@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { canAddVideo, minutesOf, totalSeconds, videosForRoom, type Settings, type VideoEntry } from '@kids-video/shared';
+import { canAddVideo, minutesOf, totalSeconds, videosForRoom, type Settings, type VideoEntry } from '@curio/shared';
 import { catalog, roomById } from '../catalog';
 import { Icon } from '../components/Icon';
 import { Still } from '../components/Still';

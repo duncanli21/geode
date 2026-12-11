@@ -1,4 +1,4 @@
-# Kids Video (working name)
+# Curio
 
 A free, open-source web app that gives kids aged 10 to 14 a calm, reviewed alternative to YouTube.
 Kids pick a short session of 2 to 4 videos from topic rooms, take an optional puzzle break between
@@ -8,7 +8,10 @@ videos, and finish on a clear end screen. Parents control everything from a PIN-
 - No autoplay, no recommendations, no endless feed, no streaks.
 - Works without reading: speaker buttons, icons and pictures on every kid screen.
 - Videos play in YouTube's own embedded player (privacy-enhanced mode). The project hosts only a
-  reviewed list of video IDs.
+  reviewed list of video IDs. Creators' sponsor segments listed in the catalog are skipped; YouTube's
+  own ads are never touched.
+- Light and dark modes, and colour themes (Calm, Ocean, Sunset, Galaxy) a kid can pick for fun.
+  New themes go in `apps/web/src/palettes.ts` and must pass the accessibility tests in both modes.
 
 **Status:** Milestone 1. The catalog has sample entries only (marked `"sample": true`), which play a
 stand-in instead of a real video. See [docs/adding-a-video.md](docs/adding-a-video.md) to add real ones.

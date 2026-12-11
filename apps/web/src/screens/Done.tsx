@@ -1,4 +1,4 @@
-import { minutesOf, videosReached, type ActiveSession, type Settings } from '@kids-video/shared';
+import { minutesOf, videosReached, type ActiveSession, type Settings } from '@curio/shared';
 import { roomById, videoById } from '../catalog';
 import { Icon } from '../components/Icon';
 import { KidHeading, SpeakButton } from '../reading';

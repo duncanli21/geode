@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { continueBlock, type ActiveSession, type Settings, type TowerLevel } from '@kids-video/shared';
+import { continueBlock, type ActiveSession, type Settings, type TowerLevel } from '@curio/shared';
 import { videoById } from '../catalog';
 import { Icon } from '../components/Icon';
 import { KidHeading, SpeakButton } from '../reading';

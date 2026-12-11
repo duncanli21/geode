@@ -1,5 +1,5 @@
 import Dexie, { type Table } from 'dexie';
-import { localDay, type ActiveSession, type Settings, type TowerLevel } from '@kids-video/shared';
+import { localDay, type ActiveSession, type Settings, type TowerLevel } from '@curio/shared';
 
 /** Everything lives in this browser's IndexedDB. Nothing is sent anywhere. */
 interface KV {
@@ -10,6 +10,7 @@ interface KV {
 class AppDB extends Dexie {
   kv!: Table<KV, string>;
   constructor() {
+    // Storage keeps its pre-rename name so devices already set up keep their settings.
     super('kids-video');
     this.version(1).stores({ kv: 'key' });
   }

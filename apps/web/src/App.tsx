@@ -4,6 +4,7 @@ import {
   availability,
   clampLevel,
   defaultSettings,
+  upgradeSettings,
   endSession,
   finishVideo,
   localDay,
@@ -13,7 +14,7 @@ import {
   type ActiveSession,
   type Settings,
   type TowerLevel,
-} from '@kids-video/shared';
+} from '@curio/shared';
 import { askToPersist, loadAll, saveBests, saveSession, saveSettings, saveTower, saveUsage, type Bests, type Usage } from './db';
 import { ReadingProvider } from './reading';
 import { stopSpeaking } from './speech';
@@ -94,7 +95,7 @@ export function App() {
       }
       setSession(active);
       // Settings saved by an older version get defaults for anything added since.
-      setSettings(s.settings ? { ...defaultSettings(allRoomIds, defaultGames), ...s.settings } : undefined);
+      setSettings(s.settings ? upgradeSettings(s.settings, defaultSettings(allRoomIds, defaultGames)) : undefined);
       setViewRaw(!s.settings ? { name: 'setup' } : active ? { name: 'session' } : { name: 'home' });
     });
   }, []);
@@ -114,9 +115,10 @@ export function App() {
   }, [settings?.largeText]);
 
   const theme = settings?.theme;
+  const palette = settings?.palette;
   useEffect(() => {
-    if (theme) return applyTheme(theme);
-  }, [theme]);
+    if (theme && palette) return applyTheme(theme, palette);
+  }, [theme, palette]);
 
   const updateSettings = useCallback((next: Settings) => {
     setSettings(next);
@@ -253,6 +255,7 @@ export function App() {
         availability={avail}
         sessionsLeft={Math.max(0, settings.sessionsPerDay - usage.sessions)}
         onOpenRoom={(roomId) => setView({ name: 'room', roomId })}
+        onPickPalette={(palette) => updateSettings({ ...settings, palette })}
         onParent={openParent}
       />
     );

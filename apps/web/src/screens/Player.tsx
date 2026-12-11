@@ -1,5 +1,5 @@
-import { useMemo, useState } from 'react';
-import { minutesOf, youtubeId, type ActiveSession, type Settings } from '@kids-video/shared';
+import { useEffect, useMemo, useState } from 'react';
+import { minutesOf, youtubeId, type ActiveSession, type Settings } from '@curio/shared';
 import { roomById, videoById } from '../catalog';
 import { Icon } from '../components/Icon';
 import { RoomIcon } from '../components/RoomIcon';
@@ -22,6 +22,12 @@ export function PlayerScreen({ session, settings, onEnded }: {
   const video = videoById(session.videoIds[session.index]!);
   const room = roomById(session.roomId);
   const [error, setError] = useState<string | null>(null);
+  const [skipped, setSkipped] = useState(0);
+  useEffect(() => {
+    if (!skipped) return;
+    const t = setTimeout(() => setSkipped(0), 3000);
+    return () => clearTimeout(t);
+  }, [skipped]);
   const segments = useMemo(() => (settings.skipSponsors ? video?.sponsor_segments ?? [] : []), [settings.skipSponsors, video]);
   const step = `Video ${session.index + 1} of ${session.videoIds.length}`;
 
@@ -74,9 +80,11 @@ export function PlayerScreen({ session, settings, onEnded }: {
             skipSegments={segments}
             onEnded={onEnded}
             onError={(code) => setError(ERRORS[String(code)] ?? 'This video can’t play right now.')}
+            onSkip={() => setSkipped((n) => n + 1)}
           />
         )}
       </div>
+      <p className="skip-note" role="status">{skipped ? <><Icon name="skip" size={16} /> Skipped a sponsor bit</> : null}</p>
       <p className="muted">{video.summary}</p>
       <div className="footer-note">
         <YouTubeNotice />

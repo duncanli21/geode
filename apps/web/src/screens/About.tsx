@@ -1,4 +1,4 @@
-import { APP_NAME, APP_NAME_NOTE } from '@kids-video/shared';
+import { APP_NAME } from '@curio/shared';
 import { Icon } from '../components/Icon';
 import { YouTubeNotice } from '../components/YouTubeNotice';
 import { catalog } from '../catalog';
@@ -10,10 +10,7 @@ export function About({ onBack }: { onBack: () => void }) {
       <button type="button" className="btn btn-quiet" style={{ alignSelf: 'flex-start' }} onClick={onBack}>
         <Icon name="back" size={18} /> Back
       </button>
-      <div className="col gap-8">
-        <h1>About {APP_NAME}</h1>
-        <p className="muted small">“{APP_NAME}” is a {APP_NAME_NOTE}.</p>
-      </div>
+      <h1>About {APP_NAME}</h1>
       <section className="section">
         <h2>What it is</h2>
         <p>A free, open-source video app for kids aged 10 to 14. Kids pick a short session of reviewed videos, take a puzzle break between them, and finish with a clear end. No autoplay, no recommendations, no endless feed, no streaks.</p>

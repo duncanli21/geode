@@ -1,6 +1,6 @@
 import type { CSSProperties } from 'react';
-import type { Room, VideoEntry } from '@kids-video/shared';
-import { youtubeId } from '@kids-video/shared';
+import type { Room, VideoEntry } from '@curio/shared';
+import { youtubeId } from '@curio/shared';
 import { Icon } from './Icon';
 import { tintVars } from '../tint';
 

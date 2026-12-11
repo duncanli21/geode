@@ -88,6 +88,8 @@ export type PuzzleType = 'tower';
 export type DepthSetting = 'intro-curious' | 'all';
 /** 'system' follows the device's light or dark setting. */
 export type ThemeSetting = 'system' | 'light' | 'dark';
+/** Colour themes, all available from the start. Nothing is earned or unlocked. */
+export type PaletteId = 'calm' | 'ocean' | 'sunset' | 'galaxy';
 
 export interface Settings {
   pinHash: string;
@@ -99,6 +101,9 @@ export interface Settings {
   practiceHintSeconds: 0 | 10 | 30;
   largeText: boolean;
   theme: ThemeSetting;
+  palette: PaletteId;
+  /** Show the colours button on the kid's home screen. */
+  kidPicksColours: boolean;
   captions: boolean;
   depth: DepthSetting;
   sessionsPerDay: number;
@@ -112,6 +117,8 @@ export interface Settings {
   takeawayPrompt: boolean;
   challenge: boolean;
   games: string[];
-  /** Skip sponsor segments listed in the catalog. Off until confirmed against YouTube's terms. */
+  /** Jump past creators' sponsor segments listed in the catalog. Never touches YouTube's ads. */
   skipSponsors: boolean;
+  /** Bumped when a default changes in a way saved settings should pick up. */
+  settingsVersion: number;
 }

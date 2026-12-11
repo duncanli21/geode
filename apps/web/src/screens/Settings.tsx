@@ -1,6 +1,7 @@
 import { useState, type ReactNode } from 'react';
-import { hashPin, LIMITS, makeSalt, type ReadingMode, type Settings } from '@kids-video/shared';
+import { hashPin, LIMITS, makeSalt, type ReadingMode, type Settings } from '@curio/shared';
 import { catalog } from '../catalog';
+import { PALETTES } from '../palettes';
 import { Icon } from '../components/Icon';
 import { PinPad } from '../components/PinPad';
 import { YouTubeNotice } from '../components/YouTubeNotice';
@@ -93,9 +94,15 @@ export function SettingsScreen({ settings: s, usage, onChange, onGiveBack, onLoc
         <Select id="hint" label="Hint in practice mode" value={s.practiceHintSeconds}
           options={[[0, 'Off'], [10, 'After 10 sec'], [30, 'After 30 sec']]} onChange={(v) => set('practiceHintSeconds', v)} />
         <Check label="Larger text" checked={s.largeText} onChange={(v) => set('largeText', v)} />
+        <Check label="Captions on by default" checked={s.captions} onChange={(v) => set('captions', v)} />
+      </Section>
+
+      <Section title="Look">
         <Select id="theme" label="Light or dark" value={s.theme}
           options={[['system', 'Match device'], ['light', 'Light'], ['dark', 'Dark']]} onChange={(v) => set('theme', v)} />
-        <Check label="Captions on by default" checked={s.captions} onChange={(v) => set('captions', v)} />
+        <Select id="palette" label="Colours" value={s.palette}
+          options={PALETTES.map((p) => [p.id, p.name])} onChange={(v) => set('palette', v)} />
+        <Check label="Let my kid pick the colours" checked={s.kidPicksColours} onChange={(v) => set('kidPicksColours', v)} />
       </Section>
 
       <Section title="Age and topics">
@@ -188,11 +195,10 @@ export function SettingsScreen({ settings: s, usage, onChange, onGiveBack, onLoc
         <Check label="Try-this challenge" checked={s.challenge} onChange={(v) => set('challenge', v)} />
       </Section>
 
-      <Section title="Not yet confirmed">
+      <Section title="Videos">
         <Check label="Skip sponsor segments" checked={s.skipSponsors} onChange={(v) => set('skipSponsors', v)} />
         <p className="muted small">
-          Jumps past creators’ sponsor reads where the catalog lists them. It never touches YouTube’s own ads.
-          Off by default until the project confirms it fits YouTube’s terms.
+          Jumps past creators’ own sponsor reads where reviewers listed them. YouTube’s ads still play as usual.
         </p>
       </Section>
 

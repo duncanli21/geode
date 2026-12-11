@@ -16,6 +16,7 @@ export const LINES = {
   'done.takeaway': 'Tell someone one cool thing you learned. Say it out loud.',
   'out.title': 'No more videos today. Time for something else.',
   'quiet.title': 'Quiet time. Videos are resting.',
+  'colours.title': 'Pick your colours.',
 } as const;
 
 export type LineId = keyof typeof LINES;

@@ -116,3 +116,13 @@ export function markPuzzleUsed(s: ActiveSession): ActiveSession {
 export function videosReached(s: ActiveSession): number {
   return Math.min(s.index + 1, s.videoIds.length);
 }
+
+/**
+ * Where to jump when playback is inside a creator's sponsor segment, or null.
+ * Only creator sponsor reads listed in the catalog; YouTube's own ads are never touched.
+ */
+export function sponsorSkipTarget(currentS: number, segments: { start_s: number; end_s: number }[]): number | null {
+  // Ignore the last half second so a seek that lands just short doesn't loop.
+  const seg = segments.find((s) => currentS >= s.start_s && currentS < s.end_s - 0.5);
+  return seg ? seg.end_s : null;
+}

@@ -1,4 +1,4 @@
-import type { Catalog, Channel, RoomsFile, VideoEntry, VideosFile } from '@kids-video/shared';
+import type { Catalog, Channel, RoomsFile, VideoEntry, VideosFile } from '@curio/shared';
 import roomsFile from '../../../catalog/rooms.json';
 
 // The catalog is bundled into the app at build time, so it works offline

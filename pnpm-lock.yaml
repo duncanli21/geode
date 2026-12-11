@@ -44,15 +44,15 @@ importers:
 
   apps/web:
     dependencies:
+      '@curio/shared':
+        specifier: workspace:*
+        version: link:../../packages/shared
       '@fontsource/inter':
         specifier: ^5.3.1
         version: 5.3.1
       '@fontsource/space-grotesk':
         specifier: ^5.3.1
         version: 5.3.1
-      '@kids-video/shared':
-        specifier: workspace:*
-        version: link:../../packages/shared
       dexie:
         specifier: ^4.4.7
         version: 4.4.7

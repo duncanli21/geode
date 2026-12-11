@@ -6,6 +6,7 @@ import {
   endSession,
   finishVideo,
   sessionsLeft,
+  sponsorSkipTarget,
   startSession,
   totalSeconds,
   watchNext,
@@ -114,5 +115,19 @@ describe('a session', () => {
 
   it('refuses an empty session', () => {
     expect(() => startSession('space', [], at(10))).toThrow();
+  });
+});
+
+describe('sponsor skipping', () => {
+  const segs = [{ start_s: 95, end_s: 160 }, { start_s: 600, end_s: 630 }];
+  it('jumps to the end of the segment it is inside', () => {
+    expect(sponsorSkipTarget(95, segs)).toBe(160);
+    expect(sponsorSkipTarget(120.4, segs)).toBe(160);
+    expect(sponsorSkipTarget(610, segs)).toBe(630);
+  });
+  it('leaves playback alone outside segments and right at the end of one', () => {
+    expect(sponsorSkipTarget(94.9, segs)).toBeNull();
+    expect(sponsorSkipTarget(159.7, segs)).toBeNull();
+    expect(sponsorSkipTarget(300, [])).toBeNull();
   });
 });

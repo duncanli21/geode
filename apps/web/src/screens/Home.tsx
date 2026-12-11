@@ -1,17 +1,27 @@
-import { formatClock, visibleRooms, type Availability, type Settings } from '@kids-video/shared';
+import { useState } from 'react';
+import { formatClock, visibleRooms, type Availability, type PaletteId, type Settings } from '@curio/shared';
+import { ColoursPicker } from '../components/ColoursPicker';
 import { catalog } from '../catalog';
 import { Icon } from '../components/Icon';
 import { RoomIcon } from '../components/RoomIcon';
 import { KidHeading, SpeakButton } from '../reading';
 import { YouTubeNotice } from '../components/YouTubeNotice';
 
-export function Home({ settings, availability, sessionsLeft, onOpenRoom, onParent }: {
+export function Home({ settings, availability, sessionsLeft, onOpenRoom, onParent, onPickPalette }: {
   settings: Settings;
+  onPickPalette: (id: PaletteId) => void;
   availability: Availability;
   sessionsLeft: number;
   onOpenRoom: (id: string) => void;
   onParent: () => void;
 }) {
+  const [picking, setPicking] = useState(false);
+  const coloursButton = settings.kidPicksColours ? (
+    <button type="button" className="btn icon-btn" aria-label="Colours" onClick={() => setPicking(true)}>
+      <Icon name="palette" size={20} />
+    </button>
+  ) : null;
+  const picker = picking ? <ColoursPicker current={settings.palette} onPick={onPickPalette} onClose={() => setPicking(false)} /> : null;
   const parentButton = (
     <button type="button" className="btn icon-btn" aria-label="Parent settings" onClick={onParent}>
       <Icon name="lock" size={20} />
@@ -24,8 +34,9 @@ export function Home({ settings, availability, sessionsLeft, onOpenRoom, onParen
       <main className="screen narrow">
         <div className="row between">
           <span />
-          {parentButton}
+          <div className="row gap-12">{coloursButton}{parentButton}</div>
         </div>
+        {picker}
         <div className="col gap-24 center-y" style={{ textAlign: 'center', marginTop: '8vh' }}>
           <div className="big-check" aria-hidden="true">
             <Icon name={quiet ? 'moon' : 'sun'} size={36} />
@@ -54,6 +65,7 @@ export function Home({ settings, availability, sessionsLeft, onOpenRoom, onParen
         </KidHeading>
         <div className="row gap-12 center-y">
           <span className="pill">{leftText}</span>
+          {coloursButton}
           {parentButton}
         </div>
       </div>
@@ -73,6 +85,7 @@ export function Home({ settings, availability, sessionsLeft, onOpenRoom, onParen
           ))}
         </ul>
       )}
+      {picker}
       <div className="footer-note col gap-8">
         <p>No autoplay, no endless feed. Every video here was picked by people.</p>
         <YouTubeNotice />

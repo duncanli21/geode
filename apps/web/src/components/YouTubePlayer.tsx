@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import type { SponsorSegment } from '@kids-video/shared';
+import { sponsorSkipTarget, type SponsorSegment } from '@curio/shared';
 import { loadYouTubeApi, YT_STATE, type YTPlayer } from '../youtube';
 
 /**
@@ -7,18 +7,19 @@ import { loadYouTubeApi, YT_STATE, type YTPlayer } from '../youtube';
  * No autoplay: the kid presses play. When the video ends we leave at once, before YouTube
  * can show suggested videos. YouTube's own ads are never blocked or hidden.
  */
-export function YouTubePlayer({ videoId, captions, skipSegments, onEnded, onError }: {
+export function YouTubePlayer({ videoId, captions, skipSegments, onEnded, onError, onSkip }: {
   videoId: string;
   captions: boolean;
   /** Sponsor segments to jump past. Empty unless the parent turned skipping on. */
   skipSegments: SponsorSegment[];
   onEnded: () => void;
   onError: (code: number | 'load') => void;
+  onSkip?: () => void;
 }) {
   const holder = useRef<HTMLDivElement>(null);
   const [ready, setReady] = useState(false);
-  const cb = useRef({ onEnded, onError });
-  cb.current = { onEnded, onError };
+  const cb = useRef({ onEnded, onError, onSkip });
+  cb.current = { onEnded, onError, onSkip };
 
   useEffect(() => {
     let player: YTPlayer | undefined;
@@ -57,9 +58,11 @@ export function YouTubePlayer({ videoId, captions, skipSegments, onEnded, onErro
           poll = setInterval(() => {
             const p = player;
             if (!p || p.getPlayerState() !== YT_STATE.PLAYING) return;
-            const t = p.getCurrentTime();
-            const seg = skipSegments.find((s) => t >= s.start_s && t < s.end_s - 0.5);
-            if (seg) p.seekTo(seg.end_s, true);
+            const target = sponsorSkipTarget(p.getCurrentTime(), skipSegments);
+            if (target !== null) {
+              p.seekTo(target, true);
+              cb.current.onSkip?.();
+            }
           }, 500);
         }
       })

@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { verifyPin, type Settings } from '@kids-video/shared';
+import { verifyPin, type Settings } from '@curio/shared';
 import { PinPad } from '../components/PinPad';
 
 const LOCKOUT_AFTER = 5;

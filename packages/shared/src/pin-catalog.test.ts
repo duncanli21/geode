@@ -83,3 +83,18 @@ describe('which videos a kid can see', () => {
     expect(ids({ ...base, rooms: ['games'] }, 'space')).toEqual([]);
   });
 });
+
+describe('upgrading saved settings', () => {
+  it('turns sponsor skipping on for settings saved before it was the default', async () => {
+    const { defaultSettings, upgradeSettings, SETTINGS_VERSION } = await import('./defaults');
+    const d = defaultSettings(['space'], []);
+    // Settings saved before versions existed have no settingsVersion.
+    const { settingsVersion: _unused, ...rest } = d;
+    const old = { ...rest, skipSponsors: false };
+    const up = upgradeSettings(old, d);
+    expect(up.skipSponsors).toBe(true);
+    expect(up.settingsVersion).toBe(SETTINGS_VERSION);
+    // A parent who turns it off after the upgrade keeps it off.
+    expect(upgradeSettings({ ...up, skipSponsors: false }, d).skipSponsors).toBe(false);
+  });
+});

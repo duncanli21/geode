@@ -7,10 +7,16 @@
     <meta name="theme-color" content="#101719" media="(prefers-color-scheme: dark)" />
     <meta name="color-scheme" content="light dark" />
     <script>
-      // Apply a parent's forced light or dark choice before anything paints.
+      // Apply the saved light/dark choice and colour theme before anything paints.
       try {
-        var t = localStorage.getItem('kids-video-theme');
-        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+        var t = JSON.parse(localStorage.getItem('curio-theme') || 'null');
+        if (t && (t.mode === 'light' || t.mode === 'dark')) document.documentElement.setAttribute('data-theme', t.mode);
+        if (t && t.css) {
+          var s = document.createElement('style');
+          s.id = 'curio-palette';
+          s.textContent = t.css;
+          document.head.appendChild(s);
+        }
       } catch (e) {}
     </script>
     <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -19,7 +25,7 @@
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
-    <title>Kids Video</title>
+    <title>Curio</title>
   </head>
   <body>
     <div id="root"></div>

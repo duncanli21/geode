@@ -1,5 +1,5 @@
 import { createContext, useContext, useEffect, useState, type ReactNode } from 'react';
-import type { ReadingMode } from '@kids-video/shared';
+import type { ReadingMode } from '@curio/shared';
 import { Icon } from './components/Icon';
 import { speak, stopSpeaking, type Utterance } from './speech';
 
