@@ -7,6 +7,7 @@
 | [Starter creators](research/starter-creators.csv) | The researched list the first channel files came from |
 | [Shortlist review, Dec 2026](review/2026-12-shortlist.md) | The first 141 candidate videos, with recommendations |
 | [New rooms shortlist review, Dec 2026](review/2026-12-new-rooms.md) | 114 candidate videos for the newer rooms; the 95 marked ok are approved |
+| [Draw Along and Art review, Dec 2026](review/2026-12-draw-along.md) | 31 draw-along and 15 Art videos, with supplies, waiting for the owner |
 | [Comment review, Dec 2026](review/2026-12-comment-review.md) | Every approved video checked against its top viewer comments; 4 rejected |
 | [Deep pull review, Dec 2026](review/2026-12-deep-pull.md) | 717 videos from nine large channels, AI first pass, all approved |
 | [New rooms research](research/2026-12-new-rooms.csv) | The researched creators behind the 21 newer channels, and those left out |

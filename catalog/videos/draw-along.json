@@ -1,0 +1,1289 @@
+{
+  "$schema": "../schema/videos.schema.json",
+  "room": "draw-along",
+  "videos": [
+    {
+      "id": "yt:1gTJQOChf94",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "title": "Drawing a slice of pizza",
+      "summary": "A dad and a young child draw a slice of pizza step by step, in a lesson meant for younger artists.",
+      "duration_s": 563,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": true,
+      "decision": "rejected",
+      "decided_by": [
+        "add-video-tool",
+        "owner"
+      ],
+      "decided_at": "2026-12-11",
+      "supplies": [
+        "paper",
+        "markers"
+      ],
+      "difficulty": "easy",
+      "review_notes": "Rejected: a real draw-along, but made for preschoolers, too young for 10 to 14."
+    },
+    {
+      "id": "yt:_g4vy7H8bdo",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "title": "Drawing Stitch step by step",
+      "summary": "A draw-along lesson for the cartoon character Stitch, one step at a time.",
+      "duration_s": 504,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": true,
+      "decision": "approved",
+      "decided_by": [
+        "add-video-tool",
+        "ai-first-pass",
+        "owner"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet.",
+      "supplies": [
+        "paper",
+        "markers",
+        "coloured-pencils"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "yt:oQmDk8Z2IMs",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "title": "A folding surprise drawing of a puppy",
+      "summary": "A draw-along on folded paper, so a puppy appears from a present when the paper opens.",
+      "duration_s": 697,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": true,
+      "decision": "approved",
+      "decided_by": [
+        "add-video-tool",
+        "ai-first-pass",
+        "owner"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet.",
+      "supplies": [
+        "paper",
+        "markers"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "yt:wy2-3BxdtYY",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "title": "Drawing a folding shark puppet",
+      "summary": "A draw-along that turns a folded sheet of paper into a shark puppet.",
+      "duration_s": 446,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": true,
+      "decision": "approved",
+      "decided_by": [
+        "add-video-tool",
+        "ai-first-pass",
+        "owner"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet.",
+      "supplies": [
+        "paper",
+        "markers"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "yt:LZ9Hpp8JygI",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCno-YPZ8BiLrN0Wbl8qICFA",
+      "title": "Drawing a realistic eye",
+      "summary": "A comic artist draws a realistic eye, one stage at a time.",
+      "duration_s": 616,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "add-video-tool",
+        "ai-first-pass",
+        "owner"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet.",
+      "supplies": [
+        "pencil",
+        "eraser",
+        "paper"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "yt:bBoa8TAy65s",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCno-YPZ8BiLrN0Wbl8qICFA",
+      "title": "Drawing faces at different ages",
+      "summary": "How to draw a female face as a baby, a teenager and an adult.",
+      "duration_s": 1199,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "add-video-tool",
+        "ai-first-pass",
+        "owner"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet.",
+      "supplies": [
+        "pencil",
+        "eraser",
+        "paper"
+      ],
+      "difficulty": "challenge"
+    },
+    {
+      "id": "yt:lJ25OngOLts",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCno-YPZ8BiLrN0Wbl8qICFA",
+      "title": "Drawing an eye that looks like a photo",
+      "summary": "A longer, more detailed lesson on drawing an eye so that it looks like a photograph.",
+      "duration_s": 878,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "add-video-tool",
+        "ai-first-pass",
+        "owner"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet.",
+      "supplies": [
+        "pencil",
+        "eraser",
+        "paper"
+      ],
+      "difficulty": "challenge"
+    },
+    {
+      "id": "yt:JaFWBPOIs7s",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCVQxmyIOutGT4lmWlDN9pmA",
+      "title": "3D trick-art numbers on lined paper",
+      "summary": "A drawing trick that makes the numbers 2022 seem to stand up from a sheet of lined paper.",
+      "duration_s": 435,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "add-video-tool",
+        "ai-first-pass",
+        "owner"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet.",
+      "supplies": [
+        "pencil",
+        "eraser",
+        "paper",
+        "ruler"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "yt:rrT_qFl_H4Q",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCVQxmyIOutGT4lmWlDN9pmA",
+      "title": "A 3D trick-art building on lined paper",
+      "summary": "How to draw a building that seems to rise out of lined paper, using a perspective trick.",
+      "duration_s": 391,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "add-video-tool",
+        "ai-first-pass",
+        "owner"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet.",
+      "supplies": [
+        "pencil",
+        "eraser",
+        "paper",
+        "ruler"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "yt:yNq78n02fMQ",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCVQxmyIOutGT4lmWlDN9pmA",
+      "title": "Drawing a city in two-point perspective",
+      "summary": "A lesson on drawing a city using two vanishing points.",
+      "duration_s": 570,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "add-video-tool",
+        "ai-first-pass",
+        "owner"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet.",
+      "supplies": [
+        "pencil",
+        "eraser",
+        "paper",
+        "ruler"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "yt:vyeZbyEvZ28",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCVQxmyIOutGT4lmWlDN9pmA",
+      "title": "Drawing a modern house in perspective",
+      "summary": "A narrated lesson on drawing a modern house using two vanishing points.",
+      "duration_s": 689,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "add-video-tool",
+        "ai-first-pass",
+        "owner"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet.",
+      "supplies": [
+        "pencil",
+        "eraser",
+        "paper",
+        "ruler"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "yt:mFYlNiAbIrY",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCO_DaPp4ifhMAmiyybSLx9w",
+      "title": "How to draw a raccoon",
+      "summary": "A step-by-step drawing of a raccoon.",
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "duration_s": 353,
+      "made_for_kids": true,
+      "sponsor_segments": [],
+      "decision": "approved",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass",
+        "owner"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet.",
+      "supplies": [
+        "paper",
+        "markers"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "yt:6nQBMmyVspA",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "title": "Drawing a realistic wolf",
+      "summary": "Draw a wolf step by step with a marker, then shade its fur with grey and black coloured pencils.",
+      "duration_s": 870,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": true,
+      "decision": "pending",
+      "decided_by": [
+        "draw-along-research"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched.",
+      "supplies": [
+        "paper",
+        "markers",
+        "coloured-pencils"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "yt:6DXTWTbd8G4",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "title": "Drawing a realistic sea turtle",
+      "summary": "A step-by-step drawing of a sea turtle, from the shell pattern to the flippers, then coloured in.",
+      "duration_s": 619,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": true,
+      "decision": "pending",
+      "decided_by": [
+        "draw-along-research"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched.",
+      "supplies": [
+        "paper",
+        "markers",
+        "coloured-pencils"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "yt:TzifMl12ahk",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "title": "Drawing an ice dragon",
+      "summary": "A longer, harder lesson: sketch an ice dragon in pencil, ink it, then colour it in.",
+      "duration_s": 1032,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": true,
+      "decision": "pending",
+      "decided_by": [
+        "draw-along-research"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched.",
+      "supplies": [
+        "pencil",
+        "eraser",
+        "paper",
+        "markers",
+        "coloured-pencils"
+      ],
+      "difficulty": "challenge"
+    },
+    {
+      "id": "yt:lIOjk00njxM",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "title": "Drawing a waterfall landscape",
+      "summary": "Draw a whole scene step by step: rocks, trees and a waterfall pouring into a pool.",
+      "duration_s": 654,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": true,
+      "decision": "pending",
+      "decided_by": [
+        "draw-along-research"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched.",
+      "supplies": [
+        "paper",
+        "markers",
+        "coloured-pencils"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "yt:Dqxesak1ESI",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "title": "Drawing a sports car from the front",
+      "summary": "Draw a Lamborghini Huracan seen from the front, with its sharp lines and lights, step by step.",
+      "duration_s": 779,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": true,
+      "decision": "pending",
+      "decided_by": [
+        "draw-along-research"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched.",
+      "supplies": [
+        "paper",
+        "markers",
+        "coloured-pencils"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "yt:0k7EGIy6zP0",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "title": "Drawing an arctic fox",
+      "summary": "Draw a fluffy arctic fox one step at a time, then colour it and add a snowy background.",
+      "duration_s": 527,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": true,
+      "decision": "pending",
+      "decided_by": [
+        "draw-along-research"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched.",
+      "supplies": [
+        "paper",
+        "markers",
+        "coloured-pencils"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "yt:h1hNe7jF4JM",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCno-YPZ8BiLrN0Wbl8qICFA",
+      "title": "Drawing a wolf with a comic artist",
+      "summary": "A comic artist draws a realistic wolf in pencil and explains each step as he goes.",
+      "duration_s": 1104,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "draw-along-research"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched.",
+      "supplies": [
+        "pencil",
+        "eraser",
+        "paper"
+      ],
+      "difficulty": "challenge"
+    },
+    {
+      "id": "yt:_GHAf-hYg1Q",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCno-YPZ8BiLrN0Wbl8qICFA",
+      "title": "Drawing a dog, narrated step by step",
+      "summary": "A comic artist draws a dog in pencil, from simple shapes to shaded fur, talking through each step.",
+      "duration_s": 1189,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "draw-along-research"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched.",
+      "supplies": [
+        "pencil",
+        "eraser",
+        "paper"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "yt:GTkDlekJwrE",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCno-YPZ8BiLrN0Wbl8qICFA",
+      "title": "Drawing a koi fish",
+      "summary": "Draw a koi fish step by step: its body shape, fins and scale pattern, with shading at the end.",
+      "duration_s": 955,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "draw-along-research"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched.",
+      "supplies": [
+        "pencil",
+        "eraser",
+        "paper"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "yt:4TZ5ADRMBIg",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCno-YPZ8BiLrN0Wbl8qICFA",
+      "title": "Drawing a dragon's head",
+      "summary": "A comic artist draws a detailed dragon's head in pencil, with horns, scales and shading.",
+      "duration_s": 1130,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "draw-along-research"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched.",
+      "supplies": [
+        "pencil",
+        "eraser",
+        "paper"
+      ],
+      "difficulty": "challenge"
+    },
+    {
+      "id": "yt:3zh9GYCFe-0",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCno-YPZ8BiLrN0Wbl8qICFA",
+      "title": "Drawing a manga eye, line by line",
+      "summary": "A short lesson that builds a manga-style eye one line at a time.",
+      "duration_s": 448,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "draw-along-research"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched.",
+      "supplies": [
+        "pencil",
+        "eraser",
+        "paper"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "yt:SCW9D2GytHo",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCno-YPZ8BiLrN0Wbl8qICFA",
+      "title": "Drawing a background in one-point perspective",
+      "summary": "How to draw a street background using one vanishing point, so the scene has depth.",
+      "duration_s": 862,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "draw-along-research"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched.",
+      "supplies": [
+        "pencil",
+        "eraser",
+        "paper",
+        "ruler"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "yt:9HAgTRYf-r0",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCno-YPZ8BiLrN0Wbl8qICFA",
+      "title": "Drawing a happy chibi character",
+      "summary": "Draw a small, cute chibi character with a big head and a happy face, step by step.",
+      "duration_s": 694,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "draw-along-research"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched.",
+      "supplies": [
+        "pencil",
+        "eraser",
+        "paper"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "yt:qOojGBEsWQw",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCVQxmyIOutGT4lmWlDN9pmA",
+      "title": "Drawing a room in one-point perspective",
+      "summary": "A beginner lesson: draw a room with a door and a table using one vanishing point and a ruler.",
+      "duration_s": 604,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "draw-along-research"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched.",
+      "supplies": [
+        "pencil",
+        "eraser",
+        "paper",
+        "ruler"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "yt:-hNtAAzpxfo",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCVQxmyIOutGT4lmWlDN9pmA",
+      "title": "Drawing an impossible 3D star",
+      "summary": "A narrated lesson on drawing a star shape that looks solid but could never exist.",
+      "duration_s": 365,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "draw-along-research"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched.",
+      "supplies": [
+        "pencil",
+        "eraser",
+        "paper",
+        "ruler"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "yt:lpbW3Aq0PB0",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCVQxmyIOutGT4lmWlDN9pmA",
+      "title": "Drawing a glass of water",
+      "summary": "Draw a glass of water from life, looking for light and dark shapes, with soft pencil shading.",
+      "duration_s": 398,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "draw-along-research"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched.",
+      "supplies": [
+        "pencil",
+        "eraser",
+        "paper"
+      ],
+      "difficulty": "challenge"
+    },
+    {
+      "id": "yt:WwrMGFrmWxo",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCVQxmyIOutGT4lmWlDN9pmA",
+      "title": "Drawing the Taj Mahal",
+      "summary": "Draw the Taj Mahal from simple shapes, a square, a rectangle and an onion dome, then shade it.",
+      "duration_s": 851,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "draw-along-research"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched.",
+      "supplies": [
+        "pencil",
+        "eraser",
+        "paper",
+        "ruler"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "yt:R3fRwrZhiMg",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCVQxmyIOutGT4lmWlDN9pmA",
+      "title": "Drawing a train track and tunnel",
+      "summary": "Use one-point perspective to draw a railway line running into a tunnel.",
+      "duration_s": 901,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "draw-along-research"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched.",
+      "supplies": [
+        "pencil",
+        "eraser",
+        "paper",
+        "ruler"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "yt:WNCdRwdlfZI",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCVQxmyIOutGT4lmWlDN9pmA",
+      "title": "Drawing a Celtic knot",
+      "summary": "Draw the triquetra, an old Celtic knot with a circle woven through it, step by step.",
+      "duration_s": 399,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "draw-along-research"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched.",
+      "supplies": [
+        "pencil",
+        "eraser",
+        "paper"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "yt:tBU6EHEmXH4",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UC9P11cZhuPyBb8yILrsl_Gw",
+      "title": "Drawing a monarch butterfly",
+      "summary": "A children's book illustrator shows an easy way to draw a monarch butterfly and its wing pattern.",
+      "duration_s": 363,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": true,
+      "decision": "pending",
+      "decided_by": [
+        "draw-along-research"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched.",
+      "supplies": [
+        "pencil",
+        "eraser",
+        "paper"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "yt:5wIc6Y4cSr4",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UC9P11cZhuPyBb8yILrsl_Gw",
+      "title": "Drawing an ancient Greek pot",
+      "summary": "Draw an amphora, a tall ancient Greek pot, with an easy step-by-step method.",
+      "duration_s": 486,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": true,
+      "decision": "pending",
+      "decided_by": [
+        "draw-along-research"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched.",
+      "supplies": [
+        "pencil",
+        "eraser",
+        "paper"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "yt:F2JTKYrHbKY",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UC9P11cZhuPyBb8yILrsl_Gw",
+      "title": "Drawing a Mayan pyramid temple",
+      "summary": "Draw the stepped pyramid temple at Chichen Itza in Mexico, one level at a time.",
+      "duration_s": 489,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": true,
+      "decision": "pending",
+      "decided_by": [
+        "draw-along-research"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched.",
+      "supplies": [
+        "pencil",
+        "eraser",
+        "paper"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "yt:jSdvpGXEsLg",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UC9P11cZhuPyBb8yILrsl_Gw",
+      "title": "Drawing a Saturn V rocket",
+      "summary": "Draw the giant Saturn V rocket that carried astronauts to the Moon, section by section.",
+      "duration_s": 591,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": true,
+      "decision": "pending",
+      "decided_by": [
+        "draw-along-research"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched.",
+      "supplies": [
+        "pencil",
+        "eraser",
+        "paper",
+        "ruler"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "yt:DKMQjj9v7gU",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UC9P11cZhuPyBb8yILrsl_Gw",
+      "title": "Drawing a triceratops",
+      "summary": "An easy step-by-step drawing of a triceratops, with its frill and three horns.",
+      "duration_s": 423,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": true,
+      "decision": "pending",
+      "decided_by": [
+        "draw-along-research"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched.",
+      "supplies": [
+        "pencil",
+        "eraser",
+        "paper"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "yt:S2RPTySrIvs",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UC3dEvA1is6-0_yuei9iCdEw",
+      "title": "Drawing and colouring a rose",
+      "summary": "Draw a rose with a simple method that makes the petals easier, then colour it with markers.",
+      "duration_s": 452,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": true,
+      "decision": "pending",
+      "decided_by": [
+        "draw-along-research"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched.",
+      "supplies": [
+        "pencil",
+        "eraser",
+        "paper",
+        "pen",
+        "markers"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "yt:nTlwLmRkITs",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UC3dEvA1is6-0_yuei9iCdEw",
+      "title": "Drawing a cartoon puppy",
+      "summary": "Draw a cute Labrador or golden retriever puppy step by step, then colour it in.",
+      "duration_s": 605,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "draw-along-research"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched.",
+      "supplies": [
+        "pencil",
+        "eraser",
+        "paper",
+        "pen",
+        "markers"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "yt:NdJTmWowVLg",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCoBapgfK_m6G7airg1rdn8w",
+      "title": "Drawing trees in pen and ink",
+      "summary": "How to draw trees in pen, building the shape and then the texture of leaves and bark.",
+      "duration_s": 677,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "12+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "draw-along-research"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched.",
+      "supplies": [
+        "pencil",
+        "eraser",
+        "paper",
+        "pen"
+      ],
+      "difficulty": "challenge"
+    },
+    {
+      "id": "yt:YjjuLlV9bNA",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCoBapgfK_m6G7airg1rdn8w",
+      "title": "Drawing clouds in pen and ink",
+      "summary": "Draw four kinds of cloud with simple pen lines and shading.",
+      "duration_s": 682,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "12+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "draw-along-research"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched.",
+      "supplies": [
+        "pencil",
+        "eraser",
+        "paper",
+        "pen"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "yt:X6497XcnavY",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCoBapgfK_m6G7airg1rdn8w",
+      "title": "Nine ways to shade with a pen",
+      "summary": "Try nine different ways to shade with a pen, from cross-hatching to dots.",
+      "duration_s": 514,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "12+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "draw-along-research"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched.",
+      "supplies": [
+        "paper",
+        "pen"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "yt:yjlQoKuqXwo",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCoBapgfK_m6G7airg1rdn8w",
+      "title": "Drawing sea shells",
+      "summary": "Draw sea shells from basic shapes in pencil, then finish them in pen.",
+      "duration_s": 578,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "12+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "draw-along-research"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched.",
+      "supplies": [
+        "pencil",
+        "eraser",
+        "paper",
+        "pen"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "yt:ffK69n9sdls",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCO_DaPp4ifhMAmiyybSLx9w",
+      "title": "Drawing a funny chicken",
+      "summary": "A quick, jokey lesson on drawing a cartoon chicken on skis with markers, with chicken facts.",
+      "duration_s": 338,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "lively",
+      "sponsor_segments": [],
+      "made_for_kids": true,
+      "decision": "pending",
+      "decided_by": [
+        "draw-along-research"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched.",
+      "supplies": [
+        "paper",
+        "markers"
+      ],
+      "difficulty": "easy"
+    }
+  ]
+}

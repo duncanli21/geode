@@ -5,12 +5,12 @@
   "name": "BBC Earth Kids",
   "rooms": [
     "animals",
-    "art-and-drawing",
     "dinosaurs-and-deep-time",
     "game-design",
     "how-things-work",
     "outdoors",
-    "space"
+    "space",
+    "draw-along"
   ],
   "age_band": "10-11",
   "trust_tier": "probation",

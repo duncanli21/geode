@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCoBapgfK_m6G7airg1rdn8w",
+  "source": "youtube",
+  "name": "Alphonso Dunn",
+  "rooms": [
+    "draw-along"
+  ],
+  "age_band": "12-14",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. An art teacher and author gives clear pen-and-ink lessons on shading, texture, trees, clouds and shells. Aimed at teens and adults, so 12+. Watch for: promotes his own books, and descriptions are long lists of affiliate links to art supplies; comments are friendly. Channel checked with the YouTube API: @AlphonsoDunn, 924,000 subscribers, 388 videos.",
+  "last_reviewed": "2026-12-11"
+}

@@ -3,128 +3,6 @@
   "room": "art-and-drawing",
   "videos": [
     {
-      "id": "yt:1gTJQOChf94",
-      "type": "video",
-      "source": "youtube",
-      "channel": "yt:UC5XMF3Inoi8R9nSI8ChOsdQ",
-      "title": "Drawing a slice of pizza",
-      "summary": "A dad and a young child draw a slice of pizza step by step, in a lesson meant for younger artists.",
-      "duration_s": 563,
-      "rooms": [
-        "art-and-drawing"
-      ],
-      "age_fit": "10+",
-      "depth": "intro",
-      "stimulation": "calm",
-      "sponsor_segments": [],
-      "made_for_kids": true,
-      "decision": "pending",
-      "decided_by": [
-        "add-video-tool"
-      ],
-      "decided_at": "2026-12-11"
-    },
-    {
-      "id": "yt:_g4vy7H8bdo",
-      "type": "video",
-      "source": "youtube",
-      "channel": "yt:UC5XMF3Inoi8R9nSI8ChOsdQ",
-      "title": "Drawing Stitch step by step",
-      "summary": "A draw-along lesson for the cartoon character Stitch, one step at a time.",
-      "duration_s": 504,
-      "rooms": [
-        "art-and-drawing"
-      ],
-      "age_fit": "10+",
-      "depth": "intro",
-      "stimulation": "calm",
-      "sponsor_segments": [],
-      "made_for_kids": true,
-      "decision": "approved",
-      "decided_by": [
-        "add-video-tool",
-        "ai-first-pass",
-        "owner"
-      ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
-    },
-    {
-      "id": "yt:oQmDk8Z2IMs",
-      "type": "video",
-      "source": "youtube",
-      "channel": "yt:UC5XMF3Inoi8R9nSI8ChOsdQ",
-      "title": "A folding surprise drawing of a puppy",
-      "summary": "A draw-along on folded paper, so a puppy appears from a present when the paper opens.",
-      "duration_s": 697,
-      "rooms": [
-        "art-and-drawing"
-      ],
-      "age_fit": "10+",
-      "depth": "intro",
-      "stimulation": "calm",
-      "sponsor_segments": [],
-      "made_for_kids": true,
-      "decision": "approved",
-      "decided_by": [
-        "add-video-tool",
-        "ai-first-pass",
-        "owner"
-      ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
-    },
-    {
-      "id": "yt:wy2-3BxdtYY",
-      "type": "video",
-      "source": "youtube",
-      "channel": "yt:UC5XMF3Inoi8R9nSI8ChOsdQ",
-      "title": "Drawing a folding shark puppet",
-      "summary": "A draw-along that turns a folded sheet of paper into a shark puppet.",
-      "duration_s": 446,
-      "rooms": [
-        "art-and-drawing"
-      ],
-      "age_fit": "10+",
-      "depth": "intro",
-      "stimulation": "calm",
-      "sponsor_segments": [],
-      "made_for_kids": true,
-      "decision": "approved",
-      "decided_by": [
-        "add-video-tool",
-        "ai-first-pass",
-        "owner"
-      ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
-    },
-    {
-      "id": "yt:LZ9Hpp8JygI",
-      "type": "video",
-      "source": "youtube",
-      "channel": "yt:UCno-YPZ8BiLrN0Wbl8qICFA",
-      "title": "Drawing a realistic eye",
-      "summary": "A comic artist draws a realistic eye, one stage at a time.",
-      "duration_s": 616,
-      "rooms": [
-        "art-and-drawing"
-      ],
-      "age_fit": "10+",
-      "depth": "curious",
-      "stimulation": "calm",
-      "sponsor_segments": [],
-      "made_for_kids": false,
-      "decision": "approved",
-      "decided_by": [
-        "add-video-tool",
-        "ai-first-pass",
-        "owner"
-      ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
-    },
-    {
       "id": "yt:iybQwiJWToM",
       "type": "video",
       "source": "youtube",
@@ -150,181 +28,6 @@
       "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
     },
     {
-      "id": "yt:bBoa8TAy65s",
-      "type": "video",
-      "source": "youtube",
-      "channel": "yt:UCno-YPZ8BiLrN0Wbl8qICFA",
-      "title": "Drawing faces at different ages",
-      "summary": "How to draw a female face as a baby, a teenager and an adult.",
-      "duration_s": 1199,
-      "rooms": [
-        "art-and-drawing"
-      ],
-      "age_fit": "10+",
-      "depth": "curious",
-      "stimulation": "calm",
-      "sponsor_segments": [],
-      "made_for_kids": false,
-      "decision": "approved",
-      "decided_by": [
-        "add-video-tool",
-        "ai-first-pass",
-        "owner"
-      ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
-    },
-    {
-      "id": "yt:lJ25OngOLts",
-      "type": "video",
-      "source": "youtube",
-      "channel": "yt:UCno-YPZ8BiLrN0Wbl8qICFA",
-      "title": "Drawing an eye that looks like a photo",
-      "summary": "A longer, more detailed lesson on drawing an eye so that it looks like a photograph.",
-      "duration_s": 878,
-      "rooms": [
-        "art-and-drawing"
-      ],
-      "age_fit": "10+",
-      "depth": "deep",
-      "stimulation": "calm",
-      "sponsor_segments": [],
-      "made_for_kids": false,
-      "decision": "approved",
-      "decided_by": [
-        "add-video-tool",
-        "ai-first-pass",
-        "owner"
-      ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
-    },
-    {
-      "id": "yt:JaFWBPOIs7s",
-      "type": "video",
-      "source": "youtube",
-      "channel": "yt:UCVQxmyIOutGT4lmWlDN9pmA",
-      "title": "3D trick-art numbers on lined paper",
-      "summary": "A drawing trick that makes the numbers 2022 seem to stand up from a sheet of lined paper.",
-      "duration_s": 435,
-      "rooms": [
-        "art-and-drawing"
-      ],
-      "age_fit": "10+",
-      "depth": "intro",
-      "stimulation": "calm",
-      "sponsor_segments": [],
-      "made_for_kids": false,
-      "decision": "approved",
-      "decided_by": [
-        "add-video-tool",
-        "ai-first-pass",
-        "owner"
-      ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
-    },
-    {
-      "id": "yt:rrT_qFl_H4Q",
-      "type": "video",
-      "source": "youtube",
-      "channel": "yt:UCVQxmyIOutGT4lmWlDN9pmA",
-      "title": "A 3D trick-art building on lined paper",
-      "summary": "How to draw a building that seems to rise out of lined paper, using a perspective trick.",
-      "duration_s": 391,
-      "rooms": [
-        "art-and-drawing"
-      ],
-      "age_fit": "10+",
-      "depth": "curious",
-      "stimulation": "calm",
-      "sponsor_segments": [],
-      "made_for_kids": false,
-      "decision": "approved",
-      "decided_by": [
-        "add-video-tool",
-        "ai-first-pass",
-        "owner"
-      ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
-    },
-    {
-      "id": "yt:yNq78n02fMQ",
-      "type": "video",
-      "source": "youtube",
-      "channel": "yt:UCVQxmyIOutGT4lmWlDN9pmA",
-      "title": "Drawing a city in two-point perspective",
-      "summary": "A lesson on drawing a city using two vanishing points.",
-      "duration_s": 570,
-      "rooms": [
-        "art-and-drawing"
-      ],
-      "age_fit": "10+",
-      "depth": "curious",
-      "stimulation": "calm",
-      "sponsor_segments": [],
-      "made_for_kids": false,
-      "decision": "approved",
-      "decided_by": [
-        "add-video-tool",
-        "ai-first-pass",
-        "owner"
-      ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
-    },
-    {
-      "id": "yt:vyeZbyEvZ28",
-      "type": "video",
-      "source": "youtube",
-      "channel": "yt:UCVQxmyIOutGT4lmWlDN9pmA",
-      "title": "Drawing a modern house in perspective",
-      "summary": "A narrated lesson on drawing a modern house using two vanishing points.",
-      "duration_s": 689,
-      "rooms": [
-        "art-and-drawing"
-      ],
-      "age_fit": "10+",
-      "depth": "curious",
-      "stimulation": "calm",
-      "sponsor_segments": [],
-      "made_for_kids": false,
-      "decision": "approved",
-      "decided_by": [
-        "add-video-tool",
-        "ai-first-pass",
-        "owner"
-      ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
-    },
-    {
-      "id": "yt:mFYlNiAbIrY",
-      "type": "video",
-      "source": "youtube",
-      "channel": "yt:UCO_DaPp4ifhMAmiyybSLx9w",
-      "title": "How to draw a raccoon",
-      "summary": "A step-by-step drawing of a raccoon.",
-      "rooms": [
-        "art-and-drawing"
-      ],
-      "age_fit": "10+",
-      "depth": "intro",
-      "stimulation": "calm",
-      "duration_s": 353,
-      "made_for_kids": true,
-      "sponsor_segments": [],
-      "decision": "approved",
-      "decided_by": [
-        "deep-pull",
-        "ai-first-pass",
-        "owner"
-      ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
-    },
-    {
       "id": "yt:PMerSm2ToFY",
       "type": "video",
       "source": "youtube",
@@ -339,31 +42,6 @@
       "stimulation": "calm",
       "duration_s": 279,
       "made_for_kids": false,
-      "sponsor_segments": [],
-      "decision": "approved",
-      "decided_by": [
-        "deep-pull",
-        "ai-first-pass",
-        "owner"
-      ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
-    },
-    {
-      "id": "yt:klu7TNy-7qw",
-      "type": "video",
-      "source": "youtube",
-      "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
-      "title": "Poetry explained",
-      "summary": "Explores how poems work, using the poems of a verse novel as examples.",
-      "rooms": [
-        "art-and-drawing"
-      ],
-      "age_fit": "10+",
-      "depth": "deep",
-      "stimulation": "calm",
-      "duration_s": 396,
-      "made_for_kids": true,
       "sponsor_segments": [],
       "decision": "approved",
       "decided_by": [
@@ -398,6 +76,351 @@
       ],
       "decided_at": "2026-12-11",
       "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+    },
+    {
+      "id": "yt:gKfjHTk8KrY",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "History's most dangerous colours",
+      "summary": "Some paint colours once contained poisons like arsenic, lead and radium. This lesson tells how people found out.",
+      "duration_s": 314,
+      "rooms": [
+        "art-and-drawing"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "draw-along-research"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched."
+    },
+    {
+      "id": "yt:pM_IzEAv5d4",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "Why Girl with a Pearl Earring is a masterpiece",
+      "summary": "What makes Vermeer's painting so gripping, and what it tells us about life in the Dutch Republic.",
+      "duration_s": 274,
+      "rooms": [
+        "art-and-drawing"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "draw-along-research"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched."
+    },
+    {
+      "id": "yt:yRK_uCMwZPY",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "Why the Mona Lisa is so famous",
+      "summary": "How Leonardo's portrait became the world's best-known painting, including the day it was stolen.",
+      "duration_s": 337,
+      "rooms": [
+        "art-and-drawing"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "draw-along-research"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched."
+    },
+    {
+      "id": "yt:B9XYtPqWLB4",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "Frida Kahlo and her paintings",
+      "summary": "The life and art of Mexican painter Frida Kahlo, who painted her injuries, her culture and herself.",
+      "duration_s": 247,
+      "rooms": [
+        "art-and-drawing"
+      ],
+      "age_fit": "12+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "draw-along-research"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched."
+    },
+    {
+      "id": "yt:loMy3sbW64g",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "The puzzle of the painting Las Meninas",
+      "summary": "Why Velazquez's painting of a Spanish princess and her maids is one of the most studied works of art.",
+      "duration_s": 233,
+      "rooms": [
+        "art-and-drawing"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "draw-along-research"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched."
+    },
+    {
+      "id": "yt:4GNoUYZhrT0",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "Is graffiti art?",
+      "summary": "Graffiti goes back thousands of years. This lesson looks at its history and the question of art or damage.",
+      "duration_s": 272,
+      "rooms": [
+        "art-and-drawing"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "draw-along-research"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched."
+    },
+    {
+      "id": "yt:KRVhtMxQWRs",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "Animation basics: timing and spacing",
+      "summary": "Bouncing balls show how small changes between frames make an animation look smooth and alive.",
+      "duration_s": 402,
+      "rooms": [
+        "art-and-drawing"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "draw-along-research"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched."
+    },
+    {
+      "id": "yt:T-fMSph7Iyo",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "How old paintings are restored",
+      "summary": "How art conservators find and undo damage, including past repairs that changed famous paintings.",
+      "duration_s": 325,
+      "rooms": [
+        "art-and-drawing"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "draw-along-research"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched."
+    },
+    {
+      "id": "yt:6aKUQr4YTgE",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "The world's most stolen painting",
+      "summary": "The Ghent Altarpiece has been burned, forged and taken in three wars. Here is its story.",
+      "duration_s": 338,
+      "rooms": [
+        "art-and-drawing"
+      ],
+      "age_fit": "12+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "draw-along-research"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched."
+    },
+    {
+      "id": "yt:k_mG-Ka4mv8",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "Gyotaku: printing pictures of fish",
+      "summary": "How Japanese fishermen recorded their catches with ink and rice paper, and how to try it yourself.",
+      "duration_s": 218,
+      "rooms": [
+        "art-and-drawing"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "draw-along-research"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched."
+    },
+    {
+      "id": "yt:4KQeu_mTYTQ",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "The art of Georgia O'Keeffe",
+      "summary": "How the American painter turned shapes from nature, like flowers, bones and hills, into a new kind of art.",
+      "duration_s": 300,
+      "rooms": [
+        "art-and-drawing"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "draw-along-research"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched."
+    },
+    {
+      "id": "yt:teJAmgiMVIo",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "Why The Scream is so famous",
+      "summary": "The story behind Edvard Munch's painting The Scream and why it means so much to so many people.",
+      "duration_s": 323,
+      "rooms": [
+        "art-and-drawing"
+      ],
+      "age_fit": "12+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "draw-along-research"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched."
+    },
+    {
+      "id": "yt:oG9jQBj1eqE",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "What is abstract expressionism?",
+      "summary": "Could anyone make a Jackson Pollock drip painting? A look at the artists who painted feelings, not things.",
+      "duration_s": 289,
+      "rooms": [
+        "art-and-drawing"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "draw-along-research"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched."
+    },
+    {
+      "id": "yt:glilOPRZj2k",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCWqPRUsJlZaDp-PVbqEch9g",
+      "title": "The hidden layers of the Mona Lisa",
+      "summary": "A special camera looks under the paint of the Mona Lisa to show how Leonardo worked.",
+      "duration_s": 194,
+      "rooms": [
+        "art-and-drawing"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "draw-along-research"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched."
+    },
+    {
+      "id": "yt:-why4wCKUsc",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCWqPRUsJlZaDp-PVbqEch9g",
+      "title": "An artist who crocheted a whole room",
+      "summary": "The artist Olek covers an entire apartment in crochet for a gallery, and has to adjust when it doesn't fit.",
+      "duration_s": 227,
+      "rooms": [
+        "art-and-drawing"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "draw-along-research"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched."
     }
   ]
 }

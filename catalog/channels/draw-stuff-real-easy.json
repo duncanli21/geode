@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UC9P11cZhuPyBb8yILrsl_Gw",
+  "source": "youtube",
+  "name": "Draw Stuff Real Easy",
+  "rooms": [
+    "draw-along"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Shoo Rayner's lesson channel (he also runs @ShooRaynerDrawing, which is now mostly adult sketchbook and watercolour talk, so this one was picked). A British children's-book illustrator draws animals, buildings and objects from history in short, spoken step-by-step lessons. Watch for: plain and a little old-fashioned; links to his Patreon and books in descriptions; skip the political and weapon subjects (a president, a James Bond gun). Videos are marked made for kids, so comments are off. Channel checked with the YouTube API: @DrawStuffRealEasy, 148,000 subscribers, 1,043 videos.",
+  "last_reviewed": "2026-12-11"
+}

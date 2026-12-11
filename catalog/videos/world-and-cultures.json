@@ -251,6 +251,31 @@
       ],
       "decided_at": "2026-12-11",
       "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+    },
+    {
+      "id": "yt:klu7TNy-7qw",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
+      "title": "Poetry explained",
+      "summary": "Explores how poems work, using the poems of a verse novel as examples.",
+      "rooms": [
+        "world-and-cultures"
+      ],
+      "age_fit": "10+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "duration_s": 396,
+      "made_for_kids": true,
+      "sponsor_segments": [],
+      "decision": "approved",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass",
+        "owner"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
     }
   ]
 }

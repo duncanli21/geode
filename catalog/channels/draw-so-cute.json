@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UC3dEvA1is6-0_yuei9iCdEw",
+  "source": "youtube",
+  "name": "Draw So Cute",
+  "rooms": [
+    "draw-along"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Easy, cute step-by-step drawings with marker colouring. Watch for: skews young and very cute; most of the channel is branded characters (Sanrio, Disney, Cocomelon), so only original subjects were picked; Amazon affiliate links in descriptions. Channel checked with the YouTube API: @DrawSoCute, 4,410,000 subscribers, 3,045 videos.",
+  "last_reviewed": "2026-12-11"
+}
