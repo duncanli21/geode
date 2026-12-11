@@ -42,6 +42,7 @@ Other commands:
 
 ```sh
 pnpm validate-catalog   # check every catalog file
+YOUTUBE_API_KEY=... pnpm add-video <link> --room space   # add a video for review
 pnpm lint               # lint and typecheck
 pnpm test               # unit tests (session and puzzle logic)
 pnpm e2e                # browser tests: a full session, limits, quiet hours, accessibility

@@ -1,14 +1,34 @@
-# Adding a video by hand
+# Adding a video
+
+## The quick way: the add-a-video tool
+
+If you have a computer with the project set up (or ask Claude to do it), run:
+
+    YOUTUBE_API_KEY=your-key pnpm add-video https://youtu.be/VIDEO_ID --room space
+
+It asks YouTube about the video and refuses anything that can't go in Geode: Shorts, videos under
+3 minutes, livestreams, private videos, age-restricted videos, and videos the creator won't let other
+apps play. If the video is fine, it adds a **pending** entry to the room's file (and a channel file
+on probation if the channel is new). Pending videos never show in the app.
+
+Then a person watches the video, writes a calm title and a one-sentence summary in place of the
+`TODO`, sets the age fit, depth and stimulation, and changes `decision` to `approved`. The catalog
+check refuses an approved video that still says `TODO`. Add `--dry-run` to check a video without
+writing anything.
+
+The key is read from the environment only. Never put it in a file in the repo.
+
+## By hand
 
 You don't need to be a developer. You can do all of this on github.com, even from a phone.
 
-## 1. Check the channel is in the catalog
+### 1. Check the channel is in the catalog
 
 Every video belongs to a channel, and every channel was reviewed by people first.
 Look in `catalog/channels/` for a file for the channel. If there isn't one, add a channel file
 (see "Adding a channel" below) before adding its videos.
 
-## 2. Find the video's ID
+### 2. Find the video's ID
 
 Open the video on YouTube. The ID is the 11 characters after `v=` in the link:
 
@@ -17,7 +37,7 @@ Open the video on YouTube. The ID is the 11 characters after `v=` in the link:
 
 For a `youtu.be/...` link, it's the part after the slash.
 
-## 3. Add an entry to the room's file
+### 3. Add an entry to the room's file
 
 Open the file for the room in `catalog/videos/` (for example `space.json`), tap the pencil to edit,
 and add an entry inside the `"videos": [ ... ]` list. Copy this and fill it in:
@@ -64,7 +84,7 @@ Put a comma between entries. What each field means:
 
 Age fit and depth are separate on purpose: a video can be advanced (`deep`) and still fine for a 10-year-old (`10+`).
 
-## 4. Save as a pull request
+### 4. Save as a pull request
 
 Commit the change to a new branch and open a pull request. The automatic checks will tell you
 if anything is wrong, in plain words, like:
