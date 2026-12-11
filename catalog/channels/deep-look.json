@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UC-3SbfTPJsL8fJAPKiVqBLg",
+  "source": "youtube",
+  "name": "Deep Look",
+  "rooms": [
+    "animals"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Starter list suggests 10+. Why kids like it: Short, stunning close-ups of tiny creatures. Watch for: Some insects may feel creepy. Activity (Dec 2026): Active; new host May 2025. Research: KQED pressroom.",
+  "last_reviewed": "2026-12-11"
+}

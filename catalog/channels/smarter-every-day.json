@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UC6107grRI4m0o2-emgoDnAA",
+  "source": "youtube",
+  "name": "SmarterEveryDay",
+  "rooms": [
+    "how-things-work"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Starter list suggests 10+. Why kids like it: Slow-motion science and visits to real engineers. Watch for: Some military content.",
+  "last_reviewed": "2026-12-11"
+}

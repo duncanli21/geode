@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCRix1GJvSBNDpEFY561eSzw",
+  "source": "youtube",
+  "name": "Laura Kampf",
+  "rooms": [
+    "engineering"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Starter list suggests 10+. Why kids like it: Calm, beautiful workshop builds. Watch for: Power tool safety.",
+  "last_reviewed": "2026-12-11"
+}

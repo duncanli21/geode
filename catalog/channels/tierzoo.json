@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCHsRtomD4twRf5WVHHk-cMw",
+  "source": "youtube",
+  "name": "TierZoo",
+  "rooms": [
+    "animals"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Starter list suggests 10+. Why kids like it: Animals explained like video game characters. Watch for: Predator and prey themes. Activity (Dec 2026): Active; about one video every 5 weeks. Research: CreatorDB.",
+  "last_reviewed": "2026-12-11"
+}

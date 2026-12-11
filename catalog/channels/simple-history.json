@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UC510QYlOlKNyhy_zdQxnGYw",
+  "source": "youtube",
+  "name": "Simple History",
+  "rooms": [
+    "history"
+  ],
+  "age_band": "12-14",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Starter list suggests 12+. Why kids like it: Short animated history. Watch for: War topics; some violence.",
+  "last_reviewed": "2026-12-11"
+}

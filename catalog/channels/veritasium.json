@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCHnyfMqiRRG1u-2MsSQLbXA",
+  "source": "youtube",
+  "name": "Veritasium",
+  "rooms": [
+    "how-things-work"
+  ],
+  "age_band": "12-14",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Starter list suggests 12+. Why kids like it: Big science questions answered with experiments. Watch for: Light profanity; some predator footage; check sponsored videos closely. Research: Plugged In review, 2023: light profanity, some violent nature footage. A 2021 Waymo-sponsored video drew criticism (discussion).",
+  "last_reviewed": "2026-12-11"
+}

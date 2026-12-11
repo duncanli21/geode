@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCEIwxahdLz7bap-VDs9h35A",
+  "source": "youtube",
+  "name": "Steve Mould",
+  "rooms": [
+    "how-things-work"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Starter list suggests 10+. Why kids like it: Clever physics demos explained simply. Watch for: Few concerns.",
+  "last_reviewed": "2026-12-11"
+}

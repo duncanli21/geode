@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCCODtTcd5M1JavPCOr_Uydg",
+  "source": "youtube",
+  "name": "Extra History",
+  "rooms": [
+    "history"
+  ],
+  "age_band": "12-14",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Starter list suggests 12+. Why kids like it: Story-driven history series. Watch for: War themes.",
+  "last_reviewed": "2026-12-11"
+}

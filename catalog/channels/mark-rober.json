@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCY1kMZp36IQSyNx_9h4mpCg",
+  "source": "youtube",
+  "name": "Mark Rober",
+  "rooms": [
+    "engineering"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Starter list suggests 10+. Why kids like it: Huge builds, scam-busting pranks, wild experiments. Watch for: Self-promotion of subscription boxes; substitute swear words; thieves swear in glitter-bomb videos; some gross experiments. Activity (Dec 2026): Active; also runs Class CrunchLabs. Research: Plugged In review: Mark doesn't swear, but uses substitute words; thieves swear in glitter-bomb videos; some gross experiments. Tubefilter, Jul 2026.",
+  "last_reviewed": "2026-12-11"
+}

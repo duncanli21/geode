@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCv3mh2P-q3UCtR9-2q8B-ZA",
+  "source": "youtube",
+  "name": "The Urban Rescue Ranch",
+  "rooms": [
+    "animals"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Starter list suggests 10+. Why kids like it: A wildlife rehabber caring for possums, capybaras and more. Watch for: Some animals are sick, injured or die; parody clickbait titles; mild language. Activity (Dec 2026): Posts sporadically. Research: Plugged In review, 2024: fun and informative family watch.",
+  "last_reviewed": "2026-12-11"
+}

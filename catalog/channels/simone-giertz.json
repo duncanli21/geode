@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UC3KEoMzNz8eYnwBC34RaKCQ",
+  "source": "youtube",
+  "name": "Simone Giertz",
+  "rooms": [
+    "engineering"
+  ],
+  "age_band": "12-14",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Starter list suggests 13+. Why kids like it: Funny inventions and creative builds. Watch for: Occasional strong profanity and mild innuendo; talks about her brain tumor. Research: Plugged In review, 2021: occasional strong profanity, mild innuendo. Common Sense rates 13+.",
+  "last_reviewed": "2026-12-11"
+}

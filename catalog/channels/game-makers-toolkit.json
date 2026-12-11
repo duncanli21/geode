@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCqJ-Xo29CKyLTjn6z2XwYAw",
+  "source": "youtube",
+  "name": "Game Maker's Toolkit",
+  "rooms": [
+    "game-design"
+  ],
+  "age_band": "12-14",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Starter list suggests 12+. Why kids like it: Why great games are designed the way they are. Watch for: Discusses games rated for older players.",
+  "last_reviewed": "2026-12-11"
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UC6E2mP01ZLH_kbAyeazCNdg",
+  "source": "youtube",
+  "name": "Brave Wilderness",
+  "rooms": [
+    "animals"
+  ],
+  "age_band": "12-14",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Starter list suggests 12+. Why kids like it: Close encounters with wild animals. Watch for: Bites and stings on purpose; stunts kids might copy. Research: Plugged In review, 2020: mild language; dangerous stunts with disclaimers; deliberate bites and stings.",
+  "last_reviewed": "2026-12-11"
+}

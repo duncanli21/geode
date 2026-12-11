@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
+  "source": "youtube",
+  "name": "NASA",
+  "rooms": [
+    "space"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Starter list suggests 10+. Why kids like it: Launches, astronauts and missions. Watch for: Many livestreams, which the app skips.",
+  "last_reviewed": "2026-12-11"
+}

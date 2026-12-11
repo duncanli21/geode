@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCdp4_l1vPmpN-gDbUwhaRUQ",
+  "source": "youtube",
+  "name": "Branch Education",
+  "rooms": [
+    "how-things-work"
+  ],
+  "age_band": "12-14",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Starter list suggests 12+. Why kids like it: Detailed 3D animations of the tech inside devices. Watch for: Dense; best for curious older kids.",
+  "last_reviewed": "2026-12-11"
+}

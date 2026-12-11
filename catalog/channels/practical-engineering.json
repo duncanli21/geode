@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCMOqf8ab-42UUQIdVoKwjlQ",
+  "source": "youtube",
+  "name": "Practical Engineering",
+  "rooms": [
+    "engineering"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Starter list suggests 10+. Why kids like it: How dams, roads and bridges work, with tabletop demos. Watch for: Few concerns; calm pace.",
+  "last_reviewed": "2026-12-11"
+}

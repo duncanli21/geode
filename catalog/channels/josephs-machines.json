@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCbNvfx3rYYxEopnRGxfu53Q",
+  "source": "youtube",
+  "name": "Joseph's Machines",
+  "rooms": [
+    "engineering"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Starter list suggests 10+. Why kids like it: Rube Goldberg machines doing simple tasks, with little talking. Watch for: Some videos show alcohol and romance; occasional profanity. Activity (Dec 2026): Posts sporadically. Research: Plugged In review, 2025; Common Sense rates 8+.",
+  "last_reviewed": "2026-12-11"
+}

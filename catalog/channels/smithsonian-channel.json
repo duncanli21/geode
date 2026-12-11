@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCWqPRUsJlZaDp-PVbqEch9g",
+  "source": "youtube",
+  "name": "Smithsonian Channel",
+  "rooms": [
+    "animals"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Starter list suggests 10+. Why kids like it: Nature and history clips. Watch for: Some predator footage.",
+  "last_reviewed": "2026-12-11"
+}

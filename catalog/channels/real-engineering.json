@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCR1IuLEqb6UEA_zQ81kwXfg",
+  "source": "youtube",
+  "name": "Real Engineering",
+  "rooms": [
+    "engineering"
+  ],
+  "age_band": "12-14",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Starter list suggests 12+. Why kids like it: Planes, rockets and giant infrastructure. Watch for: Some videos cover military technology.",
+  "last_reviewed": "2026-12-11"
+}

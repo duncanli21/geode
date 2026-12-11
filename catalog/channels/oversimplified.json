@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCNIuvl7V8zACPpTmmNIqP2A",
+  "source": "youtube",
+  "name": "OverSimplified",
+  "rooms": [
+    "history"
+  ],
+  "age_band": "12-14",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Starter list suggests 13+. Why kids like it: Very funny animated history. Watch for: Crude humor, some swearing, war violence. Activity (Dec 2026): Rare uploads; 33 videos total. Research: SocialCounts.",
+  "last_reviewed": "2026-12-11"
+}

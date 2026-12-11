@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCeiYXex_fwgYDonaTcSIk6w",
+  "source": "youtube",
+  "name": "MinuteEarth",
+  "rooms": [
+    "animals"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Starter list suggests 10+. Why kids like it: Short animated answers about nature and the planet. Watch for: Few concerns found. Research: Common Sense nature list: ages 8 to 10.",
+  "last_reviewed": "2026-12-11"
+}

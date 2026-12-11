@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UChFur_NwVSbUozOcF_F2kMg",
+  "source": "youtube",
+  "name": "Mumbo Jumbo",
+  "rooms": [
+    "game-design"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Starter list suggests 10+. Why kids like it: Minecraft redstone machines. Watch for: Sponsors and merch; easy to binge. Activity (Dec 2026): Active; Hermitcraft Season 10. Research: Screenwise Hermitcraft guide, Oct 2026: rated 7+, very clean; sponsors and merch; many long videos.",
+  "last_reviewed": "2026-12-11"
+}

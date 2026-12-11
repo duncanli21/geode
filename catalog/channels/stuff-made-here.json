@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCj1VqrHhDte54oLgPG4xpuQ",
+  "source": "youtube",
+  "name": "Stuff Made Here",
+  "rooms": [
+    "engineering"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Starter list suggests 10+. Why kids like it: Ambitious robot builds explained step by step. Watch for: Technical talk may go over younger kids' heads. Activity (Dec 2026): Slow: 4 videos in 2025. Research: 2025 episode list. A Plugged In best of 2024 pick; notes technical talk may go over kids' heads.",
+  "last_reviewed": "2026-12-11"
+}

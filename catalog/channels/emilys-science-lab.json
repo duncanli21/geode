@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCj7mQxv2dAm6mhyx8-kb5Xw",
+  "source": "youtube",
+  "name": "Emily Calandrelli (Emily's Science Lab)",
+  "rooms": [
+    "how-things-work"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Starter list suggests 10+. Why kids like it: Hands-on experiments from an MIT engineer who has flown to space. Watch for: Some chemicals need adult supervision; may feel young for 13 and up. Research: Bark review: rated 7+, 4.5 of 5, no profanity.",
+  "last_reviewed": "2026-12-11"
+}

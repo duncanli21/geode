@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UC22BdTgxefuvUivrjesETjg",
+  "source": "youtube",
+  "name": "History Matters",
+  "rooms": [
+    "history"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Starter list suggests 10+. Why kids like it: Short answers to history questions. Watch for: Few concerns.",
+  "last_reviewed": "2026-12-11"
+}

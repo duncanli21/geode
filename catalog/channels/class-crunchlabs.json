@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UC77s-P2jk9BGprZxf1T75VA",
+  "source": "youtube",
+  "name": "Class CrunchLabs",
+  "rooms": [
+    "engineering"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Starter list suggests 10+. Why kids like it: Mark Rober's free science lessons for grades 3 to 8, with hands-on challenges. Watch for: Lesson-style; less flashy than his main channel. Activity (Dec 2026): Launched 2026; new units rolling out. Research: Tubefilter, Jul 2026: developed with the National Science Teaching Association, free on YouTube. Check this is the right channel: @classcrunchlabs, not Mark Rober's larger @crunchlabs.",
+  "last_reviewed": "2026-12-11"
+}

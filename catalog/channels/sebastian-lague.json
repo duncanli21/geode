@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCmtyQOKKmrMVaKuRXz02jbQ",
+  "source": "youtube",
+  "name": "Sebastian Lague",
+  "rooms": [
+    "game-design"
+  ],
+  "age_band": "12-14",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Starter list suggests 12+. Why kids like it: Calm coding adventures building games and simulations. Watch for: Coding-heavy.",
+  "last_reviewed": "2026-12-11"
+}

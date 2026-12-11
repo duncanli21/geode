@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCFhXFikryT4aFcLkLw2LBLA",
+  "source": "youtube",
+  "name": "NileRed",
+  "rooms": [
+    "how-things-work"
+  ],
+  "age_band": "12-14",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Starter list suggests 12+. Why kids like it: Turning one thing into another with chemistry. Watch for: Dangerous chemicals; sponsor reads. Research: Plugged In best of 2024 honorable mention: relatively clean.",
+  "last_reviewed": "2026-12-11"
+}

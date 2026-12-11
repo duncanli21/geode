@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCX6b17PVsYBQ0ip5gyeme-Q",
+  "source": "youtube",
+  "name": "CrashCourse",
+  "rooms": [
+    "history"
+  ],
+  "age_band": "12-14",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Starter list suggests 12+. Why kids like it: Fast, well-researched lessons in many subjects. Watch for: Fast pace; aimed at high schoolers.",
+  "last_reviewed": "2026-12-11"
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCsXVk37bltHxD1rDPwtNM8Q",
+  "source": "youtube",
+  "name": "Kurzgesagt – In a Nutshell",
+  "rooms": [
+    "space"
+  ],
+  "age_band": "12-14",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Starter list suggests 12+. Why kids like it: Beautiful animated science about the universe and life. Watch for: Heavy topics: death, war, drugs, the end of the universe. Research: Plugged In review, Oct 2026: covers drugs scientifically, disturbing thought experiments, existential themes; the reviewer also objects to its worldview from a religious perspective.",
+  "last_reviewed": "2026-12-11"
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCp68_FLety0O-n9QU6phsgw",
+  "source": "youtube",
+  "name": "colinfurze",
+  "rooms": [
+    "engineering"
+  ],
+  "age_band": "12-14",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Starter list suggests 12+. Why kids like it: Giant homemade contraptions. Watch for: Dangerous stunts, fire and power tools kids might copy.",
+  "last_reviewed": "2026-12-11"
+}

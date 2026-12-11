@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCAL3JXZSzSm8AlZyD3nQdBA",
+  "source": "youtube",
+  "name": "Primitive Technology",
+  "rooms": [
+    "engineering"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Starter list suggests 10+. Why kids like it: Builds huts, tools and kilns from scratch in the wild, with no talking. Watch for: Kids may try copying fire and tool work; beware imitator channels. Activity (Dec 2026): Active; roughly monthly per Wikipedia. Research: Wikipedia; Plugged In best of 2024 pick. No narration, which suits struggling readers.",
+  "last_reviewed": "2026-12-11"
+}

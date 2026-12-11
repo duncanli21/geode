@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCxzC4EngIsMrPmbm6Nxvb-A",
+  "source": "youtube",
+  "name": "Scott Manley",
+  "rooms": [
+    "space"
+  ],
+  "age_band": "12-14",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Starter list suggests 12+. Why kids like it: Spaceflight news, history and how rockets fly. Watch for: Technical.",
+  "last_reviewed": "2026-12-11"
+}

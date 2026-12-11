@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCZYTClx2T1of7BRZ86-8fow",
+  "source": "youtube",
+  "name": "SciShow",
+  "rooms": [
+    "how-things-work"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Starter list suggests 10+. Why kids like it: Quick answers to curious questions. Watch for: Many uploads on varied topics; review per video.",
+  "last_reviewed": "2026-12-11"
+}

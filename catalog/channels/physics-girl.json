@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UC7DdEm33SyaTDtWYGO2CwdA",
+  "source": "youtube",
+  "name": "Physics Girl",
+  "rooms": [
+    "how-things-work"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Starter list suggests 10+. Why kids like it: Fun physics explained by Dianna Cowern. Watch for: Very few new videos; mostly an archive. Activity (Dec 2026): First new science video in 3 years, Mar 2026. Research: UNILAD Tech, Mar 2026: still recovering from long COVID.",
+  "last_reviewed": "2026-12-11"
+}
