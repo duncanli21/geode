@@ -1,0 +1,41 @@
+import { APP_NAME, APP_NAME_NOTE } from '@kids-video/shared';
+import { Icon } from '../components/Icon';
+import { YouTubeNotice } from '../components/YouTubeNotice';
+import { catalog } from '../catalog';
+
+export function About({ onBack }: { onBack: () => void }) {
+  const samples = catalog.videos.filter((v) => v.sample).length;
+  return (
+    <main className="screen narrow parent guide">
+      <button type="button" className="btn btn-quiet" style={{ alignSelf: 'flex-start' }} onClick={onBack}>
+        <Icon name="back" size={18} /> Back
+      </button>
+      <div className="col gap-8">
+        <h1>About {APP_NAME}</h1>
+        <p className="muted small">“{APP_NAME}” is a {APP_NAME_NOTE}.</p>
+      </div>
+      <section className="section">
+        <h2>What it is</h2>
+        <p>A free, open-source video app for kids aged 10 to 14. Kids pick a short session of reviewed videos, take a puzzle break between them, and finish with a clear end. No autoplay, no recommendations, no endless feed, no streaks.</p>
+      </section>
+      <section className="section">
+        <h2>Privacy</h2>
+        <ul>
+          <li>No accounts, no ads, no analytics, no tracking.</li>
+          <li>Settings, the PIN (stored only as a scrambled hash), scores and daily counts stay in this browser on this device.</li>
+          <li>The only outside service is YouTube’s player, which loads when a video plays. It uses YouTube’s privacy-enhanced mode (youtube-nocookie.com). Video pictures on the cards come from YouTube’s image server.</li>
+        </ul>
+      </section>
+      <section className="section">
+        <h2>YouTube</h2>
+        <YouTubeNotice full />
+        <p className="small">YouTube’s own ads are never blocked or hidden. Videos are never downloaded or stored by this app.</p>
+      </section>
+      <section className="section">
+        <h2>The catalog</h2>
+        <p>Videos are hand-picked and listed in the project’s public catalog.{samples ? ` Right now ${samples} entries are samples: placeholders until real reviewed videos are added.` : ''}</p>
+      </section>
+      <button type="button" className="btn btn-big" onClick={onBack}>Back</button>
+    </main>
+  );
+}

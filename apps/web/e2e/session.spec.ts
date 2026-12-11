@@ -1,0 +1,120 @@
+import { expect, test, type Page } from '@playwright/test';
+
+// Daytime by default, outside the default quiet hours (8:30 pm to 7:00 am).
+test.beforeEach(async ({ page }) => {
+  await page.clock.setFixedTime(new Date('2026-12-10T10:00:00'));
+});
+
+async function setUp(page: Page, pin: string) {
+  await page.goto('/');
+  await typePin(page, pin);
+  await expect(page.getByText('Type the same PIN again')).toBeVisible();
+  await typePin(page, pin);
+  await page.getByRole('button', { name: '12 to 14' }).click();
+  await page.getByRole('button', { name: 'Finish setup' }).click();
+  await page.getByRole('button', { name: 'Hand it to your kid' }).click();
+}
+
+async function typePin(page: Page, pin: string) {
+  for (const d of pin) await page.getByRole('group', { name: /PIN/ }).getByRole('button', { name: d, exact: true }).click();
+}
+
+async function solveTowerWithShowMe(page: Page) {
+  for (let i = 0; i < 40; i++) {
+    if (await page.getByText(/Perfect!|Solved in|New personal best/).isVisible()) return;
+    await page.getByRole('button', { name: 'Show me' }).click();
+    const msg = await page.locator('.puzzle-msg').innerText();
+    const m = /from the (\w+) peg to the (\w+) peg/.exec(msg);
+    if (!m) throw new Error(`Unexpected hint: ${msg}`);
+    await page.getByRole('button', { name: new RegExp(`^${m[1]} peg`) }).click();
+    await page.getByRole('button', { name: new RegExp(`^${m[2]} peg`) }).click();
+  }
+  throw new Error('Tower not solved');
+}
+
+test('a parent sets up the app and a kid finishes a full session', async ({ page }) => {
+  await page.goto('/');
+
+  // Setup, step 1: PIN twice.
+  await expect(page.getByRole('heading', { name: /Welcome/ })).toBeVisible();
+  await typePin(page, '2468');
+  await expect(page.getByText('Type the same PIN again')).toBeVisible();
+  await typePin(page, '2468');
+
+  // Step 2: age band. Step 3: rooms.
+  await page.getByRole('button', { name: '12 to 14' }).click();
+  await expect(page.getByRole('heading', { name: 'Pick the rooms' })).toBeVisible();
+  await page.getByRole('button', { name: 'Finish setup' }).click();
+  await page.getByRole('button', { name: 'Hand it to your kid' }).click();
+
+  // Home.
+  await expect(page.getByRole('heading', { name: 'Pick a room' })).toBeVisible();
+  await expect(page.getByText('2 sessions left today')).toBeVisible();
+  await page.getByRole('button', { name: /^Space/ }).click();
+
+  // Room: pick two videos, total shown before starting.
+  await page.getByRole('button', { name: 'Add: What is inside the Sun' }).click();
+  await page.getByRole('button', { name: 'Add: A day on every planet' }).click();
+  await expect(page.getByTestId('tray')).toHaveText('2 of 3 videos · 35 min');
+  await page.getByRole('button', { name: /^Start/ }).click();
+
+  // Player (a sample stands in for YouTube).
+  await expect(page.getByText('Video 1 of 2')).toBeVisible();
+  await page.getByRole('button', { name: 'Finish sample' }).click();
+
+  // Pause: nothing plays until the kid chooses. Do the puzzle first.
+  await expect(page.getByText('That was video 1 of 2.')).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Watch next' })).toBeVisible();
+  await expect(page.getByRole('button', { name: 'End session' })).toBeVisible();
+  await solveTowerWithShowMe(page);
+  await expect(page.getByText(/Perfect! 7 moves/)).toBeVisible();
+  // Only one puzzle per pause: no new puzzle appears.
+  await expect(page.getByRole('button', { name: 'Show me' })).toHaveCount(0);
+  await page.getByRole('button', { name: 'Watch next' }).click();
+
+  await expect(page.getByText('Video 2 of 2')).toBeVisible();
+  await page.getByRole('button', { name: 'Finish sample' }).click();
+
+  // Done.
+  await expect(page.getByRole('heading', { name: 'Session complete' })).toBeVisible();
+  await expect(page.getByText('Tell someone')).toBeVisible();
+  await expect(page.getByText(/Sketch the Moon/)).toBeVisible();
+  await expect(page.getByTestId('sessions-left')).toHaveText('1 session left today.');
+  await page.getByRole('button', { name: 'Done' }).click();
+  await expect(page.getByText('1 session left today')).toBeVisible();
+
+  // Everything survives a reload.
+  await page.reload();
+  await expect(page.getByText('1 session left today')).toBeVisible();
+
+  // Parent settings behind the PIN.
+  await page.getByRole('button', { name: 'Parent settings' }).click();
+  await typePin(page, '1111');
+  await expect(page.getByText('That PIN didn’t match. Try again.')).toBeVisible();
+  await typePin(page, '2468');
+  await expect(page.getByRole('heading', { name: 'Parent settings' })).toBeVisible();
+  await page.getByLabel('Fewer sessions').click();
+  await page.getByRole('button', { name: 'Lock and hand back' }).click();
+
+  // Sessions per day is now 1, and one was used: out of sessions.
+  await expect(page.getByRole('heading', { name: 'No more videos today' })).toBeVisible();
+});
+
+test('the room never lets a kid pick more than the limit', async ({ page }) => {
+  await setUp(page, '1357');
+  await page.getByRole('button', { name: /^Animals/ }).click();
+  for (const t of ['How octopuses change color', 'Why cats land on their feet', 'How whales talk across oceans']) {
+    await page.getByRole('button', { name: `Add: ${t}` }).click();
+  }
+  await page.getByRole('button', { name: 'Add: The secret life of ant colonies' }).click();
+  await expect(page.getByText('Your session is full.')).toBeVisible();
+  await expect(page.getByTestId('tray')).toHaveText('3 of 3 videos · 39 min');
+});
+
+test('quiet hours keep videos resting', async ({ page }) => {
+  await page.clock.setFixedTime(new Date('2026-12-10T21:15:00'));
+  await setUp(page, '9753');
+  await expect(page.getByRole('heading', { name: 'Quiet time' })).toBeVisible();
+  await expect(page.getByText('Videos come back at 7:00 am.')).toBeVisible();
+  await expect(page.getByRole('button', { name: /^Space/ })).toHaveCount(0);
+});

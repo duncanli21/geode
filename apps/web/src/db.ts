@@ -1,0 +1,77 @@
+import Dexie, { type Table } from 'dexie';
+import { localDay, type ActiveSession, type Settings, type TowerLevel } from '@kids-video/shared';
+
+/** Everything lives in this browser's IndexedDB. Nothing is sent anywhere. */
+interface KV {
+  key: string;
+  value: unknown;
+}
+
+class AppDB extends Dexie {
+  kv!: Table<KV, string>;
+  constructor() {
+    super('kids-video');
+    this.version(1).stores({ kv: 'key' });
+  }
+}
+
+export const db = new AppDB();
+
+async function get<T>(key: string): Promise<T | undefined> {
+  return (await db.kv.get(key))?.value as T | undefined;
+}
+async function put(key: string, value: unknown) {
+  await db.kv.put({ key, value });
+}
+
+export interface Usage {
+  day: string;
+  sessions: number;
+}
+
+/** Personal bests: "disks:player" → fewest moves. Player "" is the kid playing alone. */
+export type Bests = Record<string, number>;
+
+export interface Stored {
+  settings?: Settings;
+  usage: Usage;
+  session?: ActiveSession;
+  tower: TowerLevel;
+  bests: Bests;
+}
+
+export async function loadAll(now: Date): Promise<Stored> {
+  const [settings, usage, session, tower, bests] = await Promise.all([
+    get<Settings>('settings'),
+    get<Usage>('usage'),
+    get<ActiveSession>('session'),
+    get<TowerLevel>('tower'),
+    get<Bests>('bests'),
+  ]);
+  const today = localDay(now);
+  return {
+    settings,
+    usage: usage && usage.day === today ? usage : { day: today, sessions: 0 },
+    session,
+    tower: tower ?? { disks: 3, solvedInARow: 0 },
+    bests: bests ?? {},
+  };
+}
+
+export const saveSettings = (s: Settings) => put('settings', s);
+export const saveUsage = (u: Usage) => put('usage', u);
+export const saveTower = (t: TowerLevel) => put('tower', t);
+export const saveBests = (b: Bests) => put('bests', b);
+export async function saveSession(s: ActiveSession | undefined) {
+  if (s) await put('session', s);
+  else await db.kv.delete('session');
+}
+
+/** Ask the browser not to clear our data when space runs low (matters most on iPad). */
+export async function askToPersist() {
+  try {
+    if (navigator.storage?.persist && !(await navigator.storage.persisted())) await navigator.storage.persist();
+  } catch {
+    /* not supported; fine */
+  }
+}
