@@ -3,94 +3,6 @@
   "room": "outdoors",
   "videos": [
     {
-      "id": "yt:SAMPLE-outdoors-1",
-      "source": "youtube",
-      "channel": "yt:SAMPLE-outdoors-channel",
-      "title": "Building a shelter from branches",
-      "summary": "How to lean branches against a fallen log to make a simple, dry shelter.",
-      "duration_s": 840,
-      "rooms": [
-        "outdoors"
-      ],
-      "age_fit": "10+",
-      "depth": "intro",
-      "stimulation": "calm",
-      "sponsor_segments": [],
-      "made_for_kids": false,
-      "decision": "approved",
-      "decided_by": [
-        "sample"
-      ],
-      "decided_at": "2026-12-11",
-      "sample": true
-    },
-    {
-      "id": "yt:SAMPLE-outdoors-2",
-      "source": "youtube",
-      "channel": "yt:SAMPLE-outdoors-channel",
-      "title": "Finding north without a compass",
-      "summary": "Three ways to work out direction using the sun, a stick and the stars.",
-      "duration_s": 600,
-      "rooms": [
-        "outdoors"
-      ],
-      "age_fit": "10+",
-      "depth": "intro",
-      "stimulation": "calm",
-      "sponsor_segments": [],
-      "made_for_kids": false,
-      "decision": "approved",
-      "decided_by": [
-        "sample"
-      ],
-      "decided_at": "2026-12-11",
-      "sample": true
-    },
-    {
-      "id": "yt:SAMPLE-outdoors-3",
-      "source": "youtube",
-      "channel": "yt:SAMPLE-outdoors-channel",
-      "title": "Why some wood burns better",
-      "summary": "Why dry, dead branches burn well and green wood mostly smokes.",
-      "duration_s": 720,
-      "rooms": [
-        "outdoors"
-      ],
-      "age_fit": "10+",
-      "depth": "curious",
-      "stimulation": "calm",
-      "sponsor_segments": [],
-      "made_for_kids": false,
-      "decision": "approved",
-      "decided_by": [
-        "sample"
-      ],
-      "decided_at": "2026-12-11",
-      "sample": true
-    },
-    {
-      "id": "yt:SAMPLE-outdoors-4",
-      "source": "youtube",
-      "channel": "yt:SAMPLE-outdoors-channel",
-      "title": "A week alone in a log cabin",
-      "summary": "A quiet look at daily life in a cabin built by hand in the woods.",
-      "duration_s": 1080,
-      "rooms": [
-        "outdoors"
-      ],
-      "age_fit": "10+",
-      "depth": "curious",
-      "stimulation": "calm",
-      "sponsor_segments": [],
-      "made_for_kids": false,
-      "decision": "approved",
-      "decided_by": [
-        "sample"
-      ],
-      "decided_at": "2026-12-11",
-      "sample": true
-    },
-    {
       "id": "yt:P73REgj-3UE",
       "source": "youtube",
       "channel": "yt:UCAL3JXZSzSm8AlZyD3nQdBA",
@@ -105,9 +17,10 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -126,9 +39,10 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -147,9 +61,10 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -231,9 +146,10 @@
       "stimulation": "lively",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -252,9 +168,10 @@
       "stimulation": "lively",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -273,9 +190,10 @@
       "stimulation": "lively",
       "sponsor_segments": [],
       "made_for_kids": true,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -294,9 +212,10 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -315,9 +234,10 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -357,9 +277,10 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -378,9 +299,10 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -420,9 +342,10 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -441,9 +364,10 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -462,9 +386,10 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -483,9 +408,10 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -504,9 +430,10 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -525,9 +452,10 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     }

@@ -25,6 +25,7 @@ stand-in instead of a real video. See [docs/adding-a-video.md](docs/adding-a-vid
 | `catalog/rooms.json` | Rooms: names, blurbs, icons, try-this challenges, and games for Game Design |
 | `catalog/channels/` | One file per reviewed channel |
 | `catalog/videos/` | One file per room, listing its reviewed videos |
+| `catalog/samples/` | Placeholder videos for the tests and offline previews; never shown on real tablets |
 | `catalog/schema/` | JSON Schemas for the files above |
 | `pipeline/` | Ingest and review scripts (Milestone 3, not built yet) |
 | `docs/` | Guides for contributors and the [decisions log](docs/decisions.md) |

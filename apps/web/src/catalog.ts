@@ -3,8 +3,16 @@ import roomsFile from '../../../catalog/rooms.json';
 
 // The catalog is bundled into the app at build time, so it works offline
 // and nothing is fetched from anywhere but the video player.
-const channelFiles = import.meta.glob<Channel>('../../../catalog/channels/*.json', { eager: true, import: 'default' });
-const videoFiles = import.meta.glob<VideosFile>('../../../catalog/videos/*.json', { eager: true, import: 'default' });
+//
+// Builds made with VITE_SAMPLE_CATALOG=true (the browser tests, and previews that can't reach
+// YouTube) use catalog/samples instead: placeholder videos that play without YouTube.
+const useSamples = import.meta.env.VITE_SAMPLE_CATALOG === 'true';
+const channelFiles = useSamples
+  ? import.meta.glob<Channel>('../../../catalog/samples/channels/*.json', { eager: true, import: 'default' })
+  : import.meta.glob<Channel>('../../../catalog/channels/*.json', { eager: true, import: 'default' });
+const videoFiles = useSamples
+  ? import.meta.glob<VideosFile>('../../../catalog/samples/videos/*.json', { eager: true, import: 'default' })
+  : import.meta.glob<VideosFile>('../../../catalog/videos/*.json', { eager: true, import: 'default' });
 
 const rooms = roomsFile as unknown as RoomsFile;
 

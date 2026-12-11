@@ -7,7 +7,8 @@ export default defineConfig({
   reporter: process.env.CI ? 'github' : 'list',
   use: { baseURL: 'http://localhost:4173', serviceWorkers: 'block' },
   webServer: {
-    command: 'pnpm build && pnpm preview --port 4173 --strictPort',
+    // The tests use the sample catalog, whose stand-in player needs no YouTube.
+    command: 'VITE_SAMPLE_CATALOG=true pnpm build && pnpm preview --port 4173 --strictPort',
     url: 'http://localhost:4173',
     reuseExistingServer: !process.env.CI,
     timeout: 120_000,

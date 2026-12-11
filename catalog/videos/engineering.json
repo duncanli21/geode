@@ -3,94 +3,6 @@
   "room": "engineering",
   "videos": [
     {
-      "id": "yt:SAMPLE-eng-1",
-      "source": "youtube",
-      "channel": "yt:SAMPLE-eng-channel",
-      "title": "Why bridges sway in the wind",
-      "summary": "Engineers explain how wind makes long bridges move and how they keep them steady.",
-      "duration_s": 1080,
-      "rooms": [
-        "engineering"
-      ],
-      "age_fit": "10+",
-      "depth": "curious",
-      "stimulation": "calm",
-      "sponsor_segments": [],
-      "made_for_kids": false,
-      "decision": "approved",
-      "decided_by": [
-        "sample"
-      ],
-      "decided_at": "2026-12-10",
-      "sample": true
-    },
-    {
-      "id": "yt:SAMPLE-eng-2",
-      "source": "youtube",
-      "channel": "yt:SAMPLE-eng-channel",
-      "title": "Building a robot arm from scratch",
-      "summary": "A maker designs, builds and programs a small robot arm, mistakes included.",
-      "duration_s": 1440,
-      "rooms": [
-        "engineering"
-      ],
-      "age_fit": "12+",
-      "depth": "deep",
-      "stimulation": "lively",
-      "sponsor_segments": [],
-      "made_for_kids": false,
-      "decision": "approved",
-      "decided_by": [
-        "sample"
-      ],
-      "decided_at": "2026-12-10",
-      "sample": true
-    },
-    {
-      "id": "yt:SAMPLE-eng-3",
-      "source": "youtube",
-      "channel": "yt:SAMPLE-eng-channel",
-      "title": "How a dam holds back a lake",
-      "summary": "A walk through the parts of a dam and the forces each one handles.",
-      "duration_s": 900,
-      "rooms": [
-        "engineering"
-      ],
-      "age_fit": "10+",
-      "depth": "intro",
-      "stimulation": "calm",
-      "sponsor_segments": [],
-      "made_for_kids": false,
-      "decision": "approved",
-      "decided_by": [
-        "sample"
-      ],
-      "decided_at": "2026-12-10",
-      "sample": true
-    },
-    {
-      "id": "yt:SAMPLE-eng-4",
-      "source": "youtube",
-      "channel": "yt:SAMPLE-eng-channel",
-      "title": "Testing five ways to drop an egg",
-      "summary": "Five egg-drop designs are tested from a tall height to compare what protects best.",
-      "duration_s": 1200,
-      "rooms": [
-        "engineering"
-      ],
-      "age_fit": "10+",
-      "depth": "curious",
-      "stimulation": "lively",
-      "sponsor_segments": [],
-      "made_for_kids": false,
-      "decision": "approved",
-      "decided_by": [
-        "sample"
-      ],
-      "decided_at": "2026-12-10",
-      "sample": true
-    },
-    {
       "id": "yt:ry32s-X5wBE",
       "source": "youtube",
       "channel": "yt:UC77s-P2jk9BGprZxf1T75VA",
@@ -105,9 +17,10 @@
       "stimulation": "lively",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -126,9 +39,10 @@
       "stimulation": "lively",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -147,9 +61,10 @@
       "stimulation": "lively",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -168,9 +83,10 @@
       "stimulation": "lively",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -189,9 +105,10 @@
       "stimulation": "lively",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -210,9 +127,10 @@
       "stimulation": "lively",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -231,9 +149,10 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -252,9 +171,10 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -273,9 +193,10 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -315,9 +236,10 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -336,9 +258,10 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -357,9 +280,10 @@
       "stimulation": "lively",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -378,9 +302,10 @@
       "stimulation": "lively",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -399,9 +324,10 @@
       "stimulation": "lively",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -420,9 +346,10 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -441,9 +368,10 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -462,9 +390,10 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -504,9 +433,10 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -546,9 +476,10 @@
       "stimulation": "lively",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -588,9 +519,10 @@
       "stimulation": "lively",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -609,9 +541,10 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -630,9 +563,10 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -651,9 +585,10 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     }

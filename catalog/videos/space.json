@@ -3,94 +3,6 @@
   "room": "space",
   "videos": [
     {
-      "id": "yt:SAMPLE-space-1",
-      "source": "youtube",
-      "channel": "yt:SAMPLE-space-channel",
-      "title": "What is inside the Sun",
-      "summary": "A look at the layers of the Sun and how energy travels out from its core.",
-      "duration_s": 960,
-      "rooms": [
-        "space"
-      ],
-      "age_fit": "10+",
-      "depth": "curious",
-      "stimulation": "calm",
-      "sponsor_segments": [],
-      "made_for_kids": false,
-      "decision": "approved",
-      "decided_by": [
-        "sample"
-      ],
-      "decided_at": "2026-12-10",
-      "sample": true
-    },
-    {
-      "id": "yt:SAMPLE-space-2",
-      "source": "youtube",
-      "channel": "yt:SAMPLE-space-channel",
-      "title": "How rockets land themselves",
-      "summary": "How sensors, engines and software guide a rocket booster back to the ground.",
-      "duration_s": 840,
-      "rooms": [
-        "space"
-      ],
-      "age_fit": "10+",
-      "depth": "curious",
-      "stimulation": "lively",
-      "sponsor_segments": [],
-      "made_for_kids": false,
-      "decision": "approved",
-      "decided_by": [
-        "sample"
-      ],
-      "decided_at": "2026-12-10",
-      "sample": true
-    },
-    {
-      "id": "yt:SAMPLE-space-3",
-      "source": "youtube",
-      "channel": "yt:SAMPLE-space-channel",
-      "title": "A day on every planet",
-      "summary": "How long one day lasts on each planet, and why they are so different.",
-      "duration_s": 1140,
-      "rooms": [
-        "space"
-      ],
-      "age_fit": "10+",
-      "depth": "intro",
-      "stimulation": "calm",
-      "sponsor_segments": [],
-      "made_for_kids": false,
-      "decision": "approved",
-      "decided_by": [
-        "sample"
-      ],
-      "decided_at": "2026-12-10",
-      "sample": true
-    },
-    {
-      "id": "yt:SAMPLE-space-4",
-      "source": "youtube",
-      "channel": "yt:SAMPLE-space-channel",
-      "title": "Why we only see one side of the Moon",
-      "summary": "How the Moon came to spin exactly once for every trip around Earth.",
-      "duration_s": 660,
-      "rooms": [
-        "space"
-      ],
-      "age_fit": "10+",
-      "depth": "intro",
-      "stimulation": "calm",
-      "sponsor_segments": [],
-      "made_for_kids": false,
-      "decision": "approved",
-      "decided_by": [
-        "sample"
-      ],
-      "decided_at": "2026-12-10",
-      "sample": true
-    },
-    {
       "id": "yt:cIQ36Kt7UVg",
       "source": "youtube",
       "channel": "yt:UC6uKrU_WqJ1R2HMTY3LIx5Q",
@@ -126,9 +38,10 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -147,9 +60,10 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -189,9 +103,10 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -231,9 +146,10 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -252,9 +168,10 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -273,9 +190,10 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -336,9 +254,10 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     }

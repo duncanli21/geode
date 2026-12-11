@@ -3,94 +3,6 @@
   "room": "animals",
   "videos": [
     {
-      "id": "yt:SAMPLE-animals-1",
-      "source": "youtube",
-      "channel": "yt:SAMPLE-animals-channel",
-      "title": "How octopuses change color",
-      "summary": "The skin cells that let an octopus change color and pattern in a blink.",
-      "duration_s": 780,
-      "rooms": [
-        "animals"
-      ],
-      "age_fit": "10+",
-      "depth": "curious",
-      "stimulation": "calm",
-      "sponsor_segments": [],
-      "made_for_kids": false,
-      "decision": "approved",
-      "decided_by": [
-        "sample"
-      ],
-      "decided_at": "2026-12-10",
-      "sample": true
-    },
-    {
-      "id": "yt:SAMPLE-animals-2",
-      "source": "youtube",
-      "channel": "yt:SAMPLE-animals-channel",
-      "title": "The secret life of ant colonies",
-      "summary": "How thousands of ants share work without any ant being in charge.",
-      "duration_s": 1320,
-      "rooms": [
-        "animals"
-      ],
-      "age_fit": "10+",
-      "depth": "deep",
-      "stimulation": "calm",
-      "sponsor_segments": [],
-      "made_for_kids": false,
-      "decision": "approved",
-      "decided_by": [
-        "sample"
-      ],
-      "decided_at": "2026-12-10",
-      "sample": true
-    },
-    {
-      "id": "yt:SAMPLE-animals-3",
-      "source": "youtube",
-      "channel": "yt:SAMPLE-animals-channel",
-      "title": "Why cats land on their feet",
-      "summary": "Slow-motion footage shows how a falling cat twists to land upright.",
-      "duration_s": 540,
-      "rooms": [
-        "animals"
-      ],
-      "age_fit": "10+",
-      "depth": "intro",
-      "stimulation": "lively",
-      "sponsor_segments": [],
-      "made_for_kids": false,
-      "decision": "approved",
-      "decided_by": [
-        "sample"
-      ],
-      "decided_at": "2026-12-10",
-      "sample": true
-    },
-    {
-      "id": "yt:SAMPLE-animals-4",
-      "source": "youtube",
-      "channel": "yt:SAMPLE-animals-channel",
-      "title": "How whales talk across oceans",
-      "summary": "Scientists record whale songs and explain how sound carries so far underwater.",
-      "duration_s": 1020,
-      "rooms": [
-        "animals"
-      ],
-      "age_fit": "10+",
-      "depth": "curious",
-      "stimulation": "calm",
-      "sponsor_segments": [],
-      "made_for_kids": false,
-      "decision": "approved",
-      "decided_by": [
-        "sample"
-      ],
-      "decided_at": "2026-12-10",
-      "sample": true
-    },
-    {
       "id": "yt:EF-oSVCCqzU",
       "source": "youtube",
       "channel": "yt:UC6E2mP01ZLH_kbAyeazCNdg",
@@ -168,9 +80,10 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -189,9 +102,10 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -210,9 +124,10 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -231,9 +146,10 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -252,9 +168,10 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -273,9 +190,10 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -315,9 +233,10 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -378,9 +297,10 @@
       "stimulation": "lively",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -420,9 +340,10 @@
       "stimulation": "lively",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -441,9 +362,10 @@
       "stimulation": "lively",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -462,9 +384,10 @@
       "stimulation": "lively",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -483,9 +406,10 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -504,9 +428,10 @@
       "stimulation": "lively",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -525,9 +450,10 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     }

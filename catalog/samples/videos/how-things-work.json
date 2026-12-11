@@ -1,0 +1,94 @@
+{
+  "$schema": "../../schema/videos.schema.json",
+  "room": "how-things-work",
+  "videos": [
+    {
+      "id": "yt:SAMPLE-how-1",
+      "source": "youtube",
+      "channel": "yt:SAMPLE-how-channel",
+      "title": "How a phone screen feels your finger",
+      "summary": "How a touchscreen senses the tiny electric change made by a fingertip.",
+      "duration_s": 720,
+      "rooms": [
+        "how-things-work"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "sample"
+      ],
+      "decided_at": "2026-12-10",
+      "sample": true
+    },
+    {
+      "id": "yt:SAMPLE-how-2",
+      "source": "youtube",
+      "channel": "yt:SAMPLE-how-channel",
+      "title": "Inside a recycling plant",
+      "summary": "A tour of the machines that sort a city's recycling into separate materials.",
+      "duration_s": 1260,
+      "rooms": [
+        "how-things-work"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "lively",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "sample"
+      ],
+      "decided_at": "2026-12-10",
+      "sample": true
+    },
+    {
+      "id": "yt:SAMPLE-how-3",
+      "source": "youtube",
+      "channel": "yt:SAMPLE-how-channel",
+      "title": "How noise-cancelling headphones work",
+      "summary": "How headphones make an opposite sound wave to quiet the noise around you.",
+      "duration_s": 600,
+      "rooms": [
+        "how-things-work"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "sample"
+      ],
+      "decided_at": "2026-12-10",
+      "sample": true
+    },
+    {
+      "id": "yt:SAMPLE-how-4",
+      "source": "youtube",
+      "channel": "yt:SAMPLE-how-channel",
+      "title": "Where water goes after you flush",
+      "summary": "The path wastewater takes through pipes and a treatment plant before it is clean again.",
+      "duration_s": 840,
+      "rooms": [
+        "how-things-work"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "sample"
+      ],
+      "decided_at": "2026-12-10",
+      "sample": true
+    }
+  ]
+}

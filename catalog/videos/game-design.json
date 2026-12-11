@@ -3,95 +3,6 @@
   "room": "game-design",
   "videos": [
     {
-      "id": "yt:SAMPLE-games-1",
-      "source": "youtube",
-      "channel": "yt:SAMPLE-games-channel",
-      "title": "How a level designer plans a map",
-      "summary": "A level designer sketches a map on paper and explains each choice.",
-      "duration_s": 900,
-      "rooms": [
-        "game-design"
-      ],
-      "age_fit": "10+",
-      "depth": "curious",
-      "stimulation": "calm",
-      "sponsor_segments": [],
-      "made_for_kids": false,
-      "decision": "approved",
-      "decided_by": [
-        "sample"
-      ],
-      "decided_at": "2026-12-10",
-      "sample": true
-    },
-    {
-      "id": "yt:SAMPLE-games-2",
-      "source": "youtube",
-      "channel": "yt:SAMPLE-games-channel",
-      "title": "Building a computer inside a game",
-      "summary": "A builder uses redstone to make a working calculator inside Minecraft.",
-      "duration_s": 1500,
-      "rooms": [
-        "game-design"
-      ],
-      "age_fit": "10+",
-      "depth": "deep",
-      "stimulation": "lively",
-      "sponsor_segments": [],
-      "made_for_kids": false,
-      "decision": "approved",
-      "decided_by": [
-        "sample"
-      ],
-      "decided_at": "2026-12-10",
-      "game": "minecraft",
-      "sample": true
-    },
-    {
-      "id": "yt:SAMPLE-games-3",
-      "source": "youtube",
-      "channel": "yt:SAMPLE-games-channel",
-      "title": "Why some games feel good to play",
-      "summary": "Small details like sound, timing and screen shake that make a game feel good.",
-      "duration_s": 780,
-      "rooms": [
-        "game-design"
-      ],
-      "age_fit": "10+",
-      "depth": "intro",
-      "stimulation": "calm",
-      "sponsor_segments": [],
-      "made_for_kids": false,
-      "decision": "approved",
-      "decided_by": [
-        "sample"
-      ],
-      "decided_at": "2026-12-10",
-      "sample": true
-    },
-    {
-      "id": "yt:SAMPLE-games-4",
-      "source": "youtube",
-      "channel": "yt:SAMPLE-games-channel",
-      "title": "How game music changes with the action",
-      "summary": "How composers write music that shifts smoothly when a game gets tense or calm.",
-      "duration_s": 720,
-      "rooms": [
-        "game-design"
-      ],
-      "age_fit": "10+",
-      "depth": "curious",
-      "stimulation": "calm",
-      "sponsor_segments": [],
-      "made_for_kids": false,
-      "decision": "approved",
-      "decided_by": [
-        "sample"
-      ],
-      "decided_at": "2026-12-10",
-      "sample": true
-    },
-    {
       "id": "yt:7L8vAGGitr8",
       "source": "youtube",
       "channel": "yt:UCqJ-Xo29CKyLTjn6z2XwYAw",
@@ -106,9 +17,10 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -148,9 +60,10 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11",
       "game": "minecraft"
@@ -170,9 +83,10 @@
       "stimulation": "lively",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11",
       "game": "minecraft"
@@ -192,9 +106,10 @@
       "stimulation": "lively",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11",
       "game": "minecraft"
@@ -214,9 +129,10 @@
       "stimulation": "lively",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11",
       "game": "minecraft"
@@ -236,9 +152,10 @@
       "stimulation": "lively",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11",
       "game": "minecraft"
@@ -258,9 +175,10 @@
       "stimulation": "lively",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11",
       "game": "minecraft"
@@ -280,9 +198,10 @@
       "stimulation": "lively",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11",
       "game": "minecraft"
@@ -302,9 +221,10 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -323,9 +243,10 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     },
@@ -344,9 +265,10 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "duncanli21",
+        "claude-draft"
       ],
       "decided_at": "2026-12-11"
     }

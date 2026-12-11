@@ -1,10 +1,10 @@
 {
-  "$schema": "../schema/channel.schema.json",
-  "id": "yt:SAMPLE-outdoors-channel",
+  "$schema": "../../schema/channel.schema.json",
+  "id": "yt:SAMPLE-games-channel",
   "source": "youtube",
-  "name": "Sample Outdoors Channel",
+  "name": "Sample Game Design Channel",
   "rooms": [
-    "outdoors"
+    "game-design"
   ],
   "age_band": "10-11",
   "trust_tier": "probation",

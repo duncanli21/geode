@@ -1,10 +1,10 @@
 {
-  "$schema": "../schema/channel.schema.json",
-  "id": "yt:SAMPLE-eng-channel",
+  "$schema": "../../schema/channel.schema.json",
+  "id": "yt:SAMPLE-space-channel",
   "source": "youtube",
-  "name": "Sample Engineering Channel",
+  "name": "Sample Space Channel",
   "rooms": [
-    "engineering"
+    "space"
   ],
   "age_band": "10-11",
   "trust_tier": "probation",

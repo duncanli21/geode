@@ -102,12 +102,12 @@ if anything is wrong, in plain words, like:
 
 Fix it in the same pull request until the checks pass. Merging the pull request is the decision log.
 
-## Replacing a sample
+## Sample videos
 
-The starter catalog has entries marked `"sample": true` with ids like `yt:SAMPLE-space-1`.
-They show a stand-in player instead of a real video. To swap one for a real video, replace the whole
-entry with a real one as above and remove the `"sample": true` line. When a room has real videos,
-delete the samples left in it.
+`catalog/samples/` holds placeholder videos (ids like `yt:SAMPLE-space-1`, marked `"sample": true`)
+that play a stand-in player instead of YouTube. Real tablets never see them. The browser tests and
+offline previews use them, by building with `VITE_SAMPLE_CATALOG=true`. A new room needs a sample
+channel and at least two sample videos there too.
 
 ## Adding a channel
 

@@ -1,0 +1,94 @@
+{
+  "$schema": "../../schema/videos.schema.json",
+  "room": "history",
+  "videos": [
+    {
+      "id": "yt:SAMPLE-history-1",
+      "source": "youtube",
+      "channel": "yt:SAMPLE-history-channel",
+      "title": "How the pyramids were built",
+      "summary": "What archaeologists have learned about the workers, tools and ramps behind the pyramids.",
+      "duration_s": 1380,
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "12+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "sample"
+      ],
+      "decided_at": "2026-12-10",
+      "sample": true
+    },
+    {
+      "id": "yt:SAMPLE-history-2",
+      "source": "youtube",
+      "channel": "yt:SAMPLE-history-channel",
+      "title": "Life aboard a sailing ship",
+      "summary": "What sailors ate, did and worried about on long voyages 300 years ago.",
+      "duration_s": 1080,
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "sample"
+      ],
+      "decided_at": "2026-12-10",
+      "sample": true
+    },
+    {
+      "id": "yt:SAMPLE-history-3",
+      "source": "youtube",
+      "channel": "yt:SAMPLE-history-channel",
+      "title": "The race to the South Pole",
+      "summary": "Two teams set out for the South Pole in 1911 with very different plans.",
+      "duration_s": 1200,
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "12+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "sample"
+      ],
+      "decided_at": "2026-12-10",
+      "sample": true
+    },
+    {
+      "id": "yt:SAMPLE-history-4",
+      "source": "youtube",
+      "channel": "yt:SAMPLE-history-channel",
+      "title": "How the first computers worked",
+      "summary": "Room-sized machines with switches and tubes, and the people who programmed them.",
+      "duration_s": 960,
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "sample"
+      ],
+      "decided_at": "2026-12-10",
+      "sample": true
+    }
+  ]
+}

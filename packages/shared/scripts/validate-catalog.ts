@@ -52,21 +52,36 @@ function check(kind: keyof typeof validators, file: string): unknown {
 const jsonFiles = (dir: string) =>
   fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => f.endsWith('.json')).sort().map((f) => path.join(dir, f)) : [];
 
-const loaded: LoadedCatalog = { rooms: undefined, channels: [], videoFiles: [] };
-loaded.rooms = check('rooms', path.join(root, 'rooms.json')) as LoadedCatalog['rooms'];
-for (const f of jsonFiles(path.join(root, 'channels'))) {
-  const c = check('channel', f);
-  if (c) loaded.channels.push({ file: rel(f), data: c as LoadedCatalog['channels'][number]['data'] });
-}
-for (const f of jsonFiles(path.join(root, 'videos'))) {
-  const v = check('videos', f);
-  if (v) loaded.videoFiles.push({ file: rel(f), name: path.basename(f, '.json'), data: v as LoadedCatalog['videoFiles'][number]['data'] });
+const rooms = check('rooms', path.join(root, 'rooms.json')) as LoadedCatalog['rooms'];
+
+/** Loads one set of channels and room video files. The real catalog and the samples are checked apart. */
+function loadSet(dir: string): LoadedCatalog {
+  const set: LoadedCatalog = { rooms, channels: [], videoFiles: [] };
+  for (const f of jsonFiles(path.join(dir, 'channels'))) {
+    const c = check('channel', f);
+    if (c) set.channels.push({ file: rel(f), data: c as LoadedCatalog['channels'][number]['data'] });
+  }
+  for (const f of jsonFiles(path.join(dir, 'videos'))) {
+    const v = check('videos', f);
+    if (v) set.videoFiles.push({ file: rel(f), name: path.basename(f, '.json'), data: v as LoadedCatalog['videoFiles'][number]['data'] });
+  }
+  problems.push(...checkCatalogLinks(set));
+  return set;
 }
 
-problems.push(...checkCatalogLinks(loaded));
+const real = loadSet(root);
+const samples = loadSet(path.join(root, 'samples'));
+for (const { file, data } of real.channels) if (data.sample) problems.push(`${file}: sample channels belong in catalog/samples/channels`);
+for (const { file, data } of real.videoFiles) {
+  for (const v of data.videos) if (v.sample) problems.push(`${file}: ${v.id} is a sample; samples belong in catalog/samples/videos`);
+}
+for (const { file, data } of samples.channels) if (!data.sample) problems.push(`${file}: only sample channels go in catalog/samples`);
+for (const { file, data } of samples.videoFiles) {
+  for (const v of data.videos) if (!v.sample) problems.push(`${file}: ${v.id} is not a sample; real videos go in catalog/videos`);
+}
 
-const videoCount = loaded.videoFiles.reduce((a, f) => a + f.data.videos.length, 0);
-const sampleCount = loaded.videoFiles.reduce((a, f) => a + f.data.videos.filter((v) => v.sample).length, 0);
+const count = (set: LoadedCatalog) => set.videoFiles.reduce((a, f) => a + f.data.videos.length, 0);
+const approved = real.videoFiles.reduce((a, f) => a + f.data.videos.filter((v) => v.decision === 'approved').length, 0);
 
 if (problems.length) {
   console.error(`Catalog has ${problems.length} problem(s):\n`);
@@ -74,5 +89,6 @@ if (problems.length) {
   process.exit(1);
 }
 console.log(
-  `Catalog OK: ${loaded.rooms?.rooms.length ?? 0} rooms, ${loaded.channels.length} channels, ${videoCount} videos (${sampleCount} samples).`,
+  `Catalog OK: ${rooms?.rooms.length ?? 0} rooms, ${real.channels.length} channels, ${count(real)} videos (${approved} approved). ` +
+    `Samples for tests: ${count(samples)} videos.`,
 );
