@@ -1,8 +1,9 @@
 import { useState } from 'react';
-import { APP_NAME, defaultRoomsFor, defaultSettings, hashPin, makeSalt, type AgeBand, type Settings } from '@geode/shared';
+import { APP_NAME, defaultRoomsFor, defaultSettings, type AgeBand, type Settings } from '@geode/shared';
 import { allRoomIds, catalog, defaultGames } from '../catalog';
 import { Logo } from '../components/Logo';
-import { PinPad } from '../components/PinPad';
+import { NewPinFlow } from '../components/NewPinFlow';
+import { AgeBandChoice } from '../components/AgeBandChoice';
 import { Icon } from '../components/Icon';
 import { RoomPicker } from '../components/RoomPicker';
 import { YouTubeNotice } from '../components/YouTubeNotice';
@@ -10,8 +11,6 @@ import { YouTubeNotice } from '../components/YouTubeNotice';
 /** First run: PIN, age band, rooms. Everything else starts at a sensible default. */
 export function Setup({ onDone, onGuide }: { onDone: (s: Settings) => void; onGuide: () => void }) {
   const [step, setStep] = useState(1);
-  const [firstPin, setFirstPin] = useState<string | null>(null);
-  const [pinError, setPinError] = useState<string | null>(null);
   const [pin, setPin] = useState<{ hash: string; salt: string } | null>(null);
   const [ageBand, setAgeBand] = useState<AgeBand | null>(null);
   const [rooms, setRooms] = useState<string[]>([]);
@@ -34,23 +33,12 @@ export function Setup({ onDone, onGuide }: { onDone: (s: Settings) => void; onGu
           <h1>Welcome to {APP_NAME}</h1>
           <p className="muted">Three quick steps, then hand it to your kid. First, pick a PIN only you know. It keeps settings locked.</p>
         </div>
-        <PinPad
-          key={firstPin ? 'confirm' : 'first'}
-          label={firstPin ? 'Type the same PIN again' : 'Pick a 4-digit PIN'}
-          error={pinError}
-          onComplete={async (p) => {
-            if (!firstPin) {
-              setFirstPin(p);
-              setPinError(null);
-              return;
-            }
-            if (p !== firstPin) {
-              setFirstPin(null);
-              setPinError('Those didn’t match. Pick a PIN again.');
-              return;
-            }
-            const salt = makeSalt();
-            setPin({ salt, hash: await hashPin(p, salt) });
+        <NewPinFlow
+          pickLabel="Pick a 4-digit PIN"
+          confirmLabel="Type the same PIN again"
+          mismatchError="Those didn’t match. Pick a PIN again."
+          onDone={(newPin) => {
+            setPin(newPin);
             setStep(2);
           }}
         />
@@ -67,13 +55,14 @@ export function Setup({ onDone, onGuide }: { onDone: (s: Settings) => void; onGu
           <h1>How old is your kid?</h1>
           <p className="muted">This decides which videos show up. You can change it later.</p>
         </div>
-        <div className="col gap-12">
-          {([['10-11', '10 to 11'], ['12-14', '12 to 14']] as const).map(([band, label]) => (
-            <button key={band} type="button" className="btn btn-big" style={{ justifyContent: 'flex-start' }} onClick={() => { setAgeBand(band); setRooms(defaultRoomsFor(catalog, band)); setStep(3); }}>
-              {label}
-            </button>
-          ))}
-        </div>
+        <AgeBandChoice
+          look="big"
+          onChoose={(band) => {
+            setAgeBand(band);
+            setRooms(defaultRoomsFor(catalog, band));
+            setStep(3);
+          }}
+        />
         <button type="button" className="btn btn-quiet" onClick={() => setStep(1)}>Back</button>
       </main>
     );
