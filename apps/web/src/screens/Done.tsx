@@ -1,4 +1,4 @@
-import { minutesOf, videosReached, type ActiveSession, type Settings } from '@geode/shared';
+import { dayNumber, minutesOf, videosReached, type ActiveSession, type Settings } from '@geode/shared';
 import { roomById, videoById } from '../catalog';
 import { Icon } from '../components/Icon';
 import { KidHeading, SpeakButton } from '../reading';
@@ -15,8 +15,9 @@ export function DoneScreen({ session, settings, sessionsLeft, onFinish }: {
   const minutes = session.videoIds.slice(0, watched).reduce((a, id) => a + (videoById(id)?.duration_s ?? 0), 0);
   const summary = `You watched ${watched} ${watched === 1 ? 'video' : 'videos'}, about ${minutesOf(minutes)} minutes.`;
   const leftText = sessionsLeft === 0 ? 'No sessions left today.' : sessionsLeft === 1 ? '1 session left today.' : `${sessionsLeft} sessions left today.`;
-  // A different challenge each day, the same one all day.
-  const day = Math.floor(session.startedAt / 86_400_000);
+  // A different challenge each day, the same one all (local) day. session.day is the kid's
+  // own calendar day when the session started, so the challenge changes at their midnight.
+  const day = dayNumber(session.day);
   const challenge = settings.challenge && room?.challenges.length ? room.challenges[day % room.challenges.length] : null;
 
   return (
