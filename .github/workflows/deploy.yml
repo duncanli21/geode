@@ -1,7 +1,9 @@
 name: Deploy
 
 # Publishes the app to GitHub Pages from main.
-# One-time setup by the repo owner: Settings → Pages → Source: "GitHub Actions".
+# Off until the repo owner turns it on, so main doesn't show a failure before hosting exists:
+#   1. Settings → Pages → Source: "GitHub Actions".
+#   2. Settings → Secrets and variables → Actions → Variables → New variable DEPLOY_TO_PAGES = true
 # (GitHub Pages on a private repo needs a paid GitHub plan; Cloudflare Pages is the free alternative.)
 
 on:
@@ -20,6 +22,7 @@ concurrency:
 
 jobs:
   build:
+    if: vars.DEPLOY_TO_PAGES == 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
