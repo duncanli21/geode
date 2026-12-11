@@ -15,7 +15,7 @@ import {
   type Settings,
   type TowerLevel,
 } from '@geode/shared';
-import { askToPersist, loadAll, saveBests, saveSession, saveSettings, saveTower, saveUsage, type Bests, type Usage } from './db';
+import { askToPersist, loadAll, saveBests, saveSession, saveSessionAndUsage, saveSettings, saveTower, saveUsage, type Bests, type Usage } from './db';
 import { ReadingProvider } from './reading';
 import { stopSpeaking } from './speech';
 import { allRoomIds, defaultGames } from './catalog';
@@ -88,8 +88,9 @@ export function App() {
       setTower(s.tower);
       setBests(s.bests);
       let active = s.session;
-      // A session left over from an earlier day is dropped; it was that day's budget.
-      if (active && active.day !== s.usage.day) {
+      // A session from an earlier day, or one already finished and counted, is cleared on open:
+      // the kid starts at home. (A finished session was counted in the same save that ended it.)
+      if (active && (active.day !== s.usage.day || (active.phase === 'done' && active.counted))) {
         active = undefined;
         void saveSession(undefined);
       }
@@ -132,7 +133,9 @@ export function App() {
         next = { ...next, counted: true };
         const u = { day: usage.day, sessions: usage.sessions + 1 };
         setUsage(u);
-        void saveUsage(u);
+        setSession(next);
+        void saveSessionAndUsage(next, u);
+        return;
       }
       setSession(next);
       void saveSession(next);

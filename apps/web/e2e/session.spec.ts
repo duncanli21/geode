@@ -15,6 +15,22 @@ async function setUp(page: Page, pin: string) {
   await page.getByRole('button', { name: 'Hand it to your kid' }).click();
 }
 
+/** Reads today's saved session count straight from the device's storage. */
+function savedSessionsToday(page: Page): Promise<number> {
+  return page.evaluate(
+    () =>
+      new Promise<number>((resolve) => {
+        const open = indexedDB.open('kids-video');
+        open.onsuccess = () => {
+          const get = open.result.transaction('kv').objectStore('kv').get('usage');
+          get.onsuccess = () => resolve(get.result?.value?.sessions ?? 0);
+          get.onerror = () => resolve(-1);
+        };
+        open.onerror = () => resolve(-1);
+      }),
+  );
+}
+
 async function typePin(page: Page, pin: string) {
   for (const d of pin) await page.getByRole('group', { name: /PIN/ }).getByRole('button', { name: d, exact: true }).click();
 }
@@ -84,8 +100,10 @@ test('a parent sets up the app and a kid finishes a full session', async ({ page
   await expect(page.getByText('1 session left today')).toBeVisible();
 
   // Everything survives a reload.
+  await expect(page.getByRole('heading', { name: 'Pick a room' })).toBeVisible();
   await page.reload();
-  await expect(page.getByText('1 session left today')).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Pick a room' })).toBeVisible();
+  await expect(page.getByText('1 session left today', { exact: true })).toBeVisible();
 
   // Parent settings behind the PIN.
   await page.getByRole('button', { name: 'Parent settings' }).click();
@@ -117,4 +135,18 @@ test('quiet hours keep videos resting', async ({ page }) => {
   await expect(page.getByRole('heading', { name: 'Quiet time' })).toBeVisible();
   await expect(page.getByText('Videos come back at 7:00 am.')).toBeVisible();
   await expect(page.getByRole('button', { name: /^Space/ })).toHaveCount(0);
+});
+
+test('closing the app on the done screen still counts the session once', async ({ page }) => {
+  await setUp(page, '8642');
+  await page.getByRole('button', { name: /^History/ }).click();
+  await page.getByRole('button', { name: /^Add:/ }).first().click();
+  await page.getByRole('button', { name: /^Start/ }).click();
+  await page.getByRole('button', { name: 'Finish sample' }).click();
+  await expect(page.getByRole('heading', { name: 'Session complete' })).toBeVisible();
+  // Once the end-of-session save has landed, close the app without tapping Done.
+  await expect.poll(() => savedSessionsToday(page)).toBe(1);
+  await page.reload();
+  await expect(page.getByRole('heading', { name: 'Pick a room' })).toBeVisible();
+  await expect(page.getByText('1 session left today', { exact: true })).toBeVisible();
 });

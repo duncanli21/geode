@@ -72,6 +72,22 @@ export async function saveSession(s: ActiveSession | undefined) {
   else await db.kv.delete('session').catch(() => undefined);
 }
 
+/**
+ * Saves a session change and the daily count together, all or nothing, so closing the app
+ * mid-save can never leave a finished session uncounted (or counted twice).
+ */
+export async function saveSessionAndUsage(s: ActiveSession | undefined, u: Usage) {
+  try {
+    await db.transaction('rw', db.kv, async () => {
+      if (s) await db.kv.put({ key: 'session', value: s });
+      else await db.kv.delete('session');
+      await db.kv.put({ key: 'usage', value: u });
+    });
+  } catch {
+    // Storage unavailable; the app keeps working for this visit.
+  }
+}
+
 /** Ask the browser not to clear our data when space runs low (matters most on iPad). */
 export async function askToPersist() {
   try {
