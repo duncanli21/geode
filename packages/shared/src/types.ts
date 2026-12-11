@@ -119,6 +119,11 @@ export interface Settings {
   games: string[];
   /** Jump past creators' sponsor segments listed in the catalog. Never touches YouTube's ads. */
   skipSponsors: boolean;
+  /**
+   * Every room that existed when these settings were last saved. A room added to the catalog
+   * later turns on by itself; a room the parent turned off stays off.
+   */
+  knownRooms: string[];
   /** Bumped when a default changes in a way saved settings should pick up. */
   settingsVersion: number;
 }

@@ -97,4 +97,24 @@ describe('upgrading saved settings', () => {
     // A parent who turns it off after the upgrade keeps it off.
     expect(upgradeSettings({ ...up, skipSponsors: false }, d).skipSponsors).toBe(false);
   });
+
+  it('turns on rooms added since the settings were saved, but not rooms the parent turned off', async () => {
+    const { defaultSettings, upgradeSettings } = await import('./defaults');
+    const before = defaultSettings(['space', 'history'], []);
+    const parentTurnedOffHistory = { ...before, rooms: ['space'] };
+    const now = defaultSettings(['space', 'history', 'outdoors'], []);
+    const up = upgradeSettings(parentTurnedOffHistory, now);
+    expect(up.rooms).toEqual(['space', 'outdoors']);
+    expect(up.knownRooms).toEqual(['space', 'history', 'outdoors']);
+    // Turning the new room off sticks after the next load.
+    expect(upgradeSettings({ ...up, rooms: ['space'] }, now).rooms).toEqual(['space']);
+  });
+
+  it('treats settings from before version 3 as knowing the original six rooms', async () => {
+    const { defaultSettings, upgradeSettings } = await import('./defaults');
+    const six = ['engineering', 'space', 'animals', 'how-things-work', 'history', 'game-design'];
+    const { knownRooms: _k, settingsVersion: _v, ...old } = defaultSettings(six, []);
+    const up = upgradeSettings({ ...old, rooms: ['space'], settingsVersion: 2 }, defaultSettings([...six, 'outdoors'], []));
+    expect(up.rooms).toEqual(['space', 'outdoors']);
+  });
 });
