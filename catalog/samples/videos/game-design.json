@@ -4,6 +4,7 @@
   "videos": [
     {
       "id": "yt:SAMPLE-games-1",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:SAMPLE-games-channel",
       "title": "How a level designer plans a map",
@@ -26,6 +27,7 @@
     },
     {
       "id": "yt:SAMPLE-games-2",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:SAMPLE-games-channel",
       "title": "Building a computer inside a game",
@@ -49,6 +51,7 @@
     },
     {
       "id": "yt:SAMPLE-games-3",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:SAMPLE-games-channel",
       "title": "Why some games feel good to play",
@@ -71,11 +74,104 @@
     },
     {
       "id": "yt:SAMPLE-games-4",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:SAMPLE-games-channel",
       "title": "How game music changes with the action",
       "summary": "How composers write music that shifts smoothly when a game gets tense or calm.",
       "duration_s": 720,
+      "rooms": [
+        "game-design"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "sample"
+      ],
+      "decided_at": "2026-12-10",
+      "sample": true
+    },
+    {
+      "id": "yt:SAMPLE-game-design-5",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:SAMPLE-games-channel",
+      "title": "Why some games feel fair",
+      "summary": "How designers make losing feel like a lesson, not a cheat.",
+      "duration_s": 720,
+      "rooms": [
+        "game-design"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "sample"
+      ],
+      "decided_at": "2026-12-10",
+      "sample": true
+    },
+    {
+      "id": "yt:SAMPLE-game-design-6",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:SAMPLE-games-channel",
+      "title": "Designing a good first level",
+      "summary": "Teaching a player the rules without words.",
+      "duration_s": 660,
+      "rooms": [
+        "game-design"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "sample"
+      ],
+      "decided_at": "2026-12-10",
+      "sample": true
+    },
+    {
+      "id": "yt:SAMPLE-game-design-7",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:SAMPLE-games-channel",
+      "title": "How game music changes the mood",
+      "summary": "Music that speeds up, slows down and warns you of danger.",
+      "duration_s": 600,
+      "rooms": [
+        "game-design"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "sample"
+      ],
+      "decided_at": "2026-12-10",
+      "sample": true
+    },
+    {
+      "id": "yt:SAMPLE-game-design-8",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:SAMPLE-games-channel",
+      "title": "Making a board game from scratch",
+      "summary": "Choosing a goal, rules and pieces, then testing it.",
+      "duration_s": 840,
       "rooms": [
         "game-design"
       ],

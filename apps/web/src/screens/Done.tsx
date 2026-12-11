@@ -15,7 +15,9 @@ export function DoneScreen({ session, settings, sessionsLeft, onFinish }: {
   const minutes = session.videoIds.slice(0, watched).reduce((a, id) => a + (videoById(id)?.duration_s ?? 0), 0);
   const summary = `You watched ${watched} ${watched === 1 ? 'video' : 'videos'}, about ${minutesOf(minutes)} minutes.`;
   const leftText = sessionsLeft === 0 ? 'No sessions left today.' : sessionsLeft === 1 ? '1 session left today.' : `${sessionsLeft} sessions left today.`;
-  const challenge = settings.challenge && room ? room.challenge : null;
+  // A different challenge each day, the same one all day.
+  const day = Math.floor(session.startedAt / 86_400_000);
+  const challenge = settings.challenge && room?.challenges.length ? room.challenges[day % room.challenges.length] : null;
 
   return (
     <main className="screen narrow">

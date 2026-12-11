@@ -4,6 +4,7 @@
   "videos": [
     {
       "id": "yt:SAMPLE-space-1",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:SAMPLE-space-channel",
       "title": "What is inside the Sun",
@@ -26,6 +27,7 @@
     },
     {
       "id": "yt:SAMPLE-space-2",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:SAMPLE-space-channel",
       "title": "How rockets land themselves",
@@ -48,6 +50,7 @@
     },
     {
       "id": "yt:SAMPLE-space-3",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:SAMPLE-space-channel",
       "title": "A day on every planet",
@@ -70,6 +73,7 @@
     },
     {
       "id": "yt:SAMPLE-space-4",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:SAMPLE-space-channel",
       "title": "Why we only see one side of the Moon",
@@ -80,6 +84,98 @@
       ],
       "age_fit": "10+",
       "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "sample"
+      ],
+      "decided_at": "2026-12-10",
+      "sample": true
+    },
+    {
+      "id": "yt:SAMPLE-space-5",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:SAMPLE-space-channel",
+      "title": "How astronauts sleep in space",
+      "summary": "Sleeping bags tied to walls, and why there is no up or down.",
+      "duration_s": 600,
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "sample"
+      ],
+      "decided_at": "2026-12-10",
+      "sample": true
+    },
+    {
+      "id": "yt:SAMPLE-space-6",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:SAMPLE-space-channel",
+      "title": "What the Moon is made of",
+      "summary": "Rocks brought back from the Moon and what they tell us.",
+      "duration_s": 720,
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "sample"
+      ],
+      "decided_at": "2026-12-10",
+      "sample": true
+    },
+    {
+      "id": "yt:SAMPLE-space-7",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:SAMPLE-space-channel",
+      "title": "How a telescope sees far away",
+      "summary": "Lenses and mirrors that gather faint light from distant stars.",
+      "duration_s": 660,
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "sample"
+      ],
+      "decided_at": "2026-12-10",
+      "sample": true
+    },
+    {
+      "id": "yt:SAMPLE-space-8",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:SAMPLE-space-channel",
+      "title": "Why Mars is red",
+      "summary": "Rusty dust covers Mars, and here is how it got there.",
+      "duration_s": 540,
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,

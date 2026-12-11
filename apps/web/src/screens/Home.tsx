@@ -53,7 +53,7 @@ export function Home({ settings, availability, sessionsLeft, onOpenRoom, onParen
     );
   }
 
-  const rooms = visibleRooms(catalog, settings).slice(0, 9);
+  const rooms = visibleRooms(catalog, settings);
   const leftText = sessionsLeft === 1 ? '1 session left today' : `${sessionsLeft} sessions left today`;
   const pickText = `Pick a topic. Then pick up to ${settings.videosPerSession} videos.`;
 
@@ -70,7 +70,7 @@ export function Home({ settings, availability, sessionsLeft, onOpenRoom, onParen
         </div>
       </div>
       {rooms.length === 0 ? (
-        <p className="notice">No rooms are turned on. A parent can turn some on in settings.</p>
+        <p className="notice">No rooms are ready yet. A parent can turn on other rooms in settings.</p>
       ) : (
         <ul className="room-grid" style={{ listStyle: 'none', padding: 0, margin: 0 }}>
           {rooms.map((r) => (

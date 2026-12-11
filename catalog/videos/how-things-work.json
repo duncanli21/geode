@@ -4,6 +4,7 @@
   "videos": [
     {
       "id": "yt:5Mh3o886qpg",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCdp4_l1vPmpN-gDbUwhaRUQ",
       "title": "How a phone stores your photos",
@@ -26,6 +27,7 @@
     },
     {
       "id": "yt:SAaESb4wTCM",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCdp4_l1vPmpN-gDbUwhaRUQ",
       "title": "How a computer mouse knows you moved it",
@@ -48,6 +50,7 @@
     },
     {
       "id": "yt:9DnnxvS6BBQ",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCdp4_l1vPmpN-gDbUwhaRUQ",
       "title": "How electron microscopes see atoms",
@@ -70,6 +73,7 @@
     },
     {
       "id": "yt:PenTzO3t2T8",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCj7mQxv2dAm6mhyx8-kb5Xw",
       "title": "Emily's flight to space",
@@ -92,6 +96,7 @@
     },
     {
       "id": "yt:MjBBWqeB5ko",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCj7mQxv2dAm6mhyx8-kb5Xw",
       "title": "Make a bubble that won't pop",
@@ -114,6 +119,7 @@
     },
     {
       "id": "yt:sRXpz3_FPJo",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCj7mQxv2dAm6mhyx8-kb5Xw",
       "title": "Rainbow bouncy eggs",
@@ -136,6 +142,7 @@
     },
     {
       "id": "yt:SdL55HWNPRM",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCbsfyGlrjrKQC0gbzK0-EiA",
       "title": "How a tank works inside",
@@ -157,6 +164,7 @@
     },
     {
       "id": "yt:CWulQ1ZSE3c",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCbsfyGlrjrKQC0gbzK0-EiA",
       "title": "How an electric motor spins",
@@ -179,6 +187,7 @@
     },
     {
       "id": "yt:cFBRawYov00",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCbsfyGlrjrKQC0gbzK0-EiA",
       "title": "Inside the Space Shuttle",
@@ -201,6 +210,7 @@
     },
     {
       "id": "yt:IrdYueB9pY4",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCFhXFikryT4aFcLkLw2LBLA",
       "title": "What mercury does to aluminium",
@@ -222,6 +232,7 @@
     },
     {
       "id": "yt:ZiWlthrtneU",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCFhXFikryT4aFcLkLw2LBLA",
       "title": "All about mercury, the liquid metal",
@@ -243,6 +254,7 @@
     },
     {
       "id": "yt:araeHtN_3Lk",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCFhXFikryT4aFcLkLw2LBLA",
       "title": "Pulling DNA out of strawberries",
@@ -265,6 +277,7 @@
     },
     {
       "id": "yt:oIkhgagvrjI",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCoxcjq-8xIDTYp3uz647V5A",
       "title": "Why YouTube views used to stop at 301",
@@ -286,6 +299,7 @@
     },
     {
       "id": "yt:wBU9N35ZHIw",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCoxcjq-8xIDTYp3uz647V5A",
       "title": "A clever way to cut a cake",
@@ -308,6 +322,7 @@
     },
     {
       "id": "yt:w-I6XTVZXww",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCoxcjq-8xIDTYp3uz647V5A",
       "title": "Adding all numbers gives -1/12?",
@@ -330,6 +345,7 @@
     },
     {
       "id": "yt:JFFhD5HeByM",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UC7DdEm33SyaTDtWYGO2CwdA",
       "title": "How the desert's moving rocks move",
@@ -352,6 +368,7 @@
     },
     {
       "id": "yt:pnbJEg9r1o8",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UC7DdEm33SyaTDtWYGO2CwdA",
       "title": "A strange vortex in a pool",
@@ -374,6 +391,7 @@
     },
     {
       "id": "yt:PCuyCJocJWg",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UC7DdEm33SyaTDtWYGO2CwdA",
       "title": "How scientists make antimatter",
@@ -396,6 +414,7 @@
     },
     {
       "id": "yt:ckSoDW2-wrc",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
       "title": "The five most dangerous chemicals",
@@ -417,6 +436,7 @@
     },
     {
       "id": "yt:AxhObEpZcp0",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
       "title": "Seven mysteries of the deep ocean",
@@ -439,6 +459,7 @@
     },
     {
       "id": "yt:LK5cPn6eGbc",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
       "title": "The sharpest object can't cut anything",
@@ -461,6 +482,7 @@
     },
     {
       "id": "yt:kxLoycj4pJY",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UC6107grRI4m0o2-emgoDnAA",
       "title": "Tattooing in slow motion",
@@ -482,6 +504,7 @@
     },
     {
       "id": "yt:QJ9lNRAjTQM",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UC6107grRI4m0o2-emgoDnAA",
       "title": "How Houdini died",
@@ -503,6 +526,7 @@
     },
     {
       "id": "yt:MFzDaBzBlL0",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UC6107grRI4m0o2-emgoDnAA",
       "title": "The backwards brain bicycle",
@@ -525,6 +549,7 @@
     },
     {
       "id": "yt:jJL0XoNBaac",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCEIwxahdLz7bap-VDs9h35A",
       "title": "The assassin's teapot",
@@ -547,6 +572,7 @@
     },
     {
       "id": "yt:wCxRHueX6jQ",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCEIwxahdLz7bap-VDs9h35A",
       "title": "A spiral pump that lifts water high",
@@ -569,6 +595,7 @@
     },
     {
       "id": "yt:DAUl6upA3q4",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCEIwxahdLz7bap-VDs9h35A",
       "title": "A material that heals itself",
@@ -591,6 +618,7 @@
     },
     {
       "id": "yt:9Bqg-6nzkzw",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UC1VLQPn9cYSqx8plbk9RxxQ",
       "title": "Can you fill a Klein bottle?",
@@ -613,6 +641,7 @@
     },
     {
       "id": "yt:ZPw9dSV6y2c",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UC1VLQPn9cYSqx8plbk9RxxQ",
       "title": "Making an ant think it was dead",
@@ -635,6 +664,7 @@
     },
     {
       "id": "yt:rvVF5QWSYF4",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UC1VLQPn9cYSqx8plbk9RxxQ",
       "title": "The shape that always rolls upright",
@@ -657,6 +687,7 @@
     },
     {
       "id": "yt:uxPdPpi5W4o",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCHnyfMqiRRG1u-2MsSQLbXA",
       "title": "Why 96 million balls cover a reservoir",
@@ -679,6 +710,7 @@
     },
     {
       "id": "yt:AeJ9q45PfD0",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCHnyfMqiRRG1u-2MsSQLbXA",
       "title": "The world's lightest solid",
@@ -701,6 +733,7 @@
     },
     {
       "id": "yt:GcdB5bFwio4",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCHnyfMqiRRG1u-2MsSQLbXA",
       "title": "Waterproofing a hand with aerogel",

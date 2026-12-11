@@ -2,6 +2,7 @@ import { useState, type ReactNode } from 'react';
 import { hashPin, LIMITS, makeSalt, type ReadingMode, type Settings } from '@geode/shared';
 import { catalog } from '../catalog';
 import { PALETTES } from '../palettes';
+import { RoomPicker } from '../components/RoomPicker';
 import { Icon } from '../components/Icon';
 import { PinPad } from '../components/PinPad';
 import { YouTubeNotice } from '../components/YouTubeNotice';
@@ -111,12 +112,7 @@ export function SettingsScreen({ settings: s, usage, onChange, onGiveBack, onLoc
             <button key={band} type="button" aria-pressed={s.ageBand === band} onClick={() => set('ageBand', band)}>{label}</button>
           ))}
         </div>
-        <div className="checks-2">
-          {catalog.rooms.map((r) => (
-            <Check key={r.id} label={r.name} checked={s.rooms.includes(r.id)}
-              onChange={(on) => set('rooms', catalog.rooms.map((x) => x.id).filter((id) => (id === r.id ? on : s.rooms.includes(id))))} />
-          ))}
-        </div>
+        <RoomPicker filters={s} rooms={s.rooms} onChange={(rooms) => set('rooms', rooms)} />
         <Select id="depth" label="Depth" value={s.depth} options={[['all', 'All'], ['intro-curious', 'Intro and Curious']]} onChange={(v) => set('depth', v)} />
         {gamesRoom && catalog.games.length ? (
           <div className="col">

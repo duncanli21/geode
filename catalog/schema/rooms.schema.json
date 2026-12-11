@@ -5,33 +5,99 @@
   "description": "The topic rooms kids pick from, and the games vetted for the Game Design room.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["rooms", "games"],
+  "required": [
+    "rooms",
+    "games"
+  ],
   "properties": {
-    "$schema": { "type": "string" },
+    "$schema": {
+      "type": "string"
+    },
     "rooms": {
       "type": "array",
       "minItems": 1,
-      "maxItems": 9,
-      "description": "At most 9, so a kid never sees more than 9 choices on one screen.",
+      "maxItems": 40,
+      "description": "Every room there is. Parents turn on up to 9; kids never see more than 9, and a room stays hidden until it has enough videos.",
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["id", "name", "blurb", "challenge", "icon"],
+        "required": [
+          "id",
+          "name",
+          "blurb",
+          "challenges",
+          "ageBands",
+          "onByDefault",
+          "icon"
+        ],
         "properties": {
-          "id": { "type": "string", "pattern": "^[a-z][a-z0-9-]*$" },
-          "name": { "type": "string", "minLength": 1, "maxLength": 24 },
-          "blurb": { "type": "string", "minLength": 1, "maxLength": 60 },
-          "challenge": { "type": "string", "minLength": 1, "maxLength": 120 },
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]*$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 24
+          },
+          "blurb": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 60,
+            "description": "One short line, read aloud to kids."
+          },
+          "challenges": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120
+            },
+            "description": "Off-screen, try-at-home challenges for the done screen."
+          },
+          "ageBands": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "enum": [
+                "10-11",
+                "12-14"
+              ]
+            },
+            "description": "The age bands this room suits."
+          },
+          "onByDefault": {
+            "type": "boolean",
+            "description": "Part of the starting set for the age bands it suits. At most 9 starting rooms per band are used."
+          },
+          "minItemsToShow": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "Kids don't see the room until it has this many videos for them. Default 8."
+          },
           "icon": {
             "type": "object",
             "additionalProperties": false,
-            "required": ["path", "tint"],
+            "required": [
+              "path",
+              "tint"
+            ],
             "properties": {
-              "path": { "type": "string", "description": "SVG path data on a 24x24 grid, drawn as a stroke." },
-              "tint": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" }
+              "path": {
+                "type": "string",
+                "description": "SVG path data on a 24x24 grid, drawn as a stroke."
+              },
+              "tint": {
+                "type": "string",
+                "pattern": "^#[0-9A-Fa-f]{6}$"
+              }
             }
           },
-          "gamesRoom": { "type": "boolean" }
+          "gamesRoom": {
+            "type": "boolean"
+          }
         }
       }
     },
@@ -40,11 +106,23 @@
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["id", "name", "defaultOn"],
+        "required": [
+          "id",
+          "name",
+          "defaultOn"
+        ],
         "properties": {
-          "id": { "type": "string", "pattern": "^[a-z][a-z0-9-]*$" },
-          "name": { "type": "string", "minLength": 1 },
-          "defaultOn": { "type": "boolean" }
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]*$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "defaultOn": {
+            "type": "boolean"
+          }
         }
       }
     }

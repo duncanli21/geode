@@ -4,6 +4,7 @@
   "videos": [
     {
       "id": "yt:EF-oSVCCqzU",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UC6E2mP01ZLH_kbAyeazCNdg",
       "title": "Stung by a velvet ant",
@@ -25,6 +26,7 @@
     },
     {
       "id": "yt:o7aM5gU8mFY",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UC6E2mP01ZLH_kbAyeazCNdg",
       "title": "Digging for bloodworms",
@@ -46,6 +48,7 @@
     },
     {
       "id": "yt:dJzTse9Dsaw",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UC6E2mP01ZLH_kbAyeazCNdg",
       "title": "A fall into a cactus",
@@ -67,6 +70,7 @@
     },
     {
       "id": "yt:YB6O7jS_VBM",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UC-3SbfTPJsL8fJAPKiVqBLg",
       "title": "The hairworm that steers a cricket",
@@ -89,6 +93,7 @@
     },
     {
       "id": "yt:el_lPd2oFV4",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UC-3SbfTPJsL8fJAPKiVqBLg",
       "title": "Why caterpillars eat so much",
@@ -111,6 +116,7 @@
     },
     {
       "id": "yt:sAKkjD3nEv0",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UC-3SbfTPJsL8fJAPKiVqBLg",
       "title": "How honey bees make bee bread",
@@ -133,6 +139,7 @@
     },
     {
       "id": "yt:uKP3lc9SOaA",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCeiYXex_fwgYDonaTcSIk6w",
       "title": "Why bee hives have no king",
@@ -155,6 +162,7 @@
     },
     {
       "id": "yt:3n1DC_Q-2Ng",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCeiYXex_fwgYDonaTcSIk6w",
       "title": "Which dragon could really exist?",
@@ -177,6 +185,7 @@
     },
     {
       "id": "yt:o7d6cZsLo6c",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCeiYXex_fwgYDonaTcSIk6w",
       "title": "Why we don't eat meat-eating animals",
@@ -199,6 +208,7 @@
     },
     {
       "id": "yt:E5J_ARKyftA",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCWqPRUsJlZaDp-PVbqEch9g",
       "title": "A lioness and a baby wildebeest",
@@ -220,6 +230,7 @@
     },
     {
       "id": "yt:MvZJA-FEiIA",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCWqPRUsJlZaDp-PVbqEch9g",
       "title": "How warthogs keep insects away",
@@ -242,6 +253,7 @@
     },
     {
       "id": "yt:lkGnnc8Ezlk",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCWqPRUsJlZaDp-PVbqEch9g",
       "title": "The Vajont dam disaster",
@@ -263,6 +275,7 @@
     },
     {
       "id": "yt:y0LhEdB5aFo",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCv3mh2P-q3UCtR9-2q8B-ZA",
       "title": "Catching the coyote that took the chickens",
@@ -284,6 +297,7 @@
     },
     {
       "id": "yt:mxJKdjcdTj0",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCv3mh2P-q3UCtR9-2q8B-ZA",
       "title": "Two rescued animals learn to swim",
@@ -306,6 +320,7 @@
     },
     {
       "id": "yt:w2zH2pOWZaE",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCv3mh2P-q3UCtR9-2q8B-ZA",
       "title": "Catching a coyote by hand",
@@ -327,6 +342,7 @@
     },
     {
       "id": "yt:cPZP-yC6j70",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCHsRtomD4twRf5WVHHk-cMw",
       "title": "Ranking lizards like game characters",
@@ -349,6 +365,7 @@
     },
     {
       "id": "yt:ImYu9dJM4kQ",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCHsRtomD4twRf5WVHHk-cMw",
       "title": "Are humans the strongest animal?",
@@ -371,6 +388,7 @@
     },
     {
       "id": "yt:uiHlmppdbbg",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCHsRtomD4twRf5WVHHk-cMw",
       "title": "Are scorpions overpowered?",
@@ -393,6 +411,7 @@
     },
     {
       "id": "yt:v3qqO8yQswg",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCFH-Qa1s6rQRTrQjFg8N84Q",
       "title": "Inside an underwater science lab",
@@ -415,6 +434,7 @@
     },
     {
       "id": "yt:vrkkQO9zVfA",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCFH-Qa1s6rQRTrQjFg8N84Q",
       "title": "Swimming with bull sharks",
@@ -437,6 +457,7 @@
     },
     {
       "id": "yt:8eTtciy0fok",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCFH-Qa1s6rQRTrQjFg8N84Q",
       "title": "Snakes that live in the sea",

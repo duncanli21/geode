@@ -12,8 +12,14 @@ export interface Room {
   name: string;
   /** One short line, about 8 words. */
   blurb: string;
-  /** Try-at-home challenge shown on the done screen. */
-  challenge: string;
+  /** Off-screen, try-at-home challenges; the done screen shows one. */
+  challenges: string[];
+  /** The age bands this room suits. */
+  ageBands: AgeBand[];
+  /** Part of the starting set of rooms for the age bands it suits. */
+  onByDefault: boolean;
+  /** Kids don't see the room until it has this many videos for them (default MIN_ITEMS_TO_SHOW). */
+  minItemsToShow?: number;
   icon: {
     /** SVG path data drawn on a 24×24 grid with a stroke, no fill. */
     path: string;
@@ -49,6 +55,8 @@ export interface SponsorSegment {
 
 export interface VideoEntry {
   id: string;
+  /** What kind of item this is. Only video exists so far; audio, read-alongs and live events come later. */
+  type: 'video';
   source: 'youtube';
   channel: string;
   title: string;

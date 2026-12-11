@@ -242,3 +242,8 @@ button { cursor: pointer; }
 .guide ol, .guide ul { margin: 0; padding-left: 1.3em; line-height: 1.6; }
 .guide li + li { margin-top: 6px; }
 .error { color: var(--error); font-weight: 500; }
+
+/* Parent's room list: one column on phones, two on tablets. */
+.room-picker { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr; gap: 4px 16px; }
+@media (min-width: 640px) { .room-picker { grid-template-columns: 1fr 1fr; } }
+.room-picker .check input:disabled + * { opacity: 0.55; }

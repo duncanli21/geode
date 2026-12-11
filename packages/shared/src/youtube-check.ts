@@ -120,6 +120,7 @@ export function shortTitle(title: string): string {
 export function draftEntry(v: ApiVideo, check: VideoCheck, room: string, today: string): VideoEntry {
   return {
     id: `yt:${v.id}`,
+    type: 'video',
     source: 'youtube',
     channel: `yt:${v.snippet?.channelId ?? ''}`,
     title: shortTitle(v.snippet?.title ?? ''),

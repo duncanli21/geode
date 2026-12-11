@@ -4,6 +4,7 @@
   "videos": [
     {
       "id": "yt:SAMPLE-how-1",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:SAMPLE-how-channel",
       "title": "How a phone screen feels your finger",
@@ -26,6 +27,7 @@
     },
     {
       "id": "yt:SAMPLE-how-2",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:SAMPLE-how-channel",
       "title": "Inside a recycling plant",
@@ -48,6 +50,7 @@
     },
     {
       "id": "yt:SAMPLE-how-3",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:SAMPLE-how-channel",
       "title": "How noise-cancelling headphones work",
@@ -70,6 +73,7 @@
     },
     {
       "id": "yt:SAMPLE-how-4",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:SAMPLE-how-channel",
       "title": "Where water goes after you flush",
@@ -80,6 +84,98 @@
       ],
       "age_fit": "10+",
       "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "sample"
+      ],
+      "decided_at": "2026-12-10",
+      "sample": true
+    },
+    {
+      "id": "yt:SAMPLE-how-things-work-5",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:SAMPLE-how-channel",
+      "title": "How a fridge keeps food cold",
+      "summary": "A liquid that boils and carries heat out of the box.",
+      "duration_s": 660,
+      "rooms": [
+        "how-things-work"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "sample"
+      ],
+      "decided_at": "2026-12-10",
+      "sample": true
+    },
+    {
+      "id": "yt:SAMPLE-how-things-work-6",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:SAMPLE-how-channel",
+      "title": "How touchscreens feel your finger",
+      "summary": "Tiny charges on the glass change when you touch it.",
+      "duration_s": 600,
+      "rooms": [
+        "how-things-work"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "sample"
+      ],
+      "decided_at": "2026-12-10",
+      "sample": true
+    },
+    {
+      "id": "yt:SAMPLE-how-things-work-7",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:SAMPLE-how-channel",
+      "title": "How a zipper works",
+      "summary": "The little teeth and the slider that locks them together.",
+      "duration_s": 420,
+      "rooms": [
+        "how-things-work"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "sample"
+      ],
+      "decided_at": "2026-12-10",
+      "sample": true
+    },
+    {
+      "id": "yt:SAMPLE-how-things-work-8",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:SAMPLE-how-channel",
+      "title": "How a light bulb makes light",
+      "summary": "From hot wires to LEDs, and why new bulbs stay cool.",
+      "duration_s": 720,
+      "rooms": [
+        "how-things-work"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,

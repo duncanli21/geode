@@ -22,7 +22,7 @@ stand-in instead of a real video. See [docs/adding-a-video.md](docs/adding-a-vid
 | --- | --- |
 | `apps/web/` | The kid and parent app (React + TypeScript, Vite, installable PWA) |
 | `packages/shared/` | Types, session rules, puzzle logic, PIN hashing and the catalog checker, with unit tests |
-| `catalog/rooms.json` | Rooms: names, blurbs, icons, try-this challenges, and games for Game Design |
+| `catalog/rooms.json` | All 17 rooms: names, blurbs, icons, challenges, age bands and starting set, and games for Game Design |
 | `catalog/channels/` | One file per reviewed channel |
 | `catalog/videos/` | One file per room, listing its reviewed videos |
 | `catalog/samples/` | Placeholder videos for the tests and offline previews; never shown on real tablets |

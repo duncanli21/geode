@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { hashPin, isValidPin, makeSalt, verifyPin } from './pin';
-import { videosForRoom } from './catalog';
-import type { Catalog, VideoEntry } from './types';
+import { defaultRoomsFor, MAX_ROOMS_ON, roomItemCount, videosForRoom, visibleRooms } from './catalog';
+import type { Catalog, Room, VideoEntry } from './types';
 
 describe('PIN', () => {
   it('accepts only 4 digits', () => {
@@ -22,6 +22,7 @@ describe('PIN', () => {
 
 const video = (over: Partial<VideoEntry>): VideoEntry => ({
   id: 'yt:x',
+  type: 'video',
   source: 'youtube',
   channel: 'yt:c',
   title: 't',
@@ -39,10 +40,21 @@ const video = (over: Partial<VideoEntry>): VideoEntry => ({
   ...over,
 });
 
+const room = (id: string, over: Partial<Room> = {}): Room => ({
+  id,
+  name: id,
+  blurb: '',
+  challenges: ['c'],
+  ageBands: ['10-11', '12-14'],
+  onByDefault: true,
+  icon: { path: '', tint: '' },
+  ...over,
+});
+
 const catalog: Catalog = {
   rooms: [
-    { id: 'space', name: 'Space', blurb: '', challenge: '', icon: { path: '', tint: '' } },
-    { id: 'games', name: 'Game Design', blurb: '', challenge: '', icon: { path: '', tint: '' }, gamesRoom: true },
+    room('space', { minItemsToShow: 1 }),
+    room('games', { minItemsToShow: 1, gamesRoom: true }),
   ],
   games: [{ id: 'minecraft', name: 'Minecraft', defaultOn: true }],
   channels: [
@@ -116,5 +128,48 @@ describe('upgrading saved settings', () => {
     const { knownRooms: _k, settingsVersion: _v, ...old } = defaultSettings(six, []);
     const up = upgradeSettings({ ...old, rooms: ['space'], settingsVersion: 2 }, defaultSettings([...six, 'outdoors'], []));
     expect(up.rooms).toEqual(['space', 'outdoors']);
+  });
+});
+
+describe('which rooms a kid sees', () => {
+  const many = (roomId: string, n: number) => Array.from({ length: n }, (_, i) => video({ id: `yt:${roomId}-${i}`, rooms: [roomId] }));
+  const c: Catalog = {
+    ...catalog,
+    rooms: [room('full'), room('thin'), room('older', { ageBands: ['12-14'] }), room('off-by-default', { onByDefault: false })],
+    videos: [...many('full', 8), ...many('thin', 7), ...many('older', 8), ...many('off-by-default', 8)],
+  };
+  const kid = { ageBand: '10-11' as const, depth: 'all' as const, games: [], rooms: ['full', 'thin', 'older', 'off-by-default'] };
+
+  it('hides rooms with fewer than 8 videos, and rooms meant for another age', () => {
+    expect(visibleRooms(c, kid).map((r) => r.id)).toEqual(['full', 'off-by-default']);
+    expect(visibleRooms(c, { ...kid, ageBand: '12-14' }).map((r) => r.id)).toEqual(['full', 'older', 'off-by-default']);
+    expect(roomItemCount(c, kid, 'thin')).toBe(7);
+  });
+
+  it('counts only videos this kid could see toward the 8', () => {
+    const deepOnly: Catalog = { ...c, videos: many('full', 8).map((v) => ({ ...v, depth: 'deep' as const })) };
+    expect(visibleRooms(deepOnly, { ...kid, depth: 'intro-curious' })).toEqual([]);
+  });
+
+  it('never shows more than 9 rooms', () => {
+    const ids = Array.from({ length: 12 }, (_, i) => `r${i}`);
+    const big: Catalog = { ...c, rooms: ids.map((id) => room(id)), videos: ids.flatMap((id) => many(id, 8)) };
+    expect(visibleRooms(big, { ...kid, rooms: ids })).toHaveLength(MAX_ROOMS_ON);
+  });
+
+  it('starts each age band with its default rooms, at most 9', () => {
+    expect(defaultRoomsFor(c, '10-11')).toEqual(['full', 'thin']);
+    expect(defaultRoomsFor(c, '12-14')).toEqual(['full', 'thin', 'older']);
+  });
+});
+
+describe('upgrading saved settings with a full set of rooms', () => {
+  it('does not turn on a new room when 9 are already on', async () => {
+    const { defaultSettings, upgradeSettings } = await import('./defaults');
+    const nine = Array.from({ length: 9 }, (_, i) => `r${i}`);
+    const saved = defaultSettings(nine, []);
+    const up = upgradeSettings(saved, defaultSettings([...nine, 'new'], [], [...nine, 'new']));
+    expect(up.rooms).toEqual(nine);
+    expect(up.knownRooms).toContain('new');
   });
 });

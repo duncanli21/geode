@@ -3,6 +3,7 @@ import {
   adaptLevel,
   availability,
   clampLevel,
+  defaultRoomsFor,
   defaultSettings,
   upgradeSettings,
   endSession,
@@ -18,7 +19,7 @@ import {
 import { askToPersist, loadAll, saveBests, saveSession, saveSessionAndUsage, saveSettings, saveTower, saveUsage, type Bests, type Usage } from './db';
 import { ReadingProvider } from './reading';
 import { stopSpeaking } from './speech';
-import { allRoomIds, defaultGames } from './catalog';
+import { allRoomIds, catalog, defaultGames } from './catalog';
 import { applyTheme } from './theme';
 import { Setup, SetupDone } from './screens/Setup';
 import { Home } from './screens/Home';
@@ -96,7 +97,11 @@ export function App() {
       }
       setSession(active);
       // Settings saved by an older version get defaults for anything added since.
-      setSettings(s.settings ? upgradeSettings(s.settings, defaultSettings(allRoomIds, defaultGames)) : undefined);
+      setSettings(
+        s.settings
+          ? upgradeSettings(s.settings, defaultSettings(defaultRoomsFor(catalog, s.settings.ageBand), defaultGames, allRoomIds))
+          : undefined,
+      );
       setViewRaw(!s.settings ? { name: 'setup' } : active ? { name: 'session' } : { name: 'home' });
     });
   }, []);

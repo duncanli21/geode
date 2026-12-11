@@ -5,6 +5,7 @@ fixed spec; when a decision here differs from it, this log wins.
 
 | Date | Decision | Notes |
 | --- | --- | --- |
+| 2026-12-11 | **17 rooms**, defined only as data (content expansion plan, milestone 1) | Parents turn on up to 9. A room stays hidden from a kid until it has 8 videos they could watch. Starting set: the 7 rooms with creators plus Life Skills and Art and Drawing; Vehicles and Machines and the "later" rooms start off. Every item has a `type` (only `video` so far). Changes from the plan: icons are SVG paths in the data rather than names, so a new room never needs code; the spoken line is the existing `blurb`. |
 | 2026-12-11 | Licenses: **AGPL-3.0-or-later** for the code, **CC BY 4.0** for the catalog | AGPL means anyone running a changed Geode must publish their changes, so it can't quietly become an engagement-trap app. CC BY lets other projects reuse the reviews with credit. |
 | 2026-12-11 | Host on **GitHub Pages** once the repo is public | Free for public repos; the deploy workflow is ready. |
 | 2026-12-11 | The repo will be **public** | Ready; see docs/going-public.md. |
@@ -25,3 +26,4 @@ fixed spec; when a decision here differs from it, this log wins.
 | How to get transcripts within YouTube's terms | AI review in the pipeline |
 | Who pays for AI review once volume grows | Running the pipeline at scale |
 | How often to refresh YouTube data in the catalog (YouTube's API policies limit how long some API data may be stored) | Keeping the public catalog within YouTube's terms |
+| Should audio get its own daily limit, or share the video limit? (comment on the content expansion plan) | Building audio, later |

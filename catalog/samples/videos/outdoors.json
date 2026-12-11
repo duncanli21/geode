@@ -4,6 +4,7 @@
   "videos": [
     {
       "id": "yt:SAMPLE-outdoors-1",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:SAMPLE-outdoors-channel",
       "title": "Building a shelter from branches",
@@ -26,6 +27,7 @@
     },
     {
       "id": "yt:SAMPLE-outdoors-2",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:SAMPLE-outdoors-channel",
       "title": "Finding north without a compass",
@@ -48,6 +50,7 @@
     },
     {
       "id": "yt:SAMPLE-outdoors-3",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:SAMPLE-outdoors-channel",
       "title": "Why some wood burns better",
@@ -70,11 +73,104 @@
     },
     {
       "id": "yt:SAMPLE-outdoors-4",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:SAMPLE-outdoors-channel",
       "title": "A week alone in a log cabin",
       "summary": "A quiet look at daily life in a cabin built by hand in the woods.",
       "duration_s": 1080,
+      "rooms": [
+        "outdoors"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "sample"
+      ],
+      "decided_at": "2026-12-11",
+      "sample": true
+    },
+    {
+      "id": "yt:SAMPLE-outdoors-5",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:SAMPLE-outdoors-channel",
+      "title": "Reading the clouds for weather",
+      "summary": "Which clouds mean rain is on the way.",
+      "duration_s": 540,
+      "rooms": [
+        "outdoors"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "sample"
+      ],
+      "decided_at": "2026-12-11",
+      "sample": true
+    },
+    {
+      "id": "yt:SAMPLE-outdoors-6",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:SAMPLE-outdoors-channel",
+      "title": "Packing a backpack for a day hike",
+      "summary": "What to bring, and where to put the heavy things.",
+      "duration_s": 600,
+      "rooms": [
+        "outdoors"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "sample"
+      ],
+      "decided_at": "2026-12-11",
+      "sample": true
+    },
+    {
+      "id": "yt:SAMPLE-outdoors-7",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:SAMPLE-outdoors-channel",
+      "title": "Tying three useful knots",
+      "summary": "A bowline, a clove hitch and a taut-line hitch, slowly.",
+      "duration_s": 720,
+      "rooms": [
+        "outdoors"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "sample"
+      ],
+      "decided_at": "2026-12-11",
+      "sample": true
+    },
+    {
+      "id": "yt:SAMPLE-outdoors-8",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:SAMPLE-outdoors-channel",
+      "title": "Leave no trace when camping",
+      "summary": "Simple ways to camp without harming the place.",
+      "duration_s": 480,
       "rooms": [
         "outdoors"
       ],

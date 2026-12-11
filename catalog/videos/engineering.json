@@ -4,6 +4,7 @@
   "videos": [
     {
       "id": "yt:ry32s-X5wBE",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UC77s-P2jk9BGprZxf1T75VA",
       "title": "Human bowling and collisions",
@@ -26,6 +27,7 @@
     },
     {
       "id": "yt:F_bZV7hdHMQ",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UC77s-P2jk9BGprZxf1T75VA",
       "title": "Building a maglev with magnets",
@@ -48,6 +50,7 @@
     },
     {
       "id": "yt:Syv7aVEdZZ0",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UC77s-P2jk9BGprZxf1T75VA",
       "title": "Maglev challenge with a guest",
@@ -70,6 +73,7 @@
     },
     {
       "id": "yt:ZQy89tZ-mRU",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCp68_FLety0O-n9QU6phsgw",
       "title": "A backyard bunker, five years later",
@@ -92,6 +96,7 @@
     },
     {
       "id": "yt:AshvBTw5Z84",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCp68_FLety0O-n9QU6phsgw",
       "title": "A giant homemade hydraulic suit",
@@ -114,6 +119,7 @@
     },
     {
       "id": "yt:KO25JYAaJC0",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCp68_FLety0O-n9QU6phsgw",
       "title": "Finishing the underground garden room",
@@ -136,6 +142,7 @@
     },
     {
       "id": "yt:mm1NfUUCJgc",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCbNvfx3rYYxEopnRGxfu53Q",
       "title": "A machine that makes a sandwich",
@@ -158,6 +165,7 @@
     },
     {
       "id": "yt:RnNdyCbwzn0",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCbNvfx3rYYxEopnRGxfu53Q",
       "title": "Guess where the ball goes",
@@ -180,6 +188,7 @@
     },
     {
       "id": "yt:nORRgU8sGdE",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCbNvfx3rYYxEopnRGxfu53Q",
       "title": "A machine that passes the salt",
@@ -202,6 +211,7 @@
     },
     {
       "id": "yt:aZ4MKhqvz2w",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCRix1GJvSBNDpEFY561eSzw",
       "title": "A bike built from a hand truck",
@@ -223,6 +233,7 @@
     },
     {
       "id": "yt:Y7JlwriI37g",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCRix1GJvSBNDpEFY561eSzw",
       "title": "A boat motor powered by a drill",
@@ -245,6 +256,7 @@
     },
     {
       "id": "yt:zjqWvpdNbms",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCRix1GJvSBNDpEFY561eSzw",
       "title": "Building a small tabletop workbench",
@@ -267,6 +279,7 @@
     },
     {
       "id": "yt:DPZzrlFCD_I",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCY1kMZp36IQSyNx_9h4mpCg",
       "title": "Can you swim in a jelly pool?",
@@ -289,6 +302,7 @@
     },
     {
       "id": "yt:My4RA5I0FKs",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCY1kMZp36IQSyNx_9h4mpCg",
       "title": "Sand that acts like a liquid",
@@ -311,6 +325,7 @@
     },
     {
       "id": "yt:P4gNS0Iiu0Q",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCY1kMZp36IQSyNx_9h4mpCg",
       "title": "A robot battle with trick-shot friends",
@@ -333,6 +348,7 @@
     },
     {
       "id": "yt:bY1E2IkvQ3k",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCMOqf8ab-42UUQIdVoKwjlQ",
       "title": "How groundwater flows around buildings",
@@ -355,6 +371,7 @@
     },
     {
       "id": "yt:e-DVIQPqS8E",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCMOqf8ab-42UUQIdVoKwjlQ",
       "title": "How sinkholes form",
@@ -377,6 +394,7 @@
     },
     {
       "id": "yt:HRx_dZawN44",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCMOqf8ab-42UUQIdVoKwjlQ",
       "title": "The hidden engineering of landfills",
@@ -399,6 +417,7 @@
     },
     {
       "id": "yt:wk6Qr6OO5Xo",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCR1IuLEqb6UEA_zQ81kwXfg",
       "title": "The engineering of the A-10 aircraft",
@@ -420,6 +439,7 @@
     },
     {
       "id": "yt:3hYSnyVLmGE",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCR1IuLEqb6UEA_zQ81kwXfg",
       "title": "The engineering of the SR-71 Blackbird",
@@ -442,6 +462,7 @@
     },
     {
       "id": "yt:saCdvAp5cow",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCR1IuLEqb6UEA_zQ81kwXfg",
       "title": "How a small submarine beat a navy",
@@ -463,6 +484,7 @@
     },
     {
       "id": "yt:u9pkjHWAZLs",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UC3KEoMzNz8eYnwBC34RaKCQ",
       "title": "Floating weightless for 7 minutes",
@@ -485,6 +507,7 @@
     },
     {
       "id": "yt:2VVRUckX5UU",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UC3KEoMzNz8eYnwBC34RaKCQ",
       "title": "48 hours in a pretend space capsule",
@@ -506,6 +529,7 @@
     },
     {
       "id": "yt:DCTNlh-3hKw",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UC3KEoMzNz8eYnwBC34RaKCQ",
       "title": "A coffee table made of 20,000 matches",
@@ -528,6 +552,7 @@
     },
     {
       "id": "yt:myO8fxhDRW0",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCj1VqrHhDte54oLgPG4xpuQ",
       "title": "A basketball hoop that moves to catch",
@@ -550,6 +575,7 @@
     },
     {
       "id": "yt:_7vPNcnYWQ4",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCj1VqrHhDte54oLgPG4xpuQ",
       "title": "Trying to build a lock no one can pick",
@@ -572,6 +598,7 @@
     },
     {
       "id": "yt:1MkrNVic7pw",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCj1VqrHhDte54oLgPG4xpuQ",
       "title": "A bow that aims itself at moving targets",

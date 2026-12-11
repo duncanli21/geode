@@ -94,7 +94,8 @@ test('a parent sets up the app and a kid finishes a full session', async ({ page
   // Done.
   await expect(page.getByRole('heading', { name: 'Session complete' })).toBeVisible();
   await expect(page.getByText('Tell someone')).toBeVisible();
-  await expect(page.getByText(/Sketch the Moon/)).toBeVisible();
+  // Space's challenges rotate by day; any one of them is fine.
+  await expect(page.getByText(/Sketch the Moon|brightest 'star'|paper rocket/)).toBeVisible();
   await expect(page.getByTestId('sessions-left')).toHaveText('1 session left today.');
   await page.getByRole('button', { name: 'Done' }).click();
   await expect(page.getByText('1 session left today')).toBeVisible();
@@ -149,4 +150,19 @@ test('closing the app on the done screen still counts the session once', async (
   await page.reload();
   await expect(page.getByRole('heading', { name: 'Pick a room' })).toBeVisible();
   await expect(page.getByText('1 session left today', { exact: true })).toBeVisible();
+});
+
+test('setup starts with 9 rooms on and won\'t let a parent pick a tenth', async ({ page }) => {
+  await page.goto('/');
+  await typePin(page, '1357');
+  await expect(page.getByText('Type the same PIN again')).toBeVisible();
+  await typePin(page, '1357');
+  await page.getByRole('button', { name: '10 to 11' }).click();
+  await expect(page.getByText('9 of 9 on.')).toBeVisible();
+  const vehicles = page.getByRole('checkbox', { name: /Vehicles and Machines/ });
+  await expect(vehicles).not.toBeChecked();
+  await expect(vehicles).toBeDisabled();
+  // Turning one off frees a slot.
+  await page.getByRole('checkbox', { name: /Life Skills/ }).uncheck();
+  await expect(vehicles).toBeEnabled();
 });

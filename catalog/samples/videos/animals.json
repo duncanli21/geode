@@ -4,6 +4,7 @@
   "videos": [
     {
       "id": "yt:SAMPLE-animals-1",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:SAMPLE-animals-channel",
       "title": "How octopuses change color",
@@ -26,6 +27,7 @@
     },
     {
       "id": "yt:SAMPLE-animals-2",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:SAMPLE-animals-channel",
       "title": "The secret life of ant colonies",
@@ -48,6 +50,7 @@
     },
     {
       "id": "yt:SAMPLE-animals-3",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:SAMPLE-animals-channel",
       "title": "Why cats land on their feet",
@@ -70,11 +73,104 @@
     },
     {
       "id": "yt:SAMPLE-animals-4",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:SAMPLE-animals-channel",
       "title": "How whales talk across oceans",
       "summary": "Scientists record whale songs and explain how sound carries so far underwater.",
       "duration_s": 1020,
+      "rooms": [
+        "animals"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "sample"
+      ],
+      "decided_at": "2026-12-10",
+      "sample": true
+    },
+    {
+      "id": "yt:SAMPLE-animals-5",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:SAMPLE-animals-channel",
+      "title": "How octopuses change colour",
+      "summary": "Tiny colour cells in octopus skin that open and close.",
+      "duration_s": 600,
+      "rooms": [
+        "animals"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "sample"
+      ],
+      "decided_at": "2026-12-10",
+      "sample": true
+    },
+    {
+      "id": "yt:SAMPLE-animals-6",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:SAMPLE-animals-channel",
+      "title": "Why birds fly in a V",
+      "summary": "Flying in a V saves energy, and birds take turns at the front.",
+      "duration_s": 480,
+      "rooms": [
+        "animals"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "sample"
+      ],
+      "decided_at": "2026-12-10",
+      "sample": true
+    },
+    {
+      "id": "yt:SAMPLE-animals-7",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:SAMPLE-animals-channel",
+      "title": "How ants build their nests",
+      "summary": "Tunnels, rooms and a lot of teamwork underground.",
+      "duration_s": 720,
+      "rooms": [
+        "animals"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "sample"
+      ],
+      "decided_at": "2026-12-10",
+      "sample": true
+    },
+    {
+      "id": "yt:SAMPLE-animals-8",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:SAMPLE-animals-channel",
+      "title": "The secret life of snails",
+      "summary": "How snails move, eat and carry their homes.",
+      "duration_s": 540,
       "rooms": [
         "animals"
       ],

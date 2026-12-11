@@ -4,6 +4,7 @@
   "videos": [
     {
       "id": "yt:cIQ36Kt7UVg",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UC6uKrU_WqJ1R2HMTY3LIx5Q",
       "title": "Talking with a rocket company founder",
@@ -25,6 +26,7 @@
     },
     {
       "id": "yt:0MaeHNU2660",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UC6uKrU_WqJ1R2HMTY3LIx5Q",
       "title": "Why new rockets dropped abort towers",
@@ -47,6 +49,7 @@
     },
     {
       "id": "yt:LogE40_wR9k",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UC6uKrU_WqJ1R2HMTY3LIx5Q",
       "title": "Why Starship is made of steel",
@@ -69,6 +72,7 @@
     },
     {
       "id": "yt:BtN-goy9VOY",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCsXVk37bltHxD1rDPwtNM8Q",
       "title": "The coronavirus explained",
@@ -90,6 +94,7 @@
     },
     {
       "id": "yt:zQGOcOUBi6s",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCsXVk37bltHxD1rDPwtNM8Q",
       "title": "How the immune system fights bacteria",
@@ -112,6 +117,7 @@
     },
     {
       "id": "yt:9tbxDgcv74c",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCsXVk37bltHxD1rDPwtNM8Q",
       "title": "A nuclear bomb in the deepest ocean",
@@ -133,6 +139,7 @@
     },
     {
       "id": "yt:zsJpUCWfyPE",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
       "title": "A Space Shuttle launch",
@@ -155,6 +162,7 @@
     },
     {
       "id": "yt:_T8cn2J13-4",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
       "title": "How we are going back to the Moon",
@@ -177,6 +185,7 @@
     },
     {
       "id": "yt:MdvoA-sjs0A",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
       "title": "Apollo 13: Houston, we've had a problem",
@@ -199,6 +208,7 @@
     },
     {
       "id": "yt:CxBtZmyPzVA",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCxzC4EngIsMrPmbm6Nxvb-A",
       "title": "The Titan submersible wreckage",
@@ -220,6 +230,7 @@
     },
     {
       "id": "yt:tNMnDrLCW60",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCxzC4EngIsMrPmbm6Nxvb-A",
       "title": "A physics glitch in a space game",
@@ -241,6 +252,7 @@
     },
     {
       "id": "yt:JAczd3mt3X0",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCxzC4EngIsMrPmbm6Nxvb-A",
       "title": "Can you throw a rocket into space?",

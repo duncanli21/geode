@@ -1,9 +1,9 @@
 import { useState } from 'react';
-import { APP_NAME, defaultSettings, hashPin, makeSalt, type AgeBand, type Settings } from '@geode/shared';
+import { APP_NAME, defaultRoomsFor, defaultSettings, hashPin, makeSalt, type AgeBand, type Settings } from '@geode/shared';
 import { allRoomIds, catalog, defaultGames } from '../catalog';
 import { PinPad } from '../components/PinPad';
 import { Icon } from '../components/Icon';
-import { RoomIcon } from '../components/RoomIcon';
+import { RoomPicker } from '../components/RoomPicker';
 import { YouTubeNotice } from '../components/YouTubeNotice';
 
 /** First run: PIN, age band, rooms. Everything else starts at a sensible default. */
@@ -13,7 +13,7 @@ export function Setup({ onDone, onGuide }: { onDone: (s: Settings) => void; onGu
   const [pinError, setPinError] = useState<string | null>(null);
   const [pin, setPin] = useState<{ hash: string; salt: string } | null>(null);
   const [ageBand, setAgeBand] = useState<AgeBand | null>(null);
-  const [rooms, setRooms] = useState<string[]>(allRoomIds);
+  const [rooms, setRooms] = useState<string[]>([]);
 
   const header = (
     <div className="col gap-12">
@@ -67,7 +67,7 @@ export function Setup({ onDone, onGuide }: { onDone: (s: Settings) => void; onGu
         </div>
         <div className="col gap-12">
           {([['10-11', '10 to 11'], ['12-14', '12 to 14']] as const).map(([band, label]) => (
-            <button key={band} type="button" className="btn btn-big" style={{ justifyContent: 'flex-start' }} onClick={() => { setAgeBand(band); setStep(3); }}>
+            <button key={band} type="button" className="btn btn-big" style={{ justifyContent: 'flex-start' }} onClick={() => { setAgeBand(band); setRooms(defaultRoomsFor(catalog, band)); setStep(3); }}>
               {label}
             </button>
           ))}
@@ -82,20 +82,10 @@ export function Setup({ onDone, onGuide }: { onDone: (s: Settings) => void; onGu
       {header}
       <div className="col gap-8">
         <h1>Pick the rooms</h1>
-        <p className="muted">Topics your kid can choose from. All are on to start.</p>
+        <p className="muted">Topics your kid can choose from, up to 9. A starting set is on. Rooms with only a few videos stay hidden from your kid until they fill up.</p>
       </div>
       <div className="section">
-        {catalog.rooms.map((r) => (
-          <label key={r.id} className="check">
-            <input
-              type="checkbox"
-              checked={rooms.includes(r.id)}
-              onChange={(e) => setRooms(e.target.checked ? [...rooms, r.id] : rooms.filter((x) => x !== r.id))}
-            />
-            <RoomIcon room={r} size={36} iconSize={20} radius={10} />
-            {r.name}
-          </label>
-        ))}
+        {ageBand ? <RoomPicker filters={{ ageBand, depth: 'all', games: defaultGames }} rooms={rooms} onChange={setRooms} /> : null}
       </div>
       <button
         type="button"
@@ -104,7 +94,7 @@ export function Setup({ onDone, onGuide }: { onDone: (s: Settings) => void; onGu
         onClick={() => {
           if (!pin || !ageBand) return;
           onDone({
-            ...defaultSettings(allRoomIds, defaultGames),
+            ...defaultSettings(rooms, defaultGames, allRoomIds),
             pinHash: pin.hash,
             pinSalt: pin.salt,
             ageBand,

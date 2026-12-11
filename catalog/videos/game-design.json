@@ -4,6 +4,7 @@
   "videos": [
     {
       "id": "yt:7L8vAGGitr8",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCqJ-Xo29CKyLTjn6z2XwYAw",
       "title": "How designers protect players from themselves",
@@ -26,6 +27,7 @@
     },
     {
       "id": "yt:8geGHbWIMXA",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCqJ-Xo29CKyLTjn6z2XwYAw",
       "title": "What makes a game feel real",
@@ -47,6 +49,7 @@
     },
     {
       "id": "yt:dwI5b-wRLic",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCqJ-Xo29CKyLTjn6z2XwYAw",
       "title": "Two kinds of randomness in games",
@@ -70,6 +73,7 @@
     },
     {
       "id": "yt:BlkmrwqttJs",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCR9Gcq0CMm6YgTzsDxAxjOQ",
       "title": "Kind pranks to play on friends in Minecraft",
@@ -93,6 +97,7 @@
     },
     {
       "id": "yt:L-QDus6rq6Y",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCR9Gcq0CMm6YgTzsDxAxjOQ",
       "title": "101 Minecraft building tips",
@@ -116,6 +121,7 @@
     },
     {
       "id": "yt:HUzggMjVze8",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCR9Gcq0CMm6YgTzsDxAxjOQ",
       "title": "Common Minecraft building mistakes",
@@ -139,6 +145,7 @@
     },
     {
       "id": "yt:_d3jk-xD7eI",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UChFur_NwVSbUozOcF_F2kMg",
       "title": "Building a high-security Minecraft house",
@@ -162,6 +169,7 @@
     },
     {
       "id": "yt:8H3NuWeHAXY",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UChFur_NwVSbUozOcF_F2kMg",
       "title": "50 mistakes I make in Minecraft",
@@ -185,6 +193,7 @@
     },
     {
       "id": "yt:0uawGEzuA1E",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UChFur_NwVSbUozOcF_F2kMg",
       "title": "The fastest way to travel in Minecraft",
@@ -208,6 +217,7 @@
     },
     {
       "id": "yt:I0-izyq6q5s",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCmtyQOKKmrMVaKuRXz02jbQ",
       "title": "How computers remember",
@@ -230,6 +240,7 @@
     },
     {
       "id": "yt:QZwneRb-zqA",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCmtyQOKKmrMVaKuRXz02jbQ",
       "title": "Exploring how computers work",
@@ -252,6 +263,7 @@
     },
     {
       "id": "yt:PGk0rnyTa1U",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCmtyQOKKmrMVaKuRXz02jbQ",
       "title": "Making a small game in a week",

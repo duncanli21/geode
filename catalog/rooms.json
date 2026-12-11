@@ -5,7 +5,16 @@
       "id": "engineering",
       "name": "Engineering",
       "blurb": "Bridges, robots, dams and things that hold up.",
-      "challenge": "Build a paper bridge between two books that holds 10 coins.",
+      "challenges": [
+        "Build a paper bridge between two books that holds 10 coins.",
+        "Stack 10 cups into the tallest tower you can. What made it wobble?",
+        "Find a bridge, crane or dam near you. Sketch the part that holds it up."
+      ],
+      "ageBands": [
+        "10-11",
+        "12-14"
+      ],
+      "onByDefault": true,
       "icon": {
         "path": "M2 18h20M4 18v-8M20 18v-8M4 10c4 4 12 4 16 0M8 18v-5M12 18v-4M16 18v-5",
         "tint": "#E3ECEB"
@@ -15,7 +24,16 @@
       "id": "space",
       "name": "Space",
       "blurb": "Rockets, planets and what is out there.",
-      "challenge": "Sketch the Moon tonight, then again in 3 days. What changed?",
+      "challenges": [
+        "Sketch the Moon tonight, then again in 3 days. What changed?",
+        "Find the brightest 'star' tonight. Look it up: is it a planet?",
+        "Make a paper rocket and test which fin shape flies straightest."
+      ],
+      "ageBands": [
+        "10-11",
+        "12-14"
+      ],
+      "onByDefault": true,
       "icon": {
         "path": "M12 2c3 3 4 7 3 12H9C8 9 9 5 12 2zM9 14l-3 4h4M15 14l3 4h-4M12 8v2",
         "tint": "#E4E7F0"
@@ -25,7 +43,16 @@
       "id": "animals",
       "name": "Animals",
       "blurb": "How creatures think, talk and survive.",
-      "challenge": "Watch a bird or insect outside for 5 minutes. Remember 3 things it did.",
+      "challenges": [
+        "Watch a bird or insect outside for 5 minutes. Remember 3 things it did.",
+        "Draw an animal you saw today and label 3 body parts it uses to survive.",
+        "Find a spider web and watch it for 2 minutes without touching it."
+      ],
+      "ageBands": [
+        "10-11",
+        "12-14"
+      ],
+      "onByDefault": true,
       "icon": {
         "path": "M2 12c4-6 12-6 16 0-4 6-12 6-16 0zM18 12l4-4v8zM7 11h.01",
         "tint": "#EAEDE2"
@@ -35,7 +62,16 @@
       "id": "outdoors",
       "name": "Outdoors",
       "blurb": "Camping, cabins and skills for the wild.",
-      "challenge": "Find three different leaves outside. Can you work out which tree each came from?",
+      "challenges": [
+        "Find three different leaves outside. Can you work out which tree each came from?",
+        "Make a map of your yard or a park, with a compass arrow pointing north.",
+        "Build a tiny shelter for a toy from sticks and leaves. Does it stay dry?"
+      ],
+      "ageBands": [
+        "10-11",
+        "12-14"
+      ],
+      "onByDefault": true,
       "icon": {
         "path": "M2 20l6-10 4 6 3-4 7 8zM17 3a2 2 0 1 1 0 4 2 2 0 0 1 0-4z",
         "tint": "#E3EEE6"
@@ -45,7 +81,16 @@
       "id": "how-things-work",
       "name": "How Things Work",
       "blurb": "The hidden machinery of everyday stuff.",
-      "challenge": "Find one thing at home with a motor in it. Guess how it works.",
+      "challenges": [
+        "Find one thing at home with a motor in it. Guess how it works.",
+        "Take apart something broken (ask first). Name 3 parts inside.",
+        "Make a straw spin with only air. How did you do it?"
+      ],
+      "ageBands": [
+        "10-11",
+        "12-14"
+      ],
+      "onByDefault": true,
       "icon": {
         "path": "M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2",
         "tint": "#F0EBE3"
@@ -55,7 +100,16 @@
       "id": "history",
       "name": "History",
       "blurb": "Real stories of people who figured things out.",
-      "challenge": "Ask an older relative what technology was new when they were 12.",
+      "challenges": [
+        "Ask an older relative what technology was new when they were 12.",
+        "Find the oldest object in your home. Who used it first?",
+        "Write 3 questions you'd ask someone from 100 years ago."
+      ],
+      "ageBands": [
+        "10-11",
+        "12-14"
+      ],
+      "onByDefault": true,
       "icon": {
         "path": "M2 20h20L12 4zM12 4l-3 16M12 4l3 16",
         "tint": "#F1E9DF"
@@ -65,12 +119,203 @@
       "id": "game-design",
       "name": "Game Design",
       "blurb": "How games are made, and why they feel fun.",
-      "challenge": "Design a board game level on paper. Can a parent beat it?",
+      "challenges": [
+        "Design a board game level on paper. Can a parent beat it?",
+        "Change one rule of a card game. Is it more or less fun?",
+        "Draw a level on paper with a start, a goal and one surprise."
+      ],
+      "ageBands": [
+        "10-11",
+        "12-14"
+      ],
+      "onByDefault": true,
       "icon": {
         "path": "M6 9h12a4 4 0 0 1 4 4v1a3 3 0 0 1-5 2l-2-2H9l-2 2a3 3 0 0 1-5-2v-1a4 4 0 0 1 4-4zM8 11v4M6 13h4M16 12h.01M18 14h.01",
         "tint": "#E9E5EE"
       },
       "gamesRoom": true
+    },
+    {
+      "id": "life-skills",
+      "name": "Life Skills",
+      "blurb": "Fix things, cook things, and learn useful stuff.",
+      "challenges": [
+        "Fix or clean one thing in your house.",
+        "Plan a snack for the family and make a shopping list for it.",
+        "Learn to tie one new knot and teach it to someone."
+      ],
+      "ageBands": [
+        "10-11",
+        "12-14"
+      ],
+      "onByDefault": true,
+      "icon": {
+        "path": "M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z",
+        "tint": "#EAE6DC"
+      }
+    },
+    {
+      "id": "art-and-drawing",
+      "name": "Art and Drawing",
+      "blurb": "Draw-alongs, animation and art tricks.",
+      "challenges": [
+        "Draw the same object three ways: tiny, huge and upside down.",
+        "Make a flipbook of 10 pages with a ball that bounces.",
+        "Draw your room from memory, then check what you missed."
+      ],
+      "ageBands": [
+        "10-11",
+        "12-14"
+      ],
+      "onByDefault": true,
+      "icon": {
+        "path": "M4 20l4-1L19 8l-3-3L5 16zM14 7l3 3M4 20h16",
+        "tint": "#F1E4E6"
+      }
+    },
+    {
+      "id": "vehicles-and-machines",
+      "name": "Vehicles and Machines",
+      "blurb": "Trains, planes, ships and diggers.",
+      "challenges": [
+        "Count the wheels on every vehicle you see today.",
+        "Build a ramp and race two toy cars. Which is faster, and why?"
+      ],
+      "ageBands": [
+        "10-11",
+        "12-14"
+      ],
+      "onByDefault": false,
+      "icon": {
+        "path": "M2 7h11v9H2zM13 10h4l3 3v3h-7M6 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM17 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4z",
+        "tint": "#E2E8EE"
+      }
+    },
+    {
+      "id": "music",
+      "name": "Music",
+      "blurb": "How instruments and songs work.",
+      "challenges": [
+        "Make an instrument from things in the kitchen and play a rhythm.",
+        "Clap the beat of your favourite song. Can someone guess it?"
+      ],
+      "ageBands": [
+        "10-11",
+        "12-14"
+      ],
+      "onByDefault": false,
+      "icon": {
+        "path": "M9 18V5l11-2v13M9 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0zM20 16a3 3 0 1 1-6 0 3 3 0 0 1 6 0z",
+        "tint": "#E9E3F0"
+      }
+    },
+    {
+      "id": "food-and-cooking",
+      "name": "Food and Cooking",
+      "blurb": "Recipes and the science of food.",
+      "challenges": [
+        "With an adult, cook one thing you've never made before.",
+        "Put a raisin in fizzy water. Why does it dance?"
+      ],
+      "ageBands": [
+        "10-11",
+        "12-14"
+      ],
+      "onByDefault": false,
+      "icon": {
+        "path": "M3 10h18M5 10v7a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3v-7M9 6c0-1 1-1 1-2M14 6c0-1 1-1 1-2",
+        "tint": "#F3E7DA"
+      }
+    },
+    {
+      "id": "sports-and-movement",
+      "name": "Sports and Movement",
+      "blurb": "How athletes train, and the science of sport.",
+      "challenges": [
+        "Time how long you can balance on one foot. Try again with eyes closed.",
+        "Invent a trick shot with a ball and a bin. How many tries did it take?"
+      ],
+      "ageBands": [
+        "10-11",
+        "12-14"
+      ],
+      "onByDefault": false,
+      "icon": {
+        "path": "M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM5.6 5.6c3 3 3 9.8 0 12.8M18.4 5.6c-3 3-3 9.8 0 12.8",
+        "tint": "#E0EDE9"
+      }
+    },
+    {
+      "id": "world-and-cultures",
+      "name": "World and Cultures",
+      "blurb": "Places, people and how kids live elsewhere.",
+      "challenges": [
+        "Find your home on a world map, then a place exactly opposite it.",
+        "Learn to say hello in three languages."
+      ],
+      "ageBands": [
+        "10-11",
+        "12-14"
+      ],
+      "onByDefault": false,
+      "icon": {
+        "path": "M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3.5 9h17M3.5 15h17M12 3c2.5 2.5 3.5 6 3.5 9s-1 6.5-3.5 9M12 3C9.5 5.5 8.5 9 8.5 12s1 6.5 3.5 9",
+        "tint": "#E3EAF1"
+      }
+    },
+    {
+      "id": "jobs-and-careers",
+      "name": "Jobs and Careers",
+      "blurb": "A day in the life of different jobs.",
+      "challenges": [
+        "Ask an adult what they do all day at work. What surprised you?",
+        "Pick a job you'd never heard of and find 3 facts about it."
+      ],
+      "ageBands": [
+        "10-11",
+        "12-14"
+      ],
+      "onByDefault": false,
+      "icon": {
+        "path": "M3 8h18v11H3zM9 8V5h6v3M3 13h18",
+        "tint": "#ECE9E0"
+      }
+    },
+    {
+      "id": "mysteries-and-puzzles",
+      "name": "Mysteries and Puzzles",
+      "blurb": "Riddles, logic and kid-safe mysteries.",
+      "challenges": [
+        "Write a riddle and test it on someone.",
+        "Hide a small object and leave 3 clues to find it."
+      ],
+      "ageBands": [
+        "10-11",
+        "12-14"
+      ],
+      "onByDefault": false,
+      "icon": {
+        "path": "M10 4a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM14.5 14.5L20 20",
+        "tint": "#E6E4EF"
+      }
+    },
+    {
+      "id": "dinosaurs-and-deep-time",
+      "name": "Dinosaurs and Deep Time",
+      "blurb": "Fossils and life long ago.",
+      "challenges": [
+        "Press a leaf or shell into play dough to make a 'fossil'.",
+        "Measure the length of a T. rex (12 metres) outside with steps."
+      ],
+      "ageBands": [
+        "10-11",
+        "12-14"
+      ],
+      "onByDefault": false,
+      "icon": {
+        "path": "M7 7l10 10M5 9a2 2 0 1 1 2-4 2 2 0 1 1 4 2M19 15a2 2 0 1 1-2 4 2 2 0 1 1-4-2",
+        "tint": "#EFE8DC"
+      }
     }
   ],
   "games": [

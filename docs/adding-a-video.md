@@ -54,6 +54,7 @@ and add an entry inside the `"videos": [ ... ]` list. Copy this and fill it in:
 ```json
 {
   "id": "yt:VIDEO_ID_HERE",
+  "type": "video",
   "source": "youtube",
   "channel": "yt:UC_CHANNEL_ID_FROM_THE_CHANNEL_FILE",
   "title": "Calm title, about 8 words",
@@ -76,6 +77,7 @@ Put a comma between entries. What each field means:
 | Field | What to put |
 | --- | --- |
 | `id` | `yt:` plus the 11-character video ID |
+| `type` | Always `video` for now. Audio, read-alongs and live events come later |
 | `channel` | The `id` from the channel's file in `catalog/channels/` |
 | `title` | A calm title for kids, not the clickbait one. At most 60 characters |
 | `summary` | One plain sentence about what happens in the video |
@@ -106,8 +108,19 @@ Fix it in the same pull request until the checks pass. Merging the pull request 
 
 `catalog/samples/` holds placeholder videos (ids like `yt:SAMPLE-space-1`, marked `"sample": true`)
 that play a stand-in player instead of YouTube. Real tablets never see them. The browser tests and
-offline previews use them, by building with `VITE_SAMPLE_CATALOG=true`. A new room needs a sample
-channel and at least two sample videos there too.
+offline previews use them, by building with `VITE_SAMPLE_CATALOG=true`. A room the tests use needs
+at least 8 sample videos rated `10+`, or it stays hidden like any room with too few videos.
+
+## Rooms
+
+Rooms are data: add or change one in `catalog/rooms.json` and the app picks it up, with no code
+change. Each room has a name, a one-line `blurb` (read aloud to kids), a few off-screen
+`challenges`, the `ageBands` it suits, whether it is `onByDefault`, and an icon drawn as an SVG path
+on a 24×24 grid with a soft `tint`.
+
+- Parents turn on up to 9 rooms. A new tablet starts with the `onByDefault` rooms for its age band.
+- A room stays hidden from a kid until it has 8 videos they could watch (their age, depth and
+  games settings count). Set `minItemsToShow` to change that for one room.
 
 ## Adding a channel
 

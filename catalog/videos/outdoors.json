@@ -4,6 +4,7 @@
   "videos": [
     {
       "id": "yt:P73REgj-3UE",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCAL3JXZSzSm8AlZyD3nQdBA",
       "title": "Building a hut with a tiled roof",
@@ -26,6 +27,7 @@
     },
     {
       "id": "yt:ZEl-Y1NvBVI",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCAL3JXZSzSm8AlZyD3nQdBA",
       "title": "Making a pump drill by hand",
@@ -48,6 +50,7 @@
     },
     {
       "id": "yt:SLoukoBs8TE",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCAL3JXZSzSm8AlZyD3nQdBA",
       "title": "Making a bow and arrow by hand",
@@ -70,6 +73,7 @@
     },
     {
       "id": "yt:138djJZRkdY",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCfpCQ89W9wjkHc8J_6eTbBg",
       "title": "A Nerf battle in a giant block fort",
@@ -91,6 +95,7 @@
     },
     {
       "id": "yt:ELmtrn0krCU",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCfpCQ89W9wjkHc8J_6eTbBg",
       "title": "A huge Nerf battle",
@@ -112,6 +117,7 @@
     },
     {
       "id": "yt:XJ8cjTOasxA",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCfpCQ89W9wjkHc8J_6eTbBg",
       "title": "Camping with no gear and hunting dinner",
@@ -133,6 +139,7 @@
     },
     {
       "id": "yt:Ae2CojnvNwg",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCiLW00N3_Qe5yazpDk8xxjA",
       "title": "Crabbing and fishing in Alaska",
@@ -155,6 +162,7 @@
     },
     {
       "id": "yt:AvZPW4N12D0",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCiLW00N3_Qe5yazpDk8xxjA",
       "title": "Three days fishing from the shore",
@@ -177,6 +185,7 @@
     },
     {
       "id": "yt:tHLsiHvOPto",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCiLW00N3_Qe5yazpDk8xxjA",
       "title": "Sledding and camping in the mountains",
@@ -199,6 +208,7 @@
     },
     {
       "id": "yt:WmYCUljsrDg",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCIMXKin1fXXCeq2UJePJEog",
       "title": "One person builds a log cabin",
@@ -221,6 +231,7 @@
     },
     {
       "id": "yt:wtw9fjrgtDM",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCIMXKin1fXXCeq2UJePJEog",
       "title": "Building a log sauna by hand",
@@ -243,6 +254,7 @@
     },
     {
       "id": "yt:Qb7dPpDDgq8",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCIMXKin1fXXCeq2UJePJEog",
       "title": "Christmas at a cabin in the woods",
@@ -264,6 +276,7 @@
     },
     {
       "id": "yt:E_GVQDQjbUw",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCmor-2SRB1E9dHMbcr397_Q",
       "title": "How an igloo keeps you warm",
@@ -286,6 +299,7 @@
     },
     {
       "id": "yt:-Ogv5_xT6S4",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCmor-2SRB1E9dHMbcr397_Q",
       "title": "Why more layers can make you colder",
@@ -308,6 +322,7 @@
     },
     {
       "id": "yt:aPxddfPf5UQ",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCmor-2SRB1E9dHMbcr397_Q",
       "title": "How to sleep well outdoors",
@@ -329,6 +344,7 @@
     },
     {
       "id": "yt:GzVqEL3-ZU4",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCWcHR3r4UTdEhKn9BUX72Gw",
       "title": "Building a log cabin in Alaska",
@@ -351,6 +367,7 @@
     },
     {
       "id": "yt:9LMO8T0MeRY",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCWcHR3r4UTdEhKn9BUX72Gw",
       "title": "Putting in an outdoor shower",
@@ -373,6 +390,7 @@
     },
     {
       "id": "yt:wdMmaWIC1tU",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCWcHR3r4UTdEhKn9BUX72Gw",
       "title": "Putting in a water well by hand",
@@ -395,6 +413,7 @@
     },
     {
       "id": "yt:6A5HY7hDeQA",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCpnuadQ_w3r6f4Q_NRlqd-w",
       "title": "A 60-mile hike alone in Iceland",
@@ -417,6 +436,7 @@
     },
     {
       "id": "yt:iMvgjOhdAl8",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCpnuadQ_w3r6f4Q_NRlqd-w",
       "title": "Hiking alone in Nepal",
@@ -439,6 +459,7 @@
     },
     {
       "id": "yt:LbTJan-zHjw",
+      "type": "video",
       "source": "youtube",
       "channel": "yt:UCpnuadQ_w3r6f4Q_NRlqd-w",
       "title": "Hiking alone in Kyrgyzstan",
