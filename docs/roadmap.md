@@ -23,6 +23,10 @@ and add a line to the decisions log if a decision was made along the way.
 - **Fill the rooms that are still thin.** Music, Sports, Jobs, World and Food have under 8 approved
   videos for at least one age band, so they stay hidden even when turned on. A room needs 8 so a kid
   can come back to it and still find something new.
+- **Fill the Draw Along room.** It needs 8 draw-along videos, each with its supplies listed, before
+  kids see it.
+- **Fill the Art room** with videos about artists, famous paintings and how art works. Its draw-along
+  videos belong in Draw Along now, so Art may have too few left to open; it starts off either way.
 - **Try AI help on the pending videos.** `pnpm ai-review` drafts notes from each video's metadata
   for a person to check ([how](adding-a-video.md#ai-help-with-reviewing)). It needs an Anthropic
   API key first, and a decision on who pays once it runs often.

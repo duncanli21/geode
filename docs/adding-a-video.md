@@ -234,6 +234,10 @@ on a 24×24 grid with a soft `tint`.
 - Parents turn on up to 12 rooms. A new tablet starts with the `onByDefault` rooms for its age band.
 - A room stays hidden from a kid until it has 8 videos they could watch (their age, depth and
   games settings count). Set `minItemsToShow` to change that for one room.
+- A room with `"followAlong": true` (Draw Along) is for videos a kid follows along with. Every
+  video in it must list its `supplies`; the app then shows a Get ready step before it, big Pause,
+  Back and Slower buttons below the player, and keeps paused time off the session clock (up to 45
+  minutes a session).
 
 ## Adding a channel
 
