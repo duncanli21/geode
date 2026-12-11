@@ -290,14 +290,14 @@
       "stimulation": "lively",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "rejected",
       "decided_by": [
         "add-video-tool",
         "ai-first-pass",
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Hidden on 2026-12-11 after the comment review (Claude Haiku read the top viewer comments): viewers say some questions and answers are about sex. Needs a person to watch it before it goes back."
+      "review_notes": "Hidden on 2026-12-11 after the comment review (Claude Haiku read the top viewer comments): viewers say some questions and answers are about sex. Rejected by the owner."
     },
     {
       "id": "yt:kUYzuAJeg3M",

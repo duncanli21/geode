@@ -28,8 +28,9 @@ The comments themselves were used only for this review and are not stored anywhe
 
 860 ok, 53 check, 0 remove. Of the 53:
 
-**7 hidden** (set back to pending) because the comments point to something in the video itself.
-Each needs a person to watch it before it goes back:
+**7 hidden** because the comments point to something in the video itself. The owner then put the
+three copyable stunts (the rocket, human bowling and the strawberry DNA) back, judging them fine, and
+rejected the other four:
 
 | Video | Why |
 | --- | --- |

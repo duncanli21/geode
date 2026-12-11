@@ -35,7 +35,7 @@ videos (crude jokes) and one on punishments in the Congo Free State (graphic cru
 
 On 2026-12-11 every approved video also went through a [comment review](review/2026-12-comment-review.md):
 Claude Haiku read the top viewer comments from YouTube's API, looking for signs of scary scenes,
-swearing, sexual content or stunts kids might copy. 7 videos were hidden until someone watches them.
+swearing, sexual content or stunts kids might copy. 7 videos were flagged; the owner rejected 4 and kept the 3 copyable stunts.
 
 ## What every video has passed
 
