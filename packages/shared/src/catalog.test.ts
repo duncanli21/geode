@@ -1,24 +1,7 @@
+// Which videos and rooms a kid can see, given the catalog and the parent's settings.
 import { describe, expect, it } from 'vitest';
-import { hashPin, isValidPin, makeSalt, verifyPin } from './pin';
 import { defaultRoomsFor, MAX_ROOMS_ON, roomItemCount, videosForRoom, visibleRooms } from './catalog';
 import type { Catalog, Room, VideoEntry } from './types';
-
-describe('PIN', () => {
-  it('accepts only 4 digits', () => {
-    expect(isValidPin('1234')).toBe(true);
-    expect(isValidPin('123')).toBe(false);
-    expect(isValidPin('12a4')).toBe(false);
-  });
-  it('stores a salted hash, not the PIN', async () => {
-    const salt = makeSalt();
-    const hash = await hashPin('4821', salt);
-    expect(hash).not.toContain('4821');
-    expect(hash).toHaveLength(64);
-    expect(await verifyPin('4821', salt, hash)).toBe(true);
-    expect(await verifyPin('4822', salt, hash)).toBe(false);
-    expect(await hashPin('4821', makeSalt())).not.toBe(hash);
-  });
-});
 
 const video = (over: Partial<VideoEntry>): VideoEntry => ({
   id: 'yt:x',
@@ -96,51 +79,6 @@ describe('which videos a kid can see', () => {
   });
 });
 
-describe('upgrading saved settings', () => {
-  it('turns sponsor skipping on for settings saved before it was the default', async () => {
-    const { defaultSettings, upgradeSettings, SETTINGS_VERSION } = await import('./defaults');
-    const d = defaultSettings(['space'], []);
-    // Settings saved before versions existed have no settingsVersion.
-    const { settingsVersion: _unused, ...rest } = d;
-    const old = { ...rest, skipSponsors: false };
-    const up = upgradeSettings(old, d);
-    expect(up.skipSponsors).toBe(true);
-    expect(up.settingsVersion).toBe(SETTINGS_VERSION);
-    // A parent who turns it off after the upgrade keeps it off.
-    expect(upgradeSettings({ ...up, skipSponsors: false }, d).skipSponsors).toBe(false);
-  });
-
-  it('moves a tablet on the old default colours (Calm) to Geode once, and keeps other picks', async () => {
-    const { defaultSettings, upgradeSettings } = await import('./defaults');
-    const d = defaultSettings(['space'], []);
-    expect(d.palette).toBe('geode');
-    expect(upgradeSettings({ ...d, palette: 'calm', settingsVersion: 3 }, d).palette).toBe('geode');
-    expect(upgradeSettings({ ...d, palette: 'ocean', settingsVersion: 3 }, d).palette).toBe('ocean');
-    // Picking Calm after the upgrade sticks.
-    expect(upgradeSettings({ ...d, palette: 'calm' }, d).palette).toBe('calm');
-  });
-
-  it('turns on rooms added since the settings were saved, but not rooms the parent turned off', async () => {
-    const { defaultSettings, upgradeSettings } = await import('./defaults');
-    const before = defaultSettings(['space', 'history'], []);
-    const parentTurnedOffHistory = { ...before, rooms: ['space'] };
-    const now = defaultSettings(['space', 'history', 'outdoors'], []);
-    const up = upgradeSettings(parentTurnedOffHistory, now);
-    expect(up.rooms).toEqual(['space', 'outdoors']);
-    expect(up.knownRooms).toEqual(['space', 'history', 'outdoors']);
-    // Turning the new room off sticks after the next load.
-    expect(upgradeSettings({ ...up, rooms: ['space'] }, now).rooms).toEqual(['space']);
-  });
-
-  it('treats settings from before version 3 as knowing the original six rooms', async () => {
-    const { defaultSettings, upgradeSettings } = await import('./defaults');
-    const six = ['engineering', 'space', 'animals', 'how-things-work', 'history', 'game-design'];
-    const { knownRooms: _k, settingsVersion: _v, ...old } = defaultSettings(six, []);
-    const up = upgradeSettings({ ...old, rooms: ['space'], settingsVersion: 2 }, defaultSettings([...six, 'outdoors'], []));
-    expect(up.rooms).toEqual(['space', 'outdoors']);
-  });
-});
-
 describe('which rooms a kid sees', () => {
   const many = (roomId: string, n: number) => Array.from({ length: n }, (_, i) => video({ id: `yt:${roomId}-${i}`, rooms: [roomId] }));
   const c: Catalog = {
@@ -170,16 +108,5 @@ describe('which rooms a kid sees', () => {
   it('starts each age band with its default rooms, at most 9', () => {
     expect(defaultRoomsFor(c, '10-11')).toEqual(['full', 'thin']);
     expect(defaultRoomsFor(c, '12-14')).toEqual(['full', 'thin', 'older']);
-  });
-});
-
-describe('upgrading saved settings with a full set of rooms', () => {
-  it('does not turn on a new room when 9 are already on', async () => {
-    const { defaultSettings, upgradeSettings } = await import('./defaults');
-    const nine = Array.from({ length: 9 }, (_, i) => `r${i}`);
-    const saved = defaultSettings(nine, []);
-    const up = upgradeSettings(saved, defaultSettings([...nine, 'new'], [], [...nine, 'new']));
-    expect(up.rooms).toEqual(nine);
-    expect(up.knownRooms).toContain('new');
   });
 });

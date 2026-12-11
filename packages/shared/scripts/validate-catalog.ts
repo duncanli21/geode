@@ -10,7 +10,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import Ajv2020 from 'ajv/dist/2020.js';
 import addFormats from 'ajv-formats';
-import { checkCatalogLinks, type LoadedCatalog } from '../src/catalog-checks';
+import { checkCatalogLinks, type LoadedCatalog } from '@geode/shared/tools';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(process.argv[2] ?? path.join(here, '../../../catalog'));

@@ -19,7 +19,7 @@ import {
   draftEntry,
   parseYouTubeLink,
   type ApiVideo,
-} from '../src/youtube-check';
+} from '@geode/shared/tools';
 import { localDay } from '../src/time';
 import type { Channel, RoomsFile, VideosFile } from '../src/types';
 

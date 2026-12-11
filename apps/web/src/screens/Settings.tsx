@@ -1,10 +1,11 @@
 import { useState, type ReactNode } from 'react';
-import { hashPin, LIMITS, makeSalt, type ReadingMode, type Settings } from '@geode/shared';
+import { LIMITS, type ReadingMode, type Settings } from '@geode/shared';
 import { catalog } from '../catalog';
 import { PALETTES } from '../palettes';
 import { RoomPicker } from '../components/RoomPicker';
 import { Icon } from '../components/Icon';
-import { PinPad } from '../components/PinPad';
+import { NewPinFlow } from '../components/NewPinFlow';
+import { AgeBandChoice } from '../components/AgeBandChoice';
 import { YouTubeNotice } from '../components/YouTubeNotice';
 import type { Usage } from '../db';
 
@@ -67,7 +68,7 @@ export function SettingsScreen({ settings: s, usage, onChange, onGiveBack, onLoc
   onAbout: () => void;
 }) {
   const set = <K extends keyof Settings>(k: K, v: Settings[K]) => onChange({ ...s, [k]: v });
-  const [changingPin, setChangingPin] = useState<null | { first?: string; error?: string }>(null);
+  const [changingPin, setChangingPin] = useState(false);
   const [pinSaved, setPinSaved] = useState(false);
   const [newPlayer, setNewPlayer] = useState('');
   const gamesRoom = catalog.rooms.find((r) => r.gamesRoom);
@@ -107,11 +108,7 @@ export function SettingsScreen({ settings: s, usage, onChange, onGiveBack, onLoc
       </Section>
 
       <Section title="Age and topics">
-        <div className="seg" role="group" aria-label="Age">
-          {([['10-11', '10 to 11'], ['12-14', '12 to 14']] as const).map(([band, label]) => (
-            <button key={band} type="button" aria-pressed={s.ageBand === band} onClick={() => set('ageBand', band)}>{label}</button>
-          ))}
-        </div>
+        <AgeBandChoice look="toggle" value={s.ageBand} onChoose={(band) => set('ageBand', band)} />
         <RoomPicker filters={s} rooms={s.rooms} onChange={(rooms) => set('rooms', rooms)} />
         <Select id="depth" label="Depth" value={s.depth} options={[['all', 'All'], ['intro-curious', 'Intro and Curious']]} onChange={(v) => set('depth', v)} />
         {gamesRoom && catalog.games.length ? (
@@ -201,25 +198,22 @@ export function SettingsScreen({ settings: s, usage, onChange, onGiveBack, onLoc
       <Section title="Device">
         {changingPin ? (
           <>
-            <PinPad
-              key={changingPin.first ? 'confirm' : 'first'}
-              label={changingPin.first ? 'Type the new PIN again' : 'Pick a new 4-digit PIN'}
-              error={changingPin.error}
-              onComplete={async (p) => {
-                if (!changingPin.first) return setChangingPin({ first: p });
-                if (p !== changingPin.first) return setChangingPin({ error: 'Those didn’t match. Try again.' });
-                const salt = makeSalt();
-                onChange({ ...s, pinSalt: salt, pinHash: await hashPin(p, salt) });
-                setChangingPin(null);
+            <NewPinFlow
+              pickLabel="Pick a new 4-digit PIN"
+              confirmLabel="Type the new PIN again"
+              mismatchError="Those didn’t match. Try again."
+              onDone={({ hash, salt }) => {
+                onChange({ ...s, pinSalt: salt, pinHash: hash });
+                setChangingPin(false);
                 setPinSaved(true);
               }}
             />
-            <button type="button" className="btn btn-quiet" onClick={() => setChangingPin(null)}>Cancel</button>
+            <button type="button" className="btn btn-quiet" onClick={() => setChangingPin(false)}>Cancel</button>
           </>
         ) : (
           <div className="field">
             <span>{pinSaved ? 'New PIN saved.' : 'PIN'}</span>
-            <button type="button" className="btn" onClick={() => { setPinSaved(false); setChangingPin({}); }}>Change PIN</button>
+            <button type="button" className="btn" onClick={() => { setPinSaved(false); setChangingPin(true); }}>Change PIN</button>
           </div>
         )}
         <button type="button" className="btn" onClick={onGuide}><Icon name="shield" size={18} /> Lockdown guide for iPad and Android</button>
