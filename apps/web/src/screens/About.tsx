@@ -1,5 +1,6 @@
 import { APP_NAME, SOURCE_URL } from '@geode/shared';
 import { Icon } from '../components/Icon';
+import { Logo } from '../components/Logo';
 import { YouTubeNotice } from '../components/YouTubeNotice';
 import { catalog } from '../catalog';
 
@@ -10,6 +11,7 @@ export function About({ onBack }: { onBack: () => void }) {
       <button type="button" className="btn btn-quiet" style={{ alignSelf: 'flex-start' }} onClick={onBack}>
         <Icon name="back" size={18} /> Back
       </button>
+      <Logo size={64} />
       <h1>About {APP_NAME}</h1>
       <section className="section">
         <h2>What it is</h2>

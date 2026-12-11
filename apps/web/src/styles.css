@@ -32,6 +32,12 @@
   font-size: 100%;
   color-scheme: light;
 }
+/* The logo's rim: dark on light screens, stone on dark ones. */
+.logo { color: #241c2e; flex-shrink: 0; }
+:root[data-theme='dark'] .logo { color: #ede6da; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) .logo { color: #ede6da; }
+}
 /* Each room sets --tint (light) and --tint-dark; the theme picks one. */
 .room-icon, .still { --room-tint: var(--tint); }
 :root[data-theme='dark'] .room-icon, :root[data-theme='dark'] .still { --room-tint: var(--tint-dark); }

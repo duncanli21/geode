@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { APP_NAME, defaultRoomsFor, defaultSettings, hashPin, makeSalt, type AgeBand, type Settings } from '@geode/shared';
 import { allRoomIds, catalog, defaultGames } from '../catalog';
+import { Logo } from '../components/Logo';
 import { PinPad } from '../components/PinPad';
 import { Icon } from '../components/Icon';
 import { RoomPicker } from '../components/RoomPicker';
@@ -29,6 +30,7 @@ export function Setup({ onDone, onGuide }: { onDone: (s: Settings) => void; onGu
       <main className="screen narrow parent">
         {header}
         <div className="col gap-8">
+          <Logo size={64} />
           <h1>Welcome to {APP_NAME}</h1>
           <p className="muted">Three quick steps, then hand it to your kid. First, pick a PIN only you know. It keeps settings locked.</p>
         </div>
