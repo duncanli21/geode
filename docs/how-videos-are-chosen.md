@@ -27,7 +27,9 @@ On 2026-12-11 the owner took out the main CrashCourse channel (made for high sch
 students, so older than Geode's 10 to 14) and the First Opium War video (the drug trade). That
 removed 4 approved videos. A scan of every approved video's YouTube title and description for
 words about drugs and alcohol found nothing else on those topics. Crash Course Kids is a separate
-channel and stays.
+channel and stays. Three Smithsonian Channel clips about royal money and gossip were taken out of
+History too, and four videos still waiting for a decision were rejected: three OverSimplified
+videos (crude jokes) and one on punishments in the Congo Free State (graphic cruelty).
 
 ## What every video has passed
 
