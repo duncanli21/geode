@@ -89,6 +89,699 @@
       ],
       "decided_at": "2026-12-10",
       "sample": true
+    },
+    {
+      "id": "yt:5Mh3o886qpg",
+      "source": "youtube",
+      "channel": "yt:UCdp4_l1vPmpN-gDbUwhaRUQ",
+      "title": "How a phone stores your photos",
+      "summary": "A 3D animated tour inside a solid-state drive, showing how tiny cells hold the data on your phone.",
+      "duration_s": 1075,
+      "rooms": [
+        "how-things-work"
+      ],
+      "age_fit": "12+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:SAaESb4wTCM",
+      "source": "youtube",
+      "channel": "yt:UCdp4_l1vPmpN-gDbUwhaRUQ",
+      "title": "How a computer mouse knows you moved it",
+      "summary": "Animations show the light, camera and chip inside an optical mouse that track every movement.",
+      "duration_s": 724,
+      "rooms": [
+        "how-things-work"
+      ],
+      "age_fit": "12+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:9DnnxvS6BBQ",
+      "source": "youtube",
+      "channel": "yt:UCdp4_l1vPmpN-gDbUwhaRUQ",
+      "title": "How electron microscopes see atoms",
+      "summary": "How electron microscopes use beams of electrons to take pictures of things far too small for light.",
+      "duration_s": 1194,
+      "rooms": [
+        "how-things-work"
+      ],
+      "age_fit": "12+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:PenTzO3t2T8",
+      "source": "youtube",
+      "channel": "yt:UCj7mQxv2dAm6mhyx8-kb5Xw",
+      "title": "Emily's flight to space",
+      "summary": "Engineer Emily Calandrelli shares her trip to space on a Blue Origin rocket.",
+      "duration_s": 963,
+      "rooms": [
+        "how-things-work"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:MjBBWqeB5ko",
+      "source": "youtube",
+      "channel": "yt:UCj7mQxv2dAm6mhyx8-kb5Xw",
+      "title": "Make a bubble that won't pop",
+      "summary": "A simple kitchen experiment for a bubble that lasts far longer than usual.",
+      "duration_s": 369,
+      "rooms": [
+        "how-things-work"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:sRXpz3_FPJo",
+      "source": "youtube",
+      "channel": "yt:UCj7mQxv2dAm6mhyx8-kb5Xw",
+      "title": "Rainbow bouncy eggs",
+      "summary": "Soaking eggs in vinegar removes the shell and leaves a bouncy, see-through egg.",
+      "duration_s": 488,
+      "rooms": [
+        "how-things-work"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:SdL55HWNPRM",
+      "source": "youtube",
+      "channel": "yt:UCbsfyGlrjrKQC0gbzK0-EiA",
+      "title": "How a tank works inside",
+      "summary": "A 3D animation of the engine, tracks and parts inside a battle tank.",
+      "duration_s": 589,
+      "rooms": [
+        "how-things-work"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:CWulQ1ZSE3c",
+      "source": "youtube",
+      "channel": "yt:UCbsfyGlrjrKQC0gbzK0-EiA",
+      "title": "How an electric motor spins",
+      "summary": "A 3D animation showing how electricity and magnets make a motor turn.",
+      "duration_s": 541,
+      "rooms": [
+        "how-things-work"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:cFBRawYov00",
+      "source": "youtube",
+      "channel": "yt:UCbsfyGlrjrKQC0gbzK0-EiA",
+      "title": "Inside the Space Shuttle",
+      "summary": "A 3D tour of the inside of the Space Shuttle orbiter and how it worked.",
+      "duration_s": 761,
+      "rooms": [
+        "how-things-work"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:IrdYueB9pY4",
+      "source": "youtube",
+      "channel": "yt:UCFhXFikryT4aFcLkLw2LBLA",
+      "title": "What mercury does to aluminium",
+      "summary": "Adding mercury to aluminium lets the metal crumble as it reacts with the air.",
+      "duration_s": 530,
+      "rooms": [
+        "how-things-work"
+      ],
+      "age_fit": "12+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:ZiWlthrtneU",
+      "source": "youtube",
+      "channel": "yt:UCFhXFikryT4aFcLkLw2LBLA",
+      "title": "All about mercury, the liquid metal",
+      "summary": "The history and properties of mercury, the metal that is liquid at room temperature.",
+      "duration_s": 726,
+      "rooms": [
+        "how-things-work"
+      ],
+      "age_fit": "12+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:araeHtN_3Lk",
+      "source": "youtube",
+      "channel": "yt:UCFhXFikryT4aFcLkLw2LBLA",
+      "title": "Pulling DNA out of strawberries",
+      "summary": "A chemist extracts DNA from strawberries with simple supplies, then tastes it.",
+      "duration_s": 738,
+      "rooms": [
+        "how-things-work"
+      ],
+      "age_fit": "12+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:oIkhgagvrjI",
+      "source": "youtube",
+      "channel": "yt:UCoxcjq-8xIDTYp3uz647V5A",
+      "title": "Why YouTube views used to stop at 301",
+      "summary": "The story behind an old YouTube glitch that froze view counts.",
+      "duration_s": 588,
+      "rooms": [
+        "how-things-work"
+      ],
+      "age_fit": "12+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:wBU9N35ZHIw",
+      "source": "youtube",
+      "channel": "yt:UCoxcjq-8xIDTYp3uz647V5A",
+      "title": "A clever way to cut a cake",
+      "summary": "A cake-cutting trick from 1906 that keeps the leftover cake fresh.",
+      "duration_s": 309,
+      "rooms": [
+        "how-things-work"
+      ],
+      "age_fit": "12+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:w-I6XTVZXww",
+      "source": "youtube",
+      "channel": "yt:UCoxcjq-8xIDTYp3uz647V5A",
+      "title": "Adding all numbers gives -1/12?",
+      "summary": "A surprising maths result about adding up every whole number.",
+      "duration_s": 470,
+      "rooms": [
+        "how-things-work"
+      ],
+      "age_fit": "12+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:JFFhD5HeByM",
+      "source": "youtube",
+      "channel": "yt:UC7DdEm33SyaTDtWYGO2CwdA",
+      "title": "How the desert's moving rocks move",
+      "summary": "Scientists finally explain how rocks slide across a dry lake bed on their own.",
+      "duration_s": 869,
+      "rooms": [
+        "how-things-work"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:pnbJEg9r1o8",
+      "source": "youtube",
+      "channel": "yt:UC7DdEm33SyaTDtWYGO2CwdA",
+      "title": "A strange vortex in a pool",
+      "summary": "A spinning vortex you can make in a sunny pool with a plate.",
+      "duration_s": 243,
+      "rooms": [
+        "how-things-work"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:PCuyCJocJWg",
+      "source": "youtube",
+      "channel": "yt:UC7DdEm33SyaTDtWYGO2CwdA",
+      "title": "How scientists make antimatter",
+      "summary": "A visit to the CERN factory that makes antimatter, the rarest material on Earth.",
+      "duration_s": 690,
+      "rooms": [
+        "how-things-work"
+      ],
+      "age_fit": "10+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:ckSoDW2-wrc",
+      "source": "youtube",
+      "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
+      "title": "The five most dangerous chemicals",
+      "summary": "A look at five of the most dangerous chemicals on Earth.",
+      "duration_s": 645,
+      "rooms": [
+        "how-things-work"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "lively",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:AxhObEpZcp0",
+      "source": "youtube",
+      "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
+      "title": "Seven mysteries of the deep ocean",
+      "summary": "Seven questions about the deep sea that scientists still can't answer.",
+      "duration_s": 631,
+      "rooms": [
+        "how-things-work"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:LK5cPn6eGbc",
+      "source": "youtube",
+      "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
+      "title": "The sharpest object can't cut anything",
+      "summary": "Why the sharpest thing ever made, a needle one atom wide, is useless for cutting.",
+      "duration_s": 692,
+      "rooms": [
+        "how-things-work"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:kxLoycj4pJY",
+      "source": "youtube",
+      "channel": "yt:UC6107grRI4m0o2-emgoDnAA",
+      "title": "Tattooing in slow motion",
+      "summary": "Slow-motion footage of a tattoo needle going into skin.",
+      "duration_s": 399,
+      "rooms": [
+        "how-things-work"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:QJ9lNRAjTQM",
+      "source": "youtube",
+      "channel": "yt:UC6107grRI4m0o2-emgoDnAA",
+      "title": "How Houdini died",
+      "summary": "Slow-motion tests of the punches that may have caused Houdini's death.",
+      "duration_s": 404,
+      "rooms": [
+        "how-things-work"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:MFzDaBzBlL0",
+      "source": "youtube",
+      "channel": "yt:UC6107grRI4m0o2-emgoDnAA",
+      "title": "The backwards brain bicycle",
+      "summary": "Learning to ride a bike that steers the opposite way shows how brains learn.",
+      "duration_s": 478,
+      "rooms": [
+        "how-things-work"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:jJL0XoNBaac",
+      "source": "youtube",
+      "channel": "yt:UCEIwxahdLz7bap-VDs9h35A",
+      "title": "The assassin's teapot",
+      "summary": "How an old trick teapot pours different drinks from one spout.",
+      "duration_s": 552,
+      "rooms": [
+        "how-things-work"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:wCxRHueX6jQ",
+      "source": "youtube",
+      "channel": "yt:UCEIwxahdLz7bap-VDs9h35A",
+      "title": "A spiral pump that lifts water high",
+      "summary": "How a spinning coil pump uses trapped air to push water uphill.",
+      "duration_s": 725,
+      "rooms": [
+        "how-things-work"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:DAUl6upA3q4",
+      "source": "youtube",
+      "channel": "yt:UCEIwxahdLz7bap-VDs9h35A",
+      "title": "A material that heals itself",
+      "summary": "A polymer that sticks back together after it's cut.",
+      "duration_s": 588,
+      "rooms": [
+        "how-things-work"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:9Bqg-6nzkzw",
+      "source": "youtube",
+      "channel": "yt:UC1VLQPn9cYSqx8plbk9RxxQ",
+      "title": "Can you fill a Klein bottle?",
+      "summary": "A trick for filling a bottle with no inside or outside, and why it has no volume.",
+      "duration_s": 421,
+      "rooms": [
+        "how-things-work"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:ZPw9dSV6y2c",
+      "source": "youtube",
+      "channel": "yt:UC1VLQPn9cYSqx8plbk9RxxQ",
+      "title": "Making an ant think it was dead",
+      "summary": "A chemical that ants use to mark their dead makes a living ant get carried away.",
+      "duration_s": 464,
+      "rooms": [
+        "how-things-work"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:rvVF5QWSYF4",
+      "source": "youtube",
+      "channel": "yt:UC1VLQPn9cYSqx8plbk9RxxQ",
+      "title": "The shape that always rolls upright",
+      "summary": "A gömböc always rights itself, no matter how you set it down.",
+      "duration_s": 302,
+      "rooms": [
+        "how-things-work"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:uxPdPpi5W4o",
+      "source": "youtube",
+      "channel": "yt:UCHnyfMqiRRG1u-2MsSQLbXA",
+      "title": "Why 96 million balls cover a reservoir",
+      "summary": "A boat trip through millions of floating black balls to find out what they're for.",
+      "duration_s": 727,
+      "rooms": [
+        "how-things-work"
+      ],
+      "age_fit": "12+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:AeJ9q45PfD0",
+      "source": "youtube",
+      "channel": "yt:UCHnyfMqiRRG1u-2MsSQLbXA",
+      "title": "The world's lightest solid",
+      "summary": "Aerogel is so light it's mostly air, yet it insulates well enough for Mars missions.",
+      "duration_s": 722,
+      "rooms": [
+        "how-things-work"
+      ],
+      "age_fit": "12+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:GcdB5bFwio4",
+      "source": "youtube",
+      "channel": "yt:UCHnyfMqiRRG1u-2MsSQLbXA",
+      "title": "Waterproofing a hand with aerogel",
+      "summary": "Experiments with aerogel powder that make skin repel water.",
+      "duration_s": 742,
+      "rooms": [
+        "how-things-work"
+      ],
+      "age_fit": "12+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
     }
   ]
 }

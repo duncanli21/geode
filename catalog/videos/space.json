@@ -89,6 +89,258 @@
       ],
       "decided_at": "2026-12-10",
       "sample": true
+    },
+    {
+      "id": "yt:cIQ36Kt7UVg",
+      "source": "youtube",
+      "channel": "yt:UC6uKrU_WqJ1R2HMTY3LIx5Q",
+      "title": "Talking with a rocket company founder",
+      "summary": "An interview about the Starship rocket with the head of SpaceX.",
+      "duration_s": 1026,
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:0MaeHNU2660",
+      "source": "youtube",
+      "channel": "yt:UC6uKrU_WqJ1R2HMTY3LIx5Q",
+      "title": "Why new rockets dropped abort towers",
+      "summary": "How rocket crews escape if something goes wrong, and why the designs changed.",
+      "duration_s": 1168,
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:LogE40_wR9k",
+      "source": "youtube",
+      "channel": "yt:UC6uKrU_WqJ1R2HMTY3LIx5Q",
+      "title": "Why Starship is made of steel",
+      "summary": "Why SpaceX switched from carbon fibre to stainless steel for its biggest rocket.",
+      "duration_s": 984,
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:BtN-goy9VOY",
+      "source": "youtube",
+      "channel": "yt:UCsXVk37bltHxD1rDPwtNM8Q",
+      "title": "The coronavirus explained",
+      "summary": "An animated explainer from early 2020 about the coronavirus.",
+      "duration_s": 515,
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "12+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:zQGOcOUBi6s",
+      "source": "youtube",
+      "channel": "yt:UCsXVk37bltHxD1rDPwtNM8Q",
+      "title": "How the immune system fights bacteria",
+      "summary": "An animated look at how the body's defence cells find and fight bacteria.",
+      "duration_s": 469,
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "12+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:9tbxDgcv74c",
+      "source": "youtube",
+      "channel": "yt:UCsXVk37bltHxD1rDPwtNM8Q",
+      "title": "A nuclear bomb in the deepest ocean",
+      "summary": "A thought experiment about what would happen if a nuclear bomb went off in the Marianas Trench.",
+      "duration_s": 363,
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "12+",
+      "depth": "curious",
+      "stimulation": "lively",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:zsJpUCWfyPE",
+      "source": "youtube",
+      "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
+      "title": "A Space Shuttle launch",
+      "summary": "Space Shuttle Atlantis launches its crew toward the International Space Station.",
+      "duration_s": 692,
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:_T8cn2J13-4",
+      "source": "youtube",
+      "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
+      "title": "How we are going back to the Moon",
+      "summary": "NASA explains its Artemis plan to return people to the Moon.",
+      "duration_s": 331,
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:MdvoA-sjs0A",
+      "source": "youtube",
+      "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
+      "title": "Apollo 13: Houston, we've had a problem",
+      "summary": "How the Apollo 13 crew and mission control got the astronauts home after an explosion.",
+      "duration_s": 421,
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:CxBtZmyPzVA",
+      "source": "youtube",
+      "channel": "yt:UCxzC4EngIsMrPmbm6Nxvb-A",
+      "title": "The Titan submersible wreckage",
+      "summary": "Analysis of the wreckage from the Titan submersible accident.",
+      "duration_s": 1041,
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "12+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:tNMnDrLCW60",
+      "source": "youtube",
+      "channel": "yt:UCxzC4EngIsMrPmbm6Nxvb-A",
+      "title": "A physics glitch in a space game",
+      "summary": "An old glitch in Kerbal Space Program.",
+      "duration_s": 788,
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "12+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:JAczd3mt3X0",
+      "source": "youtube",
+      "channel": "yt:UCxzC4EngIsMrPmbm6Nxvb-A",
+      "title": "Can you throw a rocket into space?",
+      "summary": "Whether a giant spinning launcher could fling rockets toward space.",
+      "duration_s": 668,
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "12+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
     }
   ]
 }

@@ -90,6 +90,265 @@
       ],
       "decided_at": "2026-12-10",
       "sample": true
+    },
+    {
+      "id": "yt:7L8vAGGitr8",
+      "source": "youtube",
+      "channel": "yt:UCqJ-Xo29CKyLTjn6z2XwYAw",
+      "title": "How designers protect players from themselves",
+      "summary": "Why game designers nudge players away from playing in ways that make a game less fun.",
+      "duration_s": 712,
+      "rooms": [
+        "game-design"
+      ],
+      "age_fit": "12+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:8geGHbWIMXA",
+      "source": "youtube",
+      "channel": "yt:UCqJ-Xo29CKyLTjn6z2XwYAw",
+      "title": "What makes a game feel real",
+      "summary": "How one game uses small details to make its world feel believable.",
+      "duration_s": 855,
+      "rooms": [
+        "game-design"
+      ],
+      "age_fit": "12+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:dwI5b-wRLic",
+      "source": "youtube",
+      "channel": "yt:UCqJ-Xo29CKyLTjn6z2XwYAw",
+      "title": "Two kinds of randomness in games",
+      "summary": "The difference between luck that happens before you act and luck after, and why it matters.",
+      "duration_s": 1158,
+      "rooms": [
+        "game-design"
+      ],
+      "age_fit": "12+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11",
+      "game": "minecraft"
+    },
+    {
+      "id": "yt:BlkmrwqttJs",
+      "source": "youtube",
+      "channel": "yt:UCR9Gcq0CMm6YgTzsDxAxjOQ",
+      "title": "Kind pranks to play on friends in Minecraft",
+      "summary": "Grian shares friendly Minecraft tricks, with rules about not upsetting anyone.",
+      "duration_s": 1007,
+      "rooms": [
+        "game-design"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "lively",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11",
+      "game": "minecraft"
+    },
+    {
+      "id": "yt:L-QDus6rq6Y",
+      "source": "youtube",
+      "channel": "yt:UCR9Gcq0CMm6YgTzsDxAxjOQ",
+      "title": "101 Minecraft building tips",
+      "summary": "A long list of quick ideas for building better things in Minecraft.",
+      "duration_s": 1048,
+      "rooms": [
+        "game-design"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "lively",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11",
+      "game": "minecraft"
+    },
+    {
+      "id": "yt:HUzggMjVze8",
+      "source": "youtube",
+      "channel": "yt:UCR9Gcq0CMm6YgTzsDxAxjOQ",
+      "title": "Common Minecraft building mistakes",
+      "summary": "Grian shows building mistakes people often make in Minecraft and how to fix them.",
+      "duration_s": 732,
+      "rooms": [
+        "game-design"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "lively",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11",
+      "game": "minecraft"
+    },
+    {
+      "id": "yt:_d3jk-xD7eI",
+      "source": "youtube",
+      "channel": "yt:UChFur_NwVSbUozOcF_F2kMg",
+      "title": "Building a high-security Minecraft house",
+      "summary": "Mumbo builds a Minecraft house full of redstone security gadgets.",
+      "duration_s": 813,
+      "rooms": [
+        "game-design"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "lively",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11",
+      "game": "minecraft"
+    },
+    {
+      "id": "yt:8H3NuWeHAXY",
+      "source": "youtube",
+      "channel": "yt:UChFur_NwVSbUozOcF_F2kMg",
+      "title": "50 mistakes I make in Minecraft",
+      "summary": "Mumbo goes through silly mistakes he often makes while playing Minecraft.",
+      "duration_s": 894,
+      "rooms": [
+        "game-design"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "lively",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11",
+      "game": "minecraft"
+    },
+    {
+      "id": "yt:0uawGEzuA1E",
+      "source": "youtube",
+      "channel": "yt:UChFur_NwVSbUozOcF_F2kMg",
+      "title": "The fastest way to travel in Minecraft",
+      "summary": "Mumbo tests travel methods in Minecraft to find the quickest one.",
+      "duration_s": 745,
+      "rooms": [
+        "game-design"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "lively",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11",
+      "game": "minecraft"
+    },
+    {
+      "id": "yt:I0-izyq6q5s",
+      "source": "youtube",
+      "channel": "yt:UCmtyQOKKmrMVaKuRXz02jbQ",
+      "title": "How computers remember",
+      "summary": "Building computer memory from simple logic: latches, flip-flops and registers.",
+      "duration_s": 1172,
+      "rooms": [
+        "game-design"
+      ],
+      "age_fit": "12+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:QZwneRb-zqA",
+      "source": "youtube",
+      "channel": "yt:UCmtyQOKKmrMVaKuRXz02jbQ",
+      "title": "Exploring how computers work",
+      "summary": "Logic gates and binary, built up step by step into the basics of a computer.",
+      "duration_s": 1092,
+      "rooms": [
+        "game-design"
+      ],
+      "age_fit": "12+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:PGk0rnyTa1U",
+      "source": "youtube",
+      "channel": "yt:UCmtyQOKKmrMVaKuRXz02jbQ",
+      "title": "Making a small game in a week",
+      "summary": "Sebastian builds and finishes a small game about vacuuming in one week.",
+      "duration_s": 1071,
+      "rooms": [
+        "game-design"
+      ],
+      "age_fit": "12+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
     }
   ]
 }

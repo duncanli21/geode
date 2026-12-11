@@ -1,0 +1,119 @@
+/**
+ * Finds candidate videos for channels already in the catalog and adds them as *pending* entries
+ * for a person to review. For each channel it takes the most-watched videos between 4 and 20
+ * minutes long, runs the same checks as the add-a-video tool, and keeps the first few that pass.
+ *
+ *   YOUTUBE_API_KEY=... pnpm shortlist                          # every real channel, 3 each
+ *   YOUTUBE_API_KEY=... pnpm shortlist --per-channel 5 --channel yt:UC...
+ *   YOUTUBE_API_KEY=... pnpm shortlist --report out.json        # also save titles and descriptions
+ *
+ * Costs about 101 API units per channel (a search is 100). The free daily quota is 10,000.
+ */
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { checkVideo, draftEntry, type ApiVideo } from '../src/youtube-check';
+import { localDay } from '../src/time';
+import type { Channel, RoomsFile, VideoEntry, VideosFile } from '../src/types';
+
+const API = 'https://youtube.googleapis.com/youtube/v3';
+const here = path.dirname(fileURLToPath(import.meta.url));
+const catalog = path.resolve(here, '../../../catalog');
+
+const argv = process.argv.slice(2);
+const opt = (name: string) => {
+  const i = argv.indexOf(name);
+  return i >= 0 ? argv[i + 1] : undefined;
+};
+const perChannel = Number(opt('--per-channel') ?? 3);
+const onlyChannel = opt('--channel');
+const reportFile = opt('--report');
+const key = process.env.YOUTUBE_API_KEY;
+if (!key) {
+  console.error('Set YOUTUBE_API_KEY to your YouTube Data API key first.');
+  process.exit(1);
+}
+
+async function youtube<T>(endpoint: string, params: Record<string, string>): Promise<T> {
+  const res = await fetch(`${API}/${endpoint}?${new URLSearchParams(params)}`, { headers: { 'X-Goog-Api-Key': key! } });
+  if (!res.ok) {
+    const body = (await res.json().catch(() => ({}))) as { error?: { message?: string } };
+    throw new Error(`YouTube said ${res.status}: ${body.error?.message ?? res.statusText}`);
+  }
+  return (await res.json()) as T;
+}
+
+const readJson = <T>(file: string): T => JSON.parse(fs.readFileSync(file, 'utf8')) as T;
+const writeJson = (file: string, data: unknown) => fs.writeFileSync(file, `${JSON.stringify(data, null, 2)}\n`);
+
+type ApiVideoFull = ApiVideo & { snippet?: ApiVideo['snippet'] & { description?: string; tags?: string[] } };
+
+async function main() {
+  const rooms = readJson<RoomsFile>(path.join(catalog, 'rooms.json'));
+  const gameRooms = new Set(rooms.rooms.filter((r) => r.gamesRoom).map((r) => r.id));
+  const channelsDir = path.join(catalog, 'channels');
+  const channels = fs
+    .readdirSync(channelsDir)
+    .filter((f) => f.endsWith('.json'))
+    .map((f) => readJson<Channel>(path.join(channelsDir, f)))
+    .filter((c) => !c.sample && c.trust_tier !== 'removed' && (!onlyChannel || c.id === onlyChannel));
+
+  const videosDir = path.join(catalog, 'videos');
+  const roomFiles = new Map<string, VideosFile>();
+  for (const f of fs.readdirSync(videosDir).filter((f) => f.endsWith('.json'))) {
+    roomFiles.set(f.replace(/\.json$/, ''), readJson<VideosFile>(path.join(videosDir, f)));
+  }
+  const known = new Set([...roomFiles.values()].flatMap((r) => r.videos.map((v) => v.id)));
+  const today = localDay(new Date());
+  const report: { room: string; channel: string; entry: VideoEntry; youtubeTitle: string; description: string }[] = [];
+
+  for (const channel of channels) {
+    const channelId = channel.id.replace(/^yt:/, '');
+    const room = channel.rooms[0]!;
+    const found = await youtube<{ items: { id: { videoId: string } }[] }>('search', {
+      part: 'id',
+      channelId,
+      type: 'video',
+      order: 'viewCount',
+      videoDuration: 'medium',
+      maxResults: '15',
+    });
+    const ids = found.items.map((i) => i.id.videoId).filter((id) => !known.has(`yt:${id}`));
+    if (!ids.length) continue;
+    const { items } = await youtube<{ items: ApiVideoFull[] }>('videos', {
+      part: 'snippet,contentDetails,status,liveStreamingDetails',
+      id: ids.join(','),
+    });
+    // videos.list doesn't keep the search order, so put it back (most watched first).
+    items.sort((a, b) => ids.indexOf(a.id) - ids.indexOf(b.id));
+    let kept = 0;
+    for (const v of items) {
+      if (kept >= perChannel) break;
+      const check = checkVideo(v, { id: v.id, shortsLink: false });
+      if (check.blockers.length || v.snippet?.channelId !== channelId) continue;
+      const entry = draftEntry(v, check, room, today);
+      if (channel.age_band === '12-14') entry.age_fit = '12+';
+      const text = `${v.snippet?.title ?? ''} ${v.snippet?.description ?? ''} ${(v.snippet?.tags ?? []).join(' ')}`;
+      if (gameRooms.has(room) && /minecraft/i.test(text)) entry.game = 'minecraft';
+      const file = roomFiles.get(room);
+      if (!file) throw new Error(`No videos file for room ${room}`);
+      file.videos.push(entry);
+      known.add(entry.id);
+      kept++;
+      report.push({
+        room,
+        channel: channel.name,
+        entry,
+        youtubeTitle: v.snippet?.title ?? '',
+        description: (v.snippet?.description ?? '').slice(0, 600),
+      });
+    }
+    console.log(`${channel.name}: ${kept} added`);
+  }
+
+  for (const [room, data] of roomFiles) writeJson(path.join(videosDir, `${room}.json`), data);
+  if (reportFile) writeJson(reportFile, report);
+  console.log(`\n${report.length} pending videos added. A person reviews each one before it can show.`);
+}
+
+await main();

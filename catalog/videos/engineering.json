@@ -89,6 +89,636 @@
       ],
       "decided_at": "2026-12-10",
       "sample": true
+    },
+    {
+      "id": "yt:ry32s-X5wBE",
+      "source": "youtube",
+      "channel": "yt:UC77s-P2jk9BGprZxf1T75VA",
+      "title": "Human bowling and collisions",
+      "summary": "A Class CrunchLabs lesson that uses giant bowling to explore what happens when things collide.",
+      "duration_s": 278,
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "lively",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:F_bZV7hdHMQ",
+      "source": "youtube",
+      "channel": "yt:UC77s-P2jk9BGprZxf1T75VA",
+      "title": "Building a maglev with magnets",
+      "summary": "A hands-on lesson about how magnets can lift and push a train without touching the track.",
+      "duration_s": 501,
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "lively",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:Syv7aVEdZZ0",
+      "source": "youtube",
+      "channel": "yt:UC77s-P2jk9BGprZxf1T75VA",
+      "title": "Maglev challenge with a guest",
+      "summary": "Class CrunchLabs and a guest test magnet-powered vehicles in a classroom-style challenge.",
+      "duration_s": 413,
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "lively",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:ZQy89tZ-mRU",
+      "source": "youtube",
+      "channel": "yt:UCp68_FLety0O-n9QU6phsgw",
+      "title": "A backyard bunker, five years later",
+      "summary": "Colin revisits the underground room he dug under his garden and shows how it has held up.",
+      "duration_s": 603,
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "12+",
+      "depth": "intro",
+      "stimulation": "lively",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:AshvBTw5Z84",
+      "source": "youtube",
+      "channel": "yt:UCp68_FLety0O-n9QU6phsgw",
+      "title": "A giant homemade hydraulic suit",
+      "summary": "Colin builds a 3-metre walking suit powered by hydraulics, mostly from second-hand parts.",
+      "duration_s": 278,
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "12+",
+      "depth": "intro",
+      "stimulation": "lively",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:KO25JYAaJC0",
+      "source": "youtube",
+      "channel": "yt:UCp68_FLety0O-n9QU6phsgw",
+      "title": "Finishing the underground garden room",
+      "summary": "The finished underground room Colin built beneath his garden shed, with its hidden entrance.",
+      "duration_s": 304,
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "12+",
+      "depth": "intro",
+      "stimulation": "lively",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:mm1NfUUCJgc",
+      "source": "youtube",
+      "channel": "yt:UCbNvfx3rYYxEopnRGxfu53Q",
+      "title": "A machine that makes a sandwich",
+      "summary": "Five small machines build a peanut butter sandwich and feed it to the inventor.",
+      "duration_s": 278,
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:RnNdyCbwzn0",
+      "source": "youtube",
+      "channel": "yt:UCbNvfx3rYYxEopnRGxfu53Q",
+      "title": "Guess where the ball goes",
+      "summary": "Six puzzle machines; guess which door the ball will reach before it runs.",
+      "duration_s": 269,
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:nORRgU8sGdE",
+      "source": "youtube",
+      "channel": "yt:UCbNvfx3rYYxEopnRGxfu53Q",
+      "title": "A machine that passes the salt",
+      "summary": "A chain-reaction machine carries salt from one end of a long table to the other.",
+      "duration_s": 267,
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:aZ4MKhqvz2w",
+      "source": "youtube",
+      "channel": "yt:UCRix1GJvSBNDpEFY561eSzw",
+      "title": "A bike built from a hand truck",
+      "summary": "Laura joins a BMX bike and a hand truck into a cargo bike.",
+      "duration_s": 280,
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:Y7JlwriI37g",
+      "source": "youtube",
+      "channel": "yt:UCRix1GJvSBNDpEFY561eSzw",
+      "title": "A boat motor powered by a drill",
+      "summary": "Laura builds a small boat motor that runs on a cordless drill.",
+      "duration_s": 506,
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:zjqWvpdNbms",
+      "source": "youtube",
+      "channel": "yt:UCRix1GJvSBNDpEFY561eSzw",
+      "title": "Building a small tabletop workbench",
+      "summary": "Laura builds a compact workbench that sits on a table for small projects.",
+      "duration_s": 388,
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:DPZzrlFCD_I",
+      "source": "youtube",
+      "channel": "yt:UCY1kMZp36IQSyNx_9h4mpCg",
+      "title": "Can you swim in a jelly pool?",
+      "summary": "Mark fills a pool with jelly to find out what swimming in it is really like.",
+      "duration_s": 628,
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "lively",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:My4RA5I0FKs",
+      "source": "youtube",
+      "channel": "yt:UCY1kMZp36IQSyNx_9h4mpCg",
+      "title": "Sand that acts like a liquid",
+      "summary": "Blowing air through sand makes it behave like water, and Mark builds a tub of it.",
+      "duration_s": 549,
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "lively",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:P4gNS0Iiu0Q",
+      "source": "youtube",
+      "channel": "yt:UCY1kMZp36IQSyNx_9h4mpCg",
+      "title": "A robot battle with trick-shot friends",
+      "summary": "Mark and a trick-shot group compete in a series of homemade robot challenges.",
+      "duration_s": 1140,
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "lively",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:bY1E2IkvQ3k",
+      "source": "youtube",
+      "channel": "yt:UCMOqf8ab-42UUQIdVoKwjlQ",
+      "title": "How groundwater flows around buildings",
+      "summary": "Tabletop demos of how water moves underground around dams and walls.",
+      "duration_s": 842,
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "10+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:e-DVIQPqS8E",
+      "source": "youtube",
+      "channel": "yt:UCMOqf8ab-42UUQIdVoKwjlQ",
+      "title": "How sinkholes form",
+      "summary": "How water wears away rock underground until the ground above collapses.",
+      "duration_s": 401,
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:HRx_dZawN44",
+      "source": "youtube",
+      "channel": "yt:UCMOqf8ab-42UUQIdVoKwjlQ",
+      "title": "The hidden engineering of landfills",
+      "summary": "How landfills are built to keep rubbish and its runoff away from water and soil.",
+      "duration_s": 1024,
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:P73REgj-3UE",
+      "source": "youtube",
+      "channel": "yt:UCAL3JXZSzSm8AlZyD3nQdBA",
+      "title": "Building a hut with a tiled roof",
+      "summary": "One person builds a hut with a fired clay tile roof using only handmade tools.",
+      "duration_s": 849,
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:ZEl-Y1NvBVI",
+      "source": "youtube",
+      "channel": "yt:UCAL3JXZSzSm8AlZyD3nQdBA",
+      "title": "Making a pump drill by hand",
+      "summary": "A spinning cord drill is upgraded to a pump drill, made from wood and stone.",
+      "duration_s": 504,
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:SLoukoBs8TE",
+      "source": "youtube",
+      "channel": "yt:UCAL3JXZSzSm8AlZyD3nQdBA",
+      "title": "Making a bow and arrow by hand",
+      "summary": "A bow and arrows made from wood and stone, then tested on a target.",
+      "duration_s": 354,
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:wk6Qr6OO5Xo",
+      "source": "youtube",
+      "channel": "yt:UCR1IuLEqb6UEA_zQ81kwXfg",
+      "title": "The engineering of the A-10 aircraft",
+      "summary": "How the A-10 attack plane was designed to fly low and survive damage.",
+      "duration_s": 987,
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "12+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:3hYSnyVLmGE",
+      "source": "youtube",
+      "channel": "yt:UCR1IuLEqb6UEA_zQ81kwXfg",
+      "title": "The engineering of the SR-71 Blackbird",
+      "summary": "How the fastest jet ever built handled the heat and speed of its flights.",
+      "duration_s": 1135,
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "12+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:saCdvAp5cow",
+      "source": "youtube",
+      "channel": "yt:UCR1IuLEqb6UEA_zQ81kwXfg",
+      "title": "How a small submarine beat a navy",
+      "summary": "How a quiet Swedish submarine slipped past a US Navy fleet in war games.",
+      "duration_s": 426,
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "12+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:u9pkjHWAZLs",
+      "source": "youtube",
+      "channel": "yt:UC3KEoMzNz8eYnwBC34RaKCQ",
+      "title": "Floating weightless for 7 minutes",
+      "summary": "Simone flies on a plane that dives to make everyone float for a few seconds at a time.",
+      "duration_s": 372,
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "12+",
+      "depth": "intro",
+      "stimulation": "lively",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:2VVRUckX5UU",
+      "source": "youtube",
+      "channel": "yt:UC3KEoMzNz8eYnwBC34RaKCQ",
+      "title": "48 hours in a pretend space capsule",
+      "summary": "Simone shuts herself in her bathroom for two days to practise living like an astronaut.",
+      "duration_s": 544,
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "12+",
+      "depth": "intro",
+      "stimulation": "lively",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:DCTNlh-3hKw",
+      "source": "youtube",
+      "channel": "yt:UC3KEoMzNz8eYnwBC34RaKCQ",
+      "title": "A coffee table made of 20,000 matches",
+      "summary": "Simone builds a coffee table from thousands of matches set in resin.",
+      "duration_s": 843,
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "12+",
+      "depth": "intro",
+      "stimulation": "lively",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:myO8fxhDRW0",
+      "source": "youtube",
+      "channel": "yt:UCj1VqrHhDte54oLgPG4xpuQ",
+      "title": "A basketball hoop that moves to catch",
+      "summary": "Shane builds a hoop that tracks the ball and moves so every shot goes in.",
+      "duration_s": 823,
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "10+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:_7vPNcnYWQ4",
+      "source": "youtube",
+      "channel": "yt:UCj1VqrHhDte54oLgPG4xpuQ",
+      "title": "Trying to build a lock no one can pick",
+      "summary": "Shane designs a new kind of lock and invites expert lock pickers to try it.",
+      "duration_s": 790,
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "10+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:1MkrNVic7pw",
+      "source": "youtube",
+      "channel": "yt:UCj1VqrHhDte54oLgPG4xpuQ",
+      "title": "A bow that aims itself at moving targets",
+      "summary": "Shane builds a robotic bow that tracks and hits flying targets.",
+      "duration_s": 1056,
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "10+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
     }
   ]
 }

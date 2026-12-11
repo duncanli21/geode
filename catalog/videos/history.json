@@ -89,6 +89,321 @@
       ],
       "decided_at": "2026-12-10",
       "sample": true
+    },
+    {
+      "id": "yt:6E9WU9TGrec",
+      "source": "youtube",
+      "channel": "yt:UCX6b17PVsYBQ0ip5gyeme-Q",
+      "title": "Spain, Native Americans and early America",
+      "summary": "A fast lesson on how Spanish explorers and Native American nations met, and how that story gets told.",
+      "duration_s": 680,
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "12+",
+      "depth": "deep",
+      "stimulation": "lively",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:TG55ErfdaeY",
+      "source": "youtube",
+      "channel": "yt:UCX6b17PVsYBQ0ip5gyeme-Q",
+      "title": "How Christianity began and spread",
+      "summary": "A history lesson on how Christianity grew out of Judaism and spread through the Roman Empire.",
+      "duration_s": 697,
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "12+",
+      "depth": "deep",
+      "stimulation": "lively",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:lTTvKwCylFY",
+      "source": "youtube",
+      "channel": "yt:UCX6b17PVsYBQ0ip5gyeme-Q",
+      "title": "The French Revolution",
+      "summary": "A fast lesson on why the French Revolution happened and how it differed from the American one.",
+      "duration_s": 714,
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "12+",
+      "depth": "deep",
+      "stimulation": "lively",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:r1-OC_4cx_o",
+      "source": "youtube",
+      "channel": "yt:UCCODtTcd5M1JavPCOr_Uydg",
+      "title": "Catherine the Great, part 1",
+      "summary": "An animated story of the lonely girl who grew up to rule Russia as Catherine the Great.",
+      "duration_s": 498,
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "12+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:fgQahGsYokU",
+      "source": "youtube",
+      "channel": "yt:UCCODtTcd5M1JavPCOr_Uydg",
+      "title": "The First Opium War, part 1",
+      "summary": "How a trade imbalance between Britain and China led toward war.",
+      "duration_s": 465,
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "12+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:EbBHk_zLTmY",
+      "source": "youtube",
+      "channel": "yt:UCCODtTcd5M1JavPCOr_Uydg",
+      "title": "Rome and the First Punic War",
+      "summary": "An animated story of how Rome and Carthage went to war over Sicily.",
+      "duration_s": 553,
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "12+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:H5K4tq-9osc",
+      "source": "youtube",
+      "channel": "yt:UC22BdTgxefuvUivrjesETjg",
+      "title": "Why Russia owns Kaliningrad",
+      "summary": "A short animated history of how a German city became part of Russia.",
+      "duration_s": 240,
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:obzqMCu8vGs",
+      "source": "youtube",
+      "channel": "yt:UC22BdTgxefuvUivrjesETjg",
+      "title": "World War One in ten minutes",
+      "summary": "A quick look at the alliances and decisions that led to the First World War.",
+      "duration_s": 600,
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:uifyFUL22PA",
+      "source": "youtube",
+      "channel": "yt:UC22BdTgxefuvUivrjesETjg",
+      "title": "The British Empire after America",
+      "summary": "How the British Empire grew after losing its American colonies.",
+      "duration_s": 600,
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:_uk_6vfqwTA",
+      "source": "youtube",
+      "channel": "yt:UCNIuvl7V8zACPpTmmNIqP2A",
+      "title": "World War Two, part 1",
+      "summary": "A comic animated history of how World War Two started.",
+      "duration_s": 826,
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "12+",
+      "depth": "curious",
+      "stimulation": "lively",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:I79TpDe3t2g",
+      "source": "youtube",
+      "channel": "yt:UCNIuvl7V8zACPpTmmNIqP2A",
+      "title": "The Cold War, part 1",
+      "summary": "A comic animated history of the start of the Cold War.",
+      "duration_s": 964,
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "12+",
+      "depth": "curious",
+      "stimulation": "lively",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:fo2Rb9h788s",
+      "source": "youtube",
+      "channel": "yt:UCNIuvl7V8zACPpTmmNIqP2A",
+      "title": "World War Two, part 2",
+      "summary": "A comic animated history of the middle of World War Two.",
+      "duration_s": 935,
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "12+",
+      "depth": "curious",
+      "stimulation": "lively",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:b8AggbAVSNQ",
+      "source": "youtube",
+      "channel": "yt:UC510QYlOlKNyhy_zdQxnGYw",
+      "title": "The medic who refused to carry a gun",
+      "summary": "The true story of an army medic who saved many soldiers without carrying a weapon.",
+      "duration_s": 933,
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "12+",
+      "depth": "curious",
+      "stimulation": "lively",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:Xifl_sz8i6k",
+      "source": "youtube",
+      "channel": "yt:UC510QYlOlKNyhy_zdQxnGYw",
+      "title": "Punishments in the Congo Free State",
+      "summary": "Atrocities in the Congo Free State under King Leopold II.",
+      "duration_s": 623,
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "12+",
+      "depth": "deep",
+      "stimulation": "intense",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:yxaegqvl4aE",
+      "source": "youtube",
+      "channel": "yt:UC510QYlOlKNyhy_zdQxnGYw",
+      "title": "The Korean War",
+      "summary": "A short animated overview of the Korean War and how it ended.",
+      "duration_s": 271,
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "12+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
     }
   ]
 }

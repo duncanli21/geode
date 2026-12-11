@@ -18,6 +18,15 @@ writing anything.
 
 The key is read from the environment only. Never put it in a file in the repo.
 
+## Finding candidates in bulk
+
+    YOUTUBE_API_KEY=your-key pnpm shortlist --per-channel 3
+
+For every real channel in the catalog, this adds its most-watched videos that are 4 to 20 minutes
+long and pass the same checks, all as pending. It costs about 101 of the 10,000 free daily API units
+per channel. Use `--channel yt:UC...` for one channel and `--report file.json` to save the YouTube
+titles and descriptions for drafting.
+
 ## By hand
 
 You don't need to be a developer. You can do all of this on github.com, even from a phone.
