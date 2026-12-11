@@ -77,7 +77,9 @@ export function App() {
   }, []);
 
   useEffect(() => {
-    void loadAll(new Date()).then((s) => {
+    // If this browser blocks storage (some private modes), run from memory instead of getting stuck.
+    const empty = { usage: { day: localDay(new Date()), sessions: 0 }, tower: { disks: 3, solvedInARow: 0 }, bests: {} };
+    void loadAll(new Date()).catch(() => empty).then((s: Awaited<ReturnType<typeof loadAll>>) => {
       setUsage(s.usage);
       setTower(s.tower);
       setBests(s.bests);

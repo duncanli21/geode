@@ -21,7 +21,11 @@ async function get<T>(key: string): Promise<T | undefined> {
   return (await db.kv.get(key))?.value as T | undefined;
 }
 async function put(key: string, value: unknown) {
-  await db.kv.put({ key, value });
+  try {
+    await db.kv.put({ key, value });
+  } catch {
+    // Storage unavailable; the app keeps working for this visit.
+  }
 }
 
 export interface Usage {
@@ -64,7 +68,7 @@ export const saveTower = (t: TowerLevel) => put('tower', t);
 export const saveBests = (b: Bests) => put('bests', b);
 export async function saveSession(s: ActiveSession | undefined) {
   if (s) await put('session', s);
-  else await db.kv.delete('session');
+  else await db.kv.delete('session').catch(() => undefined);
 }
 
 /** Ask the browser not to clear our data when space runs low (matters most on iPad). */
