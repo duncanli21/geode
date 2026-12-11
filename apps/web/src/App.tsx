@@ -8,6 +8,8 @@ import {
   sessionMinutes,
   sessionsLeft,
   unwatchedFirst,
+  videoPaused,
+  videoResumed,
   visibleRooms,
   watchedIds,
   watchedShelf,
@@ -116,8 +118,9 @@ function GeodeApp() {
         onForget={app.forgetStop}
         onEnded={(watched) => {
           if (watched) app.recordWatched(session.videoIds[session.index]!);
-          app.applySession(finishVideo(session));
+          app.applySession(finishVideo(session, new Date()));
         }}
+        onPausedChange={(paused) => app.applySession((paused ? videoPaused : videoResumed)(session, new Date()))}
       />
     );
   } else if (session?.phase === 'paused') {

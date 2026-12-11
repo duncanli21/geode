@@ -6,6 +6,9 @@ export interface YTPlayer {
   seekTo(seconds: number, allowSeekAhead: boolean): void;
   getPlayerState(): number;
   pauseVideo(): void;
+  playVideo(): void;
+  /** 1 is normal speed; 0.75 is a little slower. */
+  setPlaybackRate(rate: number): void;
 }
 
 interface YTNamespace {
