@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "channel.schema.json",
+  "title": "Channel",
+  "description": "One approved (or removed) creator. People review every creator.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "source", "name", "rooms", "age_band", "trust_tier", "review_notes", "last_reviewed"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "id": {
+      "type": "string",
+      "pattern": "^yt:(UC[A-Za-z0-9_-]{22}|SAMPLE-[a-z0-9-]+)$",
+      "description": "yt: plus the YouTube channel ID (starts with UC). Sample channels use yt:SAMPLE-..."
+    },
+    "source": { "const": "youtube" },
+    "name": { "type": "string", "minLength": 1 },
+    "rooms": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "string" } },
+    "age_band": { "enum": ["10-11", "12-14"] },
+    "trust_tier": { "enum": ["probation", "trusted", "removed"] },
+    "review_notes": { "type": "string" },
+    "last_reviewed": { "type": "string", "format": "date" },
+    "sample": { "type": "boolean" }
+  }
+}

@@ -1,0 +1,114 @@
+/** Types shared by the catalog files, the validator and the web app. */
+
+export type AgeFit = '10+' | '12+' | 'excluded';
+export type Depth = 'intro' | 'curious' | 'deep';
+export type Stimulation = 'calm' | 'lively' | 'intense';
+export type Decision = 'approved' | 'rejected' | 'pending';
+export type TrustTier = 'probation' | 'trusted' | 'removed';
+export type AgeBand = '10-11' | '12-14';
+
+export interface Room {
+  id: string;
+  name: string;
+  /** One short line, about 8 words. */
+  blurb: string;
+  /** Try-at-home challenge shown on the done screen. */
+  challenge: string;
+  icon: {
+    /** SVG path data drawn on a 24×24 grid with a stroke, no fill. */
+    path: string;
+    /** Soft background colour behind the icon. */
+    tint: string;
+  };
+  /** Set on rooms whose videos are about specific games (e.g. Game Design). */
+  gamesRoom?: boolean;
+}
+
+export interface RoomsFile {
+  rooms: Room[];
+  /** Games the community has vetted for the Game Design room. */
+  games: { id: string; name: string; defaultOn: boolean }[];
+}
+
+export interface Channel {
+  id: string;
+  source: 'youtube';
+  name: string;
+  rooms: string[];
+  age_band: AgeBand;
+  trust_tier: TrustTier;
+  review_notes: string;
+  last_reviewed: string;
+  sample?: boolean;
+}
+
+export interface SponsorSegment {
+  start_s: number;
+  end_s: number;
+}
+
+export interface VideoEntry {
+  id: string;
+  source: 'youtube';
+  channel: string;
+  title: string;
+  summary: string;
+  duration_s: number;
+  rooms: string[];
+  age_fit: AgeFit;
+  depth: Depth;
+  stimulation: Stimulation;
+  sponsor_segments: SponsorSegment[];
+  made_for_kids: boolean;
+  decision: Decision;
+  decided_by: string[];
+  decided_at: string;
+  /** Which game the video is about, for the Game Design room. */
+  game?: string;
+  /** Placeholder entry: there is no real video behind it. */
+  sample?: boolean;
+}
+
+export interface VideosFile {
+  room: string;
+  videos: VideoEntry[];
+}
+
+export interface Catalog {
+  rooms: Room[];
+  games: RoomsFile['games'];
+  channels: Channel[];
+  videos: VideoEntry[];
+}
+
+export type ReadingMode = 'read-to-me' | 'help-when-tapped' | 'reading-practice';
+export type ScoresMode = 'off' | 'personal-bests' | 'family';
+export type PuzzleDifficulty = 'auto' | 'easier' | 'harder';
+export type PuzzleType = 'tower';
+export type DepthSetting = 'intro-curious' | 'all';
+
+export interface Settings {
+  pinHash: string;
+  pinSalt: string;
+  ageBand: AgeBand;
+  rooms: string[];
+  readingMode: ReadingMode;
+  /** 0 means no hint. */
+  practiceHintSeconds: 0 | 10 | 30;
+  largeText: boolean;
+  captions: boolean;
+  depth: DepthSetting;
+  sessionsPerDay: number;
+  videosPerSession: number;
+  maxSessionMinutes: 30 | 45 | 60;
+  quietHours: { enabled: boolean; start: string; end: string };
+  puzzles: { enabled: boolean; difficulty: PuzzleDifficulty; types: PuzzleType[] };
+  scores: ScoresMode;
+  /** Names for the family leaderboard. Stay on this device. */
+  familyPlayers: string[];
+  takeawayPrompt: boolean;
+  challenge: boolean;
+  games: string[];
+  /** Skip sponsor segments listed in the catalog. Off until confirmed against YouTube's terms. */
+  skipSponsors: boolean;
+}

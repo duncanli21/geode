@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "rooms.schema.json",
+  "title": "Rooms",
+  "description": "The topic rooms kids pick from, and the games vetted for the Game Design room.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["rooms", "games"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "rooms": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 9,
+      "description": "At most 9, so a kid never sees more than 9 choices on one screen.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "blurb", "challenge", "icon"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z][a-z0-9-]*$" },
+          "name": { "type": "string", "minLength": 1, "maxLength": 24 },
+          "blurb": { "type": "string", "minLength": 1, "maxLength": 60 },
+          "challenge": { "type": "string", "minLength": 1, "maxLength": 120 },
+          "icon": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["path", "tint"],
+            "properties": {
+              "path": { "type": "string", "description": "SVG path data on a 24x24 grid, drawn as a stroke." },
+              "tint": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" }
+            }
+          },
+          "gamesRoom": { "type": "boolean" }
+        }
+      }
+    },
+    "games": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "defaultOn"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z][a-z0-9-]*$" },
+          "name": { "type": "string", "minLength": 1 },
+          "defaultOn": { "type": "boolean" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:SAMPLE-history-channel",
+  "source": "youtube",
+  "name": "Sample History Channel",
+  "rooms": [
+    "history"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "SAMPLE: placeholder channel so the app has something to show. Replace with a real reviewed channel.",
+  "last_reviewed": "2026-12-10",
+  "sample": true
+}

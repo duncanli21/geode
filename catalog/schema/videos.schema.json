@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "videos.schema.json",
+  "title": "Room video list",
+  "description": "All reviewed videos for one room.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["room", "videos"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "room": { "type": "string" },
+    "videos": { "type": "array", "items": { "$ref": "#/$defs/video" } }
+  },
+  "$defs": {
+    "video": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id", "source", "channel", "title", "summary", "duration_s", "rooms", "age_fit", "depth",
+        "stimulation", "sponsor_segments", "made_for_kids", "decision", "decided_by", "decided_at"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^yt:([A-Za-z0-9_-]{11}|SAMPLE-[a-z0-9-]+)$",
+          "description": "yt: plus the 11-character YouTube video ID. Sample entries use yt:SAMPLE-..."
+        },
+        "source": { "const": "youtube" },
+        "channel": { "type": "string" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 60, "description": "Calm title, about 8 words." },
+        "summary": { "type": "string", "minLength": 1, "maxLength": 200, "description": "One neutral sentence, written fresh." },
+        "duration_s": { "type": "integer", "minimum": 180, "description": "Videos under 3 minutes are not allowed." },
+        "rooms": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "string" } },
+        "age_fit": { "enum": ["10+", "12+", "excluded"], "description": "How safe it is for an age." },
+        "depth": { "enum": ["intro", "curious", "deep"], "description": "How much prior knowledge it assumes. Separate from age fit." },
+        "stimulation": { "enum": ["calm", "lively", "intense"], "description": "Intense is never shown." },
+        "sponsor_segments": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["start_s", "end_s"],
+            "properties": {
+              "start_s": { "type": "integer", "minimum": 0 },
+              "end_s": { "type": "integer", "minimum": 1 }
+            }
+          }
+        },
+        "made_for_kids": { "type": "boolean", "description": "YouTube's Made for Kids status, checked before embedding." },
+        "decision": { "enum": ["approved", "rejected", "pending"] },
+        "decided_by": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 } },
+        "decided_at": { "type": "string", "format": "date" },
+        "game": { "type": "string", "description": "Game id from rooms.json, for Game Design videos." },
+        "sample": { "type": "boolean", "description": "Placeholder entry with no real video behind it." }
+      }
+    }
+  }
+}

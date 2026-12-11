@@ -1,0 +1,73 @@
+{
+  "$schema": "./schema/rooms.schema.json",
+  "rooms": [
+    {
+      "id": "engineering",
+      "name": "Engineering",
+      "blurb": "Bridges, robots, dams and things that hold up.",
+      "challenge": "Build a paper bridge between two books that holds 10 coins.",
+      "icon": {
+        "path": "M2 18h20M4 18v-8M20 18v-8M4 10c4 4 12 4 16 0M8 18v-5M12 18v-4M16 18v-5",
+        "tint": "#E3ECEB"
+      }
+    },
+    {
+      "id": "space",
+      "name": "Space",
+      "blurb": "Rockets, planets and what is out there.",
+      "challenge": "Sketch the Moon tonight, then again in 3 days. What changed?",
+      "icon": {
+        "path": "M12 2c3 3 4 7 3 12H9C8 9 9 5 12 2zM9 14l-3 4h4M15 14l3 4h-4M12 8v2",
+        "tint": "#E4E7F0"
+      }
+    },
+    {
+      "id": "animals",
+      "name": "Animals",
+      "blurb": "How creatures think, talk and survive.",
+      "challenge": "Watch a bird or insect outside for 5 minutes. Remember 3 things it did.",
+      "icon": {
+        "path": "M2 12c4-6 12-6 16 0-4 6-12 6-16 0zM18 12l4-4v8zM7 11h.01",
+        "tint": "#EAEDE2"
+      }
+    },
+    {
+      "id": "how-things-work",
+      "name": "How Things Work",
+      "blurb": "The hidden machinery of everyday stuff.",
+      "challenge": "Find one thing at home with a motor in it. Guess how it works.",
+      "icon": {
+        "path": "M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2",
+        "tint": "#F0EBE3"
+      }
+    },
+    {
+      "id": "history",
+      "name": "History",
+      "blurb": "Real stories of people who figured things out.",
+      "challenge": "Ask an older relative what technology was new when they were 12.",
+      "icon": {
+        "path": "M2 20h20L12 4zM12 4l-3 16M12 4l3 16",
+        "tint": "#F1E9DF"
+      }
+    },
+    {
+      "id": "game-design",
+      "name": "Game Design",
+      "blurb": "How games are made, and why they feel fun.",
+      "challenge": "Design a board game level on paper. Can a parent beat it?",
+      "icon": {
+        "path": "M6 9h12a4 4 0 0 1 4 4v1a3 3 0 0 1-5 2l-2-2H9l-2 2a3 3 0 0 1-5-2v-1a4 4 0 0 1 4-4zM8 11v4M6 13h4M16 12h.01M18 14h.01",
+        "tint": "#E9E5EE"
+      },
+      "gamesRoom": true
+    }
+  ],
+  "games": [
+    {
+      "id": "minecraft",
+      "name": "Minecraft",
+      "defaultOn": true
+    }
+  ]
+}
