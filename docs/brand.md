@@ -30,6 +30,10 @@ pnpm make-banner
 
 ## Colours
 
+These are written down once, in `apps/web/src/brand/colors.json`. The icon and banner scripts,
+the app's install settings (`apps/web/vite.config.ts`) and the logo's rim in the app all read
+that file, so change a colour there and run the two commands above.
+
 | Name | Hex | Use |
 |---|---|---|
 | Basalt | #15111A | dark background |
@@ -41,7 +45,8 @@ pnpm make-banner
 Three more colours are used only inside the mark: the dark hollow (#24163F) and the light and
 mid facets of the crystal (#D9C7FF and #9B74F7).
 
-In the app, the **Geode** colour theme uses these colours and is the default (`apps/web/src/palettes.ts`):
+In the app, the **Geode** colour theme uses these colours and is the default. Every theme's
+colours, Geode's included, are written down once in `apps/web/src/palettes.ts`:
 stone and amethyst in light mode, basalt and lilac in dark mode, amber only for small highlights.
 Calm, Ocean, Sunset and Galaxy are still there to pick. Tablets set up before Geode existed that
 were on Calm (the old default) move to Geode once; any other pick is kept.

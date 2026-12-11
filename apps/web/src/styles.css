@@ -1,30 +1,16 @@
 /* Colour sets. "Match device" follows the system setting; a parent can force light or dark,
-   which sets data-theme on <html>. Every colour on screen comes from these tokens. */
+   which sets data-theme on <html>. Every colour on screen comes from these tokens.
+
+   The theme colours (--bg, --card, --ink, --accent and the rest) are NOT here: they are written
+   once in src/palettes.ts, and the build puts them into index.html as rules for
+   [data-palette='...'], with Geode (the default) also on plain :root. The logo rim (--logo-rim)
+   comes from src/brand/colors.json the same way. Below are only the colours that every theme
+   shares. */
 :root {
-  --bg: #f4f5f2;
-  --card: #ffffff;
-  --ink: #1f2a2e;
-  --muted: #4f5f64;
-  --line: #dce0da;
-  --accent: #2f6f6a;
-  --accent-hover: #234f4b;
-  --on-accent: #ffffff;
-  --accent-ink: #234f4b;
-  --accent-soft: #e6f0ee;
-  --icon-ink: #234f4b;
   --warn-soft: #fbf1e4;
   --warn-ink: #7a4a12;
   --error: #a12a1c;
-  --field-bg: #ffffff;
-  --field-line: #b9c0b8;
-  --stage: #1c3532;
   --stage-ink: #ffffff;
-  --stage-muted: #d9e4e2;
-  --peg-bg: #fafbf9;
-  --peg-rod: #c9cfc7;
-  --hint: #b7791f;
-  --label-bg: rgba(255, 255, 255, 0.92);
-  --disk-1: #b5d6d1; --disk-2: #8fbdb6; --disk-3: #6aa79f; --disk-4: #4f938b; --disk-5: #2f6f6a;
   --radius: 16px;
   --tap: 44px;
   --font: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif;
@@ -32,12 +18,8 @@
   font-size: 100%;
   color-scheme: light;
 }
-/* The logo's rim: dark on light screens, stone on dark ones. */
-.logo { color: #241c2e; flex-shrink: 0; }
-:root[data-theme='dark'] .logo { color: #ede6da; }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme='light']) .logo { color: #ede6da; }
-}
+/* The logo's rim: dark on light screens, stone on dark ones (see --logo-rim above). */
+.logo { color: var(--logo-rim); flex-shrink: 0; }
 /* Each room sets --tint (light) and --tint-dark; the theme picks one. */
 .room-icon, .still { --room-tint: var(--tint); }
 :root[data-theme='dark'] .room-icon, :root[data-theme='dark'] .still { --room-tint: var(--tint-dark); }
@@ -45,59 +27,19 @@
   :root:not([data-theme='light']) .room-icon, :root:not([data-theme='light']) .still { --room-tint: var(--tint-dark); }
 }
 :root[data-theme='dark'] {
-  --bg: #101719;
-  --card: #182225;
-  --ink: #e6ecea;
-  --muted: #a7b4b2;
-  --line: #2d3b3e;
-  --accent: #6cc3b8;
-  --accent-hover: #8ad3ca;
-  --on-accent: #0b1b19;
-  --accent-ink: #a9e1d9;
-  --accent-soft: #1c3533;
-  --icon-ink: #c4e8e2;
   --warn-soft: #3a2b14;
   --warn-ink: #f3cd93;
   --error: #ff9b8c;
-  --field-bg: #0f1618;
-  --field-line: #4c5c5f;
-  --stage: #0b1416;
   --stage-ink: #ffffff;
-  --stage-muted: #b9c8c6;
-  --peg-bg: #141d20;
-  --peg-rod: #3d4c4f;
-  --hint: #e6ad52;
-  --label-bg: rgba(16, 23, 25, 0.88);
-  --disk-1: #2f6f6a; --disk-2: #3f8a83; --disk-3: #56a69d; --disk-4: #7cc2b9; --disk-5: #a9e1d9;
   color-scheme: dark;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme='light']) {
-    --bg: #101719;
-    --card: #182225;
-    --ink: #e6ecea;
-    --muted: #a7b4b2;
-    --line: #2d3b3e;
-    --accent: #6cc3b8;
-    --accent-hover: #8ad3ca;
-    --on-accent: #0b1b19;
-    --accent-ink: #a9e1d9;
-    --accent-soft: #1c3533;
-    --icon-ink: #c4e8e2;
     --warn-soft: #3a2b14;
     --warn-ink: #f3cd93;
     --error: #ff9b8c;
-    --field-bg: #0f1618;
-    --field-line: #4c5c5f;
-    --stage: #0b1416;
     --stage-ink: #ffffff;
-    --stage-muted: #b9c8c6;
-    --peg-bg: #141d20;
-    --peg-rod: #3d4c4f;
-    --hint: #e6ad52;
-    --label-bg: rgba(16, 23, 25, 0.88);
-    --disk-1: #2f6f6a; --disk-2: #3f8a83; --disk-3: #56a69d; --disk-4: #7cc2b9; --disk-5: #a9e1d9;
-      color-scheme: dark;
+    color-scheme: dark;
   }
 }
 html.large-text { font-size: 118%; }

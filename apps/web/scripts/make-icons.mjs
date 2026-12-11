@@ -4,14 +4,14 @@
 import { writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { chromium } from '@playwright/test';
-import { mark, smallMark } from './mark.mjs';
+import { brand, mark, smallMark } from './mark.mjs';
 
 const out = (f) => fileURLToPath(new URL(`../public/${f}`, import.meta.url));
-const PURPLE = '#5B2FD1';
+const PURPLE = brand.iconPurple;
 
 // scale: how much of the square the mark fills; radius: corner rounding (0 = square).
 // art: the mark's SVG markup (the full mark unless given).
-const icon = (scale, radius, art = mark('#EDE6DA')) => {
+const icon = (scale, radius, art = mark(brand.stone)) => {
   const s = 120 * scale;
   const o = (120 - s) / 2;
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><rect width="120" height="120" rx="${radius}" fill="${PURPLE}"/><g transform="translate(${o} ${o}) scale(${scale})">${art}</g></svg>`;
@@ -22,7 +22,7 @@ const square = icon(0.74, 0); // iOS rounds the corners itself
 const maskable = icon(0.68, 0); // Android crops to a circle or squircle; keep the mark in the safe zone
 // The browser tab icon is drawn at 16 to 32 pixels, where the crystal blurs into a ring,
 // so it uses the one-colour mark, larger, with a tighter corner.
-const tab = icon(0.9, 22, smallMark('#EDE6DA', PURPLE));
+const tab = icon(0.9, 22, smallMark(brand.stone, PURPLE));
 
 writeFileSync(out('favicon.svg'), tab + '\n');
 

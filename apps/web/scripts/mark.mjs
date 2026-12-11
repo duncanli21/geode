@@ -4,6 +4,10 @@ import { readFileSync } from 'node:fs';
 
 const shapes = JSON.parse(readFileSync(new URL('../src/brand/mark.json', import.meta.url), 'utf8'));
 
+// The brand colours (stone, basalt, the icon purple and so on), written down once in
+// src/brand/colors.json. The app's build settings (vite.config.ts) read the same file.
+export const brand = JSON.parse(readFileSync(new URL('../src/brand/colors.json', import.meta.url), 'utf8'));
+
 const draw = (list, colours) =>
   list
     .map((s) => {
@@ -15,7 +19,7 @@ const draw = (list, colours) =>
 
 // The full mark on a 120×120 grid: a rim, a lilac crystal ring, a dark hollow,
 // a play-button crystal in three facets and an amber sparkle.
-// rim: #EDE6DA (stone) on dark backgrounds, #241C2E on light ones.
+// rim: brand.stone on dark backgrounds, brand.rimDark on light ones.
 export const mark = (rim) => draw(shapes.full, { rim });
 
 // The one-colour mark for small sizes: the stone shape with a plain play button cut out.
