@@ -16,6 +16,7 @@ import {
   startSession,
   watchNext,
   type ActiveSession,
+  type PuzzleResult,
   type Settings,
   type TowerLevel,
 } from '@geode/shared';
@@ -47,13 +48,6 @@ export type View =
   | { name: 'settings' }
   | { name: 'guide'; back: View }
   | { name: 'about'; back: View };
-
-export interface PuzzleResult {
-  outcome: 'solved' | 'skipped';
-  disks: number;
-  moves: number;
-  player: string;
-}
 
 /** Re-render on a timer so quiet hours and the session clock stay current. */
 function useNow(ms = 20_000) {
