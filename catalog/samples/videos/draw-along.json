@@ -1,0 +1,272 @@
+{
+  "$schema": "../../schema/videos.schema.json",
+  "room": "draw-along",
+  "videos": [
+    {
+      "id": "yt:SAMPLE-draw-1",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:SAMPLE-draw-channel",
+      "title": "Draw a sleepy cat",
+      "summary": "Draw a curled-up cat from simple shapes, one step at a time.",
+      "duration_s": 600,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "sample"
+      ],
+      "decided_at": "2026-12-11",
+      "sample": true,
+      "supplies": [
+        "pencil",
+        "eraser",
+        "paper"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "yt:SAMPLE-draw-2",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:SAMPLE-draw-channel",
+      "title": "Draw a lighthouse by the sea",
+      "summary": "Draw a lighthouse, rocks and waves, then colour them in.",
+      "duration_s": 780,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "sample"
+      ],
+      "decided_at": "2026-12-11",
+      "sample": true,
+      "supplies": [
+        "pencil",
+        "eraser",
+        "paper",
+        "coloured-pencils"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "yt:SAMPLE-draw-3",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:SAMPLE-draw-channel",
+      "title": "Draw a cartoon owl",
+      "summary": "Turn circles and triangles into a friendly owl.",
+      "duration_s": 540,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "sample"
+      ],
+      "decided_at": "2026-12-11",
+      "sample": true,
+      "supplies": [
+        "pencil",
+        "paper",
+        "markers"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "yt:SAMPLE-draw-4",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:SAMPLE-draw-channel",
+      "title": "Draw a city in two-point perspective",
+      "summary": "Use a ruler and two dots to draw buildings that look real.",
+      "duration_s": 900,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "sample"
+      ],
+      "decided_at": "2026-12-11",
+      "sample": true,
+      "supplies": [
+        "pencil",
+        "eraser",
+        "paper",
+        "ruler"
+      ],
+      "difficulty": "challenge"
+    },
+    {
+      "id": "yt:SAMPLE-draw-5",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:SAMPLE-draw-channel",
+      "title": "Draw a dragon's head",
+      "summary": "Build a dragon's head from a few shapes and add the details.",
+      "duration_s": 840,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "sample"
+      ],
+      "decided_at": "2026-12-11",
+      "sample": true,
+      "supplies": [
+        "pencil",
+        "eraser",
+        "paper",
+        "sharpener"
+      ],
+      "difficulty": "challenge"
+    },
+    {
+      "id": "yt:SAMPLE-draw-6",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:SAMPLE-draw-channel",
+      "title": "Paint a sunset sky",
+      "summary": "Blend three colours of paint into a calm sunset.",
+      "duration_s": 720,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "sample"
+      ],
+      "decided_at": "2026-12-11",
+      "sample": true,
+      "supplies": [
+        "paper",
+        "paint",
+        "brush",
+        "water-cup"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "yt:SAMPLE-draw-7",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:SAMPLE-draw-channel",
+      "title": "Draw a turtle with crayons",
+      "summary": "Draw a turtle and give its shell a pattern of your own.",
+      "duration_s": 480,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "sample"
+      ],
+      "decided_at": "2026-12-11",
+      "sample": true,
+      "supplies": [
+        "paper",
+        "crayons"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "yt:SAMPLE-draw-8",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:SAMPLE-draw-channel",
+      "title": "Draw your own hand",
+      "summary": "Look closely at your hand and draw what you really see.",
+      "duration_s": 660,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "sample"
+      ],
+      "decided_at": "2026-12-11",
+      "sample": true,
+      "supplies": [
+        "pencil",
+        "eraser",
+        "paper"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "yt:SAMPLE-draw-9",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:SAMPLE-draw-channel",
+      "title": "Draw a pop-up card",
+      "summary": "Draw, cut and fold a card that pops up when it opens.",
+      "duration_s": 780,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "sample"
+      ],
+      "decided_at": "2026-12-11",
+      "sample": true,
+      "supplies": [
+        "paper",
+        "pencil",
+        "markers",
+        "scissors",
+        "glue"
+      ],
+      "difficulty": "medium"
+    }
+  ]
+}

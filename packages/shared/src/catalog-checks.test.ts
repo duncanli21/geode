@@ -61,4 +61,16 @@ describe('catalog link checks', () => {
     v.review_notes = 'Breaks checked while watching.';
     expect(checkCatalogLinks(c)).toEqual([]);
   });
+  it('needs supplies on every video in a follow-along room', () => {
+    const c = good();
+    c.rooms!.rooms[0]!.followAlong = true;
+    const v = c.videoFiles[0]!.data.videos[0]!;
+    expect(checkCatalogLinks(c).join('\n')).toMatch(/follow-along room "space", so it needs "supplies"/);
+    v.supplies = ['pencil', 'paper'];
+    expect(checkCatalogLinks(c)).toEqual([]);
+    // A rejected video never shows, so it doesn't need them.
+    delete v.supplies;
+    v.decision = 'rejected';
+    expect(checkCatalogLinks(c)).toEqual([]);
+  });
 });

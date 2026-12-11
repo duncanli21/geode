@@ -17,6 +17,7 @@ export function checkCatalogLinks(c: LoadedCatalog): string[] {
     roomIds.add(r.id);
   }
   const gameIds = new Set(c.rooms.games.map((g) => g.id));
+  const followAlongRooms = new Set(c.rooms.rooms.filter((r) => r.followAlong).map((r) => r.id));
 
   const channelIds = new Set<string>();
   for (const { file, data } of c.channels) {
@@ -39,6 +40,11 @@ export function checkCatalogLinks(c: LoadedCatalog): string[] {
       if (!v.rooms.includes(data.room)) problems.push(`${at}: is in ${name}.json but "${data.room}" is not in its rooms`);
       for (const r of v.rooms) if (!roomIds.has(r)) problems.push(`${at}: unknown room "${r}"`);
       if (!channelIds.has(v.channel)) problems.push(`${at}: channel "${v.channel}" has no file in catalog/channels`);
+      // A follow-along video starts with a Get ready step that shows what to fetch.
+      const followRoom = v.rooms.find((r) => followAlongRooms.has(r));
+      if (followRoom && v.decision !== 'rejected' && !v.supplies?.length) {
+        problems.push(`${at}: is in the follow-along room "${followRoom}", so it needs "supplies"`);
+      }
       if (v.game && !gameIds.has(v.game)) problems.push(`${at}: unknown game "${v.game}" (add it to rooms.json games)`);
       if (v.id.startsWith('yt:SAMPLE-') !== Boolean(v.sample)) {
         problems.push(`${at}: sample videos must use a yt:SAMPLE- id and "sample": true, and real ones neither`);

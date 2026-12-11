@@ -192,6 +192,38 @@
             }
           }
         },
+        "supplies": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "description": "What a kid needs to follow along, shown as picture cards before the video. Every video in a follow-along room (like Draw Along) needs it.",
+          "items": {
+            "enum": [
+              "pencil",
+              "eraser",
+              "paper",
+              "sharpener",
+              "pen",
+              "markers",
+              "coloured-pencils",
+              "crayons",
+              "ruler",
+              "paint",
+              "brush",
+              "water-cup",
+              "scissors",
+              "glue"
+            ]
+          }
+        },
+        "difficulty": {
+          "enum": [
+            "easy",
+            "medium",
+            "challenge"
+          ],
+          "description": "How hard it is to follow along, shown calmly before the video."
+        },
         "review_notes": {
           "type": "string",
           "description": "Notes for reviewers. Never sent to tablets. An approved video's notes can't say TODO."

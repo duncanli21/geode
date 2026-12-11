@@ -171,6 +171,8 @@ Put a comma between entries. What each field means:
 | `decided_at` | Today's date, as `YYYY-MM-DD` |
 | `game` | Only for Game Design videos about one game, like `"minecraft"` |
 | `parts` | Optional. Splits a long video into parts. See "Long videos in parts" below |
+| `supplies` | What a kid needs to follow along, shown as picture cards before the video, like `["pencil", "eraser", "paper"]`. Any of: `pencil`, `eraser`, `paper`, `sharpener`, `pen`, `markers`, `coloured-pencils`, `crayons`, `ruler`, `paint`, `brush`, `water-cup`, `scissors`, `glue`. Required for every video in a follow-along room, such as Draw Along |
+| `difficulty` | Optional, for follow-along videos: `easy`, `medium` or `challenge`. Shown calmly before the video |
 | `review_notes` | Optional notes for reviewers. Never sent to tablets. An approved video's notes can't say `TODO` |
 
 Age fit and depth are separate on purpose: a video can be advanced (`deep`) and still fine for a 10-year-old (`10+`).

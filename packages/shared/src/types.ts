@@ -7,6 +7,27 @@ export type Decision = 'approved' | 'rejected' | 'pending';
 export type TrustTier = 'probation' | 'trusted' | 'removed';
 export type AgeBand = '10-11' | '12-14';
 
+/** Things a kid gets ready before a follow-along video. Each has a picture in the app. */
+export const SUPPLIES = [
+  'pencil',
+  'eraser',
+  'paper',
+  'sharpener',
+  'pen',
+  'markers',
+  'coloured-pencils',
+  'crayons',
+  'ruler',
+  'paint',
+  'brush',
+  'water-cup',
+  'scissors',
+  'glue',
+] as const;
+export type Supply = (typeof SUPPLIES)[number];
+/** How hard a follow-along video is to keep up with. */
+export type Difficulty = 'easy' | 'medium' | 'challenge';
+
 export interface Room {
   id: string;
   name: string;
@@ -95,6 +116,10 @@ export interface VideoEntry {
    * minutes long (see checkParts).
    */
   parts?: VideoPart[];
+  /** What a kid needs to follow along (a follow-along room's videos must list them). */
+  supplies?: Supply[];
+  /** How hard a follow-along video is to keep up with. */
+  difficulty?: Difficulty;
   /** Notes for reviewers, like "check the part breaks". Never sent to tablets. */
   review_notes?: string;
   /** Placeholder entry: there is no real video behind it. */
