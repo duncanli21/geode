@@ -17,7 +17,8 @@ const ERRORS: Record<string, string> = {
 export function PlayerScreen({ session, settings, onEnded }: {
   session: ActiveSession;
   settings: Settings;
-  onEnded: () => void;
+  /** `watched` is false when the video never played (unavailable, offline or an error). */
+  onEnded: (watched: boolean) => void;
 }) {
   const video = videoById(session.videoIds[session.index]!);
   const room = roomById(session.roomId);
@@ -36,7 +37,7 @@ export function PlayerScreen({ session, settings, onEnded }: {
     return (
       <main className="screen narrow">
         <p className="notice">This video is no longer available.</p>
-        <button type="button" className="btn btn-primary btn-big" onClick={onEnded}>Next</button>
+        <button type="button" className="btn btn-primary btn-big" onClick={() => onEnded(false)}>Next</button>
       </main>
     );
   }
@@ -49,7 +50,7 @@ export function PlayerScreen({ session, settings, onEnded }: {
         <KidHeading sayKey={`play-${session.index}`} say={{ text: `${step}. ${video.title}.` }} sub={step}>
           <span style={{ fontSize: '1.5rem' }}>{video.title}</span>
         </KidHeading>
-        <button type="button" className="btn" onClick={onEnded}>
+        <button type="button" className="btn" onClick={() => onEnded(!offline && !error)}>
           <Icon name="stop" size={18} /> Stop video
         </button>
       </div>
@@ -61,7 +62,7 @@ export function PlayerScreen({ session, settings, onEnded }: {
             <h2>Sample video</h2>
             <p>A real video plays here once the catalog has real entries. This one is {minutesOf(video.duration_s)} minutes long.</p>
             <div className="row gap-12 center-y">
-              <button type="button" className="btn btn-primary btn-big" onClick={onEnded}>
+              <button type="button" className="btn btn-primary btn-big" onClick={() => onEnded(true)}>
                 <Icon name="check" size={20} /> Finish sample
               </button>
               <SpeakButton say={{ line: 'player.sample' }} />
@@ -71,14 +72,14 @@ export function PlayerScreen({ session, settings, onEnded }: {
           <div className="sample-player">
             <h2>{offline ? 'No internet right now' : error}</h2>
             <p>{offline ? 'Videos need the internet. Try again when you are back online.' : 'Press Next to go on.'}</p>
-            <button type="button" className="btn btn-primary btn-big" onClick={onEnded}>Next</button>
+            <button type="button" className="btn btn-primary btn-big" onClick={() => onEnded(false)}>Next</button>
           </div>
         ) : (
           <YouTubePlayer
             videoId={youtubeId(video.id)}
             captions={settings.captions}
             skipSegments={segments}
-            onEnded={onEnded}
+            onEnded={() => onEnded(true)}
             onError={(code) => setError(ERRORS[String(code)] ?? 'This video can’t play right now.')}
             onSkip={() => setSkipped((n) => n + 1)}
           />

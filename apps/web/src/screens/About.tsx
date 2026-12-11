@@ -21,7 +21,7 @@ export function About({ onBack }: { onBack: () => void }) {
         <h2>Privacy</h2>
         <ul>
           <li>No accounts, no analytics, no tracking.</li>
-          <li>Settings, the PIN (stored only as a scrambled hash), scores and daily counts stay in this browser on this device.</li>
+          <li>Settings, the PIN (stored only as a scrambled hash), scores, daily counts and the watch history stay in this browser on this device. A parent can clear the history in settings.</li>
           <li>Videos play in YouTube’s privacy-enhanced embedded player (youtube-nocookie.com).</li>
           <li>The room screen also loads video pictures from YouTube’s image server (i.ytimg.com), before any video plays.</li>
           <li>YouTube is the only outside service {APP_NAME} talks to.</li>

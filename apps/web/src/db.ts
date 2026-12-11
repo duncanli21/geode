@@ -1,5 +1,5 @@
 import Dexie, { type Table } from 'dexie';
-import { localDay, type ActiveSession, type DailyUsage, type Settings, type TowerLevel } from '@geode/shared';
+import { cleanHistory, localDay, type ActiveSession, type DailyUsage, type Settings, type TowerLevel, type WatchRecord } from '@geode/shared';
 
 /** Everything lives in this browser's IndexedDB. Nothing is sent anywhere. */
 interface KV {
@@ -41,15 +41,17 @@ export interface Stored {
   session?: ActiveSession;
   tower: TowerLevel;
   bests: Bests;
+  history: WatchRecord[];
 }
 
 export async function loadAll(now: Date): Promise<Stored> {
-  const [settings, usage, session, tower, bests] = await Promise.all([
+  const [settings, usage, session, tower, bests, history] = await Promise.all([
     get<Settings>('settings'),
     get<Usage>('usage'),
     get<ActiveSession>('session'),
     get<TowerLevel>('tower'),
     get<Bests>('bests'),
+    get<unknown>('history'),
   ]);
   const today = localDay(now);
   return {
@@ -58,6 +60,7 @@ export async function loadAll(now: Date): Promise<Stored> {
     session,
     tower: tower ?? { disks: 3, solvedInARow: 0 },
     bests: bests ?? {},
+    history: cleanHistory(history),
   };
 }
 
@@ -65,6 +68,8 @@ export const saveSettings = (s: Settings) => put('settings', s);
 export const saveUsage = (u: Usage) => put('usage', u);
 export const saveTower = (t: TowerLevel) => put('tower', t);
 export const saveBests = (b: Bests) => put('bests', b);
+/** What the kid watched, newest first. Saved on this device only. */
+export const saveHistory = (h: WatchRecord[]) => put('history', h);
 /**
  * Wrong PIN tries, kept in storage so leaving the PIN screen or reloading the app doesn't
  * reset the wait. `waitUntil` is the time (in ms) the PIN pad opens again; 0 means no wait.

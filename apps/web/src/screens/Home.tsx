@@ -6,9 +6,13 @@ import { Icon } from '../components/Icon';
 import { RoomIcon } from '../components/RoomIcon';
 import { KidHeading, SpeakButton } from '../reading';
 import { YouTubeNotice } from '../components/YouTubeNotice';
+import { WATCHED_SHELF } from '../watched';
 
-export function Home({ settings, availability, sessionsLeft, onOpenRoom, onParent, onPickPalette }: {
+export function Home({ settings, availability, sessionsLeft, hasWatched, onOpenRoom, onOpenWatched, onParent, onPickPalette }: {
   settings: Settings;
+  /** Whether the Watched shelf has anything on it. */
+  hasWatched: boolean;
+  onOpenWatched: () => void;
   onPickPalette: (id: PaletteId) => void;
   availability: Availability;
   sessionsLeft: number;
@@ -83,6 +87,16 @@ export function Home({ settings, availability, sessionsLeft, onOpenRoom, onParen
               <SpeakButton say={{ text: `${r.name}. ${r.blurb}` }} label={`Read aloud: ${r.name}`} />
             </li>
           ))}
+          {hasWatched ? (
+            <li className="room-tile">
+              <button type="button" className="room-open" onClick={onOpenWatched}>
+                <RoomIcon room={WATCHED_SHELF} />
+                <span className="room-name">{WATCHED_SHELF.name}</span>
+                <span className="room-blurb">{WATCHED_SHELF.blurb}</span>
+              </button>
+              <SpeakButton say={{ text: `${WATCHED_SHELF.name}. ${WATCHED_SHELF.blurb}` }} label={`Read aloud: ${WATCHED_SHELF.name}`} />
+            </li>
+          ) : null}
         </ul>
       )}
       {picker}

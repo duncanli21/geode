@@ -1,4 +1,18 @@
-import { availability, clampLevel, endSession, finishVideo, sessionsLeft, watchNext } from '@geode/shared';
+import {
+  availability,
+  clampLevel,
+  endSession,
+  finishVideo,
+  sessionsLeft,
+  unwatchedFirst,
+  videosForRoom,
+  visibleRooms,
+  watchedIds,
+  watchedShelf,
+  watchNext,
+} from '@geode/shared';
+import { catalog, roomById, videoById } from './catalog';
+import { WATCHED_SHELF } from './watched';
 import { askToPersist } from './db';
 import { ReadingProvider } from './reading';
 import { useAppState } from './useAppState';
@@ -57,6 +71,8 @@ function GeodeApp() {
         <SettingsScreen
           settings={settings}
           usage={usage}
+          history={app.history}
+          onClearHistory={app.clearHistory}
           onChange={app.updateSettings}
           onGiveBack={app.giveBack}
           onLock={() => setView(session ? { name: 'session' } : { name: 'home' })}
@@ -74,9 +90,27 @@ function GeodeApp() {
   const avail = availability(now, settings, usage.sessions);
   const left = sessionsLeft(settings.sessionsPerDay, usage.sessions);
 
+  // Watched videos go after unwatched ones in each room, and on the kid's Watched shelf, which
+  // only lists videos from rooms the kid can open right now.
+  const watched = watchedIds(app.history);
+  const rooms = visibleRooms(catalog, settings);
+  const shelf = watchedShelf(app.history, rooms.flatMap((r) => videosForRoom(catalog, settings, r.id)));
+  /** A session started from the shelf belongs to the first video's room (for its try-this challenge). */
+  const shelfRoomFor = (videoId: string) =>
+    rooms.find((r) => videoById(videoId)?.rooms.includes(r.id))?.id ?? rooms[0]!.id;
+
   let kid: React.ReactNode;
   if (session?.phase === 'playing') {
-    kid = <PlayerScreen session={session} settings={settings} onEnded={() => app.applySession(finishVideo(session))} />;
+    kid = (
+      <PlayerScreen
+        session={session}
+        settings={settings}
+        onEnded={(watched) => {
+          if (watched) app.recordWatched(session.videoIds[session.index]!);
+          app.applySession(finishVideo(session));
+        }}
+      />
+    );
   } else if (session?.phase === 'paused') {
     kid = (
       <PauseScreen
@@ -92,13 +126,26 @@ function GeodeApp() {
     );
   } else if (session) {
     kid = <DoneScreen session={session} settings={settings} sessionsLeft={left} onFinish={app.finishSession} />;
-  } else if (view.name === 'room' && avail === 'ok') {
+  } else if (view.name === 'room' && avail === 'ok' && roomById(view.roomId)) {
     kid = (
       <RoomScreen
-        roomId={view.roomId}
+        room={roomById(view.roomId)!}
+        videos={unwatchedFirst(videosForRoom(catalog, settings, view.roomId), watched)}
+        watched={watched}
         settings={settings}
         onBack={() => setView({ name: 'home' })}
         onStart={(ids) => app.startRoomSession(view.roomId, ids)}
+      />
+    );
+  } else if (view.name === 'watched' && avail === 'ok' && shelf.length) {
+    kid = (
+      <RoomScreen
+        room={WATCHED_SHELF}
+        videos={shelf}
+        watched={new Set()}
+        settings={settings}
+        onBack={() => setView({ name: 'home' })}
+        onStart={(ids) => app.startRoomSession(shelfRoomFor(ids[0]!), ids)}
       />
     );
   } else {
@@ -107,6 +154,8 @@ function GeodeApp() {
         settings={settings}
         availability={avail}
         sessionsLeft={left}
+        hasWatched={shelf.length > 0}
+        onOpenWatched={() => setView({ name: 'watched' })}
         onOpenRoom={(roomId) => setView({ name: 'room', roomId })}
         onPickPalette={(palette) => app.updateSettings({ ...settings, palette })}
         onParent={() => setView({ name: 'gate' })}

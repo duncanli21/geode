@@ -1,23 +1,25 @@
 import { useState } from 'react';
-import { canAddVideo, minutesOf, totalSeconds, videosForRoom, type Settings, type VideoEntry } from '@geode/shared';
-import { catalog, roomById } from '../catalog';
+import { canAddVideo, minutesOf, totalSeconds, type Room, type Settings, type VideoEntry } from '@geode/shared';
 import { Icon } from '../components/Icon';
 import { Still } from '../components/Still';
 import { RoomIcon } from '../components/RoomIcon';
 import { KidHeading, SpeakButton } from '../reading';
 import { speak } from '../speech';
 
-export function RoomScreen({ roomId, settings, onBack, onStart }: {
-  roomId: string;
+/**
+ * Pick videos for a session. Used for each room, and for the kid's Watched shelf (which passes
+ * its own heading and list). Videos in `watched` get a "Watched" mark; the caller puts them last.
+ */
+export function RoomScreen({ room, videos, watched, settings, onBack, onStart }: {
+  room: Room;
+  videos: VideoEntry[];
+  watched: Set<string>;
   settings: Settings;
   onBack: () => void;
   onStart: (videoIds: string[]) => void;
 }) {
-  const room = roomById(roomId);
   const [picked, setPicked] = useState<VideoEntry[]>([]);
   const [notice, setNotice] = useState<'full' | 'too-long' | null>(null);
-  if (!room) return null;
-  const videos = videosForRoom(catalog, settings, roomId);
   const limit = settings.videosPerSession;
   const total = minutesOf(totalSeconds(picked));
 
@@ -49,7 +51,7 @@ export function RoomScreen({ roomId, settings, onBack, onStart }: {
             <Icon name="back" />
           </button>
           <RoomIcon room={room} size={48} iconSize={26} radius={12} />
-          <KidHeading sayKey={`room-${roomId}`} say={[{ text: room.name }, { line: 'room.pick' }]} sub={`Pick up to ${limit} videos.`}>
+          <KidHeading sayKey={`room-${room.id}`} say={[{ text: room.name }, { line: 'room.pick' }]} sub={`Pick up to ${limit} videos.`}>
             {room.name}
           </KidHeading>
         </div>
@@ -62,16 +64,20 @@ export function RoomScreen({ roomId, settings, onBack, onStart }: {
           {videos.map((v) => {
             const on = picked.some((p) => p.id === v.id);
             const mins = minutesOf(v.duration_s);
+            const seen = watched.has(v.id);
             return (
               <li key={v.id} className={`video-card ${on ? 'picked' : ''}`}>
                 <Still video={v} room={room} />
                 <div className="video-body">
                   <div className="row gap-12 between">
                     <span className="video-title">{v.title}</span>
-                    <SpeakButton say={{ text: `${v.title}. ${v.summary} ${mins} minutes.` }} label={`Read aloud: ${v.title}`} />
+                    <SpeakButton say={{ text: `${v.title}. ${v.summary} ${mins} minutes.${seen ? ' You watched this one.' : ''}` }} label={`Read aloud: ${v.title}`} />
                   </div>
                   <div className="row between center-y gap-12" style={{ marginTop: 'auto' }}>
-                    <span className="muted">{mins} min</span>
+                    <span className="row gap-8 center-y">
+                      <span className="muted">{mins} min</span>
+                      {seen ? <span className="watched-tag"><Icon name="check" size={14} /> Watched</span> : null}
+                    </span>
                     <button
                       type="button"
                       className={`btn ${on ? 'btn-primary' : ''}`}

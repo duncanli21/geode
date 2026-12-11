@@ -10,6 +10,7 @@ import {
   giveBackSession,
   localDay,
   markPuzzleUsed,
+  recordWatch,
   restoreSession,
   rollUsage,
   SETTINGS_VERSION,
@@ -19,8 +20,9 @@ import {
   type PuzzleResult,
   type Settings,
   type TowerLevel,
+  type WatchRecord,
 } from '@geode/shared';
-import { loadAll, saveBests, saveSession, saveSessionAndUsage, saveSettings, saveTower, saveUsage, type Bests, type Usage } from './db';
+import { loadAll, saveBests, saveHistory, saveSession, saveSessionAndUsage, saveSettings, saveTower, saveUsage, type Bests, type Usage } from './db';
 import { stopSpeaking } from './speech';
 import { allRoomIds, catalog, defaultGames } from './catalog';
 import { applyTheme } from './theme';
@@ -32,6 +34,7 @@ export type View =
   | { name: 'setup-done' }
   | { name: 'home' }
   | { name: 'room'; roomId: string }
+  | { name: 'watched' }
   | { name: 'session' }
   | { name: 'gate' }
   | { name: 'settings' }
@@ -69,6 +72,7 @@ export function useAppState() {
   const [session, setSession] = useState<ActiveSession>();
   const [tower, setTower] = useState<TowerLevel>(FIRST_TOWER);
   const [bests, setBests] = useState<Bests>({});
+  const [history, setHistory] = useState<WatchRecord[]>([]);
 
   /** Go to another screen: stop any reading aloud and start at the top of the page. */
   const setView = useCallback((v: View) => {
@@ -80,11 +84,12 @@ export function useAppState() {
   // Opening the app: read everything saved, tidy it up, and pick the first screen.
   useEffect(() => {
     // If this browser blocks storage (some private modes), run from memory instead of getting stuck.
-    const empty = { usage: freshUsage(localDay(new Date())), tower: FIRST_TOWER, bests: {} };
+    const empty = { usage: freshUsage(localDay(new Date())), tower: FIRST_TOWER, bests: {}, history: [] };
     void loadAll(new Date()).catch(() => empty).then((s: Awaited<ReturnType<typeof loadAll>>) => {
       setUsage(s.usage);
       setTower(s.tower);
       setBests(s.bests);
+      setHistory(s.history);
       // A session from an earlier day, or one already finished and counted, is cleared:
       // the kid starts at home. (loadAll has already reset usage to today.)
       const active = restoreSession(s.session, s.usage.day);
@@ -164,6 +169,19 @@ export function useAppState() {
     setView({ name: 'session' });
   };
 
+  /** A video ended, or the kid stopped it: remember it, so rooms show it after the unwatched ones. */
+  const recordWatched = (videoId: string) => {
+    const next = recordWatch(history, videoId, new Date());
+    setHistory(next);
+    void saveHistory(next);
+  };
+
+  /** A parent cleared the watch history. */
+  const clearHistory = () => {
+    setHistory([]);
+    void saveHistory([]);
+  };
+
   /** The kid tapped Done on the last screen: clear the session and go home. */
   const finishSession = () => {
     applySession(undefined);
@@ -196,11 +214,14 @@ export function useAppState() {
     session,
     tower,
     bests,
+    history,
     updateSettings,
     applySession,
     giveBack,
     startRoomSession,
     finishSession,
     puzzleDone,
+    recordWatched,
+    clearHistory,
   };
 }

@@ -166,3 +166,42 @@ test('setup starts with 9 rooms on and won\'t let a parent pick a tenth', async 
   await page.getByRole('checkbox', { name: /Life Skills/ }).uncheck();
   await expect(vehicles).toBeEnabled();
 });
+
+test('watched videos move to the end of the room, show on the Watched shelf, and parents can clear them', async ({ page }) => {
+  await setUp(page, '2580');
+  // Nothing watched yet: no Watched shelf.
+  await expect(page.getByRole('button', { name: /^Watched/ })).toHaveCount(0);
+
+  await page.getByRole('button', { name: /^Space/ }).click();
+  const first = (await page.locator('.video-title').first().innerText()).trim();
+  await page.getByRole('button', { name: `Add: ${first}` }).click();
+  await page.getByRole('button', { name: /^Start/ }).click();
+  await page.getByRole('button', { name: 'Finish sample' }).click();
+  await page.getByRole('button', { name: 'Done' }).click();
+
+  // Back in the room, the watched video is last and marked.
+  await page.getByRole('button', { name: /^Space/ }).click();
+  await expect(page.locator('.video-title').last()).toHaveText(first);
+  await expect(page.locator('.video-card').last().getByText('Watched')).toBeVisible();
+  await expect(page.locator('.video-card').first().getByText('Watched')).toHaveCount(0);
+  await page.getByRole('button', { name: 'Back to rooms' }).click();
+
+  // The Watched shelf lists it, and it can be picked again.
+  await page.getByRole('button', { name: /^Watched/ }).click();
+  await expect(page.locator('.video-title')).toHaveText([first]);
+  await expect(page.getByRole('button', { name: `Add: ${first}` })).toBeVisible();
+  await page.getByRole('button', { name: 'Back to rooms' }).click();
+
+  // Parents see it, and can clear it after confirming.
+  await page.getByRole('button', { name: 'Parent settings' }).click();
+  await typePin(page, '2580');
+  const history = page.locator('.history-list li');
+  await expect(history).toHaveCount(1);
+  await expect(history.first()).toContainText(first);
+  await expect(history.first()).toContainText('Space');
+  await page.getByRole('button', { name: 'Clear history' }).click();
+  await page.getByRole('button', { name: 'Yes, clear' }).click();
+  await expect(page.getByText('Nothing watched yet.')).toBeVisible();
+  await page.getByRole('button', { name: 'Lock and hand back' }).click();
+  await expect(page.getByRole('button', { name: /^Watched/ })).toHaveCount(0);
+});

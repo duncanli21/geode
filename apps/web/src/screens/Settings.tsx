@@ -1,6 +1,6 @@
 import { useState, type ReactNode } from 'react';
-import { LIMITS, type ReadingMode, type Settings } from '@geode/shared';
-import { catalog } from '../catalog';
+import { LIMITS, type ReadingMode, type Settings, type WatchRecord } from '@geode/shared';
+import { catalog, roomById, videoById } from '../catalog';
 import { PALETTES } from '../palettes';
 import { RoomPicker } from '../components/RoomPicker';
 import { Icon } from '../components/Icon';
@@ -58,9 +58,50 @@ const READING: [ReadingMode, string, string][] = [
   ['reading-practice', 'Reading practice', 'No read-aloud. Your kid reads on their own, with an optional hint.'],
 ];
 
-export function SettingsScreen({ settings: s, usage, onChange, onGiveBack, onLock, onGuide, onAbout }: {
+/** How many watches the history list shows before "Show more". */
+const HISTORY_PAGE = 20;
+const whenFormat = new Intl.DateTimeFormat(undefined, { weekday: 'short', day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' });
+
+/** What the kid watched, newest first, with a two-step Clear so it can't be wiped by one slip. */
+function WatchHistory({ history, onClear }: { history: WatchRecord[]; onClear: () => void }) {
+  const [shown, setShown] = useState(HISTORY_PAGE);
+  const [confirming, setConfirming] = useState(false);
+  if (history.length === 0) return <p className="muted">Nothing watched yet.</p>;
+  return (
+    <>
+      <ul className="history-list">
+        {history.slice(0, shown).map((r) => {
+          const v = videoById(r.id);
+          const room = v ? roomById(v.rooms[0]!) : undefined;
+          return (
+            <li key={`${r.id}-${r.at}`}>
+              <span className="history-title">{v?.title ?? 'A video no longer in Geode'}</span>
+              <span className="muted small">{[room?.name, whenFormat.format(r.at)].filter(Boolean).join(' · ')}</span>
+            </li>
+          );
+        })}
+      </ul>
+      {history.length > shown ? (
+        <button type="button" className="btn" onClick={() => setShown(shown + HISTORY_PAGE * 2)}>Show more</button>
+      ) : null}
+      {confirming ? (
+        <div className="row gap-12 wrap center-y">
+          <span>Clear all {history.length} watches? Rooms will show every video as new.</span>
+          <button type="button" className="btn btn-primary" onClick={() => { onClear(); setConfirming(false); }}>Yes, clear</button>
+          <button type="button" className="btn btn-quiet" onClick={() => setConfirming(false)}>Cancel</button>
+        </div>
+      ) : (
+        <button type="button" className="btn" onClick={() => setConfirming(true)}>Clear history</button>
+      )}
+    </>
+  );
+}
+
+export function SettingsScreen({ settings: s, usage, history, onChange, onGiveBack, onClearHistory, onLock, onGuide, onAbout }: {
   settings: Settings;
   usage: Usage;
+  history: WatchRecord[];
+  onClearHistory: () => void;
   onChange: (s: Settings) => void;
   onGiveBack: () => void;
   onLock: () => void;
@@ -193,6 +234,14 @@ export function SettingsScreen({ settings: s, usage, onChange, onGiveBack, onLoc
         <p className="muted small">
           Jumps past creators’ own sponsor reads where reviewers listed them. YouTube’s ads still play as usual.
         </p>
+      </Section>
+
+      <Section title="Watch history">
+        <p className="muted small">
+          What your kid watched on this device, newest first. It never leaves the device. Watched videos show
+          after new ones in each room, and on the kid’s Watched shelf.
+        </p>
+        <WatchHistory history={history} onClear={onClearHistory} />
       </Section>
 
       <Section title="Device">

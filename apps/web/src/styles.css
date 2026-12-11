@@ -109,6 +109,14 @@ button { cursor: pointer; }
 .still-label { position: absolute; left: 10px; bottom: 10px; font-size: 0.75rem; background: var(--label-bg); color: var(--ink); padding: 4px 8px; border-radius: 6px; }
 .video-body { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
 .video-title { font-weight: 600; font-size: 1.0625rem; line-height: 1.35; }
+/* A video the kid has already watched: a tick and a word, not colour alone. */
+.watched-tag { display: inline-flex; align-items: center; gap: 4px; padding: 2px 8px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-ink); font-size: 0.8125rem; font-weight: 600; white-space: nowrap; }
+.video-card:has(.watched-tag) .still { opacity: 0.7; }
+/* Parent settings: the watch history list. */
+.history-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; }
+.history-list li { display: flex; flex-direction: column; gap: 2px; padding: 10px 0; border-top: 1px solid var(--line); }
+.history-list li:first-child { border-top: none; }
+.history-title { font-weight: 600; }
 .tray { position: sticky; bottom: 0; background: var(--bg); padding: 12px 0 max(12px, env(safe-area-inset-bottom)); border-top: 1px solid var(--line); display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 .notice { background: var(--warn-soft); color: var(--warn-ink); padding: 12px 16px; border-radius: 12px; font-weight: 500; }
 
