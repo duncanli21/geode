@@ -1,0 +1,23 @@
+# Decisions log
+
+Product decisions made by the project owner, newest first. The design doc is a starting point, not a
+fixed spec; when a decision here differs from it, this log wins.
+
+| Date | Decision | Notes |
+| --- | --- | --- |
+| 2026-12-11 | The project is named **Geode** | Replaces the working names "Kids Video" and "Curio". The GitHub repo is to be renamed `geode` by the owner. |
+| 2026-12-11 | Sponsor segments are skipped by default | Only creators' own sponsor reads listed in the catalog. YouTube's ads are never blocked or hidden. Parents can turn it off. |
+| 2026-12-11 | Colour themes for fun: Calm, Ocean, Sunset, Galaxy | Kids pick from the home screen; parents can choose for them and hide the button. All available from the start; never earned or unlocked. |
+| 2026-12-11 | Light and dark mode | Follows the device by default; parents can force either. |
+| 2026-12-11 | The design doc is a starting point | Expect it to change as the design evolves. Guardrails (no data collection, YouTube's terms, no engagement traps) still hold. |
+| 2026-12-10 | Milestone 1 scope from the build handoff | Web app first, no accounts, catalog in the repo, sessions not feeds. |
+
+## Still open
+
+| Question | Blocks |
+| --- | --- |
+| License: AGPL or MIT | Making the repo public |
+| Hosting: GitHub Pages (needs a paid plan for a private repo) or Cloudflare Pages | A live URL families can install |
+| Who records the fixed voice lines | Replacing synthetic speech |
+| How to get transcripts within YouTube's terms | AI review in the pipeline |
+| Who pays for AI review once volume grows | Running the pipeline at scale |
