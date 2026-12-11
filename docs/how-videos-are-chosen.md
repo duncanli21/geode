@@ -21,6 +21,14 @@ channel and, for most videos, a first pass by an AI model. Watching them is the 
 Each video from the deep pull and the new-rooms batch keeps a `review_notes` line in the catalog saying it came from an
 AI first pass and hasn't been watched.
 
+## Taken out after a second look
+
+On 2026-12-11 the owner took out the main CrashCourse channel (made for high school and college
+students, so older than Geode's 10 to 14) and the First Opium War video (the drug trade). That
+removed 4 approved videos. A scan of every approved video's YouTube title and description for
+words about drugs and alcohol found nothing else on those topics. Crash Course Kids is a separate
+channel and stays.
+
 ## What every video has passed
 
 Before any video can be added, a tool checks it with YouTube's API and refuses it if it is a Short,

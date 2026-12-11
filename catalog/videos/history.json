@@ -18,12 +18,14 @@
       "stimulation": "lively",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
         "duncanli21",
-        "claude-draft"
+        "claude-draft",
+        "owner"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Rejected by the owner on 2026-12-11: the main CrashCourse channel is aimed at high school and college students, older than Geode's 10 to 14."
     },
     {
       "id": "yt:TG55ErfdaeY",
@@ -41,12 +43,14 @@
       "stimulation": "lively",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
         "duncanli21",
-        "claude-draft"
+        "claude-draft",
+        "owner"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Rejected by the owner on 2026-12-11: the main CrashCourse channel is aimed at high school and college students, older than Geode's 10 to 14."
     },
     {
       "id": "yt:lTTvKwCylFY",
@@ -64,12 +68,14 @@
       "stimulation": "lively",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
         "duncanli21",
-        "claude-draft"
+        "claude-draft",
+        "owner"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Rejected by the owner on 2026-12-11: the main CrashCourse channel is aimed at high school and college students, older than Geode's 10 to 14."
     },
     {
       "id": "yt:r1-OC_4cx_o",
@@ -110,12 +116,14 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
         "duncanli21",
-        "claude-draft"
+        "claude-draft",
+        "owner"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Rejected by the owner on 2026-12-11: the Opium War is about the drug trade, which is too old a topic for Geode's 10 to 14."
     },
     {
       "id": "yt:EbBHk_zLTmY",
