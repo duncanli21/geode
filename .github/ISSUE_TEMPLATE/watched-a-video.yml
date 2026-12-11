@@ -1,0 +1,46 @@
+name: I watched a video
+description: Tell us what you found after watching a video that is in Geode.
+title: "Watched: "
+labels: ["video review"]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        Thank you. The approved videos were chosen from their titles and descriptions, so someone
+        watching each one from start to finish is a real help. Please don't include anything about
+        your child.
+  - type: input
+    id: link
+    attributes:
+      label: Video
+      description: The video's title as Geode shows it, or its YouTube link.
+    validations:
+      required: true
+  - type: dropdown
+    id: watched
+    attributes:
+      label: How much did you watch?
+      options:
+        - All of it
+        - Most of it
+        - Part of it
+    validations:
+      required: true
+  - type: dropdown
+    id: verdict
+    attributes:
+      label: What did you find?
+      options:
+        - Fine as it is
+        - Fine, with a change to its details
+        - Better for older kids (12 and up)
+        - Should come out of Geode
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: >-
+        Anything parents should know, roughly when it happens, and when any sponsor read starts
+        and ends.

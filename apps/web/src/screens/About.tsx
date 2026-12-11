@@ -15,24 +15,26 @@ export function About({ onBack }: { onBack: () => void }) {
       <h1>About {APP_NAME}</h1>
       <section className="section">
         <h2>What it is</h2>
-        <p>A free, open-source video app for kids aged 10 to 14. Kids pick a short session of reviewed videos, take a puzzle break between them, and finish with a clear end. No autoplay, no recommendations, no endless feed, no streaks.</p>
+        <p>A free, open-source video app for kids aged 10 to 14. Kids pick a short session of videos, take a puzzle break between them, and finish with a clear end. A person approves every video. No autoplay, no recommendations, no endless feed, no streaks.</p>
       </section>
       <section className="section">
         <h2>Privacy</h2>
         <ul>
-          <li>No accounts, no ads, no analytics, no tracking.</li>
+          <li>No accounts, no analytics, no tracking.</li>
           <li>Settings, the PIN (stored only as a scrambled hash), scores and daily counts stay in this browser on this device.</li>
-          <li>The only outside service is YouTube’s player, which loads when a video plays. It uses YouTube’s privacy-enhanced mode (youtube-nocookie.com). Video pictures on the cards come from YouTube’s image server.</li>
+          <li>Videos play in YouTube’s privacy-enhanced embedded player (youtube-nocookie.com).</li>
+          <li>The room screen also loads video pictures from YouTube’s image server (i.ytimg.com), before any video plays.</li>
+          <li>YouTube is the only outside service {APP_NAME} talks to.</li>
         </ul>
       </section>
       <section className="section">
         <h2>YouTube</h2>
         <YouTubeNotice full />
-        <p className="small">YouTube’s own ads are never blocked or hidden. Videos are never downloaded or stored by this app.</p>
+        <p className="small">{APP_NAME} has no ads of its own. YouTube’s player may show YouTube’s own ads, and {APP_NAME} never blocks or hides them. Videos are never downloaded or stored by this app.</p>
       </section>
       <section className="section">
         <h2>The catalog</h2>
-        <p>Videos are hand-picked and listed in the project’s public catalog.{samples ? ` Right now ${samples} entries are samples: placeholders until real reviewed videos are added.` : ''}</p>
+        <p>Every video is listed in the project’s public catalog. A person approved each one from its title, its description and research on its channel. Watching each one from start to finish is the next step.{samples ? ` Right now ${samples} entries are samples: placeholders that stand in for real videos.` : ''}</p>
       </section>
       <section className="section">
         <h2>Open source</h2>
