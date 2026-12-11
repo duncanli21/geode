@@ -1,26 +1,30 @@
 // Draws the Geode app icons from the logo mark (the design is in docs/brand.md).
-// Run from the repo root: node apps/web/scripts/make-icons.mjs
+// Run from the repo root: pnpm make-icons
 // Uses the Playwright that the browser tests already install.
 import { writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { chromium } from '@playwright/test';
-import { mark } from './mark.mjs';
+import { mark, smallMark } from './mark.mjs';
 
 const out = (f) => fileURLToPath(new URL(`../public/${f}`, import.meta.url));
 const PURPLE = '#5B2FD1';
 
 // scale: how much of the square the mark fills; radius: corner rounding (0 = square).
-const icon = (scale, radius) => {
+// art: the mark's SVG markup (the full mark unless given).
+const icon = (scale, radius, art = mark('#EDE6DA')) => {
   const s = 120 * scale;
   const o = (120 - s) / 2;
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><rect width="120" height="120" rx="${radius}" fill="${PURPLE}"/><g transform="translate(${o} ${o}) scale(${scale})">${mark('#EDE6DA')}</g></svg>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><rect width="120" height="120" rx="${radius}" fill="${PURPLE}"/><g transform="translate(${o} ${o}) scale(${scale})">${art}</g></svg>`;
 };
 
-const rounded = icon(0.78, 26); // browser tab and "any" icons
+const rounded = icon(0.78, 26); // home-screen "any" icons
 const square = icon(0.74, 0); // iOS rounds the corners itself
-const maskable = icon(0.6, 0); // Android crops to a circle or squircle; keep the mark in the safe zone
+const maskable = icon(0.68, 0); // Android crops to a circle or squircle; keep the mark in the safe zone
+// The browser tab icon is drawn at 16 to 32 pixels, where the crystal blurs into a ring,
+// so it uses the one-colour mark, larger, with a tighter corner.
+const tab = icon(0.9, 22, smallMark('#EDE6DA', PURPLE));
 
-writeFileSync(out('favicon.svg'), rounded + '\n');
+writeFileSync(out('favicon.svg'), tab + '\n');
 
 const browser = await chromium.launch();
 const page = await browser.newPage();
