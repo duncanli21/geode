@@ -389,12 +389,13 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": true,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "draw-along-research"
+        "draw-along-research",
+        "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched.",
+      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched. Approved by the owner from this check, without watching.",
       "supplies": [
         "paper",
         "markers",
@@ -418,12 +419,13 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": true,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "draw-along-research"
+        "draw-along-research",
+        "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched.",
+      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched. Approved by the owner from this check, without watching.",
       "supplies": [
         "paper",
         "markers",
@@ -447,12 +449,13 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": true,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "draw-along-research"
+        "draw-along-research",
+        "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched.",
+      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched. Approved by the owner from this check, without watching.",
       "supplies": [
         "pencil",
         "eraser",
@@ -478,12 +481,13 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": true,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "draw-along-research"
+        "draw-along-research",
+        "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched.",
+      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched. Approved by the owner from this check, without watching.",
       "supplies": [
         "paper",
         "markers",
@@ -507,12 +511,13 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": true,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "draw-along-research"
+        "draw-along-research",
+        "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched.",
+      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched. Approved by the owner from this check, without watching.",
       "supplies": [
         "paper",
         "markers",
@@ -536,12 +541,13 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": true,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "draw-along-research"
+        "draw-along-research",
+        "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched.",
+      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched. Approved by the owner from this check, without watching.",
       "supplies": [
         "paper",
         "markers",
@@ -565,12 +571,13 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "draw-along-research"
+        "draw-along-research",
+        "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched.",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched. Approved by the owner from this check, without watching.",
       "supplies": [
         "pencil",
         "eraser",
@@ -594,12 +601,13 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "draw-along-research"
+        "draw-along-research",
+        "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched.",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched. Approved by the owner from this check, without watching.",
       "supplies": [
         "pencil",
         "eraser",
@@ -623,12 +631,13 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "draw-along-research"
+        "draw-along-research",
+        "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched.",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched. Approved by the owner from this check, without watching.",
       "supplies": [
         "pencil",
         "eraser",
@@ -652,12 +661,13 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "draw-along-research"
+        "draw-along-research",
+        "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched.",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched. Approved by the owner from this check, without watching.",
       "supplies": [
         "pencil",
         "eraser",
@@ -681,12 +691,13 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "draw-along-research"
+        "draw-along-research",
+        "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched.",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched. Approved by the owner from this check, without watching.",
       "supplies": [
         "pencil",
         "eraser",
@@ -710,12 +721,13 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "draw-along-research"
+        "draw-along-research",
+        "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched.",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched. Approved by the owner from this check, without watching.",
       "supplies": [
         "pencil",
         "eraser",
@@ -740,12 +752,13 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "draw-along-research"
+        "draw-along-research",
+        "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched.",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched. Approved by the owner from this check, without watching.",
       "supplies": [
         "pencil",
         "eraser",
@@ -769,12 +782,13 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "draw-along-research"
+        "draw-along-research",
+        "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched.",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched. Approved by the owner from this check, without watching.",
       "supplies": [
         "pencil",
         "eraser",
@@ -799,12 +813,13 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "draw-along-research"
+        "draw-along-research",
+        "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched.",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched. Approved by the owner from this check, without watching.",
       "supplies": [
         "pencil",
         "eraser",
@@ -829,12 +844,13 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "draw-along-research"
+        "draw-along-research",
+        "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched.",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched. Approved by the owner from this check, without watching.",
       "supplies": [
         "pencil",
         "eraser",
@@ -858,12 +874,13 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "draw-along-research"
+        "draw-along-research",
+        "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched.",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched. Approved by the owner from this check, without watching.",
       "supplies": [
         "pencil",
         "eraser",
@@ -888,12 +905,13 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "draw-along-research"
+        "draw-along-research",
+        "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched.",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched. Approved by the owner from this check, without watching.",
       "supplies": [
         "pencil",
         "eraser",
@@ -918,12 +936,13 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "draw-along-research"
+        "draw-along-research",
+        "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched.",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched. Approved by the owner from this check, without watching.",
       "supplies": [
         "pencil",
         "eraser",
@@ -947,12 +966,13 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": true,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "draw-along-research"
+        "draw-along-research",
+        "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched.",
+      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched. Approved by the owner from this check, without watching.",
       "supplies": [
         "pencil",
         "eraser",
@@ -976,12 +996,13 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": true,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "draw-along-research"
+        "draw-along-research",
+        "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched.",
+      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched. Approved by the owner from this check, without watching.",
       "supplies": [
         "pencil",
         "eraser",
@@ -1005,12 +1026,13 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": true,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "draw-along-research"
+        "draw-along-research",
+        "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched.",
+      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched. Approved by the owner from this check, without watching.",
       "supplies": [
         "pencil",
         "eraser",
@@ -1034,12 +1056,13 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": true,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "draw-along-research"
+        "draw-along-research",
+        "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched.",
+      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched. Approved by the owner from this check, without watching.",
       "supplies": [
         "pencil",
         "eraser",
@@ -1064,12 +1087,13 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": true,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "draw-along-research"
+        "draw-along-research",
+        "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched.",
+      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched. Approved by the owner from this check, without watching.",
       "supplies": [
         "pencil",
         "eraser",
@@ -1093,12 +1117,13 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": true,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "draw-along-research"
+        "draw-along-research",
+        "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched.",
+      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched. Approved by the owner from this check, without watching.",
       "supplies": [
         "pencil",
         "eraser",
@@ -1124,12 +1149,13 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "draw-along-research"
+        "draw-along-research",
+        "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched.",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched. Approved by the owner from this check, without watching.",
       "supplies": [
         "pencil",
         "eraser",
@@ -1155,12 +1181,13 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "draw-along-research"
+        "draw-along-research",
+        "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched.",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched. Approved by the owner from this check, without watching.",
       "supplies": [
         "pencil",
         "eraser",
@@ -1185,12 +1212,13 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "draw-along-research"
+        "draw-along-research",
+        "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched.",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched. Approved by the owner from this check, without watching.",
       "supplies": [
         "pencil",
         "eraser",
@@ -1215,12 +1243,13 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "draw-along-research"
+        "draw-along-research",
+        "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched.",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched. Approved by the owner from this check, without watching.",
       "supplies": [
         "paper",
         "pen"
@@ -1243,12 +1272,13 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "draw-along-research"
+        "draw-along-research",
+        "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched.",
+      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched. Approved by the owner from this check, without watching.",
       "supplies": [
         "pencil",
         "eraser",
@@ -1273,12 +1303,13 @@
       "stimulation": "lively",
       "sponsor_segments": [],
       "made_for_kids": true,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "draw-along-research"
+        "draw-along-research",
+        "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched.",
+      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched. Approved by the owner from this check, without watching.",
       "supplies": [
         "paper",
         "markers"

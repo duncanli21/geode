@@ -3,7 +3,7 @@
 Found by a Claude subagent, then checked by Claude before merging (8 spot-checked against YouTube). On merge, the owner's
 reviewer left out **Cartooning Club** (paid-club adverts in every description, most uploads are brand or horror-game
 characters) and **rejected the preschool pizza lesson** (too young). That leaves 31 new draw-alongs and 15 new Art
-videos, all `pending` until the owner approves them.
+videos. The owner approved the 31 draw-alongs on 2026-12-11, without watching; the 15 Art videos are still `pending`.
 
 All new entries are `pending`, decided_by `draw-along-research`. Nothing was watched. Every video was re-checked with videos.list (public, embeddable, not live, not age-restricted, length in range) and its description was read; top 20 comments (order=relevance) were read where comments are on. Made-for-kids videos have comments off.
 

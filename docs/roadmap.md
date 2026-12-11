@@ -15,7 +15,7 @@ and add a line to the decisions log if a decision was made along the way.
 ## Now
 
 ### Videos
-- **Watch the 909 approved videos.** None has been watched yet; most were approved after an AI first
+- **Watch the 940 approved videos.** None has been watched yet; most were approved after an AI first
   pass ([how videos are chosen](how-videos-are-chosen.md)). Anyone can help; see
   [Adding a video](adding-a-video.md#watching-an-approved-video).
 - **Decide the pending videos:** the suggested skips (19 from the new-rooms batch, 33 from the first
@@ -23,9 +23,8 @@ and add a line to the decisions log if a decision was made along the way.
 - **Fill the rooms that are still thin.** Music, Sports, Jobs, World and Food have under 8 approved
   videos for at least one age band, so they stay hidden even when turned on. A room needs 8 so a kid
   can come back to it and still find something new.
-- **Decide the Draw Along and Art videos.** 31 draw-alongs and 15 Art videos are waiting
-  ([review](review/2026-12-draw-along.md)). Draw Along already opens with the 11 approved draw-alongs
-  that moved over from Art. Art has only 3 approved, so it stays hidden until more are approved.
+- **Decide the 15 Art videos** waiting in the [Draw Along and Art review](review/2026-12-draw-along.md).
+  Art has only 3 approved, so it stays hidden until more are approved.
 - **Try AI help on the pending videos.** `pnpm ai-review` drafts notes from each video's metadata
   for a person to check ([how](adding-a-video.md#ai-help-with-reviewing)). It needs an Anthropic
   API key first, and a decision on who pays once it runs often.
