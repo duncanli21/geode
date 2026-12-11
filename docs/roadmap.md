@@ -62,6 +62,24 @@ December 2026.
 - Night Sky, One Line, then the other ideas from the brainstorm.
 - Chess puzzles ("checkmate in one or two"), instead of full chess games.
 
+### Follow-along rooms
+Rooms where a kid doesn't just watch but does the thing alongside the video, so they learn real
+skills. Draw Along is the first. Each one reuses the same parts: a "Get ready" checklist of what's
+needed, big buttons under the player, and paused time not counting toward the session.
+- **Learn Music.** The kid picks their instrument (keyboard, ukulele, guitar, recorder, drums,
+  singing) and sees beginner lessons for it. Tools: loop a short section to practise it, slow down,
+  and a metronome. A tuner would need the microphone, so first decide whether that's acceptable
+  (it would stay on the device).
+- **Cook Along.** Simple recipes with an ingredients and equipment checklist, and a clear
+  "ask a grown-up" sign on steps with knives, the hob or the oven.
+- **Fold and Make:** origami, paper models and simple crafts, where "show that step again" matters most.
+- **Code Along:** building small Scratch projects step by step (griffpatch already makes these).
+- **Move Along:** stretching, yoga, juggling and simple sports drills, with a timer.
+- **Other ideas to check:** knots, card and coin tricks, solving a Rubik's cube, hand lettering,
+  sign language basics, simple at-home science experiments (with safety notes).
+- **Shared tools to build once:** jump between steps (from the video's chapters), repeat a section,
+  slower speed, a "needs a grown-up" badge, and a simple timer.
+
 ### More kinds of things to watch
 - Audio, read-alongs and live events. The catalog already gives every item a `type` for this. First
   decide whether audio gets its own daily limit.
