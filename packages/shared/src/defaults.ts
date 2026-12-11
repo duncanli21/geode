@@ -18,6 +18,7 @@ export function defaultSettings(allRoomIds: string[], defaultGames: string[]): O
     readingMode: 'help-when-tapped',
     practiceHintSeconds: 30,
     largeText: false,
+    theme: 'system',
     captions: true,
     depth: 'all',
     sessionsPerDay: 2,

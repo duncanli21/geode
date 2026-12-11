@@ -3,6 +3,7 @@ import { canAddVideo, minutesOf, totalSeconds, videosForRoom, type Settings, typ
 import { catalog, roomById } from '../catalog';
 import { Icon } from '../components/Icon';
 import { Still } from '../components/Still';
+import { RoomIcon } from '../components/RoomIcon';
 import { KidHeading, SpeakButton } from '../reading';
 import { speak } from '../speech';
 
@@ -47,9 +48,7 @@ export function RoomScreen({ roomId, settings, onBack, onStart }: {
           <button type="button" className="btn icon-btn" aria-label="Back to rooms" onClick={onBack}>
             <Icon name="back" />
           </button>
-          <span className="room-icon" style={{ background: room.icon.tint, width: 48, height: 48 }}>
-            <Icon path={room.icon.path} size={26} stroke="#234F4B" width={1.6} />
-          </span>
+          <RoomIcon room={room} size={48} iconSize={26} radius={12} />
           <KidHeading sayKey={`room-${roomId}`} say={[{ text: room.name }, { line: 'room.pick' }]} sub={`Pick up to ${limit} videos.`}>
             {room.name}
           </KidHeading>

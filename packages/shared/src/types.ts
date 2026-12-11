@@ -86,6 +86,8 @@ export type ScoresMode = 'off' | 'personal-bests' | 'family';
 export type PuzzleDifficulty = 'auto' | 'easier' | 'harder';
 export type PuzzleType = 'tower';
 export type DepthSetting = 'intro-curious' | 'all';
+/** 'system' follows the device's light or dark setting. */
+export type ThemeSetting = 'system' | 'light' | 'dark';
 
 export interface Settings {
   pinHash: string;
@@ -96,6 +98,7 @@ export interface Settings {
   /** 0 means no hint. */
   practiceHintSeconds: 0 | 10 | 30;
   largeText: boolean;
+  theme: ThemeSetting;
   captions: boolean;
   depth: DepthSetting;
   sessionsPerDay: number;

@@ -3,6 +3,7 @@ import {
   adaptLevel,
   availability,
   clampLevel,
+  defaultSettings,
   endSession,
   finishVideo,
   localDay,
@@ -16,6 +17,8 @@ import {
 import { askToPersist, loadAll, saveBests, saveSession, saveSettings, saveTower, saveUsage, type Bests, type Usage } from './db';
 import { ReadingProvider } from './reading';
 import { stopSpeaking } from './speech';
+import { allRoomIds, defaultGames } from './catalog';
+import { applyTheme } from './theme';
 import { Setup, SetupDone } from './screens/Setup';
 import { Home } from './screens/Home';
 import { RoomScreen } from './screens/Room';
@@ -90,7 +93,8 @@ export function App() {
         void saveSession(undefined);
       }
       setSession(active);
-      setSettings(s.settings);
+      // Settings saved by an older version get defaults for anything added since.
+      setSettings(s.settings ? { ...defaultSettings(allRoomIds, defaultGames), ...s.settings } : undefined);
       setViewRaw(!s.settings ? { name: 'setup' } : active ? { name: 'session' } : { name: 'home' });
     });
   }, []);
@@ -108,6 +112,11 @@ export function App() {
   useEffect(() => {
     document.documentElement.classList.toggle('large-text', Boolean(settings?.largeText));
   }, [settings?.largeText]);
+
+  const theme = settings?.theme;
+  useEffect(() => {
+    if (theme) return applyTheme(theme);
+  }, [theme]);
 
   const updateSettings = useCallback((next: Settings) => {
     setSettings(next);

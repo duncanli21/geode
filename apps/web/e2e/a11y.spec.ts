@@ -15,6 +15,10 @@ async function typePin(page: Page, pin: string) {
   for (const d of pin) await page.getByRole('group', { name: /PIN/ }).getByRole('button', { name: d, exact: true }).click();
 }
 
+for (const colorScheme of ['light', 'dark'] as const) {
+test.describe(`${colorScheme} mode`, () => {
+test.use({ colorScheme });
+
 test('kid and parent screens pass automated accessibility checks', async ({ page }) => {
   await page.goto('/');
   await check(page, 'setup');
@@ -42,6 +46,30 @@ test('kid and parent screens pass automated accessibility checks', async ({ page
   await check(page, 'settings');
   await page.getByRole('button', { name: /Lockdown guide/ }).click();
   await check(page, 'guide');
+});
+});
+}
+
+test('a parent can force dark mode, and it stays after a reload', async ({ page }) => {
+  await page.emulateMedia({ colorScheme: 'light' });
+  await page.goto('/');
+  await typePin(page, '2468');
+  await expect(page.getByText('Type the same PIN again')).toBeVisible();
+  await typePin(page, '2468');
+  await page.getByRole('button', { name: '12 to 14' }).click();
+  await page.getByRole('button', { name: 'Finish setup' }).click();
+  await page.getByRole('button', { name: 'Hand it to your kid' }).click();
+  const bg = () => page.evaluate(() => getComputedStyle(document.body).backgroundColor);
+  expect(await bg()).toBe('rgb(244, 245, 242)');
+  await page.getByRole('button', { name: 'Parent settings' }).click();
+  await typePin(page, '2468');
+  await page.getByLabel('Light or dark').selectOption('dark');
+  expect(await bg()).toBe('rgb(16, 23, 25)');
+  await page.reload();
+  // Reloading goes back to the kid's home screen, still dark.
+  await expect(page.getByRole('heading', { name: 'Pick a room' })).toBeVisible();
+  expect(await bg()).toBe('rgb(16, 23, 25)');
+  await check(page, 'home forced dark');
 });
 
 test('every button is at least 44 px', async ({ page }) => {

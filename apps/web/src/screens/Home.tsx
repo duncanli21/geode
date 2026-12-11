@@ -1,6 +1,7 @@
 import { formatClock, visibleRooms, type Availability, type Settings } from '@kids-video/shared';
 import { catalog } from '../catalog';
 import { Icon } from '../components/Icon';
+import { RoomIcon } from '../components/RoomIcon';
 import { KidHeading, SpeakButton } from '../reading';
 import { YouTubeNotice } from '../components/YouTubeNotice';
 
@@ -13,7 +14,7 @@ export function Home({ settings, availability, sessionsLeft, onOpenRoom, onParen
 }) {
   const parentButton = (
     <button type="button" className="btn icon-btn" aria-label="Parent settings" onClick={onParent}>
-      <Icon name="lock" size={20} stroke="#4F5F64" />
+      <Icon name="lock" size={20} />
     </button>
   );
 
@@ -63,9 +64,7 @@ export function Home({ settings, availability, sessionsLeft, onOpenRoom, onParen
           {rooms.map((r) => (
             <li key={r.id} className="room-tile">
               <button type="button" className="room-open" onClick={() => onOpenRoom(r.id)}>
-                <span className="room-icon" style={{ background: r.icon.tint }}>
-                  <Icon path={r.icon.path} size={30} stroke="#234F4B" width={1.6} />
-                </span>
+                <RoomIcon room={r} />
                 <span className="room-name">{r.name}</span>
                 <span className="room-blurb">{r.blurb}</span>
               </button>

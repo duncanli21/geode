@@ -3,6 +3,7 @@ import { APP_NAME, defaultSettings, hashPin, makeSalt, type AgeBand, type Settin
 import { allRoomIds, catalog, defaultGames } from '../catalog';
 import { PinPad } from '../components/PinPad';
 import { Icon } from '../components/Icon';
+import { RoomIcon } from '../components/RoomIcon';
 import { YouTubeNotice } from '../components/YouTubeNotice';
 
 /** First run: PIN, age band, rooms. Everything else starts at a sensible default. */
@@ -91,9 +92,7 @@ export function Setup({ onDone, onGuide }: { onDone: (s: Settings) => void; onGu
               checked={rooms.includes(r.id)}
               onChange={(e) => setRooms(e.target.checked ? [...rooms, r.id] : rooms.filter((x) => x !== r.id))}
             />
-            <span className="room-icon" style={{ background: r.icon.tint, width: 36, height: 36, borderRadius: 10 }}>
-              <Icon path={r.icon.path} size={20} stroke="#234F4B" width={1.6} />
-            </span>
+            <RoomIcon room={r} size={36} iconSize={20} radius={10} />
             {r.name}
           </label>
         ))}

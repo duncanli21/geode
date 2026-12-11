@@ -93,6 +93,8 @@ export function SettingsScreen({ settings: s, usage, onChange, onGiveBack, onLoc
         <Select id="hint" label="Hint in practice mode" value={s.practiceHintSeconds}
           options={[[0, 'Off'], [10, 'After 10 sec'], [30, 'After 30 sec']]} onChange={(v) => set('practiceHintSeconds', v)} />
         <Check label="Larger text" checked={s.largeText} onChange={(v) => set('largeText', v)} />
+        <Select id="theme" label="Light or dark" value={s.theme}
+          options={[['system', 'Match device'], ['light', 'Light'], ['dark', 'Dark']]} onChange={(v) => set('theme', v)} />
         <Check label="Captions on by default" checked={s.captions} onChange={(v) => set('captions', v)} />
       </Section>
 

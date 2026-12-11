@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react';
 import { minutesOf, youtubeId, type ActiveSession, type Settings } from '@kids-video/shared';
 import { roomById, videoById } from '../catalog';
 import { Icon } from '../components/Icon';
+import { RoomIcon } from '../components/RoomIcon';
 import { YouTubePlayer } from '../components/YouTubePlayer';
 import { YouTubeNotice } from '../components/YouTubeNotice';
 import { KidHeading, SpeakButton } from '../reading';
@@ -49,11 +50,9 @@ export function PlayerScreen({ session, settings, onEnded }: {
 
       <div className="player-frame">
         {video.sample ? (
-          <div className="sample-player" style={{ background: '#1c3532' }}>
-            <span className="room-icon" style={{ background: room.icon.tint }}>
-              <Icon path={room.icon.path} size={30} stroke="#234F4B" width={1.6} />
-            </span>
-            <h2 style={{ color: '#fff' }}>Sample video</h2>
+          <div className="sample-player sample-stage">
+            <RoomIcon room={room} />
+            <h2>Sample video</h2>
             <p>A real video plays here once the catalog has real entries. This one is {minutesOf(video.duration_s)} minutes long.</p>
             <div className="row gap-12 center-y">
               <button type="button" className="btn btn-primary btn-big" onClick={onEnded}>
@@ -64,7 +63,7 @@ export function PlayerScreen({ session, settings, onEnded }: {
           </div>
         ) : offline || error ? (
           <div className="sample-player">
-            <h2 style={{ color: '#fff' }}>{offline ? 'No internet right now' : error}</h2>
+            <h2>{offline ? 'No internet right now' : error}</h2>
             <p>{offline ? 'Videos need the internet. Try again when you are back online.' : 'Press Next to go on.'}</p>
             <button type="button" className="btn btn-primary btn-big" onClick={onEnded}>Next</button>
           </div>

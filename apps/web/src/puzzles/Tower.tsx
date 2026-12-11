@@ -5,7 +5,6 @@ import { SpeakButton } from '../reading';
 import type { Bests } from '../db';
 import type { PuzzleResult } from '../App';
 
-const COLORS = ['#B5D6D1', '#8FBDB6', '#6AA79F', '#4F938B', '#2F6F6A'];
 const PEG_NAMES = ['left', 'middle', 'right'];
 
 /** Tower of Hanoi. Pure visual logic, no reading needed. */
@@ -130,7 +129,7 @@ export function Tower({ disks, scores, players, bests, onDone }: {
                 <span
                   key={d}
                   className={`disk ${held === i && k === p.length - 1 ? 'lifted' : ''}`}
-                  style={{ width: `${30 + (d / 5) * (maxWidth - 30)}%`, background: COLORS[d - 1] }}
+                  style={{ width: `${30 + (d / 5) * (maxWidth - 30)}%`, background: `var(--disk-${d})` }}
                 />
               ))}
             </button>
