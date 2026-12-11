@@ -12,6 +12,8 @@ import {
   longWatchToday,
   markPuzzleUsed,
   minutesElapsed,
+  PAUSE_ALLOWANCE_MINUTES,
+  pausedMinutes,
   restoreSession,
   rollUsage,
   sessionMinutes,
@@ -19,6 +21,8 @@ import {
   sponsorSkipTarget,
   startSession,
   totalSeconds,
+  videoPaused,
+  videoResumed,
   videosReached,
   watchNext,
   type ActiveSession,
@@ -391,5 +395,60 @@ describe('a long watch', () => {
     const s = finishVideo(startSession('space', ['a', 'b'], at(10)));
     expect(s.maxMinutes).toBeUndefined();
     expect(continueBlock(s, at(10, 45), settings)).toBe('time-up');
+  });
+});
+
+describe('pausing a follow-along video', () => {
+  it('keeps paused time off the session clock', () => {
+    let s = startSession('draw-along', ['a', 'b'], at(10));
+    // 30 minutes in, the kid pauses to finish a step, for 20 minutes.
+    s = videoPaused(s, at(10, 30));
+    expect(minutesElapsed(s, at(10, 40))).toBe(30);
+    s = videoResumed(s, at(10, 50));
+    expect(s.videoPausedAt).toBeUndefined();
+    expect(pausedMinutes(s, at(10, 50))).toBe(20);
+    // At 11:00 the clock says 40 minutes, so "Watch next" is still offered (limit 45).
+    s = finishVideo(s, at(11));
+    expect(minutesElapsed(s, at(11))).toBe(40);
+    expect(continueBlock(s, at(11), settings)).toBeNull();
+    // Without the pause it would have been time up.
+    expect(continueBlock({ ...s, videoPausedMs: 0 }, at(11), settings)).toBe('time-up');
+  });
+
+  it('counts a pause that is still going when the kid stops the video', () => {
+    let s = startSession('draw-along', ['a', 'b'], at(10));
+    s = videoPaused(s, at(10, 10));
+    s = finishVideo(s, at(10, 25));
+    expect(s.videoPausedAt).toBeUndefined();
+    expect(pausedMinutes(s, at(10, 30))).toBe(15);
+  });
+
+  it('keeps at most 45 minutes off the clock in a whole session, however often it pauses', () => {
+    expect(PAUSE_ALLOWANCE_MINUTES).toBe(45);
+    let s = startSession('draw-along', ['a', 'b', 'c'], at(10));
+    s = videoResumed(videoPaused(s, at(10, 5)), at(10, 35));
+    s = watchNext(finishVideo(s, at(10, 40)), at(10, 40), settings);
+    s = videoResumed(videoPaused(s, at(10, 45)), at(11, 15));
+    expect(pausedMinutes(s, at(11, 20))).toBe(45);
+    // 80 minutes since the start, 45 of them free: 35 count.
+    expect(minutesElapsed(s, at(11, 20))).toBe(35);
+    // An open pause can't go past the allowance either.
+    s = videoPaused(s, at(11, 20));
+    expect(minutesElapsed(s, at(13))).toBe(180 - 45);
+    expect(continueBlock(finishVideo(s, at(13)), at(13), settings)).toBe('time-up');
+  });
+
+  it('only counts pauses while a video is playing, and a second pause doesn\'t restart the first', () => {
+    const between = finishVideo(startSession('draw-along', ['a', 'b'], at(10)));
+    expect(videoPaused(between, at(10, 5))).toBe(between);
+    const s = videoPaused(startSession('draw-along', ['a', 'b'], at(10)), at(10, 5));
+    expect(videoPaused(s, at(10, 9))).toBe(s);
+    expect(videoResumed(startSession('draw-along', ['a'], at(10)), at(10, 5)).videoPausedMs).toBeUndefined();
+  });
+
+  it('leaves other sessions\' clocks alone', () => {
+    const s = startSession('space', ['a', 'b'], at(10));
+    expect(pausedMinutes(s, at(10, 30))).toBe(0);
+    expect(minutesElapsed(s, at(10, 30))).toBe(30);
   });
 });
