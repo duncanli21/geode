@@ -8,7 +8,7 @@ import { mkdirSync, readFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
 import { chromium } from '@playwright/test';
-import { mark } from './mark.mjs';
+import { brand, mark } from './mark.mjs';
 
 const require = createRequire(import.meta.url);
 const font = (file) =>
@@ -19,7 +19,7 @@ const outDir = fileURLToPath(new URL('../../../docs/assets/', import.meta.url));
 mkdirSync(outDir, { recursive: true });
 
 const themes = {
-  dark: { bg: '#15111A', word: '#EDE6DA', tagline: '#B79CF0', rim: '#EDE6DA' },
+  dark: { bg: brand.basalt, word: brand.stone, tagline: brand.lilac, rim: brand.stone },
 };
 
 // The wordmark from the launch kit: "ge", the mark in place of the "o", then "de".
