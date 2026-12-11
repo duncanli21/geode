@@ -21,6 +21,7 @@
     "check": "pnpm validate-catalog && pnpm lint && pnpm test && pnpm build"
   },
   "devDependencies": {
+    "@anthropic-ai/sdk": "1.20.0",
     "@eslint/js": "^9.39.0",
     "@types/node": "^26.6.12",
     "ajv": "^8.20.0",
@@ -31,7 +32,8 @@
     "tsx": "^4.20.0",
     "typescript": "~5.9.3",
     "typescript-eslint": "^8.75.0",
-    "vitest": "^3.2.7"
+    "vitest": "^3.2.7",
+    "zod": "4.6.7"
   },
   "type": "module"
 }
