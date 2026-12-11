@@ -3,20 +3,18 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="theme-color" content="#ede6da" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#15111a" media="(prefers-color-scheme: dark)" />
+    <!-- geode:palettes -->
+    <!-- The line above is swapped, when the app is built, for the theme-color tags and the
+         colours of every theme, made from src/palettes.ts (see vite.config.ts). -->
     <meta name="color-scheme" content="light dark" />
     <script>
-      // Apply the saved light/dark choice and colour theme before anything paints.
+      // Before anything is drawn, mark the page with the saved light/dark choice and colour
+      // theme, so the right colours show at once. Only two words are saved: { mode, palette }.
+      // Very old saved values also had the theme's CSS in them; that part is ignored.
       try {
         var t = JSON.parse(localStorage.getItem('geode-theme') || 'null');
         if (t && (t.mode === 'light' || t.mode === 'dark')) document.documentElement.setAttribute('data-theme', t.mode);
-        if (t && t.css) {
-          var s = document.createElement('style');
-          s.id = 'geode-palette';
-          s.textContent = t.css;
-          document.head.appendChild(s);
-        }
+        if (t && typeof t.palette === 'string' && /^[a-z]+$/.test(t.palette)) document.documentElement.setAttribute('data-palette', t.palette);
       } catch (e) {}
     </script>
     <meta name="apple-mobile-web-app-capable" content="yes" />
