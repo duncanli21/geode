@@ -233,11 +233,13 @@
       "stimulation": "lively",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "rejected",
       "decided_by": [
-        "add-video-tool"
+        "add-video-tool",
+        "owner"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Rejected by the owner on 2026-12-11 after a second look at History: crude jokes."
     },
     {
       "id": "yt:I79TpDe3t2g",
@@ -255,11 +257,13 @@
       "stimulation": "lively",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "rejected",
       "decided_by": [
-        "add-video-tool"
+        "add-video-tool",
+        "owner"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Rejected by the owner on 2026-12-11 after a second look at History: crude jokes."
     },
     {
       "id": "yt:fo2Rb9h788s",
@@ -277,11 +281,13 @@
       "stimulation": "lively",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "rejected",
       "decided_by": [
-        "add-video-tool"
+        "add-video-tool",
+        "owner"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Rejected by the owner on 2026-12-11 after a second look at History: crude jokes."
     },
     {
       "id": "yt:b8AggbAVSNQ",
@@ -322,11 +328,13 @@
       "stimulation": "intense",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "pending",
+      "decision": "rejected",
       "decided_by": [
-        "add-video-tool"
+        "add-video-tool",
+        "owner"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Rejected by the owner on 2026-12-11 after a second look at History: graphic cruelty."
     },
     {
       "id": "yt:yxaegqvl4aE",
@@ -1130,14 +1138,14 @@
       "duration_s": 216,
       "made_for_kids": false,
       "sponsor_segments": [],
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
         "deep-pull",
         "ai-first-pass",
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Rejected by the owner on 2026-12-11 after a second look at History: royal gossip, not history for kids."
     },
     {
       "id": "yt:qm2dCDUcQ9o",
@@ -1355,14 +1363,14 @@
       "duration_s": 211,
       "made_for_kids": false,
       "sponsor_segments": [],
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
         "deep-pull",
         "ai-first-pass",
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Rejected by the owner on 2026-12-11 after a second look at History: royal gossip, not history for kids."
     },
     {
       "id": "yt:C-otxvT5BCs",
@@ -1405,14 +1413,14 @@
       "duration_s": 205,
       "made_for_kids": false,
       "sponsor_segments": [],
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
         "deep-pull",
         "ai-first-pass",
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Rejected by the owner on 2026-12-11 after a second look at History: royal gossip, not history for kids."
     },
     {
       "id": "yt:1Mqsd0ru_pc",
