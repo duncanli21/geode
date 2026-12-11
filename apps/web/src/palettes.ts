@@ -17,7 +17,29 @@ export interface Palette {
 const disks = (c: string[]) => Object.fromEntries(c.map((v, i) => [`--disk-${i + 1}`, v]));
 
 export const PALETTES: Palette[] = [
-  // Calm is the default set in styles.css; it needs no overrides.
+  // Geode, the default: the brand colours from docs/brand.md. Stone and amethyst in light,
+  // basalt and lilac in dark, with amber kept for small highlights.
+  {
+    id: 'geode',
+    name: 'Geode',
+    light: {
+      '--bg': '#ede6da', '--card': '#fbf8f2', '--ink': '#1d1724', '--muted': '#4a4055', '--line': '#d9cfc0',
+      '--accent': '#5b2fd1', '--accent-hover': '#4a23b0', '--on-accent': '#ffffff', '--accent-ink': '#4a23b0',
+      '--accent-soft': '#e6dcf7', '--icon-ink': '#4a23b0', '--field-bg': '#fffdf9', '--field-line': '#a89c8a',
+      '--stage': '#15111a', '--stage-muted': '#c9beda', '--peg-bg': '#f7f2ea', '--peg-rod': '#cbbfae',
+      '--hint': '#b36b00', '--label-bg': 'rgba(251, 248, 242, 0.92)',
+      ...disks(['#d9c7ff', '#b79cf0', '#9b74f7', '#6d3fe0', '#5b2fd1']),
+    },
+    dark: {
+      '--bg': '#15111a', '--card': '#1e1826', '--ink': '#f3eef8', '--muted': '#c9beda', '--line': '#352c40',
+      '--accent': '#b79cf0', '--accent-hover': '#cbb6f6', '--on-accent': '#15111a', '--accent-ink': '#d9c7ff',
+      '--accent-soft': '#2a2233', '--icon-ink': '#d9c7ff', '--field-bg': '#120e17', '--field-line': '#6a5e78',
+      '--stage': '#0d0a11', '--stage-muted': '#c9beda', '--peg-bg': '#1a1521', '--peg-rod': '#4a4055',
+      '--hint': '#ffb340', '--label-bg': 'rgba(21, 17, 26, 0.88)',
+      ...disks(['#5b2fd1', '#6d3fe0', '#9b74f7', '#b79cf0', '#d9c7ff']),
+    },
+  },
+  // Calm needs no overrides: its colours are the base set in styles.css.
   { id: 'calm', name: 'Calm', light: {}, dark: {} },
   {
     id: 'ocean',

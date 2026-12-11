@@ -97,7 +97,7 @@ export type DepthSetting = 'intro-curious' | 'all';
 /** 'system' follows the device's light or dark setting. */
 export type ThemeSetting = 'system' | 'light' | 'dark';
 /** Colour themes, all available from the start. Nothing is earned or unlocked. */
-export type PaletteId = 'calm' | 'ocean' | 'sunset' | 'galaxy';
+export type PaletteId = 'geode' | 'calm' | 'ocean' | 'sunset' | 'galaxy';
 
 export interface Settings {
   pinHash: string;

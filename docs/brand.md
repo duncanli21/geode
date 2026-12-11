@@ -23,8 +23,10 @@ A cracked-open stone (a geode) with a crystal inside that is also a play button,
 | Amber | #FFB340 | sparkle, one highlight |
 | Stone | #EDE6DA | rim, light background |
 
-The app itself keeps its own calm colour themes (`apps/web/src/palettes.ts`). The brand colours are
-for the logo, icons and anything said about Geode outside the app.
+In the app, the **Geode** colour theme uses these colours and is the default (`apps/web/src/palettes.ts`):
+stone and amethyst in light mode, basalt and lilac in dark mode, amber only for small highlights.
+Calm, Ocean, Sunset and Galaxy are still there to pick. Tablets set up before Geode existed that
+were on Calm (the old default) move to Geode once; any other pick is kept.
 
 ## Type
 

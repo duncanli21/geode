@@ -110,6 +110,16 @@ describe('upgrading saved settings', () => {
     expect(upgradeSettings({ ...up, skipSponsors: false }, d).skipSponsors).toBe(false);
   });
 
+  it('moves a tablet on the old default colours (Calm) to Geode once, and keeps other picks', async () => {
+    const { defaultSettings, upgradeSettings } = await import('./defaults');
+    const d = defaultSettings(['space'], []);
+    expect(d.palette).toBe('geode');
+    expect(upgradeSettings({ ...d, palette: 'calm', settingsVersion: 3 }, d).palette).toBe('geode');
+    expect(upgradeSettings({ ...d, palette: 'ocean', settingsVersion: 3 }, d).palette).toBe('ocean');
+    // Picking Calm after the upgrade sticks.
+    expect(upgradeSettings({ ...d, palette: 'calm' }, d).palette).toBe('calm');
+  });
+
   it('turns on rooms added since the settings were saved, but not rooms the parent turned off', async () => {
     const { defaultSettings, upgradeSettings } = await import('./defaults');
     const before = defaultSettings(['space', 'history'], []);

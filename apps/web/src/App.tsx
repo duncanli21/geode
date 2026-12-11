@@ -4,6 +4,7 @@ import {
   availability,
   clampLevel,
   defaultRoomsFor,
+  DEFAULT_PALETTE,
   defaultSettings,
   upgradeSettings,
   endSession,
@@ -121,10 +122,13 @@ export function App() {
   }, [settings?.largeText]);
 
   const theme = settings?.theme;
+  const setupFirstRun = !settings && view.name === 'setup';
   const palette = settings?.palette;
   useEffect(() => {
     if (theme && palette) return applyTheme(theme, palette);
-  }, [theme, palette]);
+    // First run, before a parent has set anything: setup shows in the default colours.
+    if (setupFirstRun) return applyTheme('system', DEFAULT_PALETTE);
+  }, [theme, palette, setupFirstRun]);
 
   const updateSettings = useCallback((next: Settings) => {
     setSettings(next);

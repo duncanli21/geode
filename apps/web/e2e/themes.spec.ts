@@ -33,7 +33,7 @@ async function check(page: Page, where: string) {
 const bg = (page: Page) => page.evaluate(() => getComputedStyle(document.body).backgroundColor);
 
 for (const colorScheme of ['light', 'dark'] as const) {
-  for (const name of ['Ocean', 'Sunset', 'Galaxy']) {
+  for (const name of ['Geode', 'Calm', 'Ocean', 'Sunset', 'Galaxy']) {
     test(`${name} theme in ${colorScheme} mode passes accessibility checks`, async ({ page }) => {
       await page.emulateMedia({ colorScheme });
       await setUp(page);
@@ -60,7 +60,8 @@ for (const colorScheme of ['light', 'dark'] as const) {
 test('a kid can pick colours, and they stay after a reload', async ({ page }) => {
   await page.emulateMedia({ colorScheme: 'light' });
   await setUp(page);
-  expect(await bg(page)).toBe('rgb(244, 245, 242)');
+  // A new tablet starts on the Geode theme.
+  expect(await bg(page)).toBe('rgb(237, 230, 218)');
   await pickColours(page, 'Sunset');
   expect(await bg(page)).toBe('rgb(250, 244, 239)');
   await page.reload();
@@ -77,5 +78,5 @@ test('a parent can hide the colours button', async ({ page }) => {
   await page.getByLabel('Colours', { exact: true }).selectOption('galaxy');
   await page.getByRole('button', { name: 'Lock and hand back' }).click();
   await expect(page.getByRole('button', { name: 'Colours' })).toHaveCount(0);
-  expect(await bg(page)).not.toBe('rgb(244, 245, 242)');
+  expect(await bg(page)).not.toBe('rgb(237, 230, 218)');
 });

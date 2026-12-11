@@ -1,4 +1,4 @@
-import type { Settings } from './types';
+import type { PaletteId, Settings } from './types';
 import { MAX_ROOMS_ON } from './catalog';
 
 /** The project's name. Change it only here (and in apps/web/index.html's <title>). */
@@ -11,7 +11,10 @@ export const SOURCE_URL = 'https://github.com/duncanli21/kids-yt-anti-slop';
  * 2: sponsor skipping turned on by default.
  * 3: settings remember which rooms existed, so new default rooms turn on by themselves.
  */
-export const SETTINGS_VERSION = 3;
+export const SETTINGS_VERSION = 4;
+
+/** The colour theme a new tablet starts with: the Geode brand colours (docs/brand.md). */
+export const DEFAULT_PALETTE: PaletteId = 'geode';
 
 /** The rooms the app had before settings remembered them (version 3). */
 const ROOMS_BEFORE_V3 = ['engineering', 'space', 'animals', 'how-things-work', 'history', 'game-design'];
@@ -25,6 +28,8 @@ export function upgradeSettings<T extends Partial<Settings>>(saved: T, defaults:
   const merged = { ...defaults, ...saved };
   const from = saved.settingsVersion ?? 1;
   if (from < 2) merged.skipSponsors = true;
+  // Before version 4, Calm was the default, so a tablet still on Calm moves to the new default once.
+  if (from < 4 && merged.palette === 'calm') merged.palette = DEFAULT_PALETTE;
   const known = new Set(saved.knownRooms ?? ROOMS_BEFORE_V3);
   const rooms = [...merged.rooms];
   for (const r of defaults.rooms) {
@@ -55,7 +60,7 @@ export function defaultSettings(
     practiceHintSeconds: 30,
     largeText: false,
     theme: 'system',
-    palette: 'calm',
+    palette: DEFAULT_PALETTE,
     kidPicksColours: true,
     captions: true,
     depth: 'all',

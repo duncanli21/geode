@@ -60,15 +60,15 @@ test('a parent can force dark mode, and it stays after a reload', async ({ page 
   await page.getByRole('button', { name: 'Finish setup' }).click();
   await page.getByRole('button', { name: 'Hand it to your kid' }).click();
   const bg = () => page.evaluate(() => getComputedStyle(document.body).backgroundColor);
-  expect(await bg()).toBe('rgb(244, 245, 242)');
+  expect(await bg()).toBe('rgb(237, 230, 218)');
   await page.getByRole('button', { name: 'Parent settings' }).click();
   await typePin(page, '2468');
   await page.getByLabel('Light or dark').selectOption('dark');
-  expect(await bg()).toBe('rgb(16, 23, 25)');
+  expect(await bg()).toBe('rgb(21, 17, 26)');
   await page.reload();
   // Reloading goes back to the kid's home screen, still dark.
   await expect(page.getByRole('heading', { name: 'Pick a room' })).toBeVisible();
-  expect(await bg()).toBe('rgb(16, 23, 25)');
+  expect(await bg()).toBe('rgb(21, 17, 26)');
   await check(page, 'home forced dark');
 });
 
