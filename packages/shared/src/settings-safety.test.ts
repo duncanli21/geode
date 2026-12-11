@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { defaultSettings, sanitizeSettings, upgradeSettings, SETTINGS_VERSION } from './defaults';
 import { formatClock, isQuietTime, isValidClock, readClock } from './time';
 import { availability } from './session';
+import type { Settings } from './types';
 
 const d = defaultSettings(['space'], ['minecraft'], ['space', 'history']);
 const at = (h: number, m = 0) => new Date(2026, 11, 10, h, m);
@@ -46,7 +47,7 @@ describe('repairing saved settings', () => {
 
   it('upgrading broken settings gives usable settings instead of crashing', () => {
     const broken = { ...d, knownRooms: 7, rooms: null, quietHours: { enabled: true, start: '8pm', end: '07:00' }, settingsVersion: 'x' };
-    const up = upgradeSettings(broken as never, d);
+    const up = upgradeSettings(broken as unknown as Partial<Settings>, d);
     expect(up.settingsVersion).toBe(SETTINGS_VERSION);
     expect(up.quietHours.start).toBe('20:30');
     expect(up.rooms).toContain('space');
