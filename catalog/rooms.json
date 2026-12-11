@@ -155,11 +155,31 @@
       }
     },
     {
-      "id": "art-and-drawing",
-      "name": "Art and Drawing",
-      "blurb": "Draw-alongs, animation and art tricks.",
+      "id": "draw-along",
+      "name": "Draw Along",
+      "blurb": "Grab a pencil and draw with an artist, one step at a time.",
       "challenges": [
-        "Draw the same object three ways: tiny, huge and upside down.",
+        "Draw the same thing again tomorrow, without the video. What did you remember?",
+        "Draw something on your table by looking at it closely, not from memory.",
+        "Teach someone at home to draw it, one step at a time."
+      ],
+      "ageBands": [
+        "10-11",
+        "12-14"
+      ],
+      "onByDefault": true,
+      "followAlong": true,
+      "icon": {
+        "path": "M4 20l4-1L19 8l-3-3L5 16zM14 7l3 3M4 20h16",
+        "tint": "#F1E4E6"
+      }
+    },
+    {
+      "id": "art-and-drawing",
+      "name": "Art",
+      "blurb": "Artists, famous paintings and how art works.",
+      "challenges": [
+        "Pick a famous painting and copy it using only three colours.",
         "Make a flipbook of 10 pages with a ball that bounces.",
         "Draw your room from memory, then check what you missed."
       ],
@@ -167,10 +187,10 @@
         "10-11",
         "12-14"
       ],
-      "onByDefault": true,
+      "onByDefault": false,
       "icon": {
-        "path": "M4 20l4-1L19 8l-3-3L5 16zM14 7l3 3M4 20h16",
-        "tint": "#F1E4E6"
+        "path": "M3 5h18v14H3zM3 15l5-5 4 4 3-3 6 6M15 9h.01",
+        "tint": "#EDE6F0"
       }
     },
     {

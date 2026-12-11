@@ -14,8 +14,10 @@ export const SOURCE_URL = 'https://github.com/duncanli21/geode';
  * 3: settings remember which rooms existed, so new default rooms turn on by themselves.
  * 4: the default colours changed from Calm to Geode, so tablets still on Calm move to Geode once.
  * 5: the long watch setting was added, off (sanitizeSettings fills it in for older settings).
+ * 6: Vehicles, Mysteries and Dinosaurs joined the starting set.
+ * 7: Draw Along joined the starting set in place of Art (see upgradeSettings).
  */
-export const SETTINGS_VERSION = 6;
+export const SETTINGS_VERSION = 7;
 
 /** The colour theme a new tablet starts with: the Geode brand colours (docs/brand.md). */
 export const DEFAULT_PALETTE: PaletteId = 'geode';
@@ -27,10 +29,18 @@ const ROOMS_BEFORE_V3 = ['engineering', 'space', 'animals', 'how-things-work', '
 const ROOMS_ON_SINCE_V6 = ['vehicles-and-machines', 'mysteries-and-puzzles', 'dinosaurs-and-deep-time'];
 
 /**
+ * In version 7 the draw-alongs got a room of their own, Draw Along, which took the place of
+ * Art (once "Art and Drawing") in the starting set.
+ */
+const DRAW_ALONG = 'draw-along';
+const ART = 'art-and-drawing';
+
+/**
  * Brings settings saved by an older version up to date. `defaults.rooms` is the starting set of
  * rooms for the kid's age band and `defaults.knownRooms` every room there is. A starting-set room
  * added since the settings were saved turns on, while fewer than MAX_ROOMS_ON rooms are on. So do
- * the rooms that joined the starting set in version 6.
+ * the rooms that joined the starting set in version 6. From before version 7, Draw Along takes
+ * Art's place if Art is on, or else turns on like any new room.
  */
 export function upgradeSettings<T extends Partial<Settings>>(saved: T, defaults: Omit<Settings, 'pinHash' | 'pinSalt' | 'ageBand'>): T & typeof defaults {
   // Fix anything broken first, so a bad saved value can never crash the app.
@@ -43,8 +53,11 @@ export function upgradeSettings<T extends Partial<Settings>>(saved: T, defaults:
   if (from < 5) merged.longWatch = 'off';
   const known = new Set(Array.isArray(saved.knownRooms) ? merged.knownRooms : ROOMS_BEFORE_V3);
   const rooms = [...merged.rooms];
+  // Draw Along takes Art's place, in the same spot, so the number of rooms on stays the same.
+  const drawAlongNew = from < 7 && defaults.rooms.includes(DRAW_ALONG) && !rooms.includes(DRAW_ALONG);
+  if (drawAlongNew && rooms.includes(ART)) rooms[rooms.indexOf(ART)] = DRAW_ALONG;
   for (const r of defaults.rooms) {
-    const newlyOn = from < 6 && ROOMS_ON_SINCE_V6.includes(r);
+    const newlyOn = (from < 6 && ROOMS_ON_SINCE_V6.includes(r)) || (drawAlongNew && r === DRAW_ALONG);
     if ((!known.has(r) || newlyOn) && !rooms.includes(r) && rooms.length < MAX_ROOMS_ON) rooms.push(r);
   }
   merged.rooms = rooms;

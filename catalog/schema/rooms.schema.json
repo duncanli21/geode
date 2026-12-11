@@ -17,7 +17,7 @@
       "type": "array",
       "minItems": 1,
       "maxItems": 40,
-      "description": "Every room there is. Parents turn on up to 9; kids never see more than 9, and a room stays hidden until it has enough videos.",
+      "description": "Every room there is. Parents turn on up to 12; kids never see more than 12, and a room stays hidden until it has enough videos.",
       "items": {
         "type": "object",
         "additionalProperties": false,
@@ -70,7 +70,7 @@
           },
           "onByDefault": {
             "type": "boolean",
-            "description": "Part of the starting set for the age bands it suits. At most 9 starting rooms per band are used."
+            "description": "Part of the starting set for the age bands it suits. At most 12 starting rooms per band are used."
           },
           "minItemsToShow": {
             "type": "integer",
@@ -97,6 +97,10 @@
           },
           "gamesRoom": {
             "type": "boolean"
+          },
+          "followAlong": {
+            "type": "boolean",
+            "description": "Videos here are made to follow along with, like draw-alongs. Each one lists its supplies, gets a Get ready step and big pause, back and slower buttons below the player, and paused time doesn't count against the session (up to 45 minutes)."
           }
         }
       }

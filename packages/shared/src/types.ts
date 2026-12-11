@@ -28,6 +28,12 @@ export interface Room {
   };
   /** Set on rooms whose videos are about specific games (e.g. Game Design). */
   gamesRoom?: boolean;
+  /**
+   * Set on rooms whose videos are made to follow along with, like draw-alongs. Every video here
+   * lists its `supplies`; the kid gets a Get ready step, big pause, back and slower buttons below
+   * the player, and paused time doesn't count against the session (see PAUSE_ALLOWANCE_MINUTES).
+   */
+  followAlong?: boolean;
 }
 
 export interface RoomsFile {
