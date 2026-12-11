@@ -1,8 +1,9 @@
 import type { Catalog, Channel, RoomsFile, VideoEntry, VideosFile } from '@geode/shared';
 import roomsFile from '../../../catalog/rooms.json';
 
-// The catalog is bundled into the app at build time, so it works offline
-// and nothing is fetched from anywhere but the video player.
+// The catalog is bundled into the app at build time, so it works offline. The only things
+// loaded from outside the app are YouTube's video player and the still frames shown on video
+// cards, which come from YouTube's image server (i.ytimg.com; see components/Still.tsx).
 //
 // Builds made with VITE_SAMPLE_CATALOG=true (the browser tests, and previews that can't reach
 // YouTube) use catalog/samples instead: placeholder videos that play without YouTube.

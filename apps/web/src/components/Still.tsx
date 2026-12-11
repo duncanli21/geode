@@ -7,6 +7,9 @@ import { tintVars } from '../tint';
 /**
  * A still frame from the middle of the video (YouTube's auto-generated hq2 frame),
  * not the creator's clickbait thumbnail. Samples show the room icon instead.
+ *
+ * Note: the image loads from YouTube's image server (i.ytimg.com) as soon as the card shows,
+ * before anything is played, so YouTube sees that request.
  */
 export function Still({ video, room }: { video: VideoEntry; room: Room }) {
   if (video.sample) {
