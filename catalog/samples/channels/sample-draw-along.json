@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schema/channel.schema.json",
+  "id": "yt:SAMPLE-draw-channel",
+  "source": "youtube",
+  "name": "Sample Draw Along Channel",
+  "rooms": [
+    "draw-along"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "SAMPLE: placeholder channel so the app has something to show. Replace with a real reviewed channel.",
+  "last_reviewed": "2026-12-11",
+  "sample": true
+}

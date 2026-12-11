@@ -24,6 +24,13 @@ const PATHS = {
   close: 'M6 6l12 12M18 6L6 18',
   // A strip of film, for a long watch.
   film: 'M4 4h16v16H4zM8 4v16M16 4v16M4 8h4M4 12h4M4 16h4M16 8h4M16 12h4M16 16h4',
+  pause: 'M7 5h3v14H7zM14 5h3v14h-3z',
+  // Two arrows pointing back, for going back 10 seconds.
+  rewind: 'M11 18l-7-6 7-6zM20 18l-7-6 7-6z',
+  // A speed dial with its needle turned low, for playing slower.
+  slow: 'M3 17a9 9 0 1 1 18 0M12 17l-4.5-4.5M3 17h2M19 17h2',
+  // A framed picture, for showing a drawing.
+  picture: 'M3 5h18v14H3zM3 15l5-5 4 4 3-3 6 6M15 9h.01',
 } as const;
 
 export type IconName = keyof typeof PATHS;

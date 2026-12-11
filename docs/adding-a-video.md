@@ -171,6 +171,8 @@ Put a comma between entries. What each field means:
 | `decided_at` | Today's date, as `YYYY-MM-DD` |
 | `game` | Only for Game Design videos about one game, like `"minecraft"` |
 | `parts` | Optional. Splits a long video into parts. See "Long videos in parts" below |
+| `supplies` | What a kid needs to follow along, shown as picture cards before the video, like `["pencil", "eraser", "paper"]`. Any of: `pencil`, `eraser`, `paper`, `sharpener`, `pen`, `markers`, `coloured-pencils`, `crayons`, `ruler`, `paint`, `brush`, `water-cup`, `scissors`, `glue`. Required for every video in a follow-along room, such as Draw Along |
+| `difficulty` | Optional, for follow-along videos: `easy`, `medium` or `challenge`. Shown calmly before the video |
 | `review_notes` | Optional notes for reviewers. Never sent to tablets. An approved video's notes can't say `TODO` |
 
 Age fit and depth are separate on purpose: a video can be advanced (`deep`) and still fine for a 10-year-old (`10+`).
@@ -232,6 +234,10 @@ on a 24×24 grid with a soft `tint`.
 - Parents turn on up to 12 rooms. A new tablet starts with the `onByDefault` rooms for its age band.
 - A room stays hidden from a kid until it has 8 videos they could watch (their age, depth and
   games settings count). Set `minItemsToShow` to change that for one room.
+- A room with `"followAlong": true` (Draw Along) is for videos a kid follows along with. Every
+  video in it must list its `supplies`; the app then shows a Get ready step before it, big Pause,
+  Back and Slower buttons below the player, and keeps paused time off the session clock (up to 45
+  minutes a session).
 
 ## Adding a channel
 

@@ -80,6 +80,13 @@ export interface ActiveSession {
    * Sessions saved before long watches existed don't have it and use the parent's limit.
    */
   maxMinutes?: number;
+  /**
+   * Time a follow-along video (like a draw-along) spent paused so far, in milliseconds. It doesn't
+   * count against the session's time, up to PAUSE_ALLOWANCE_MINUTES (see pausedMinutes).
+   */
+  videoPausedMs?: number;
+  /** When the follow-along video playing now was paused, if it is paused right now. */
+  videoPausedAt?: number;
 }
 
 /** `maxMinutes` is this session's limit (see sessionMinutes); leave it out to use the parent's limit. */
@@ -98,15 +105,52 @@ export function startSession(roomId: string, videoIds: string[], now: Date, maxM
   };
 }
 
-/** The player reported the end of the current video. Never starts another video by itself. */
-export function finishVideo(s: ActiveSession): ActiveSession {
+/**
+ * The player reported the end of the current video. Never starts another video by itself. If a
+ * follow-along video was paused when it ended (the kid pressed Stop), the pause up to `now` is
+ * kept off the clock too.
+ */
+export function finishVideo(s: ActiveSession, now?: Date): ActiveSession {
   if (s.phase !== 'playing') return s;
   const isLast = s.index >= s.videoIds.length - 1;
-  return { ...s, phase: isLast ? 'done' : 'paused', puzzleUsedThisPause: false };
+  return { ...closePause(s, now), phase: isLast ? 'done' : 'paused', puzzleUsedThisPause: false };
 }
 
+/**
+ * The most paused time a session can keep off its clock, in minutes. Drawing along takes longer
+ * than the video, so pausing to finish a step is free, but only up to this, so a session can
+ * never be stretched out forever.
+ */
+export const PAUSE_ALLOWANCE_MINUTES = 45;
+
+/** A follow-along video was paused. Its paused time stops counting against the session. */
+export function videoPaused(s: ActiveSession, now: Date): ActiveSession {
+  if (s.phase !== 'playing' || s.videoPausedAt !== undefined) return s;
+  return { ...s, videoPausedAt: now.getTime() };
+}
+
+/** A paused follow-along video plays again: the time it was paused is kept off the clock. */
+export function videoResumed(s: ActiveSession, now: Date): ActiveSession {
+  return s.videoPausedAt === undefined ? s : closePause(s, now);
+}
+
+/** Ends an open pause: adds it to the paused time (with `now`), or drops it (without). */
+function closePause(s: ActiveSession, now?: Date): ActiveSession {
+  if (s.videoPausedAt === undefined) return s;
+  const { videoPausedAt, ...rest } = s;
+  const added = now ? Math.max(0, now.getTime() - videoPausedAt) : 0;
+  return { ...rest, videoPausedMs: (s.videoPausedMs ?? 0) + added };
+}
+
+/** Minutes of paused follow-along video kept off this session's clock so far, at most PAUSE_ALLOWANCE_MINUTES. */
+export function pausedMinutes(s: ActiveSession, now: Date): number {
+  const open = s.videoPausedAt === undefined ? 0 : Math.max(0, now.getTime() - s.videoPausedAt);
+  return Math.min(PAUSE_ALLOWANCE_MINUTES, ((s.videoPausedMs ?? 0) + open) / 60000);
+}
+
+/** How long the session has run, in minutes, leaving out paused follow-along time (see pausedMinutes). */
 export function minutesElapsed(s: ActiveSession, now: Date): number {
-  return (now.getTime() - s.startedAt) / 60000;
+  return (now.getTime() - s.startedAt) / 60000 - pausedMinutes(s, now);
 }
 
 /** Why "Watch next" is not offered, if it isn't. */

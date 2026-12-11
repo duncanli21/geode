@@ -130,6 +130,19 @@ button { cursor: pointer; }
 .sample-player { width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; color: var(--stage-ink); text-align: center; padding: 24px; }
 .sample-player h2 { color: var(--stage-ink); }
 .sample-player p { color: var(--stage-muted); }
+/* A follow-along video leaves room below the player for its buttons. */
+.player-frame.with-controls { max-width: calc((100dvh - 320px) * 16 / 9); }
+.draw-controls { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px; margin-top: -8px; }
+.draw-controls .speak-big { width: 56px; height: 56px; }
+
+/* Get ready, before a follow-along video */
+.supply-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 16px; }
+.supply-card { width: 100%; min-height: 150px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; padding: 16px 12px; border-radius: var(--radius); border: 2px solid var(--line); background: var(--card); color: var(--ink); font-weight: 600; font-size: 1.125rem; }
+.supply-card:hover { border-color: var(--accent); }
+.supply-card.got { border-color: var(--accent); background: var(--accent-soft); }
+.supply-card > svg { color: var(--accent-ink); }
+.supply-tick { min-height: 1.5em; display: inline-flex; align-items: center; gap: 4px; font-size: 0.875rem; color: var(--accent-ink); }
+.difficulty-tag { display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--ink); font-weight: 600; white-space: nowrap; }
 
 /* Carrying on where the kid stopped last time, with a way to start over. */
 .resume-bar { margin: -8px 0 12px; font-weight: 500; }

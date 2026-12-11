@@ -9,8 +9,11 @@ import { loadYouTubeApi, YT_STATE, type YTPlayer } from '../youtube';
  *
  * `start` and `end` play only part of the video, using the player's own start and end times.
  * Reaching `end` counts as the video ending.
+ *
+ * `onPlayer` hands over the player once it is ready, for our own buttons below it (see
+ * DrawAlongControls), and `onPlaying` reports when it starts or stops playing.
  */
-export function YouTubePlayer({ videoId, start, end, captions, skipSegments, onEnded, onError, onSkip, onProgress }: {
+export function YouTubePlayer({ videoId, start, end, captions, skipSegments, onEnded, onError, onSkip, onProgress, onPlayer, onPlaying }: {
   videoId: string;
   /** Where to start, in seconds. */
   start?: number;
@@ -24,11 +27,15 @@ export function YouTubePlayer({ videoId, start, end, captions, skipSegments, onE
   onSkip?: () => void;
   /** Where playback is now, in seconds, reported about twice a second while playing. */
   onProgress?: (seconds: number) => void;
+  /** The player, once it is ready to take commands. */
+  onPlayer?: (player: YTPlayer) => void;
+  /** True when it starts playing, false when it is paused. Never called after the video ends. */
+  onPlaying?: (playing: boolean) => void;
 }) {
   const holder = useRef<HTMLDivElement>(null);
   const [ready, setReady] = useState(false);
-  const cb = useRef({ onEnded, onError, onSkip, onProgress });
-  cb.current = { onEnded, onError, onSkip, onProgress };
+  const cb = useRef({ onEnded, onError, onSkip, onProgress, onPlayer, onPlaying });
+  cb.current = { onEnded, onError, onSkip, onProgress, onPlayer, onPlaying };
 
   useEffect(() => {
     let player: YTPlayer | undefined;
@@ -65,9 +72,15 @@ export function YouTubePlayer({ videoId, start, end, captions, skipSegments, onE
             origin: window.location.origin,
           },
           events: {
-            onReady: () => setReady(true),
+            onReady: (e) => {
+              setReady(true);
+              cb.current.onPlayer?.(e.target);
+            },
             onStateChange: (e) => {
               if (e.data === YT_STATE.ENDED) finish();
+              else if (ended) return;
+              else if (e.data === YT_STATE.PLAYING) cb.current.onPlaying?.(true);
+              else if (e.data === YT_STATE.PAUSED) cb.current.onPlaying?.(false);
             },
             onError: (e) => cb.current.onError(e.data),
           },

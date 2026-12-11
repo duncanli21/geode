@@ -34,6 +34,9 @@ next step, and [anyone can help](docs/adding-a-video.md#watching-an-approved-vid
 - A short session that always ends. No autoplay, no recommendations, no endless feed, no streaks.
 - Rooms by topic, such as Engineering, Animals and How Things Work. A room appears once it has at
   least 8 videos that suit the child's age, so some rooms stay hidden for now.
+- Draw Along, a room for drawing with an artist: a Get ready step with pictures of what to fetch,
+  big Pause, Back 10 seconds and Slower buttons below the video, and paused time that doesn't use
+  up the session (up to 45 minutes).
 - Screens that work without reading: speaker buttons, icons and pictures on every kid screen.
 - Light and dark modes, and colour themes to pick for fun: Geode (the default), Calm, Ocean, Sunset
   and Galaxy.
@@ -77,7 +80,7 @@ The first time you run `pnpm e2e` you may need `pnpm --filter web exec playwrigh
 | --- | --- |
 | `apps/web/` | The kid and parent app (React + TypeScript, Vite, installable PWA) |
 | `packages/shared/` | Types, session rules, puzzle logic, PIN hashing and the catalog checker, with unit tests |
-| `catalog/rooms.json` | The 17 rooms as data: names, blurbs, icons, challenges, age bands and starting set, and games for Game Design. 7 have videos so far |
+| `catalog/rooms.json` | The 18 rooms as data: names, blurbs, icons, challenges, age bands and starting set, and games for Game Design. 7 have videos so far |
 | `catalog/channels/` | One file per channel |
 | `catalog/videos/` | One file per room that has videos, listing them, approved and pending |
 | `catalog/samples/` | Placeholder videos for the tests and offline previews; never shown on real tablets |

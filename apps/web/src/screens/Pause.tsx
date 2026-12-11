@@ -4,6 +4,7 @@ import { videoById } from '../catalog';
 import { Icon } from '../components/Icon';
 import { KidHeading, SpeakButton } from '../reading';
 import { Tower } from '../puzzles/Tower';
+import { ShowDrawing, wasFollowAlong } from '../components/ShowDrawing';
 import type { Bests } from '../db';
 
 /** Between videos. Nothing plays until the kid chooses. No countdown, no suggestions. */
@@ -25,12 +26,14 @@ export function PauseScreen({ session, settings, now, tower, bests, onWatchNext,
   const canGoOn = !block && next;
   const showPuzzle = settings.puzzles.enabled && settings.puzzles.types.includes('tower') && (!session.puzzleUsedThisPause || puzzleHere);
 
+  const drew = wasFollowAlong(session.videoIds, session.index);
   const title = `That was video ${done} of ${total}.`;
+  const shown = drew ? [{ text: title }, { line: 'after.show-drawing' as const }] : [{ text: title }];
   const say = block === 'time-up'
-    ? [{ text: title }, { line: 'pause.time-up' as const }]
+    ? [...shown, { line: 'pause.time-up' as const }]
     : block === 'quiet'
-      ? [{ text: title }, { line: 'pause.quiet' as const }]
-      : [{ text: title }, { line: 'pause.rest' as const }, ...(next ? [{ text: `Next up: ${next.title}.` }] : [])];
+      ? [...shown, { line: 'pause.quiet' as const }]
+      : [...shown, { line: 'pause.rest' as const }, ...(next ? [{ text: `Next up: ${next.title}.` }] : [])];
 
   return (
     <main className="screen">
@@ -65,6 +68,7 @@ export function PauseScreen({ session, settings, now, tower, bests, onWatchNext,
               </button>
             </div>
           </div>
+          {drew ? <ShowDrawing /> : null}
         </div>
         {showPuzzle && !block ? (
           <Tower

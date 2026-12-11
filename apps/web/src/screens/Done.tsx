@@ -2,6 +2,7 @@ import { dayNumber, minutesOf, videosReached, type ActiveSession, type Settings 
 import { roomById, videoById } from '../catalog';
 import { Icon } from '../components/Icon';
 import { KidHeading, SpeakButton } from '../reading';
+import { ShowDrawing, wasFollowAlong } from '../components/ShowDrawing';
 
 /** The clear end. Nothing here leads to more video. */
 export function DoneScreen({ session, settings, sessionsLeft, onFinish }: {
@@ -18,16 +19,20 @@ export function DoneScreen({ session, settings, sessionsLeft, onFinish }: {
   // A different challenge each day, the same one all (local) day. session.day is the kid's
   // own calendar day when the session started, so the challenge changes at their midnight.
   const day = dayNumber(session.day);
+  // The last video reached was a draw-along: a gentle nudge to show the drawing.
+  const drew = wasFollowAlong(session.videoIds, watched - 1);
   const challenge = settings.challenge && room?.challenges.length ? room.challenges[day % room.challenges.length] : null;
 
   return (
     <main className="screen narrow">
       <div className="col gap-16 center-y" style={{ textAlign: 'center' }}>
         <div className="big-check" aria-hidden="true"><Icon name="check" size={36} /></div>
-        <KidHeading sayKey="done" say={[{ line: 'done.title' }, { text: summary }]} sub={summary}>
+        <KidHeading sayKey="done" say={[{ line: 'done.title' }, { text: summary }, ...(drew ? [{ line: 'after.show-drawing' as const }] : [])]} sub={summary}>
           Session complete
         </KidHeading>
       </div>
+
+      {drew ? <ShowDrawing /> : null}
 
       {settings.takeawayPrompt ? (
         <div className="card prompt-card">
