@@ -1,11 +1,10 @@
 import { useState } from 'react';
-import { continueBlock, type ActiveSession, type Settings, type TowerLevel } from '@geode/shared';
+import { continueBlock, type ActiveSession, type PuzzleResult, type Settings, type TowerLevel } from '@geode/shared';
 import { videoById } from '../catalog';
 import { Icon } from '../components/Icon';
 import { KidHeading, SpeakButton } from '../reading';
 import { Tower } from '../puzzles/Tower';
 import type { Bests } from '../db';
-import type { PuzzleResult } from '../App';
 
 /** Between videos. Nothing plays until the kid chooses. No countdown, no suggestions. */
 export function PauseScreen({ session, settings, now, tower, bests, onWatchNext, onEnd, onPuzzleDone }: {

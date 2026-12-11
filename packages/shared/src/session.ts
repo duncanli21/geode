@@ -126,3 +126,66 @@ export function sponsorSkipTarget(currentS: number, segments: { start_s: number;
   const seg = segments.find((s) => currentS >= s.start_s && currentS < s.end_s - 0.5);
   return seg ? seg.end_s : null;
 }
+
+// ---------------------------------------------------------------------------
+// Daily bookkeeping: keeping the saved session and the day's count honest.
+// The app calls these and then saves whatever they hand back.
+// ---------------------------------------------------------------------------
+
+/** How many sessions were used on one local day. */
+export interface DailyUsage {
+  /** The local day, as YYYY-MM-DD (see localDay). */
+  day: string;
+  sessions: number;
+}
+
+/** A fresh, unused day. */
+export function freshUsage(today: string): DailyUsage {
+  return { day: today, sessions: 0 };
+}
+
+/**
+ * Decides, when the app opens, whether a saved session carries on. A session from an earlier
+ * day, or one already finished and counted, is dropped: the kid starts at home. (A finished
+ * session is counted in the same save that ends it, so it never needs counting here.)
+ * Returns the session to carry on with, or undefined when there is none.
+ */
+export function restoreSession(saved: ActiveSession | undefined, today: string): ActiveSession | undefined {
+  if (!saved) return undefined;
+  if (saved.day !== today) return undefined;
+  if (saved.phase === 'done' && saved.counted) return undefined;
+  return saved;
+}
+
+/**
+ * The daily budget resets at local midnight. Gives back the same usage if it is still today,
+ * or a fresh day otherwise, so the caller can tell whether anything changed with `!==`.
+ */
+export function rollUsage(usage: DailyUsage, today: string): DailyUsage {
+  return usage.day === today ? usage : freshUsage(today);
+}
+
+/**
+ * Every session change goes through here, so a finished session is counted exactly once.
+ * When `next` has just finished and was not counted yet, it comes back marked as counted with
+ * one more session on the day's usage, and `newlyCounted` is true: save both together.
+ * Otherwise both come back unchanged and `newlyCounted` is false.
+ */
+export function countIfDone(
+  next: ActiveSession | undefined,
+  usage: DailyUsage,
+): { session: ActiveSession | undefined; usage: DailyUsage; newlyCounted: boolean } {
+  if (next && next.phase === 'done' && !next.counted) {
+    return {
+      session: { ...next, counted: true },
+      usage: { day: usage.day, sessions: usage.sessions + 1 },
+      newlyCounted: true,
+    };
+  }
+  return { session: next, usage, newlyCounted: false };
+}
+
+/** A parent gives one session back for today. Never goes below zero. */
+export function giveBackSession(usage: DailyUsage): DailyUsage {
+  return { ...usage, sessions: Math.max(0, usage.sessions - 1) };
+}

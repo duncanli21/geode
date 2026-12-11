@@ -3,13 +3,22 @@ import {
   availability,
   canAddVideo,
   continueBlock,
+  countIfDone,
   endSession,
   finishVideo,
+  freshUsage,
+  giveBackSession,
+  markPuzzleUsed,
+  minutesElapsed,
+  restoreSession,
+  rollUsage,
   sessionsLeft,
   sponsorSkipTarget,
   startSession,
   totalSeconds,
+  videosReached,
   watchNext,
+  type ActiveSession,
 } from './session';
 import { isQuietTime, formatClock, localDay } from './time';
 
@@ -115,6 +124,192 @@ describe('a session', () => {
 
   it('refuses an empty session', () => {
     expect(() => startSession('space', [], at(10))).toThrow();
+  });
+
+  it('starts on the first video, today, uncounted, with its own copy of the list', () => {
+    const ids = ['a', 'b'];
+    const s = startSession('space', ids, at(10));
+    expect(s).toEqual({
+      roomId: 'space',
+      videoIds: ['a', 'b'],
+      index: 0,
+      phase: 'playing',
+      startedAt: at(10).getTime(),
+      day: '2026-12-10',
+      puzzleUsedThisPause: false,
+      counted: false,
+    });
+    ids.push('c');
+    expect(s.videoIds).toEqual(['a', 'b']);
+  });
+
+  it('a one-video session is done as soon as that video ends', () => {
+    expect(finishVideo(startSession('space', ['a'], at(10))).phase).toBe('done');
+  });
+
+  it('finishing a video does nothing once the session is done', () => {
+    const done = endSession(startSession('space', ['a', 'b'], at(10)));
+    expect(finishVideo(done)).toBe(done);
+  });
+
+  it('"Watch next" does nothing unless the session is paused', () => {
+    const playing = startSession('space', ['a', 'b', 'c'], at(10));
+    expect(watchNext(playing, at(10, 5), settings)).toBe(playing);
+    const done = endSession(playing);
+    expect(watchNext(done, at(10, 5), settings)).toBe(done);
+  });
+
+  it('"Watch next" after the last video ends the session instead', () => {
+    // Paused on the last video can only happen with odd saved data, but it must still end.
+    const s: ActiveSession = { ...startSession('space', ['a', 'b'], at(10)), index: 1, phase: 'paused' };
+    expect(continueBlock(s, at(10, 5), settings)).toBe('last-video');
+    expect(watchNext(s, at(10, 5), settings).phase).toBe('done');
+  });
+
+  it('a fresh pause allows a puzzle again', () => {
+    let s = startSession('space', ['a', 'b', 'c'], at(10));
+    s = markPuzzleUsed(finishVideo(s));
+    expect(s.puzzleUsedThisPause).toBe(true);
+    s = finishVideo(watchNext(s, at(10, 5), settings));
+    expect(s.phase).toBe('paused');
+    expect(s.puzzleUsedThisPause).toBe(false);
+  });
+
+  it('counts elapsed minutes from the start, puzzle time included', () => {
+    const s = startSession('space', ['a'], at(10));
+    expect(minutesElapsed(s, at(10, 30))).toBe(30);
+    expect(minutesElapsed(s, at(10))).toBe(0);
+  });
+});
+
+describe('markPuzzleUsed', () => {
+  it('marks the pause as having had its puzzle and changes nothing else', () => {
+    const s = finishVideo(startSession('space', ['a', 'b'], at(10)));
+    const after = markPuzzleUsed(s);
+    expect(after).toEqual({ ...s, puzzleUsedThisPause: true });
+    // The original is left alone.
+    expect(s.puzzleUsedThisPause).toBe(false);
+  });
+});
+
+describe('videosReached', () => {
+  it('counts the video playing now as reached', () => {
+    const s = startSession('space', ['a', 'b', 'c'], at(10));
+    expect(videosReached(s)).toBe(1);
+    expect(videosReached(finishVideo(s))).toBe(1);
+    expect(videosReached(watchNext(finishVideo(s), at(10, 5), settings))).toBe(2);
+  });
+  it('counts every video after watching them all', () => {
+    let s = startSession('space', ['a', 'b'], at(10));
+    s = finishVideo(watchNext(finishVideo(s), at(10, 5), settings));
+    expect(s.phase).toBe('done');
+    expect(videosReached(s)).toBe(2);
+  });
+  it('counts only the first video when the session ends early', () => {
+    const s = endSession(finishVideo(startSession('space', ['a', 'b', 'c'], at(10))));
+    expect(videosReached(s)).toBe(1);
+  });
+  it('never counts more videos than the session has, even with odd saved data', () => {
+    const s: ActiveSession = { ...startSession('space', ['a', 'b'], at(10)), index: 5 };
+    expect(videosReached(s)).toBe(2);
+  });
+});
+
+describe('opening the app with a saved session', () => {
+  const today = '2026-12-10';
+  const playing = startSession('space', ['a', 'b'], at(10));
+
+  it('has nothing to restore when nothing was saved', () => {
+    expect(restoreSession(undefined, today)).toBeUndefined();
+  });
+  it('carries on with a session from today that is still going', () => {
+    expect(restoreSession(playing, today)).toBe(playing);
+    const paused = finishVideo(playing);
+    expect(restoreSession(paused, today)).toBe(paused);
+  });
+  it('clears a session from an earlier day, whatever state it was in', () => {
+    expect(restoreSession(playing, '2026-12-11')).toBeUndefined();
+    expect(restoreSession(finishVideo(playing), '2026-12-11')).toBeUndefined();
+    const counted = countIfDone(endSession(playing), freshUsage(today)).session;
+    expect(restoreSession(counted, '2026-12-11')).toBeUndefined();
+  });
+  it('clears a session that finished and was counted', () => {
+    const counted = countIfDone(endSession(playing), freshUsage(today)).session;
+    expect(counted?.counted).toBe(true);
+    expect(restoreSession(counted, today)).toBeUndefined();
+  });
+  it('keeps a finished session that was never counted, so the done screen still shows', () => {
+    const done = endSession(playing);
+    expect(restoreSession(done, today)).toBe(done);
+  });
+});
+
+describe('the daily count resets at midnight', () => {
+  it('keeps the same usage on the same day, unchanged', () => {
+    const u = { day: '2026-12-10', sessions: 2 };
+    expect(rollUsage(u, '2026-12-10')).toBe(u);
+  });
+  it('starts a fresh day at zero on a new day', () => {
+    const u = { day: '2026-12-10', sessions: 2 };
+    expect(rollUsage(u, '2026-12-11')).toEqual({ day: '2026-12-11', sessions: 0 });
+    // Even if the device clock went backwards, the day still changes.
+    expect(rollUsage(u, '2026-12-09')).toEqual({ day: '2026-12-09', sessions: 0 });
+  });
+  it('freshUsage is an unused day', () => {
+    expect(freshUsage('2026-12-10')).toEqual({ day: '2026-12-10', sessions: 0 });
+  });
+});
+
+describe('counting a finished session exactly once', () => {
+  const usage = { day: '2026-12-10', sessions: 1 };
+  const playing = startSession('space', ['a', 'b'], at(10));
+
+  it('counts a session the moment it finishes', () => {
+    const r = countIfDone(endSession(playing), usage);
+    expect(r.newlyCounted).toBe(true);
+    expect(r.session).toMatchObject({ phase: 'done', counted: true });
+    expect(r.usage).toEqual({ day: '2026-12-10', sessions: 2 });
+  });
+  it('counts a session that finishes after its last video', () => {
+    const s = finishVideo(watchNext(finishVideo(playing), at(10, 5), settings));
+    expect(countIfDone(s, usage).usage.sessions).toBe(2);
+  });
+  it('does not count it again when it changes later', () => {
+    const first = countIfDone(endSession(playing), usage);
+    const again = countIfDone(first.session, first.usage);
+    expect(again.newlyCounted).toBe(false);
+    expect(again.usage).toBe(first.usage);
+    expect(again.session).toBe(first.session);
+    expect(again.usage.sessions).toBe(2);
+  });
+  it('does not count sessions that are still going', () => {
+    for (const s of [playing, finishVideo(playing), markPuzzleUsed(finishVideo(playing))]) {
+      const r = countIfDone(s, usage);
+      expect(r).toEqual({ session: s, usage, newlyCounted: false });
+    }
+  });
+  it('does not count clearing the session away', () => {
+    expect(countIfDone(undefined, usage)).toEqual({ session: undefined, usage, newlyCounted: false });
+  });
+  it('leaves the session and usage it was given alone', () => {
+    const done = endSession(playing);
+    countIfDone(done, usage);
+    expect(done.counted).toBe(false);
+    expect(usage.sessions).toBe(1);
+  });
+  it('counts against the usage day it is given', () => {
+    expect(countIfDone(endSession(playing), { day: '2026-12-11', sessions: 0 }).usage).toEqual({ day: '2026-12-11', sessions: 1 });
+  });
+});
+
+describe('a parent giving a session back', () => {
+  it('takes one off the day, never below zero', () => {
+    expect(giveBackSession({ day: '2026-12-10', sessions: 2 })).toEqual({ day: '2026-12-10', sessions: 1 });
+    expect(giveBackSession({ day: '2026-12-10', sessions: 0 })).toEqual({ day: '2026-12-10', sessions: 0 });
+  });
+  it('then lets the kid start another session', () => {
+    expect(availability(at(10), settings, 2)).toBe('out');
+    expect(availability(at(10), settings, giveBackSession({ day: '2026-12-10', sessions: 2 }).sessions)).toBe('ok');
   });
 });
 

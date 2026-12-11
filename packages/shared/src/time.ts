@@ -6,6 +6,19 @@ export function localDay(d: Date): string {
   return `${y}-${m}-${day}`;
 }
 
+/**
+ * A YYYY-MM-DD day (from localDay) as a plain counting number: days since 1 January 1970.
+ * The next day is always one more, wherever the device is and whatever the clocks did,
+ * so it's handy for "a different one each day, the same one all day". Gives 0 for text
+ * that isn't a day, so callers never get a broken number.
+ */
+export function dayNumber(day: string): number {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(day);
+  if (!m) return 0;
+  // Counted on the UTC calendar only so summer-time changes can't shift it; the date itself is local.
+  return Math.floor(Date.UTC(Number(m[1]), Number(m[2]) - 1, Number(m[3])) / 86_400_000);
+}
+
 /** "20:30" → minutes after midnight, or null when it isn't a real time like "25:00" or "abc". */
 export function readClock(hhmm: unknown): number | null {
   if (typeof hhmm !== 'string') return null;

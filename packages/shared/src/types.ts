@@ -135,3 +135,14 @@ export interface Settings {
   /** Bumped when a default changes in a way saved settings should pick up. */
   settingsVersion: number;
 }
+
+/** How a puzzle on the pause screen ended, reported by the puzzle back to the app. */
+export interface PuzzleResult {
+  outcome: 'solved' | 'skipped';
+  /** How many disks the tower had. */
+  disks: number;
+  /** Moves the kid made. */
+  moves: number;
+  /** Who played, for scores. "" is the kid playing alone. */
+  player: string;
+}
