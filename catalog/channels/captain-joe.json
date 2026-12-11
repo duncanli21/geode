@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UC88tlMjiS7kf8uhPWyBTn_A",
+  "source": "youtube",
+  "name": "Captain Joe",
+  "rooms": [
+    "vehicles-and-machines"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Research suggests 10+. Why kids like it: A 747 pilot answers questions like why planes have winglets or how autopilot works. Watch for: Sells his own book and coaching; some videos analyse air accidents; sponsor reads. Activity (Dec 2026): Not checked. Official site lists about 1.7 million subscribers. Channel checked with the YouTube API: @flywithcaptainjoe, 1,710,000 subscribers.",
+  "last_reviewed": "2026-12-11"
+}

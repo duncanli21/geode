@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCzaZ1sPWEuZN-I8_XT6AH8g",
+  "source": "youtube",
+  "name": "Park Tool",
+  "rooms": [
+    "life-skills"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Research suggests 10+. Why kids like it: Calm, clear lessons on fixing your own bike: flat tyres, brakes, chains and gears. Watch for: It is a tool company's channel, so its own tools are in every video; some repairs need special tools; recent videos get quite technical. Activity (Dec 2026): Active: uploads through Jun 2026 per Trailforks. Long-time host Calvin Jones retired in Jan 2026; Truman Purdy now hosts. Channel checked with the YouTube API: @parktool, 959,000 subscribers.",
+  "last_reviewed": "2026-12-11"
+}

@@ -1,0 +1,270 @@
+{
+  "$schema": "../schema/videos.schema.json",
+  "room": "art-and-drawing",
+  "videos": [
+    {
+      "id": "yt:1gTJQOChf94",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "title": "Drawing a slice of pizza",
+      "summary": "A dad and a young child draw a slice of pizza step by step, in a lesson meant for younger artists.",
+      "duration_s": 563,
+      "rooms": [
+        "art-and-drawing"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": true,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:_g4vy7H8bdo",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "title": "Drawing Stitch step by step",
+      "summary": "A draw-along lesson for the cartoon character Stitch, one step at a time.",
+      "duration_s": 504,
+      "rooms": [
+        "art-and-drawing"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": true,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:oQmDk8Z2IMs",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "title": "A folding surprise drawing of a puppy",
+      "summary": "A draw-along on folded paper, so a puppy appears from a present when the paper opens.",
+      "duration_s": 697,
+      "rooms": [
+        "art-and-drawing"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": true,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:wy2-3BxdtYY",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "title": "Drawing a folding shark puppet",
+      "summary": "A draw-along that turns a folded sheet of paper into a shark puppet.",
+      "duration_s": 446,
+      "rooms": [
+        "art-and-drawing"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": true,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:LZ9Hpp8JygI",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCno-YPZ8BiLrN0Wbl8qICFA",
+      "title": "Drawing a realistic eye",
+      "summary": "A comic artist draws a realistic eye, one stage at a time.",
+      "duration_s": 616,
+      "rooms": [
+        "art-and-drawing"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:iybQwiJWToM",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCno-YPZ8BiLrN0Wbl8qICFA",
+      "title": "Painting a realistic eye",
+      "summary": "A lesson on adding colour to a picture of an eye so that it looks real.",
+      "duration_s": 293,
+      "rooms": [
+        "art-and-drawing"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:bBoa8TAy65s",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCno-YPZ8BiLrN0Wbl8qICFA",
+      "title": "Drawing faces at different ages",
+      "summary": "How to draw a female face as a baby, a teenager and an adult.",
+      "duration_s": 1199,
+      "rooms": [
+        "art-and-drawing"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:lJ25OngOLts",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCno-YPZ8BiLrN0Wbl8qICFA",
+      "title": "Drawing an eye that looks like a photo",
+      "summary": "A longer, more detailed lesson on drawing an eye so that it looks like a photograph.",
+      "duration_s": 878,
+      "rooms": [
+        "art-and-drawing"
+      ],
+      "age_fit": "10+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:JaFWBPOIs7s",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCVQxmyIOutGT4lmWlDN9pmA",
+      "title": "3D trick-art numbers on lined paper",
+      "summary": "A drawing trick that makes the numbers 2022 seem to stand up from a sheet of lined paper.",
+      "duration_s": 435,
+      "rooms": [
+        "art-and-drawing"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:rrT_qFl_H4Q",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCVQxmyIOutGT4lmWlDN9pmA",
+      "title": "A 3D trick-art building on lined paper",
+      "summary": "How to draw a building that seems to rise out of lined paper, using a perspective trick.",
+      "duration_s": 391,
+      "rooms": [
+        "art-and-drawing"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:yNq78n02fMQ",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCVQxmyIOutGT4lmWlDN9pmA",
+      "title": "Drawing a city in two-point perspective",
+      "summary": "A lesson on drawing a city using two vanishing points.",
+      "duration_s": 570,
+      "rooms": [
+        "art-and-drawing"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:vyeZbyEvZ28",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCVQxmyIOutGT4lmWlDN9pmA",
+      "title": "Drawing a modern house in perspective",
+      "summary": "A narrated lesson on drawing a modern house using two vanishing points.",
+      "duration_s": 689,
+      "rooms": [
+        "art-and-drawing"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCawsI_mlmPA7Cfld-qZhBQA",
+  "source": "youtube",
+  "name": "griffpatch",
+  "rooms": [
+    "game-design"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Research suggests 10+. Why kids like it: Step-by-step tutorials for building real games in Scratch, the free coding tool many kids already use at school. Watch for: Many tutorials run 20 to 30 minutes, past the 4 to 20 minute sweet spot; they are series, so one video alone can feel unfinished. Activity (Dec 2026): Active: 192 videos and about 509,000 subscribers in Oct 2026 per vidIQ, up from 188 videos in July. Channel checked with the YouTube API: @griffpatch, 512,000 subscribers.",
+  "last_reviewed": "2026-12-11"
+}

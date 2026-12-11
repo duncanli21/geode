@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCzR-rom72PHN9Zg7RML9EbA",
+  "source": "youtube",
+  "name": "PBS Eons",
+  "rooms": [
+    "dinosaurs-and-deep-time"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Research suggests 10+. Why kids like it: The history of life on Earth, from giant millipedes to the age of sharks, in about 10 minutes each. Watch for: Mass extinctions and predators; some terms are advanced. Activity (Dec 2026): Active: 3.17 million subscribers (PBS, Jun 2026); new six-part series 'Life and Death on Pangea' from Jul 2026. Channel checked with the YouTube API: @eons, 3,220,000 subscribers.",
+  "last_reviewed": "2026-12-11"
+}

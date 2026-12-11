@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCno-YPZ8BiLrN0Wbl8qICFA",
+  "source": "youtube",
+  "name": "Mark Crilley",
+  "rooms": [
+    "art-and-drawing"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Research suggests 10+. Why kids like it: A published comic artist draws manga faces, eyes, hands and realistic objects in real time, explaining as he goes. Watch for: Some videos are time-lapse rather than draw-along; a few promote his books; activity not confirmed. Activity (Dec 2026): Not checked. Large back catalogue; about 3 million subscribers. Channel checked with the YouTube API: @markcrilley, 2,980,000 subscribers.",
+  "last_reviewed": "2026-12-11"
+}

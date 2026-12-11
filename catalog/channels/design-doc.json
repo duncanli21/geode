@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCNOVwMpD-5A1xzcQGbIHNeA",
+  "source": "youtube",
+  "name": "Design Doc",
+  "rooms": [
+    "game-design"
+  ],
+  "age_band": "12-14",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Research suggests 10+. Why kids like it: Clear video essays on things like what makes a good boss, health bar or game map. Watch for: Discusses some games rated for older players; from memory there are sponsor reads; no parent review found. Activity (Dec 2026): Active: a tracker showed an upload within the week in Jul 2026; about 146 videos. Channel checked with the YouTube API: @DesignDoc, 372,000 subscribers.",
+  "last_reviewed": "2026-12-11"
+}

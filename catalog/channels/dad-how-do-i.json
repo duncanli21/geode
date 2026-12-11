@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCNepEAWZH0TBu7dkxIbluDw",
+  "source": "youtube",
+  "name": "Dad, how do I?",
+  "rooms": [
+    "life-skills"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Research suggests 10+. Why kids like it: A kind dad shows how to do everyday jobs: tie a tie, check tyres, unclog a sink, iron a shirt. Watch for: Some jobs need a grown-up, such as car and power-tool tasks; many clips are short and may fall under 3 minutes; from memory he sometimes mentions his Christian faith. Activity (Dec 2026): 637 videos and about 5.8 million subscribers per Social Blade; 2026 uploads not confirmed. Channel checked with the YouTube API: @DadhowdoI, 5,800,000 subscribers.",
+  "last_reviewed": "2026-12-11"
+}

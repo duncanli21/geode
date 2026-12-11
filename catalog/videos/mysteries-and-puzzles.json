@@ -1,0 +1,116 @@
+{
+  "$schema": "../schema/videos.schema.json",
+  "room": "mysteries-and-puzzles",
+  "videos": [
+    {
+      "id": "yt:N5vJSNXPEwA",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "The prisoner hat riddle",
+      "summary": "Ten captives must work together on a logic riddle about hats to prove how clever humans are.",
+      "duration_s": 275,
+      "rooms": [
+        "mysteries-and-puzzles"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:7SWvDHvWXok",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "Questions no one knows the answers to",
+      "summary": "A narrator shares the odd questions he wondered about as a boy that still seem to have no answers.",
+      "duration_s": 728,
+      "rooms": [
+        "mysteries-and-puzzles"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:Uj3_KqkI9Zo",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "The infinite hotel paradox",
+      "summary": "A thought experiment about a hotel with an infinite number of rooms, and what it shows about infinity.",
+      "duration_s": 360,
+      "rooms": [
+        "mysteries-and-puzzles"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:98TQv5IAtY8",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "The green-eyed logic puzzle",
+      "summary": "One hundred logicians held on an island can only go free by solving a famously hard puzzle.",
+      "duration_s": 282,
+      "rooms": [
+        "mysteries-and-puzzles"
+      ],
+      "age_fit": "10+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:ZKh6z0X6KRw",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "The virus riddle",
+      "summary": "A lab puzzle: destroy every spilled sample of an ancient virus before the vents open.",
+      "duration_s": 313,
+      "rooms": [
+        "mysteries-and-puzzles"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    }
+  ]
+}

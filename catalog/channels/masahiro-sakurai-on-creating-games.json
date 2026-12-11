@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCv1DvRY5PyHHt3KN9ghunuw",
+  "source": "youtube",
+  "name": "Masahiro Sakurai on Creating Games",
+  "rooms": [
+    "game-design"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Research suggests 10+. Why kids like it: The maker of Kirby and Super Smash Bros. explains one game-design idea at a time, in a few calm minutes. Watch for: Many episodes are 2 to 5 minutes, so some fall under Geode's 3-minute minimum; shows clips of fighting games and some games rated for teens; finished series. Activity (Dec 2026): Archive only: ran Aug 2022 to Oct 2024, nearly 300 videos; the 45-minute finale was the last. Channel checked with the YouTube API: @sora_sakurai_en, 669,000 subscribers.",
+  "last_reviewed": "2026-12-11"
+}

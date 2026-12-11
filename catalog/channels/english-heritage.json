@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCHwNa3lAjzbxRR2pbbZUE2A",
+  "source": "youtube",
+  "name": "English Heritage",
+  "rooms": [
+    "history"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Research suggests 10+. Why kids like it: 'The Victorian Way': a cook in costume quietly makes real 1880s recipes in a real country-house kitchen. Watch for: A charity channel that also promotes its sites and membership; other playlists vary in interest for kids. Activity (Dec 2026): Not checked. No sign of new Victorian Way episodes in 2026 found; the back catalogue holds up. Channel checked with the YouTube API: @EnglishHeritage, 1,400,000 subscribers.",
+  "last_reviewed": "2026-12-11"
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCVQxmyIOutGT4lmWlDN9pmA",
+  "source": "youtube",
+  "name": "Circle Line Art School",
+  "rooms": [
+    "art-and-drawing"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Research suggests 10+. Why kids like it: Quiet, satisfying lessons on drawing rooms, streets and cities in perspective with just a pencil and ruler. Watch for: Very calm, which some kids may find slow; narrow focus on perspective. Activity (Dec 2026): A 2025 source says new videos every Saturday; 2026 not confirmed. Channel checked with the YouTube API: @CircleLineArtSchool, 2,730,000 subscribers.",
+  "last_reviewed": "2026-12-11"
+}

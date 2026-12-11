@@ -1,0 +1,292 @@
+{
+  "$schema": "../schema/videos.schema.json",
+  "room": "vehicles-and-machines",
+  "videos": [
+    {
+      "id": "yt:-AdW030xQB4",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UC5_HIscbiDZM0dMX-nCksuA",
+      "title": "Why ships are painted red below the waterline",
+      "summary": "Why the paint on a ship's hull below the water is different from the paint above it.",
+      "duration_s": 313,
+      "rooms": [
+        "vehicles-and-machines"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:A2QfV11XYD8",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UC5_HIscbiDZM0dMX-nCksuA",
+      "title": "How stabilisers stop a ship rolling",
+      "summary": "A few different ways large ships cut down on rolling from side to side, and how well each works.",
+      "duration_s": 373,
+      "rooms": [
+        "vehicles-and-machines"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:URgSFglbl5g",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UC5_HIscbiDZM0dMX-nCksuA",
+      "title": "Why big ships are faster than small ones",
+      "summary": "Why big ships are faster than small ones, and why bigger engines are only part of the story.",
+      "duration_s": 356,
+      "rooms": [
+        "vehicles-and-machines"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:5Z7bTmZVPTI",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UC5_HIscbiDZM0dMX-nCksuA",
+      "title": "Where a cruise ship's toilet water goes",
+      "summary": "How huge cruise ships deal with thousands of tons of sewage every day.",
+      "duration_s": 371,
+      "rooms": [
+        "vehicles-and-machines"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:8AbtCE-sePc",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UC1ZBQ-F-yktYD4m5AzM6pww",
+      "title": "What happened to the Nautilus",
+      "summary": "The story of a vessel called the Nautilus and the long effort to reach the North Pole.",
+      "duration_s": 1017,
+      "rooms": [
+        "vehicles-and-machines"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:pW0eZRoQ86g",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UC1ZBQ-F-yktYD4m5AzM6pww",
+      "title": "The giant Antarctic Snow Cruiser",
+      "summary": "The story of a huge vehicle built to explore Antarctica, and what became of it.",
+      "duration_s": 720,
+      "rooms": [
+        "vehicles-and-machines"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:W1L1sU0uI0o",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UC1ZBQ-F-yktYD4m5AzM6pww",
+      "title": "The MiG-25 jet",
+      "summary": "The story of a very fast Soviet military jet and why other countries worried about it.",
+      "duration_s": 791,
+      "rooms": [
+        "vehicles-and-machines"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:Y91Zr480Tn4",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UC1ZBQ-F-yktYD4m5AzM6pww",
+      "title": "The American Concorde that never flew",
+      "summary": "The story of the 2707, an American passenger jet meant to fly even faster than Concorde.",
+      "duration_s": 720,
+      "rooms": [
+        "vehicles-and-machines"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:1venL93QmXA",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UC88tlMjiS7kf8uhPWyBTn_A",
+      "title": "Where pilots and cabin crew sleep on planes",
+      "summary": "An airline pilot explains where the crew rest on a plane.",
+      "duration_s": 536,
+      "rooms": [
+        "vehicles-and-machines"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:lw6mjVIdbbc",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UC88tlMjiS7kf8uhPWyBTn_A",
+      "title": "Could a passenger land a plane?",
+      "summary": "An airline pilot looks at whether a passenger could land an airliner.",
+      "duration_s": 951,
+      "rooms": [
+        "vehicles-and-machines"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:R9oqi6HteJg",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UC88tlMjiS7kf8uhPWyBTn_A",
+      "title": "Why pilots sometimes dump fuel",
+      "summary": "An airline pilot explains why planes sometimes dump fuel.",
+      "duration_s": 551,
+      "rooms": [
+        "vehicles-and-machines"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:9CGh1v-lWRs",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UC88tlMjiS7kf8uhPWyBTn_A",
+      "title": "Pilots answer 50 passenger questions",
+      "summary": "Two airline pilots give quick answers to the questions passengers search for most.",
+      "duration_s": 545,
+      "rooms": [
+        "vehicles-and-machines"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "lively",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:kUYzuAJeg3M",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UClZbmi9JzfnB2CEb0fG8iew",
+      "title": "The train that balanced on one rail",
+      "summary": "The story of a monorail from the early 1900s that stayed upright on a single rail.",
+      "duration_s": 513,
+      "rooms": [
+        "vehicles-and-machines"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    }
+  ]
+}

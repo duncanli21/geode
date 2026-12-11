@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCdNtqpHlU1pCaVy2wlzxHKQ",
+  "source": "youtube",
+  "name": "Canadian Space Agency",
+  "rooms": [
+    "space"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Research suggests 10+. Why kids like it: Chris Hadfield and other astronauts showing daily life on the Space Station: washing hands, sleeping, what happens to tears. Watch for: Many of the best clips are under 3 minutes, which Geode refuses; the channel posts in English and French, so pick the English uploads; the famous Hadfield videos are from 2013. Activity (Dec 2026): Not checked. The 2013 archive is the draw. Channel checked with the YouTube API: @canadianspaceagency, 1,150,000 subscribers.",
+  "last_reviewed": "2026-12-11"
+}

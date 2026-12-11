@@ -1,0 +1,14 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCTvYEid8tmg0jqGPDkehc_Q",
+  "source": "youtube",
+  "name": "Preppy Kitchen",
+  "rooms": [
+    "life-skills",
+    "food-and-cooking"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Research suggests 10+. Why kids like it: A former middle-school teacher bakes cookies, breads and cakes step by step and explains why each step matters. Watch for: Ovens, mixers and knives; a few recipes use alcohol; a tracker lists two sponsors; no parent review found. Activity (Dec 2026): Active: 1,558 videos in Oct 2026, up from 1,503 in July; posts Tuesdays and Thursdays. Channel checked with the YouTube API: @PreppyKitchen, 6,320,000 subscribers.",
+  "last_reviewed": "2026-12-11"
+}

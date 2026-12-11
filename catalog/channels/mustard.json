@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UC1ZBQ-F-yktYD4m5AzM6pww",
+  "source": "youtube",
+  "name": "Mustard",
+  "rooms": [
+    "vehicles-and-machines"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Research suggests 10+. Why kids like it: Beautiful animated stories of unusual planes, trains and ships, and why they succeeded or failed. Watch for: Many military aircraft; a few disaster stories (for example a ship sinking); each video ends with a plug for the Nebula streaming service. Activity (Dec 2026): Not confirmed. Search found no dated 2026 upload; historically posts every month or two. Channel checked with the YouTube API: @MustardChannel, 2,400,000 subscribers.",
+  "last_reviewed": "2026-12-11"
+}

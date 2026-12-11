@@ -1,0 +1,160 @@
+{
+  "$schema": "../schema/videos.schema.json",
+  "room": "dinosaurs-and-deep-time",
+  "videos": [
+    {
+      "id": "yt:_1LdMWlNYS4",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
+      "title": "When it rained for two million years",
+      "summary": "How the hot, dry world of the supercontinent Pangea suddenly turned wet 234 million years ago.",
+      "duration_s": 484,
+      "rooms": [
+        "dinosaurs-and-deep-time"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:CYPJzQppANo",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
+      "title": "How cats came to live with people",
+      "summary": "What a 9,500-year-old burial and other finds tell us about when cats and people teamed up.",
+      "duration_s": 492,
+      "rooms": [
+        "dinosaurs-and-deep-time"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:wvfR3XLXPvw",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
+      "title": "Why animals keep evolving into crabs",
+      "summary": "Why unrelated animals have ended up with a crab-like body again and again.",
+      "duration_s": 448,
+      "rooms": [
+        "dinosaurs-and-deep-time"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:vb11oOHYNXM",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
+      "title": "Why most people are right-handed",
+      "summary": "How far back in our family tree the preference for the right hand may go.",
+      "duration_s": 600,
+      "rooms": [
+        "dinosaurs-and-deep-time"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:v3ZJdgXV4fk",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCOh5Ht3eB4914hMUfJkKa9g",
+      "title": "When fungus grew as tall as trees",
+      "summary": "The giant fungus of the Devonian period, over 350 million years ago, and the strange world it grew in.",
+      "duration_s": 531,
+      "rooms": [
+        "dinosaurs-and-deep-time"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:Ywzqs5qbgWE",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCOh5Ht3eB4914hMUfJkKa9g",
+      "title": "How squid evolved",
+      "summary": "How squid, octopus and cuttlefish came from simple molluscs and lived through several mass extinctions.",
+      "duration_s": 632,
+      "rooms": [
+        "dinosaurs-and-deep-time"
+      ],
+      "age_fit": "10+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:IzzrddQm_OM",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCOh5Ht3eB4914hMUfJkKa9g",
+      "title": "How bears evolved",
+      "summary": "How bears grew from small meat-eaters into animals that live from the Arctic to the rainforest.",
+      "duration_s": 617,
+      "rooms": [
+        "dinosaurs-and-deep-time"
+      ],
+      "age_fit": "10+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    }
+  ]
+}

@@ -342,6 +342,226 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:DV7hop4m0YQ",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCHwNa3lAjzbxRR2pbbZUE2A",
+      "title": "Making butter the Victorian way",
+      "summary": "A dairy maid at a Victorian country house makes butter for the kitchen.",
+      "duration_s": 489,
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:iquQBqD2Gs4",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCHwNa3lAjzbxRR2pbbZUE2A",
+      "title": "Makeup in the style of Elizabeth I",
+      "summary": "A fashion historian and a makeup artist recreate the look of Queen Elizabeth I at Kenilworth Castle.",
+      "duration_s": 811,
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:M67gm02uhbI",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCHwNa3lAjzbxRR2pbbZUE2A",
+      "title": "Custard pudding the Victorian way",
+      "summary": "A cook in a Victorian kitchen makes a custard pudding.",
+      "duration_s": 311,
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:G9p3qP3lojk",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCHwNa3lAjzbxRR2pbbZUE2A",
+      "title": "Trifle the Victorian way",
+      "summary": "A cook in a Victorian kitchen makes a trifle for the lord of the house.",
+      "duration_s": 325,
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:QKae1k1BDdA",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "A short history of cheese",
+      "summary": "How cheesemaking began with farmers around 8000 BCE, long before writing.",
+      "duration_s": 334,
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:YeB-1F-UKO0",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "A short history of chess",
+      "summary": "How chess travelled from 7th-century India to the computer programs of today.",
+      "duration_s": 340,
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:Qytj-DbXMKQ",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "How Thor got his hammer",
+      "summary": "A Norse myth in which the trickster Loki has dwarves make gifts for the gods, including Thor's hammer.",
+      "duration_s": 292,
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:juWYhMoDTN0",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "A teenager's life in ancient Rome",
+      "summary": "The life of a 17-year-old in Rome in 73 AD, with its festivals, baths and arranged marriages.",
+      "duration_s": 395,
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "12+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:3NXC4Q_4JVg",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
+      "title": "The Atlantic slave trade",
+      "summary": "How the Atlantic slave trade forced more than 10 million Africans to the Americas, and what it left behind.",
+      "duration_s": 339,
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "12+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:Xosn4ManeD4",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UClZbmi9JzfnB2CEb0fG8iew",
+      "title": "The chess machine that fooled everyone",
+      "summary": "The story of the Turk, a chess-playing machine from the 1700s that beat the best players of its day.",
+      "duration_s": 595,
+      "rooms": [
+        "history"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
     }
   ]
 }

@@ -1,0 +1,14 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCsooa4yRKGN_zEE8iknghZA",
+  "source": "youtube",
+  "name": "TED-Ed",
+  "rooms": [
+    "history",
+    "mysteries-and-puzzles"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Research suggests 10+. Why kids like it: Beautifully animated 5-minute lessons, including 'A day in the life of' ancient people and history-versus trials. Watch for: Covers every subject, so pick from its history playlists; some videos cover dark parts of history; Plugged In says some titles can mislead. Activity (Dec 2026): Active: 48 full-length uploads between May and Nov 2026 per vidIQ. Channel checked with the YouTube API: @TEDEd, 23,000,000 subscribers.",
+  "last_reviewed": "2026-12-11"
+}

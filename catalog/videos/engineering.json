@@ -618,6 +618,28 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:77omYd0JOeA",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UClZbmi9JzfnB2CEb0fG8iew",
+      "title": "How Venice was built on water",
+      "summary": "How people fleeing to a lagoon built Venice on water, and the engineering behind it.",
+      "duration_s": 568,
+      "rooms": [
+        "engineering"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
     }
   ]
 }

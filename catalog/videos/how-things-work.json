@@ -753,6 +753,50 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:R-Iak3Wvh9c",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
+      "title": "Weathering and erosion",
+      "summary": "How weathering breaks things down and erosion carries the pieces away.",
+      "duration_s": 246,
+      "rooms": [
+        "how-things-work"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "lively",
+      "sponsor_segments": [],
+      "made_for_kids": true,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:YbAWny7FV3w",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
+      "title": "Weather versus climate",
+      "summary": "The difference between weather and climate, and why both matter.",
+      "duration_s": 273,
+      "rooms": [
+        "how-things-work"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "lively",
+      "sponsor_segments": [],
+      "made_for_kids": true,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
     }
   ]
 }

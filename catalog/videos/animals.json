@@ -477,6 +477,28 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:LUFKzP8ql_A",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCOh5Ht3eB4914hMUfJkKa9g",
+      "title": "What happens when a whale dies",
+      "summary": "What happens to a whale's body after it dies, with footage from the deep sea.",
+      "duration_s": 346,
+      "rooms": [
+        "animals"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
     }
   ]
 }

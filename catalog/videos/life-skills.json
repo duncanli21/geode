@@ -1,0 +1,358 @@
+{
+  "$schema": "../schema/videos.schema.json",
+  "room": "life-skills",
+  "videos": [
+    {
+      "id": "yt:2LO1MRyrTPs",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCNepEAWZH0TBu7dkxIbluDw",
+      "title": "A thank-you message",
+      "summary": "The host thanks the people who watch his channel.",
+      "duration_s": 261,
+      "rooms": [
+        "life-skills"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:FWyBZCj__tk",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCNepEAWZH0TBu7dkxIbluDw",
+      "title": "How to unclog a bathtub drain",
+      "summary": "A dad clears a blocked bathtub drain with two cheap tools.",
+      "duration_s": 348,
+      "rooms": [
+        "life-skills"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:BsPDMKmZ6hU",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCNepEAWZH0TBu7dkxIbluDw",
+      "title": "How to unclog a toilet",
+      "summary": "How to clear a blocked toilet with the right plunger and no mess.",
+      "duration_s": 365,
+      "rooms": [
+        "life-skills"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:V2s-RJdNkok",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCNepEAWZH0TBu7dkxIbluDw",
+      "title": "How to unclog a bathroom sink",
+      "summary": "How to clear the drain of a bathroom sink that has stopped emptying.",
+      "duration_s": 598,
+      "rooms": [
+        "life-skills"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:UkZxPIZ1ngY",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCzaZ1sPWEuZN-I8_XT6AH8g",
+      "title": "Adjusting a bike's rear gears",
+      "summary": "How to set the limit screws and indexing on a rear derailleur so a bike shifts cleanly.",
+      "duration_s": 967,
+      "rooms": [
+        "life-skills"
+      ],
+      "age_fit": "10+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:ZNG7g83lI-s",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCzaZ1sPWEuZN-I8_XT6AH8g",
+      "title": "Adjusting a bike's front gears",
+      "summary": "How to set up a front derailleur to stop rubbing, noise and slow shifting.",
+      "duration_s": 824,
+      "rooms": [
+        "life-skills"
+      ],
+      "age_fit": "10+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:eqR6nlZNeU8",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCzaZ1sPWEuZN-I8_XT6AH8g",
+      "title": "Changing a bike tyre and tube",
+      "summary": "How to take a tyre and inner tube off a bike wheel, work out what caused the flat, and fit them again.",
+      "duration_s": 579,
+      "rooms": [
+        "life-skills"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:5MzIiv7pewE",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCzaZ1sPWEuZN-I8_XT6AH8g",
+      "title": "Wrapping road bike handlebars",
+      "summary": "A full walkthrough of wrapping bar tape around a road bike's handlebars.",
+      "duration_s": 987,
+      "rooms": [
+        "life-skills"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:ZYoYffXWiwk",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCTvYEid8tmg0jqGPDkehc_Q",
+      "title": "A light and creamy cheesecake",
+      "summary": "A step-by-step cheesecake with a biscuit and pecan crust, baked so the top does not crack.",
+      "duration_s": 542,
+      "rooms": [
+        "life-skills"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:Fp1mMF2-hMo",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCTvYEid8tmg0jqGPDkehc_Q",
+      "title": "Soft cinnamon rolls from scratch",
+      "summary": "How to make soft cinnamon rolls with a cream cheese glaze, the same day or overnight.",
+      "duration_s": 869,
+      "rooms": [
+        "life-skills"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:EYXQmbZNhy8",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCTvYEid8tmg0jqGPDkehc_Q",
+      "title": "A vanilla cake from scratch",
+      "summary": "A simple vanilla cake made from scratch with a handful of ingredients.",
+      "duration_s": 418,
+      "rooms": [
+        "life-skills"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:87V4nizNJiE",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCTvYEid8tmg0jqGPDkehc_Q",
+      "title": "Classic tiramisu",
+      "summary": "An Italian dessert of sponge fingers soaked in coffee and layered with mascarpone cream.",
+      "duration_s": 404,
+      "rooms": [
+        "life-skills"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:owmmCfKYZL4",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsP7Bpw36J666Fct5M8u-ZA",
+      "title": "A cake that looks like a tablet",
+      "summary": "A food scientist decorates a cake to look like a tablet covered in app icons.",
+      "duration_s": 1034,
+      "rooms": [
+        "life-skills"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:Tpbo25iBvfU",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsP7Bpw36J666Fct5M8u-ZA",
+      "title": "A Minecraft village made of cake",
+      "summary": "A food scientist builds a Minecraft-style village out of cake.",
+      "duration_s": 610,
+      "rooms": [
+        "life-skills"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:0SCMs-xIu2U",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsP7Bpw36J666Fct5M8u-ZA",
+      "title": "A chocolate lava cake with a twist",
+      "summary": "A chocolate dessert with a flowing ganache centre, made differently from the usual half-baked lava cake.",
+      "duration_s": 300,
+      "rooms": [
+        "life-skills"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:SbGpjrHcsIk",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCsP7Bpw36J666Fct5M8u-ZA",
+      "title": "A mousse cake shaped like an app logo",
+      "summary": "A chocolate mousse dessert decorated to look like the Instagram logo.",
+      "duration_s": 572,
+      "rooms": [
+        "life-skills"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UC5XMF3Inoi8R9nSI8ChOsdQ",
+  "source": "youtube",
+  "name": "Art for Kids Hub",
+  "rooms": [
+    "art-and-drawing"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Research suggests 10+. Why kids like it: A dad and his kids draw side by side, one step at a time, so you can keep up. Watch for: Aimed younger: Common Sense says 4+, so 13-year-olds may find it babyish; many drawings are of branded characters; promotes its own app and books. Activity (Dec 2026): Very active: a new lesson about 5 days a week; about 10.4 million subscribers per vidIQ. Channel checked with the YouTube API: @ArtforKidsHub, 10,700,000 subscribers.",
+  "last_reviewed": "2026-12-11"
+}

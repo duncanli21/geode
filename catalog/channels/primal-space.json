@@ -1,0 +1,16 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UClZbmi9JzfnB2CEb0fG8iew",
+  "source": "youtube",
+  "name": "Primal Space",
+  "rooms": [
+    "space",
+    "vehicles-and-machines",
+    "engineering",
+    "history"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Research suggests 10+. Why kids like it: Short animated answers to questions like how far Voyager can go and how the Space Shuttle worked. Watch for: General-audience, not a kids' channel; from memory most videos carry a sponsor read, so sponsor segments need marking; no parent review found. Activity (Dec 2026): Active: 166 videos by Jul 2026 per a stats tracker; latest upload date not checked. Channel checked with the YouTube API: @primalspace, 1,950,000 subscribers.",
+  "last_reviewed": "2026-12-11"
+}

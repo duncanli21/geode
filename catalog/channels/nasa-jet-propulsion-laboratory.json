@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCryGec9PdUCLjpJW2mgCuLw",
+  "source": "youtube",
+  "name": "NASA Jet Propulsion Laboratory",
+  "rooms": [
+    "space"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Research suggests 10+. Why kids like it: Mars rovers, deep-space probes and the monthly 'What's Up' guide to what to see in the night sky. Watch for: Many livestreams and very short clips, which the app skips; 'What's Up' episodes date quickly. Activity (Dec 2026): Active: 'What's Up' episodes found for every month from January to November 2026. Channel checked with the YouTube API: @NASAJPL, 1,250,000 subscribers.",
+  "last_reviewed": "2026-12-11"
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCONtPx56PSebXJOxbFv-2jQ",
+  "source": "youtube",
+  "name": "Crash Course Kids",
+  "rooms": [
+    "space",
+    "how-things-work"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Research suggests 10+. Why kids like it: Friendly 3 to 5 minute lessons on the Sun, stars, gravity and the seasons, made for 5th grade science. Watch for: May feel young for 13 and up; a finished series, so no new videos; some videos may fall under Geode's 3-minute minimum; only the space playlist fits this room. Activity (Dec 2026): Archive only: from memory the series ended around 2016 to 2018. Not confirmed. Channel checked with the YouTube API: @crashcoursekids, 980,000 subscribers.",
+  "last_reviewed": "2026-12-11"
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCOh5Ht3eB4914hMUfJkKa9g",
+  "source": "youtube",
+  "name": "Moth Light Media",
+  "rooms": [
+    "dinosaurs-and-deep-time",
+    "animals"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Research suggests 10+. Why kids like it: Quiet, clear narration on how groups of animals evolved, with good artwork. Watch for: Few concerns found; calm but fairly detailed. Activity (Dec 2026): Active: latest upload found 6 Oct 2026; 174 videos; about every two weeks. Channel checked with the YouTube API: @mothlightmedia1936, 513,000 subscribers.",
+  "last_reviewed": "2026-12-11"
+}

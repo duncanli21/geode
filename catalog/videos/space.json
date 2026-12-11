@@ -272,6 +272,248 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:l64YwNl1wr0",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
+      "title": "Why we have day, night and seasons",
+      "summary": "How Earth's spin gives us day and night, and how its tilt gives us seasons.",
+      "duration_s": 241,
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "lively",
+      "sponsor_segments": [],
+      "made_for_kids": true,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:EwY6p-r_hyU",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
+      "title": "All about gravity",
+      "summary": "Several short lessons in a row on gravity, mass, air resistance and why gravity is different on the Moon.",
+      "duration_s": 873,
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "lively",
+      "sponsor_segments": [],
+      "made_for_kids": true,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:P4boyXQuUIw",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCryGec9PdUCLjpJW2mgCuLw",
+      "title": "Curiosity's trip to Mars, animated",
+      "summary": "An 11-minute animation of the Curiosity rover's launch, journey and landing on Mars.",
+      "duration_s": 680,
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:Ki_Af_o9Q9s",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCryGec9PdUCLjpJW2mgCuLw",
+      "title": "The seven hardest minutes of landing on Mars",
+      "summary": "The engineers behind the Curiosity rover explain the risky final minutes of its landing on Mars.",
+      "duration_s": 308,
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:BudlaGh1A0o",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCryGec9PdUCLjpJW2mgCuLw",
+      "title": "Curiosity's mission to Mars, short version",
+      "summary": "A shorter animation of the main steps in the Curiosity rover's mission to Mars.",
+      "duration_s": 329,
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:r5SuUY7dF1w",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCryGec9PdUCLjpJW2mgCuLw",
+      "title": "Flying with Juno around Jupiter",
+      "summary": "A narrated look-around video that follows the Juno spacecraft at Jupiter.",
+      "duration_s": 254,
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:yCkM6XEsrRo",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UClZbmi9JzfnB2CEb0fG8iew",
+      "title": "What if Voyager 1's camera came back on?",
+      "summary": "Why Voyager 1's cameras were switched off in 1990, and what it would see if they were turned on again.",
+      "duration_s": 576,
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:KxOp_Rd8_cA",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCdNtqpHlU1pCaVy2wlzxHKQ",
+      "title": "Chris Hadfield returns to Earth",
+      "summary": "Astronaut Chris Hadfield and two crewmates leave the Space Station and land in Kazakhstan after five months.",
+      "duration_s": 424,
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:yFp9pndbSKM",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCdNtqpHlU1pCaVy2wlzxHKQ",
+      "title": "Photographing Earth from space",
+      "summary": "Chris Hadfield shows how he takes photos of Earth from the Space Station.",
+      "duration_s": 245,
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:TIUri1s5sLs",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCdNtqpHlU1pCaVy2wlzxHKQ",
+      "title": "Handing over command of the Space Station",
+      "summary": "A ceremony in which Chris Hadfield hands command of the Space Station to the next commander.",
+      "duration_s": 476,
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:EhBn62kLxeI",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCdNtqpHlU1pCaVy2wlzxHKQ",
+      "title": "Singing along with an astronaut in orbit",
+      "summary": "Chris Hadfield sings from the Space Station with hundreds of students at a science centre in Canada.",
+      "duration_s": 470,
+      "rooms": [
+        "space"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
     }
   ]
 }

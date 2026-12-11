@@ -283,6 +283,270 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:7M-DnOIeasA",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCv1DvRY5PyHHt3KN9ghunuw",
+      "title": "About this channel",
+      "summary": "A game maker introduces his new channel and what it will cover.",
+      "duration_s": 430,
+      "rooms": [
+        "game-design"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:OdVkEOzdCPw",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCv1DvRY5PyHHt3KN9ghunuw",
+      "title": "Why games pause for big moments",
+      "summary": "How a tiny freeze called hit stop makes big moments in a game feel stronger.",
+      "duration_s": 259,
+      "rooms": [
+        "game-design"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:Rjdmi7628GM",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCv1DvRY5PyHHt3KN9ghunuw",
+      "title": "What frame rate means in games",
+      "summary": "What a frame rate is, and why it matters when designing a game.",
+      "duration_s": 240,
+      "rooms": [
+        "game-design"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:PBRt2D2YN44",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCv1DvRY5PyHHt3KN9ghunuw",
+      "title": "How Kirby's Dream Land came about",
+      "summary": "Masahiro Sakurai looks back at where the ideas for his first game, Kirby's Dream Land, came from.",
+      "duration_s": 317,
+      "rooms": [
+        "game-design"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:M1c5TcdITVs",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCawsI_mlmPA7Cfld-qZhBQA",
+      "title": "Making a 3D maze game in Scratch, part 1",
+      "summary": "The first part of a Scratch tutorial that builds a maze and codes how the player moves.",
+      "duration_s": 1113,
+      "rooms": [
+        "game-design"
+      ],
+      "age_fit": "10+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:GJd32WCt7Qg",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCawsI_mlmPA7Cfld-qZhBQA",
+      "title": "Making Flappy Bird in Scratch Jr",
+      "summary": "A Scratch expert takes a challenge to build a Flappy Bird style game in the simpler Scratch Jr app.",
+      "duration_s": 1182,
+      "rooms": [
+        "game-design"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "lively",
+      "sponsor_segments": [],
+      "made_for_kids": true,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:sqsNb0s7Oq4",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCawsI_mlmPA7Cfld-qZhBQA",
+      "title": "Coding a space shooter in Scratch, part 1",
+      "summary": "The first of three Scratch lessons on a space shooter, covering how the ship moves and fires.",
+      "duration_s": 993,
+      "rooms": [
+        "game-design"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:KWZldY-Xtpw",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCawsI_mlmPA7Cfld-qZhBQA",
+      "title": "Outline and shadow effects in Scratch",
+      "summary": "How to use Scratch's pen and stamp tools to give sprites an outline and a shadow.",
+      "duration_s": 973,
+      "rooms": [
+        "game-design"
+      ],
+      "age_fit": "10+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:k1hFnjUFSsY",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCNOVwMpD-5A1xzcQGbIHNeA",
+      "title": "What makes a good giant boss",
+      "summary": "The camera, movement and animation problems a huge boss causes, and how games work around them.",
+      "duration_s": 1084,
+      "rooms": [
+        "game-design"
+      ],
+      "age_fit": "12+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:ZwGeYw6hslk",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCNOVwMpD-5A1xzcQGbIHNeA",
+      "title": "Ten levels that were no fun",
+      "summary": "One player's list of the ten levels he least enjoyed in games he otherwise liked.",
+      "duration_s": 803,
+      "rooms": [
+        "game-design"
+      ],
+      "age_fit": "12+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:BTQFDzR7gU8",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCNOVwMpD-5A1xzcQGbIHNeA",
+      "title": "What makes a good secret boss",
+      "summary": "How hidden boss fights add depth to a game, and the different ways games hide them.",
+      "duration_s": 1173,
+      "rooms": [
+        "game-design"
+      ],
+      "age_fit": "12+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:ktogjiX3eI4",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCNOVwMpD-5A1xzcQGbIHNeA",
+      "title": "How to improve turn-based combat",
+      "summary": "Common problems in turn-based battles, and how games can fix them.",
+      "duration_s": 1063,
+      "rooms": [
+        "game-design"
+      ],
+      "age_fit": "12+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
     }
   ]
 }

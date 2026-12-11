@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UC5_HIscbiDZM0dMX-nCksuA",
+  "source": "youtube",
+  "name": "Casual Navigation",
+  "rooms": [
+    "vehicles-and-machines"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Research suggests 10+. Why kids like it: A former ship's officer explains, with simple animation, why ships are built and sailed the way they are. Watch for: Few concerns found; some videos cover fires, collisions and other accidents at sea. Activity (Dec 2026): Active: aggregator lists uploads to 31 May 2026. Channel checked with the YouTube API: @CasualNavigation, 634,000 subscribers.",
+  "last_reviewed": "2026-12-11"
+}

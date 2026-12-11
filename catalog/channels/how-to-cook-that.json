@@ -1,0 +1,14 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCsP7Bpw36J666Fct5M8u-ZA",
+  "source": "youtube",
+  "name": "How To Cook That",
+  "rooms": [
+    "life-skills",
+    "food-and-cooking"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Research suggests 10+. Why kids like it: A food scientist bakes clever desserts and tests whether viral kitchen 'hacks' really work. Watch for: Debunking videos show clips of unsafe hacks as warnings; mostly sweets; recipes need an oven and hot sugar. Activity (Dec 2026): Not checked. From memory uploads have slowed. Channel checked with the YouTube API: @HowToCookThat, 4,950,000 subscribers.",
+  "last_reviewed": "2026-12-11"
+}
