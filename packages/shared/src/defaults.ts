@@ -1,5 +1,6 @@
 import type { PaletteId, Settings } from './types';
 import { MAX_ROOMS_ON } from './catalog';
+import { isValidClock } from './time';
 
 /** The project's name. Change it only here (and in apps/web/index.html's <title>). */
 export const APP_NAME = 'Geode';
@@ -8,8 +9,10 @@ export const APP_NAME = 'Geode';
 export const SOURCE_URL = 'https://github.com/duncanli21/kids-yt-anti-slop';
 
 /**
+ * What changed in each settings version:
  * 2: sponsor skipping turned on by default.
  * 3: settings remember which rooms existed, so new default rooms turn on by themselves.
+ * 4: the default colours changed from Calm to Geode, so tablets still on Calm move to Geode once.
  */
 export const SETTINGS_VERSION = 4;
 
@@ -25,12 +28,13 @@ const ROOMS_BEFORE_V3 = ['engineering', 'space', 'animals', 'how-things-work', '
  * added since the settings were saved turns on, while fewer than 9 rooms are on.
  */
 export function upgradeSettings<T extends Partial<Settings>>(saved: T, defaults: Omit<Settings, 'pinHash' | 'pinSalt' | 'ageBand'>): T & typeof defaults {
-  const merged = { ...defaults, ...saved };
-  const from = saved.settingsVersion ?? 1;
+  // Fix anything broken first, so a bad saved value can never crash the app.
+  const merged = sanitizeSettings(saved, defaults) as T & typeof defaults;
+  const from = typeof saved.settingsVersion === 'number' ? saved.settingsVersion : 1;
   if (from < 2) merged.skipSponsors = true;
   // Before version 4, Calm was the default, so a tablet still on Calm moves to the new default once.
   if (from < 4 && merged.palette === 'calm') merged.palette = DEFAULT_PALETTE;
-  const known = new Set(saved.knownRooms ?? ROOMS_BEFORE_V3);
+  const known = new Set(Array.isArray(saved.knownRooms) ? merged.knownRooms : ROOMS_BEFORE_V3);
   const rooms = [...merged.rooms];
   for (const r of defaults.rooms) {
     if (!known.has(r) && !rooms.includes(r) && rooms.length < MAX_ROOMS_ON) rooms.push(r);
@@ -47,6 +51,87 @@ export const LIMITS = {
   maxSessionMinutes: [30, 45, 60] as const,
   familyPlayers: 6,
 };
+
+// The allowed choices for each setting, used to check settings read back from storage.
+const READING_MODES = ['read-to-me', 'help-when-tapped', 'reading-practice'] as const;
+const HINT_SECONDS = [0, 10, 30] as const;
+const THEMES = ['system', 'light', 'dark'] as const;
+const PALETTE_IDS = ['geode', 'calm', 'ocean', 'sunset', 'galaxy'] as const;
+const DEPTHS = ['intro-curious', 'all'] as const;
+const SCORES = ['off', 'personal-bests', 'family'] as const;
+const PUZZLE_DIFFICULTIES = ['auto', 'easier', 'harder'] as const;
+const PUZZLE_TYPES = ['tower'] as const;
+const AGE_BANDS = ['10-11', '12-14'] as const;
+
+/** `value` if it is one of `allowed`, otherwise `fallback`. */
+function oneOf<T>(value: unknown, allowed: readonly T[], fallback: T): T {
+  return allowed.includes(value as T) ? (value as T) : fallback;
+}
+/** A whole number between min and max, or `fallback` if it isn't a number at all. */
+function clampNumber(value: unknown, min: number, max: number, fallback: number): number {
+  if (typeof value !== 'number' || !Number.isFinite(value)) return fallback;
+  return Math.min(max, Math.max(min, Math.round(value)));
+}
+function bool(value: unknown, fallback: boolean): boolean {
+  return typeof value === 'boolean' ? value : fallback;
+}
+/** A list of text, or `fallback` if it isn't one. Non-text entries are dropped. */
+function textList(value: unknown, fallback: string[]): string[] {
+  return Array.isArray(value) ? value.filter((x): x is string => typeof x === 'string') : [...fallback];
+}
+function isObject(value: unknown): value is Record<string, unknown> {
+  return typeof value === 'object' && value !== null && !Array.isArray(value);
+}
+
+/**
+ * Checks settings read back from storage and repairs anything that isn't a valid choice:
+ * numbers are kept inside LIMITS, and an unknown option, a broken time or a missing list
+ * goes back to its default. The PIN is kept as it was. Valid choices are never changed.
+ */
+export function sanitizeSettings(saved: unknown, defaults: Omit<Settings, 'pinHash' | 'pinSalt' | 'ageBand'>): Partial<Settings> & typeof defaults {
+  const s = isObject(saved) ? saved : {};
+  const quiet = isObject(s.quietHours) ? s.quietHours : {};
+  const puzzles = isObject(s.puzzles) ? s.puzzles : {};
+  const clean: Partial<Settings> & typeof defaults = {
+    ...defaults,
+    ...(s as Partial<Settings>),
+    rooms: textList(s.rooms, defaults.rooms),
+    readingMode: oneOf(s.readingMode, READING_MODES, defaults.readingMode),
+    practiceHintSeconds: oneOf(s.practiceHintSeconds, HINT_SECONDS, defaults.practiceHintSeconds),
+    largeText: bool(s.largeText, defaults.largeText),
+    theme: oneOf(s.theme, THEMES, defaults.theme),
+    palette: oneOf(s.palette, PALETTE_IDS, defaults.palette),
+    kidPicksColours: bool(s.kidPicksColours, defaults.kidPicksColours),
+    captions: bool(s.captions, defaults.captions),
+    depth: oneOf(s.depth, DEPTHS, defaults.depth),
+    sessionsPerDay: clampNumber(s.sessionsPerDay, LIMITS.sessionsPerDay.min, LIMITS.sessionsPerDay.max, defaults.sessionsPerDay),
+    videosPerSession: clampNumber(s.videosPerSession, LIMITS.videosPerSession.min, LIMITS.videosPerSession.max, defaults.videosPerSession),
+    maxSessionMinutes: oneOf(s.maxSessionMinutes, LIMITS.maxSessionMinutes, defaults.maxSessionMinutes),
+    quietHours: {
+      enabled: bool(quiet.enabled, defaults.quietHours.enabled),
+      start: isValidClock(quiet.start) ? quiet.start : defaults.quietHours.start,
+      end: isValidClock(quiet.end) ? quiet.end : defaults.quietHours.end,
+    },
+    puzzles: {
+      enabled: bool(puzzles.enabled, defaults.puzzles.enabled),
+      difficulty: oneOf(puzzles.difficulty, PUZZLE_DIFFICULTIES, defaults.puzzles.difficulty),
+      types: Array.isArray(puzzles.types)
+        ? puzzles.types.filter((t): t is (typeof PUZZLE_TYPES)[number] => PUZZLE_TYPES.includes(t))
+        : [...defaults.puzzles.types],
+    },
+    scores: oneOf(s.scores, SCORES, defaults.scores),
+    familyPlayers: textList(s.familyPlayers, defaults.familyPlayers).slice(0, LIMITS.familyPlayers),
+    takeawayPrompt: bool(s.takeawayPrompt, defaults.takeawayPrompt),
+    challenge: bool(s.challenge, defaults.challenge),
+    games: textList(s.games, defaults.games),
+    skipSponsors: bool(s.skipSponsors, defaults.skipSponsors),
+    knownRooms: textList(s.knownRooms, defaults.knownRooms),
+    settingsVersion: typeof s.settingsVersion === 'number' ? s.settingsVersion : 1,
+  };
+  // An unknown age band falls back to the younger one, which shows fewer videos.
+  if ('ageBand' in s) clean.ageBand = oneOf(s.ageBand, AGE_BANDS, '10-11');
+  return clean;
+}
 
 /** Defaults from the settings reference in the design doc. */
 export function defaultSettings(
