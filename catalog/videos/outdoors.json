@@ -153,12 +153,13 @@
       "stimulation": "lively",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "approved",
+      "decision": "pending",
       "decided_by": [
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Hidden on 2026-12-11 after the comment review (Claude Haiku read the top viewer comments): YouTube title says \"Buried Alive\", which the description does not explain. Needs a person to watch it before it goes back."
     },
     {
       "id": "yt:AvZPW4N12D0",
@@ -521,14 +522,14 @@
       "duration_s": 958,
       "made_for_kids": false,
       "sponsor_segments": [],
-      "decision": "approved",
+      "decision": "pending",
       "decided_by": [
         "deep-pull",
         "ai-first-pass",
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Hidden on 2026-12-11 after the comment review (Claude Haiku read the top viewer comments): viewers describe a bear cub swept into rapids as harrowing. Needs a person to watch it before it goes back."
     },
     {
       "id": "yt:OmtH_3gSVBE",

@@ -20,7 +20,7 @@ version. You can also [run it on your own computer](#run-it).
 - [Watch a video and tell us what you found](https://github.com/duncanli21/geode/issues/new?template=watched-a-video.yml).
   This is the most useful help right now. The next paragraph says why.
 
-**Where things stand (December 2026).** Early days. The catalog has 913 approved videos from 70
+**Where things stand (December 2026).** Early days. The catalog has 906 approved videos from 70
 channels, and more waiting for a decision. **None has been watched from start to finish for Geode
 yet.** 108 were approved one by one from drafts of their titles and descriptions. 717 came from
 nine large channels such as BBC Earth, TED-Ed and NASA: an AI model sorted them from their titles

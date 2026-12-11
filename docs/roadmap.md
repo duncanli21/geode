@@ -15,7 +15,7 @@ and add a line to the decisions log if a decision was made along the way.
 ## Now
 
 ### Videos
-- **Watch the 913 approved videos.** None has been watched yet; most were approved after an AI first
+- **Watch the 906 approved videos.** None has been watched yet; most were approved after an AI first
   pass ([how videos are chosen](how-videos-are-chosen.md)). Anyone can help; see
   [Adding a video](adding-a-video.md#watching-an-approved-video).
 - **Decide the pending videos:** the suggested skips (19 from the new-rooms batch, 33 from the first

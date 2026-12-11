@@ -268,12 +268,13 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "approved",
+      "decision": "pending",
       "decided_by": [
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Hidden on 2026-12-11 after the comment review (Claude Haiku read the top viewer comments): the presenter eats a strawberry DNA mix made with rubbing alcohol, which kids might copy. Needs a person to watch it before it goes back."
     },
     {
       "id": "yt:oIkhgagvrjI",

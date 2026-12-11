@@ -84,12 +84,13 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "approved",
+      "decision": "pending",
       "decided_by": [
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Hidden on 2026-12-11 after the comment review (Claude Haiku read the top viewer comments): viewers describe the parasite scenes as gruesome and upsetting. Needs a person to watch it before it goes back."
     },
     {
       "id": "yt:el_lPd2oFV4",

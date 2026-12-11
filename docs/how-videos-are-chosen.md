@@ -31,6 +31,12 @@ channel and stays. Three Smithsonian Channel clips about royal money and gossip 
 History too, and four videos still waiting for a decision were rejected: three OverSimplified
 videos (crude jokes) and one on punishments in the Congo Free State (graphic cruelty).
 
+## Comment review
+
+On 2026-12-11 every approved video also went through a [comment review](review/2026-12-comment-review.md):
+Claude Haiku read the top viewer comments from YouTube's API, looking for signs of scary scenes,
+swearing, sexual content or stunts kids might copy. 7 videos were hidden until someone watches them.
+
 ## What every video has passed
 
 Before any video can be added, a tool checks it with YouTube's API and refuses it if it is a Short,

@@ -1358,14 +1358,14 @@
       "duration_s": 261,
       "made_for_kids": false,
       "sponsor_segments": [],
-      "decision": "approved",
+      "decision": "pending",
       "decided_by": [
         "deep-pull",
         "ai-first-pass",
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Hidden on 2026-12-11 after the comment review (Claude Haiku read the top viewer comments): an amateur rocket and jetpack stunt that kids might copy. Needs a person to watch it before it goes back."
     },
     {
       "id": "yt:4czjS9h4Fpg",
