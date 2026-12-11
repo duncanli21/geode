@@ -1,10 +1,9 @@
 name: Deploy
 
 # Publishes the app to GitHub Pages from main.
-# Off until the repo owner turns it on, so main doesn't show a failure before hosting exists:
-#   1. Settings → Pages → Source: "GitHub Actions".
-#   2. Settings → Secrets and variables → Actions → Variables → New variable DEPLOY_TO_PAGES = true
-# GitHub Pages is free once the repo is public. The README's "Deploying" section has the steps.
+# It runs by itself while the repo is public (GitHub Pages is free for public repos), once
+# Settings → Pages → Source is set to "GitHub Actions". A private copy or fork can turn it on
+# with the repo variable DEPLOY_TO_PAGES = true. The README's "Deploying" section has the steps.
 
 # It runs only after the CI workflow (ci.yml: catalog check, lint, unit and browser tests) has
 # passed for a push to main, and publishes exactly the commit CI tested. If CI fails, nothing
@@ -27,11 +26,11 @@ concurrency:
 
 jobs:
   build:
-    # Publish only when hosting is turned on, and either:
+    # Publish only when the repo is public (or hosting is turned on by the variable), and either:
     #  - CI passed for a push to main in this repo (not a pull request, not a fork), or
     #  - someone ran this by hand on main.
     if: >-
-      vars.DEPLOY_TO_PAGES == 'true' && (
+      (vars.DEPLOY_TO_PAGES == 'true' || github.event.repository.private == false) && (
         (github.event_name == 'workflow_run' &&
          github.event.workflow_run.conclusion == 'success' &&
          github.event.workflow_run.event == 'push' &&

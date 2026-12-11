@@ -8,9 +8,8 @@ a clear end screen. Parents set the limits behind a PIN.
 keep them watching. Geode keeps the good videos and leaves out the feed. Every video is approved by
 a person, and every session ends.
 
-**Try it.** Geode isn't online yet. It's coming soon at
-<https://duncanli21.github.io/geode/>, once hosting is turned on. Until then you can
-[run it on your own computer](#run-it).
+**Try it.** Open <https://duncanli21.github.io/geode/> on a tablet or phone. It's an early test
+version. You can also [run it on your own computer](#run-it).
 
 **Help without coding.** You can do all of these from a phone:
 
@@ -87,14 +86,13 @@ The first time you run `pnpm e2e` you may need `pnpm --filter web exec playwrigh
 
 This part is for maintainers, and for anyone hosting their own copy.
 
-`.github/workflows/deploy.yml` publishes the app to GitHub Pages from `main`. It stays off until you
-turn it on, in two places:
+`.github/workflows/deploy.yml` publishes the app to GitHub Pages from `main`, at
+<https://duncanli21.github.io/geode/>. Each push to `main` is published, but only after the CI
+checks pass.
 
-1. Settings → Pages → Source: **GitHub Actions**.
-2. Settings → Secrets and variables → Actions → Variables: add `DEPLOY_TO_PAGES` with the value
-   `true`.
-
-After that, each push to `main` is published, but only after the CI checks pass.
+To host your own copy: set Settings → Pages → Source to **GitHub Actions**. A public repo then
+publishes by itself. A private one also needs the repo variable `DEPLOY_TO_PAGES` set to `true`
+(Settings → Secrets and variables → Actions → Variables).
 
 The build uses relative paths, so the same files also work on other static hosts such as Cloudflare
 Pages (build command `pnpm build`, output `apps/web/dist`).
