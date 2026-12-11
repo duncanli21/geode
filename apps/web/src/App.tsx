@@ -14,7 +14,7 @@ import {
   type ActiveSession,
   type Settings,
   type TowerLevel,
-} from '@curio/shared';
+} from '@geode/shared';
 import { askToPersist, loadAll, saveBests, saveSession, saveSettings, saveTower, saveUsage, type Bests, type Usage } from './db';
 import { ReadingProvider } from './reading';
 import { stopSpeaking } from './speech';

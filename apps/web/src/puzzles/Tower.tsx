@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { isSolved, move, newTower, nextBestMove, perfectMoves, type Pegs, type ScoresMode } from '@curio/shared';
+import { isSolved, move, newTower, nextBestMove, perfectMoves, type Pegs, type ScoresMode } from '@geode/shared';
 import { Icon } from '../components/Icon';
 import { SpeakButton } from '../reading';
 import type { Bests } from '../db';

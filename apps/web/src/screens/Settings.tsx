@@ -1,5 +1,5 @@
 import { useState, type ReactNode } from 'react';
-import { hashPin, LIMITS, makeSalt, type ReadingMode, type Settings } from '@curio/shared';
+import { hashPin, LIMITS, makeSalt, type ReadingMode, type Settings } from '@geode/shared';
 import { catalog } from '../catalog';
 import { PALETTES } from '../palettes';
 import { Icon } from '../components/Icon';

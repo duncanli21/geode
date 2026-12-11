@@ -1,5 +1,5 @@
 import { createContext, useContext, useEffect, useState, type ReactNode } from 'react';
-import type { ReadingMode } from '@curio/shared';
+import type { ReadingMode } from '@geode/shared';
 import { Icon } from './components/Icon';
 import { speak, stopSpeaking, type Utterance } from './speech';
 

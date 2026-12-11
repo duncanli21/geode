@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react';
-import type { PaletteId } from '@curio/shared';
+import type { PaletteId } from '@geode/shared';
 import { PALETTES, swatch } from '../palettes';
 import { isDarkNow } from '../theme';
 import { Icon } from './Icon';

@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { sponsorSkipTarget, type SponsorSegment } from '@curio/shared';
+import { sponsorSkipTarget, type SponsorSegment } from '@geode/shared';
 import { loadYouTubeApi, YT_STATE, type YTPlayer } from '../youtube';
 
 /**

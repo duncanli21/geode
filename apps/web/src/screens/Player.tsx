@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import { minutesOf, youtubeId, type ActiveSession, type Settings } from '@curio/shared';
+import { minutesOf, youtubeId, type ActiveSession, type Settings } from '@geode/shared';
 import { roomById, videoById } from '../catalog';
 import { Icon } from '../components/Icon';
 import { RoomIcon } from '../components/RoomIcon';

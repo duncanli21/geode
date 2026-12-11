@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { continueBlock, type ActiveSession, type Settings, type TowerLevel } from '@curio/shared';
+import { continueBlock, type ActiveSession, type Settings, type TowerLevel } from '@geode/shared';
 import { videoById } from '../catalog';
 import { Icon } from '../components/Icon';
 import { KidHeading, SpeakButton } from '../reading';

@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { APP_NAME, defaultSettings, hashPin, makeSalt, type AgeBand, type Settings } from '@curio/shared';
+import { APP_NAME, defaultSettings, hashPin, makeSalt, type AgeBand, type Settings } from '@geode/shared';
 import { allRoomIds, catalog, defaultGames } from '../catalog';
 import { PinPad } from '../components/PinPad';
 import { Icon } from '../components/Icon';

@@ -1,5 +1,5 @@
 import Dexie, { type Table } from 'dexie';
-import { localDay, type ActiveSession, type Settings, type TowerLevel } from '@curio/shared';
+import { localDay, type ActiveSession, type Settings, type TowerLevel } from '@geode/shared';
 
 /** Everything lives in this browser's IndexedDB. Nothing is sent anywhere. */
 interface KV {

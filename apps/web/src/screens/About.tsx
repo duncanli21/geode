@@ -1,4 +1,4 @@
-import { APP_NAME } from '@curio/shared';
+import { APP_NAME } from '@geode/shared';
 import { Icon } from '../components/Icon';
 import { YouTubeNotice } from '../components/YouTubeNotice';
 import { catalog } from '../catalog';

@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { canAddVideo, minutesOf, totalSeconds, videosForRoom, type Settings, type VideoEntry } from '@curio/shared';
+import { canAddVideo, minutesOf, totalSeconds, videosForRoom, type Settings, type VideoEntry } from '@geode/shared';
 import { catalog, roomById } from '../catalog';
 import { Icon } from '../components/Icon';
 import { Still } from '../components/Still';

@@ -1,7 +1,7 @@
 import type { Settings } from './types';
 
 /** The project's name. Change it only here (and in apps/web/index.html's <title>). */
-export const APP_NAME = 'Curio';
+export const APP_NAME = 'Geode';
 
 /**
  * 2: sponsor skipping turned on by default.

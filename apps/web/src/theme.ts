@@ -1,11 +1,11 @@
-import type { PaletteId, ThemeSetting } from '@curio/shared';
+import type { PaletteId, ThemeSetting } from '@geode/shared';
 import { paletteById, paletteCss } from './palettes';
 
 /**
  * Remembered outside IndexedDB so index.html can apply it before the app loads (no flash).
  * Holds the light/dark choice and the theme's CSS.
  */
-export const THEME_KEY = 'curio-theme';
+export const THEME_KEY = 'geode-theme';
 
 function setThemeColor() {
   const bg = getComputedStyle(document.documentElement).getPropertyValue('--bg').trim();
@@ -19,10 +19,10 @@ export function applyTheme(mode: ThemeSetting, paletteId: PaletteId): () => void
   else root.setAttribute('data-theme', mode);
 
   const css = paletteCss(paletteById(paletteId));
-  let el = document.getElementById('curio-palette') as HTMLStyleElement | null;
+  let el = document.getElementById('geode-palette') as HTMLStyleElement | null;
   if (!el) {
     el = document.createElement('style');
-    el.id = 'curio-palette';
+    el.id = 'geode-palette';
     document.head.appendChild(el);
   }
   el.textContent = css;

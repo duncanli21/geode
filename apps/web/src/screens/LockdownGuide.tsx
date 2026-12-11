@@ -1,4 +1,4 @@
-import { APP_NAME } from '@curio/shared';
+import { APP_NAME } from '@geode/shared';
 import { Icon } from '../components/Icon';
 
 /** Plain-language steps. Menu names can differ a little between device and system versions. */

@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { formatClock, visibleRooms, type Availability, type PaletteId, type Settings } from '@curio/shared';
+import { formatClock, visibleRooms, type Availability, type PaletteId, type Settings } from '@geode/shared';
 import { ColoursPicker } from '../components/ColoursPicker';
 import { catalog } from '../catalog';
 import { Icon } from '../components/Icon';

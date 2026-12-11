@@ -1,5 +1,5 @@
 import type { CSSProperties } from 'react';
-import type { Room } from '@curio/shared';
+import type { Room } from '@geode/shared';
 import { Icon } from './Icon';
 import { tintVars } from '../tint';
 

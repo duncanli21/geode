@@ -1,4 +1,4 @@
-import type { PaletteId } from '@curio/shared';
+import type { PaletteId } from '@geode/shared';
 
 /**
  * Colour themes. Each sets the colours that give the app its character, in light and dark.

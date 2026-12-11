@@ -1,4 +1,4 @@
-# Curio
+# Geode
 
 A free, open-source web app that gives kids aged 10 to 14 a calm, reviewed alternative to YouTube.
 Kids pick a short session of 2 to 4 videos from topic rooms, take an optional puzzle break between
