@@ -28,7 +28,7 @@
   --radius: 16px;
   --tap: 44px;
   --font: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --display: 'Space Grotesk', Inter, system-ui, sans-serif;
+  --display: 'Bricolage Grotesque', Inter, system-ui, sans-serif;
   font-size: 100%;
   color-scheme: light;
 }
@@ -107,7 +107,7 @@ html, body { margin: 0; background: var(--bg); color: var(--ink); font-family: v
 body { -webkit-text-size-adjust: 100%; -webkit-tap-highlight-color: transparent; }
 #root { min-height: 100dvh; }
 h1, h2, h3 { font-family: var(--display); margin: 0; font-weight: 600; letter-spacing: -0.01em; }
-h1 { font-size: 2rem; }
+h1 { font-size: 2rem; font-weight: 700; letter-spacing: -0.02em; }
 h2 { font-size: 1.375rem; }
 h3 { font-size: 1.125rem; }
 p { margin: 0; line-height: 1.5; }
