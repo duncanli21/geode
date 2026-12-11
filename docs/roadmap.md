@@ -1,0 +1,89 @@
+# Roadmap
+
+What we plan to add to Geode, and roughly in what order. The [decisions log](decisions.md) records
+what's already decided and the questions still open. This page is about the work.
+
+- **Now:** being worked on, or next to start.
+- **Next:** planned for after that.
+- **Later:** wanted, but not yet planned in detail.
+- **Not doing:** ideas that break Geode's ground rules, so they're turned down for good.
+
+To suggest something, [open an issue](https://github.com/duncanli21/geode/issues/new/choose). When
+work starts on an item, link its issue or pull request next to it. When it's finished, delete it here
+and add a line to the decisions log if a decision was made along the way.
+
+## Now
+
+### Videos
+- **Watch the 108 approved videos.** They were approved from their titles, descriptions and channel
+  research, not by watching. Anyone can help; see [Adding a video](adding-a-video.md#watching-an-approved-video).
+- **Fill the thin rooms.** A room stays hidden until it has 8 videos. Space has 7, so it's hidden.
+  Game Design and History have 11 each, and Animals has 14.
+- **Decide the 33 suggested skips.** They're still pending in the catalog.
+
+### Testing
+- **Beta test with a few families** on <https://duncanli21.github.io/geode/>. Collect what they find
+  as GitHub issues.
+
+## Next
+
+### Puzzles
+These are the puzzles that appear between videos. The picks come from a brainstorm of 15 ideas in
+December 2026.
+- **Make puzzle results work for any puzzle.** Today they're shaped around the Tower of Hanoi. This
+  comes first.
+- **Build five new puzzles:**
+  1. Trail Maze: find the way through a maze.
+  2. Pipes: turn tiles to connect the water.
+  3. Symbol Sudoku: sudoku with shapes, on 4×4 and 6×6 grids.
+  4. Program the Rover: line up arrows to drive a rover.
+  5. Balance: hang weights so a beam sits level.
+- **Update the Settings text** to say which puzzles are coming. It currently promises chess and
+  checkers, which the brainstorm suggests changing to chess puzzles and dropping checkers.
+
+### Privacy and YouTube's terms
+- **Thumbnails.** Choose between loading them from YouTube's image server and using local stills
+  that don't contact YouTube.
+- **Refresh catalog data.** Set how often YouTube data in the catalog gets refreshed, to stay within
+  YouTube's limits on keeping API data.
+
+### Videos
+- **Mark watched videos in the catalog,** so the app can tell watched videos from approved ones.
+- **Fill Life Skills and Art and Drawing.** Both are on by default, but have no videos yet.
+
+## Later
+
+### Puzzles
+- Night Sky, One Line, then the other ideas from the brainstorm.
+- Chess puzzles ("checkmate in one or two"), instead of full chess games.
+
+### Rooms
+These rooms exist in the catalog but are off by default and have no videos yet:
+- Vehicles and Machines
+- Music
+- Food and Cooking
+- Sports and Movement
+- World and Cultures
+- Jobs and Careers
+- Mysteries and Puzzles
+- Dinosaurs and Deep Time
+
+### More kinds of things to watch
+- Audio, read-alongs and live events. The catalog already gives every item a `type` for this. First
+  decide whether audio gets its own daily limit.
+
+### Voice
+- Recorded voice lines, to replace the device's built-in speech. First decide who records them.
+
+### Review pipeline
+- AI help with reviewing videos. First work out how to get transcripts within YouTube's terms, and
+  who pays once there are many videos.
+
+## Not doing
+
+These break Geode's [ground rules](../README.md#ground-rules), so they won't be built:
+- Accounts, sign-ins, analytics, or anything else that sends information about a child off the device.
+- Autoplay, endless feeds, recommendations, streaks, badges, or rewards for watching more.
+- Blocking or hiding YouTube's ads.
+- Downloading or re-hosting videos.
+- Leaderboards or online play in puzzles.

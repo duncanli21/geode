@@ -127,7 +127,8 @@ The app icons and this banner are drawn by scripts, so they stay in step with th
 
 ## Contributing
 
-Suggestions, video reports, video reviews and code are all welcome. Start with [CONTRIBUTING.md](CONTRIBUTING.md).
+Suggestions, video reports, video reviews and code are all welcome. Start with [CONTRIBUTING.md](CONTRIBUTING.md),
+and see the [roadmap](docs/roadmap.md) for what is planned.
 Security problems go through [SECURITY.md](SECURITY.md), not public issues.
 
 ## License
