@@ -32,8 +32,15 @@ stone and amethyst in light mode, basalt and lilac in dark mode, amber only for 
 Calm, Ocean, Sunset and Galaxy are still there to pick. Tablets set up before Geode existed that
 were on Calm (the old default) move to Geode once; any other pick is kept.
 
+## Wordmark
+
+"ge", the mark in place of the "o", then "de", in Bricolage Grotesque ExtraBold, lowercase.
+The mark is 0.56 of the type size and sits slightly below the baseline. Letters are stone (#EDE6DA)
+on dark backgrounds, #241C2E on light ones and white on amethyst. At small sizes use the one-colour
+mark: the stone shape with a plain play button cut out. The README banner uses this wordmark.
+
 ## Type
 
-- Wordmark: Bricolage Grotesque ExtraBold, lowercase "geode".
+- Wordmark: Bricolage Grotesque ExtraBold, lowercase "geode" (see above).
 - Text: Inter.
 - Tagline: "Crack open the good stuff."

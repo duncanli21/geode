@@ -76,8 +76,8 @@ These are product rules, not style preferences:
 
 ## Brand
 
-The mark is a cracked-open stone with a play-button crystal inside. The wordmark is Bricolage Grotesque
-ExtraBold in lowercase, and the text face is Inter.
+The mark is a cracked-open stone with a play-button crystal inside. In the wordmark it takes the place
+of the "o" in "geode", set in Bricolage Grotesque ExtraBold, lowercase. The text face is Inter.
 
 | Basalt | Amethyst | Lilac | Amber | Stone |
 | --- | --- | --- | --- | --- |
