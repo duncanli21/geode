@@ -4,7 +4,7 @@ name: Deploy
 # Off until the repo owner turns it on, so main doesn't show a failure before hosting exists:
 #   1. Settings → Pages → Source: "GitHub Actions".
 #   2. Settings → Secrets and variables → Actions → Variables → New variable DEPLOY_TO_PAGES = true
-# GitHub Pages is free once the repo is public. See docs/going-public.md.
+# GitHub Pages is free once the repo is public. The README's "Deploying" section has the steps.
 
 # It runs only after the CI workflow (ci.yml: catalog check, lint, unit and browser tests) has
 # passed for a push to main, and publishes exactly the commit CI tested. If CI fails, nothing
