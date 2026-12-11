@@ -1,39 +1,55 @@
 ![Geode: crack open the good stuff. Reviewed videos for kids aged 10 to 14, in sessions that end.](docs/assets/readme-banner-dark.png)
 
-A free, open-source web app that gives kids aged 10 to 14 a calm, reviewed alternative to YouTube.
-Kids pick a short session of 2 to 4 videos from topic rooms, take an optional puzzle break between
-videos, and finish on a clear end screen. Parents control everything from a PIN-locked settings screen.
+**Geode is a free, open-source video app for kids aged 10 to 14: a calm alternative to YouTube.**
+Kids pick a room, watch a short session of 2 to 4 videos with an optional puzzle break, and land on
+a clear end screen. Parents set the limits behind a PIN.
 
-- No ads, no accounts, no tracking. Everything stays on the device.
-- No autoplay, no recommendations, no endless feed, no streaks.
-- Works without reading: speaker buttons, icons and pictures on every kid screen.
-- Videos play in YouTube's own embedded player (privacy-enhanced mode). The project hosts only a
-  reviewed list of video IDs. Creators' sponsor segments listed in the catalog are skipped; YouTube's
-  own ads are never touched.
-- Light and dark modes, and colour themes a kid can pick for fun: Geode (the default), Calm, Ocean,
-  Sunset and Galaxy.
-  New themes go in `apps/web/src/palettes.ts` and must pass the accessibility tests in both modes.
+**Why it exists.** YouTube has wonderful videos for curious kids, wrapped in a feed that is built to
+keep them watching. Geode keeps the good videos and leaves out the feed. Every video is approved by
+a person, and every session ends.
 
-**Status:** Milestone 1. The catalog has 108 approved videos from 47 reviewed channels, with more
-waiting for review. See [docs/adding-a-video.md](docs/adding-a-video.md) to add more.
+**Try it.** Geode isn't online yet. It's coming soon at
+<https://duncanli21.github.io/kids-yt-anti-slop/>, once hosting is turned on. Until then you can
+[run it on your own computer](#run-it).
 
-## What's where
+**Help without coding.** You can do all of these from a phone:
 
-| Folder | What it holds |
-| --- | --- |
-| `apps/web/` | The kid and parent app (React + TypeScript, Vite, installable PWA) |
-| `packages/shared/` | Types, session rules, puzzle logic, PIN hashing and the catalog checker, with unit tests |
-| `catalog/rooms.json` | All 17 rooms: names, blurbs, icons, challenges, age bands and starting set, and games for Game Design |
-| `catalog/channels/` | One file per reviewed channel |
-| `catalog/videos/` | One file per room, listing its reviewed videos |
-| `catalog/samples/` | Placeholder videos for the tests and offline previews; never shown on real tablets |
-| `catalog/schema/` | JSON Schemas for the files above |
-| `pipeline/` | Ingest and review scripts (Milestone 3, not built yet) |
-| `docs/` | Guides for contributors and the [decisions log](docs/decisions.md) |
+- [Suggest a creator](https://github.com/duncanli21/kids-yt-anti-slop/issues/new?template=suggest-a-creator.yml)
+  whose videos would suit kids aged 10 to 14.
+- [Report a video](https://github.com/duncanli21/kids-yt-anti-slop/issues/new?template=report-a-video.yml)
+  that isn't right for kids.
+- [Watch a video and tell us what you found](https://github.com/duncanli21/kids-yt-anti-slop/issues/new?template=watched-a-video.yml).
+  This is the most useful help right now. The next paragraph says why.
+
+**Where things stand (December 2026).** Early days. The catalog has 108 approved videos from 47
+channels, and 33 more waiting for a decision. 7 of the 17 rooms have videos so far. A person
+approved each video from its title, its description and research on its channel. They have not yet
+been watched from start to finish for Geode. Watching each one is the next step, and
+[anyone can help](docs/adding-a-video.md#watching-an-approved-video).
+
+## What a kid gets
+
+- A short session that always ends. No autoplay, no recommendations, no endless feed, no streaks.
+- Rooms by topic, such as Engineering, Animals and How Things Work. A room appears once it has at
+  least 8 videos that suit the child's age, so some rooms stay hidden for now.
+- Screens that work without reading: speaker buttons, icons and pictures on every kid screen.
+- Light and dark modes, and colour themes to pick for fun: Geode (the default), Calm, Ocean, Sunset
+  and Galaxy.
+
+## Privacy and ads
+
+- No accounts, no analytics, no tracking. Settings and history stay on the device.
+- Geode has no ads of its own. YouTube's player may show YouTube's own ads, and Geode never blocks
+  or hides them. Sponsor segments that are listed in the catalog are skipped, and parents can turn
+  that off.
+- Videos play in YouTube's privacy-enhanced embedded player. The room screen also loads video
+  thumbnails from YouTube's image server (i.ytimg.com). YouTube is the only outside service Geode talks to.
+- The project hosts only a list of video IDs with notes about each one. It never downloads or
+  stores video.
 
 ## Run it
 
-You need [Node.js](https://nodejs.org) 20 or newer and [pnpm](https://pnpm.io) 10.
+You need [Node.js 22](https://nodejs.org) and [pnpm](https://pnpm.io) 10.
 
 ```sh
 pnpm install
@@ -44,27 +60,51 @@ Other commands:
 
 ```sh
 pnpm validate-catalog   # check every catalog file
-YOUTUBE_API_KEY=... pnpm add-video <link> --room space   # add a video for review
+YOUTUBE_API_KEY=... pnpm add-video <link> --room space   # add a video as pending
 pnpm lint               # lint and typecheck
 pnpm test               # unit tests (session and puzzle logic)
 pnpm e2e                # browser tests: a full session, limits, quiet hours, accessibility
 pnpm build              # production build in apps/web/dist
 ```
 
-The first time you run `pnpm e2e` outside this setup you may need `pnpm --filter web exec playwright install chromium`.
+The first time you run `pnpm e2e` you may need `pnpm --filter web exec playwright install chromium`.
+
+## What's where
+
+| Folder | What it holds |
+| --- | --- |
+| `apps/web/` | The kid and parent app (React + TypeScript, Vite, installable PWA) |
+| `packages/shared/` | Types, session rules, puzzle logic, PIN hashing and the catalog checker, with unit tests |
+| `catalog/rooms.json` | The 17 rooms as data: names, blurbs, icons, challenges, age bands and starting set, and games for Game Design. 7 have videos so far |
+| `catalog/channels/` | One file per channel |
+| `catalog/videos/` | One file per room that has videos, listing them, approved and pending |
+| `catalog/samples/` | Placeholder videos for the tests and offline previews; never shown on real tablets |
+| `catalog/schema/` | JSON Schemas for the files above |
+| `pipeline/` | Ingest and review scripts (Milestone 3, not built yet) |
+| `docs/` | Guides for contributors and the [decisions log](docs/decisions.md) |
 
 ## Deploying
 
-`.github/workflows/deploy.yml` publishes `apps/web/dist` to GitHub Pages on every push to `main`.
-Turn it on once in the repo's Settings → Pages → Source: **GitHub Actions**. The build uses relative
-paths, so the same files also work on Cloudflare Pages (build command `pnpm build`, output
-`apps/web/dist`).
+This part is for maintainers, and for anyone hosting their own copy.
+
+`.github/workflows/deploy.yml` publishes the app to GitHub Pages from `main`. It stays off until you
+turn it on, in two places:
+
+1. Settings → Pages → Source: **GitHub Actions**.
+2. Settings → Secrets and variables → Actions → Variables: add `DEPLOY_TO_PAGES` with the value
+   `true`.
+
+After that, each push to `main` is published, but only after the CI checks pass.
+
+The build uses relative paths, so the same files also work on other static hosts such as Cloudflare
+Pages (build command `pnpm build`, output `apps/web/dist`).
 
 ## Ground rules
 
-These are product rules, not style preferences:
+A few promises the project keeps, whatever else changes:
 
-- No data collection: no analytics, tracking pixels, crash reporters or third-party SDKs beyond the video embed.
+- No data collection: no analytics, tracking pixels, crash reporters or third-party SDKs beyond
+  YouTube's player.
 - Follow YouTube's API terms: never block or hide YouTube ads, never download or re-host video, use the
   official embedded player, show that the app uses YouTube's API and link Google's privacy policy.
 - No engagement traps: no autoplay, countdowns, streaks, login rewards, random rewards, notifications or
@@ -77,7 +117,8 @@ These are product rules, not style preferences:
 ## Brand
 
 The mark is a cracked-open stone with a play-button crystal inside. In the wordmark it takes the place
-of the "o" in "geode", set in Bricolage Grotesque ExtraBold, lowercase. The text face is Inter.
+of the "o" in "geode", lowercase. The wordmark and headings are set in Bricolage Grotesque ExtraBold,
+and text in Inter.
 
 | Basalt | Amethyst | Lilac | Amber | Stone |
 | --- | --- | --- | --- | --- |
@@ -88,7 +129,7 @@ The app icons and this banner are drawn by scripts, so they stay in step with th
 
 ## Contributing
 
-Suggestions, video reports and code are all welcome. Start with [CONTRIBUTING.md](CONTRIBUTING.md).
+Suggestions, video reports, video reviews and code are all welcome. Start with [CONTRIBUTING.md](CONTRIBUTING.md).
 Security problems go through [SECURITY.md](SECURITY.md), not public issues.
 
 ## License
@@ -97,7 +138,7 @@ Security problems go through [SECURITY.md](SECURITY.md), not public issues.
   Geode, including running it as a website, as long as you share your changes under the same license.
 - **Catalog:** everything in [`catalog/`](catalog/) and the research and review notes in
   [`docs/research/`](docs/research/) and [`docs/review/`](docs/review/) are under
-  [Creative Commons Attribution 4.0](catalog/LICENSE). Reuse the lists and reviews anywhere, with credit
+  [Creative Commons Attribution 4.0](catalog/LICENSE). Reuse the lists and notes anywhere, with credit
   to "the Geode contributors".
 
 Video titles and channel names belong to their creators; the catalog only lists and links to them.
