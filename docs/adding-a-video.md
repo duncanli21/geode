@@ -44,6 +44,53 @@ long and pass the same checks, all as pending. It costs about 101 of the 10,000 
 per channel. Use `--channel yt:UC...` for one channel and `--report file.json` to save the YouTube
 titles and descriptions for drafting.
 
+## AI help with reviewing
+
+`pnpm ai-review` asks Claude to draft review notes for pending videos, to make a person's review
+quicker. It is a helper, not a reviewer: **a person still watches each video and decides.**
+
+**What it reads.** Only what we're allowed to read about a video:
+
+- the title, description, tags and chapter timestamps, from the YouTube Data API
+- a transcript the creator published themselves (say, on their website), if you saved it as a
+  text file and pass it with `--transcript`
+
+**What it can't see.** It never watches the video. We can't get YouTube's captions (YouTube only
+serves them to the video's owner), and downloading audio or scraping captions would break
+YouTube's terms. So it can't detect swearing, what's on screen, or anything the creator didn't
+describe. Every report says so.
+
+**What you get.** A report in `docs/review/` with one table per room, like the
+[December shortlist review](review/2026-12-shortlist.md), and details for each video:
+
+- a calm suggested title and a one-sentence summary
+- a suggested `age_fit`, `depth` and `stimulation`
+- concerns, each with a type (sponsor, product promotion, violence, scary, mature themes,
+  alcohol/drugs, dangerous to copy, language risk, misinformation risk, off-topic for its room,
+  other) and a short reason
+- sponsor segments, only where the description gives the times; otherwise "unknown"
+- a recommendation (**ok**, **check** or **skip**), how confident it is, and what a person must
+  still check by watching
+
+A JSON copy is written next to it. **It never changes the catalog.** Copy what's useful into the
+entry by hand, after watching.
+
+**Running it.** You need a YouTube Data API key and an Anthropic API key, both in the environment
+only. Never put either in a file in the repo.
+
+    YOUTUBE_API_KEY=... ANTHROPIC_API_KEY=... pnpm ai-review
+
+- `--room space` or `--video yt:VIDEO_ID` narrows it (it reviews every pending video by default).
+- `--transcript yt:VIDEO_ID=transcript.txt` passes a creator-published transcript. Repeat it for
+  more videos.
+- `--out file.md` picks where the report goes (default `docs/review/ai-review-<date>.md`).
+- `--dry-run` prints exactly what would be sent to Claude, and a token estimate, without calling it.
+
+It prints an estimated token count and cost first, then reviews one video at a time. It uses
+Claude Haiku 5.5, the cheapest current Claude model: about $0.06 per 100 videos from metadata
+alone, or about $0.11 per 100 with a typical transcript each. YouTube charges 1 of the 10,000
+free daily quota units per 50 videos.
+
 ## By hand
 
 You don't need to be a developer. You can do all of this on github.com, even from a phone.

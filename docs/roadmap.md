@@ -20,6 +20,9 @@ and add a line to the decisions log if a decision was made along the way.
 - **Fill the thin rooms.** A room stays hidden until it has 8 videos. Space has 7, so it's hidden.
   Game Design and History have 11 each, and Animals has 14.
 - **Decide the 33 suggested skips.** They're still pending in the catalog.
+- **Try AI help on the pending videos.** `pnpm ai-review` drafts notes from each video's metadata
+  for a person to check ([how](adding-a-video.md#ai-help-with-reviewing)). It needs an Anthropic
+  API key first, and a decision on who pays once it runs often.
 
 ### Testing
 - **Beta test with a few families** on <https://duncanli21.github.io/geode/>. Collect what they find
@@ -76,8 +79,8 @@ These rooms exist in the catalog but are off by default and have no videos yet:
 - Recorded voice lines, to replace the device's built-in speech. First decide who records them.
 
 ### Review pipeline
-- AI help with reviewing videos. First work out how to get transcripts within YouTube's terms, and
-  who pays once there are many videos.
+- Run AI review drafts as part of the pipeline, once who pays is decided. Transcripts aren't
+  available within YouTube's terms, so it stays on metadata and creator-published transcripts.
 
 ## Not doing
 
