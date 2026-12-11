@@ -1,4 +1,4 @@
-![Geode: crack open the good stuff. Reviewed videos for kids aged 10 to 14, in sessions that end.](docs/assets/readme-banner-dark.png)
+![geode: crack open the good stuff.](docs/assets/readme-banner-dark.png)
 
 **Geode is a free, open-source video app for kids aged 10 to 14: a calm alternative to YouTube.**
 Kids pick a room, watch a short session of 2 to 4 videos with an optional puzzle break, and land on
