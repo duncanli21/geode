@@ -1,7 +1,9 @@
 // Draws the banner at the top of README.md. See docs/brand.md.
 // One dark banner with its own background, so it reads the same in GitHub's light and dark themes
 // and in the GitHub phone app (which ignores <picture> light/dark switching).
-// Run from the repo root: node apps/web/scripts/make-readme-banner.mjs
+// The README shows it as one full-width image, often on a phone about 360 pixels wide, so there is
+// only the wordmark and the tagline, both large and centred.
+// Run from the repo root: pnpm make-banner
 import { mkdirSync, readFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
@@ -17,7 +19,7 @@ const outDir = fileURLToPath(new URL('../../../docs/assets/', import.meta.url));
 mkdirSync(outDir, { recursive: true });
 
 const themes = {
-  dark: { bg: '#15111A', word: '#EDE6DA', ink: '#F3EEF8', muted: '#C9BEDA', rim: '#EDE6DA' },
+  dark: { bg: '#15111A', word: '#EDE6DA', tagline: '#B79CF0', rim: '#EDE6DA' },
 };
 
 // The wordmark from the launch kit: "ge", the mark in place of the "o", then "de".
@@ -26,19 +28,16 @@ const wordmark = (t) =>
 
 const page = (t) => `<!doctype html><style>
 @font-face{font-family:B;font-weight:800;src:url(data:font/woff2;base64,${font('bricolage-grotesque-latin-800-normal.woff2')}) format('woff2')}
-@font-face{font-family:I;font-weight:400;src:url(data:font/woff2;base64,${inter(400)}) format('woff2')}
 @font-face{font-family:I;font-weight:600;src:url(data:font/woff2;base64,${inter(600)}) format('woff2')}
 html,body{margin:0;background:transparent}
-.b{width:960px;height:300px;box-sizing:border-box;padding:0 64px;border-radius:28px;background:${t.bg};color:${t.ink};
-  display:flex;flex-direction:column;justify-content:center;font-family:I,sans-serif}
-.w{font-family:B;font-weight:800;font-size:148px;line-height:1;letter-spacing:-.04em;color:${t.word};white-space:nowrap}
-.t{font-weight:600;font-size:28px;margin-top:14px}
-.s{font-size:20px;color:${t.muted};margin-top:6px}
-</style><div class="b"><div class="w">${wordmark(t)}</div><div class="t">Crack open the good stuff.</div>
-<div class="s">Reviewed videos for kids aged 10 to 14, in sessions that end.</div></div>`;
+.b{width:960px;height:400px;box-sizing:border-box;padding-bottom:10px;border-radius:32px;background:${t.bg};
+  display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:I,sans-serif}
+.w{font-family:B;font-weight:800;font-size:200px;line-height:1;letter-spacing:-.04em;color:${t.word};white-space:nowrap}
+.t{font-weight:600;font-size:44px;line-height:1;letter-spacing:-.01em;color:${t.tagline};margin-top:26px}
+</style><div class="b"><div class="w">${wordmark(t)}</div><div class="t">Crack open the good stuff.</div></div>`;
 
 const browser = await chromium.launch();
-const p = await browser.newPage({ viewport: { width: 960, height: 300 }, deviceScaleFactor: 2 });
+const p = await browser.newPage({ viewport: { width: 960, height: 400 }, deviceScaleFactor: 2 });
 for (const [name, t] of Object.entries(themes)) {
   await p.setContent(page(t));
   await p.evaluate(() => document.fonts.ready);

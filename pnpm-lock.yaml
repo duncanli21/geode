@@ -44,10 +44,10 @@ importers:
 
   apps/web:
     dependencies:
-      '@fontsource/inter':
+      '@fontsource/bricolage-grotesque':
         specifier: ^5.3.1
         version: 5.3.1
-      '@fontsource/space-grotesk':
+      '@fontsource/inter':
         specifier: ^5.3.1
         version: 5.3.1
       '@geode/shared':
@@ -66,9 +66,6 @@ importers:
       '@axe-core/playwright':
         specifier: ^4.14.1
         version: 4.14.1(playwright-core@1.63.0)
-      '@fontsource/bricolage-grotesque':
-        specifier: ^5.3.1
-        version: 5.3.1
       '@playwright/test':
         specifier: 1.63.0
         version: 1.63.0
@@ -819,9 +816,6 @@ packages:
 
   '@fontsource/inter@5.3.1':
     resolution: {integrity: sha512-RaUCOltVCcHt10SO6RK5+93r+TfQkvgqZNetztdxEfEwb/+nLNGrDryDKg3giaDv5w5b9jL3WGFh4PIBUHhRHw==}
-
-  '@fontsource/space-grotesk@5.3.1':
-    resolution: {integrity: sha512-z5zh+8Ik923J2wJy51NxiDVcGEV5PAkYCXKJ4PMle6m6A6p4nIYKdTcN+MWxxRvsQG25/8Cg3FzY7gn0V9Xsnw==}
 
   '@humanfs/core@0.19.2':
     resolution: {integrity: sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA==}
@@ -3359,8 +3353,6 @@ snapshots:
   '@fontsource/bricolage-grotesque@5.3.1': {}
 
   '@fontsource/inter@5.3.1': {}
-
-  '@fontsource/space-grotesk@5.3.1': {}
 
   '@humanfs/core@0.19.2':
     dependencies:
