@@ -13,6 +13,7 @@
     "test": "vitest run",
     "e2e": "pnpm --filter web e2e",
     "validate-catalog": "tsx packages/shared/scripts/validate-catalog.ts",
+    "add-video": "tsx packages/shared/scripts/add-video.ts",
     "check": "pnpm validate-catalog && pnpm lint && pnpm test"
   },
   "devDependencies": {

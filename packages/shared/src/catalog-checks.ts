@@ -42,6 +42,9 @@ export function checkCatalogLinks(c: LoadedCatalog): string[] {
       if (v.id.startsWith('yt:SAMPLE-') !== Boolean(v.sample)) {
         problems.push(`${at}: sample videos must use a yt:SAMPLE- id and "sample": true, and real ones neither`);
       }
+      if (v.decision === 'approved' && /\bTODO\b/.test(`${v.title} ${v.summary}`)) {
+        problems.push(`${at}: is approved but its title or summary still says TODO`);
+      }
       for (const s of v.sponsor_segments) {
         if (s.end_s <= s.start_s) problems.push(`${at}: sponsor segment ends before it starts`);
         if (s.end_s > v.duration_s) problems.push(`${at}: sponsor segment runs past the end of the video`);

@@ -33,4 +33,12 @@ describe('catalog link checks', () => {
     c.videoFiles[0]!.data.videos[0]!.id = 'yt:SAMPLE-space-1';
     expect(checkCatalogLinks(c)).toHaveLength(1);
   });
+  it('refuses approved videos that still have TODO text, but allows pending ones', () => {
+    const c = good();
+    const v = c.videoFiles[0]!.data.videos[0]!;
+    v.summary = 'TODO: one plain sentence';
+    expect(checkCatalogLinks(c).join('\n')).toMatch(/still says TODO/);
+    v.decision = 'pending';
+    expect(checkCatalogLinks(c)).toEqual([]);
+  });
 });
