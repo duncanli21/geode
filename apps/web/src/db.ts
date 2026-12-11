@@ -1,5 +1,5 @@
 import Dexie, { type Table } from 'dexie';
-import { localDay, type ActiveSession, type Settings, type TowerLevel } from '@geode/shared';
+import { localDay, type ActiveSession, type DailyUsage, type Settings, type TowerLevel } from '@geode/shared';
 
 /** Everything lives in this browser's IndexedDB. Nothing is sent anywhere. */
 interface KV {
@@ -29,10 +29,8 @@ async function put(key: string, value: unknown) {
   }
 }
 
-export interface Usage {
-  day: string;
-  sessions: number;
-}
+/** How many sessions were used today. The same shape the shared session rules use. */
+export type Usage = DailyUsage;
 
 /** Personal bests: "disks:player" → fewest moves. Player "" is the kid playing alone. */
 export type Bests = Record<string, number>;
