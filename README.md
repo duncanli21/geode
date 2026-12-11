@@ -45,9 +45,12 @@ next step, and [anyone can help](docs/adding-a-video.md#watching-an-approved-vid
 ## Privacy and ads
 
 - No accounts, no analytics, no tracking. Settings and history stay on the device.
-- Geode has no ads of its own. YouTube's player may show YouTube's own ads, and Geode never blocks
-  or hides them. Sponsor segments that are listed in the catalog are skipped, and parents can turn
-  that off.
+- Geode has no ads of its own. YouTube's player may show YouTube's own ads, and Geode never blocks,
+  mutes or hides them: YouTube's rules for apps that embed its player don't allow it (and the player
+  gives apps no signal that an ad is playing). Videos made for kids only get ads that aren't based on
+  what the viewer watches. A browser signed in to YouTube Premium may play videos without ads, though
+  the privacy-enhanced player doesn't always recognise Premium. Sponsor segments that are listed in
+  the catalog are skipped, and parents can turn that off.
 - Videos play in YouTube's privacy-enhanced embedded player. The room screen also loads video
   thumbnails from YouTube's image server (i.ytimg.com). YouTube is the only outside service Geode talks to.
 - The project hosts only a list of video IDs with notes about each one. It never downloads or

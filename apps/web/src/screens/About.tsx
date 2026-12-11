@@ -30,7 +30,7 @@ export function About({ onBack }: { onBack: () => void }) {
       <section className="section">
         <h2>YouTube</h2>
         <YouTubeNotice full />
-        <p className="small">{APP_NAME} has no ads of its own. YouTube’s player may show YouTube’s own ads, and {APP_NAME} never blocks or hides them. Videos are never downloaded or stored by this app.</p>
+        <p className="small">{APP_NAME} has no ads of its own. YouTube’s player may show YouTube’s own ads, and {APP_NAME} never blocks, mutes or hides them, because YouTube’s rules don’t allow it. Videos made for kids only get ads that aren’t based on what the viewer watches. A browser signed in to YouTube Premium may play videos without ads, though the privacy-enhanced player doesn’t always recognise Premium. Videos are never downloaded or stored by this app.</p>
       </section>
       <section className="section">
         <h2>The catalog</h2>

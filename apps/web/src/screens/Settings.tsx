@@ -241,6 +241,12 @@ export function SettingsScreen({ settings: s, usage, history, onChange, onGiveBa
         <p className="muted small">
           Jumps past creators’ own sponsor reads where reviewers listed them. YouTube’s ads still play as usual.
         </p>
+        <p className="muted small">
+          About ads: ads come from YouTube, not Geode. YouTube’s rules don’t let apps mute, skip or hide them, so
+          Geode leaves them alone. Videos made for kids only get ads that aren’t based on what your kid watches.
+          If this device’s browser is signed in to YouTube Premium, ads may not show at all, though YouTube’s
+          privacy-enhanced player, which Geode uses, doesn’t always recognise Premium.
+        </p>
       </Section>
 
       <Section title="Watch history">
