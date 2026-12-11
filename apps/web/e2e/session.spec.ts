@@ -159,6 +159,9 @@ test('setup starts with 12 rooms on and won\'t let a parent pick a thirteenth', 
   await typePin(page, '1357');
   await page.getByRole('button', { name: '10 to 11' }).click();
   await expect(page.getByText('12 of 12 on.')).toBeVisible();
+  // Draw Along is in the starting set; Art (about artists and paintings) starts off.
+  await expect(page.getByRole('checkbox', { name: /Draw Along/ })).toBeChecked();
+  await expect(page.getByRole('checkbox', { name: /^Art\b/ })).not.toBeChecked();
   const music = page.getByRole('checkbox', { name: /Music/ });
   await expect(music).not.toBeChecked();
   await expect(music).toBeDisabled();
