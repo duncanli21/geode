@@ -29,7 +29,7 @@ fixed spec; when a decision here differs from it, this log wins.
 | Who watches the 108 approved videos, and how a watched video is marked in the catalog | Calling the catalog "reviewed" |
 | Keep loading video thumbnails from YouTube's image server (i.ytimg.com), or use local stills? Thumbnails mean the room screen contacts YouTube before any video plays | The privacy wording in the README and the About screen |
 | Who records the fixed voice lines | Replacing synthetic speech |
-| How to get transcripts within YouTube's terms | AI review in the pipeline |
-| Who pays for AI review once volume grows | Running the pipeline at scale |
+| **Transcripts:** not available within YouTube's terms; AI review uses metadata and creator-published transcripts only. | Nothing now. `pnpm ai-review` (docs/adding-a-video.md) works this way |
+| **Who pays for AI review** once volume grows. `pnpm ai-review` estimates about $0.06 per 100 videos from metadata (Claude Haiku 5.5), or about $0.11 per 100 with a creator-published transcript each | Running AI review regularly, or in the pipeline |
 | How often to refresh YouTube data in the catalog (YouTube's API policies limit how long some API data may be stored) | Keeping the public catalog within YouTube's terms |
 | Should audio get its own daily limit, or share the video limit? (comment on the content expansion plan) | Building audio, later |
