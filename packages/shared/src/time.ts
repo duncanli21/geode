@@ -6,29 +6,52 @@ export function localDay(d: Date): string {
   return `${y}-${m}-${day}`;
 }
 
-/** "20:30" → minutes after midnight. */
-export function parseClock(hhmm: string): number {
+/** "20:30" → minutes after midnight, or null when it isn't a real time like "25:00" or "abc". */
+export function readClock(hhmm: unknown): number | null {
+  if (typeof hhmm !== 'string') return null;
   const m = /^(\d{1,2}):(\d{2})$/.exec(hhmm);
-  if (!m) throw new Error(`Bad time: ${hhmm}`);
+  if (!m) return null;
   const h = Number(m[1]);
   const min = Number(m[2]);
-  if (h > 23 || min > 59) throw new Error(`Bad time: ${hhmm}`);
+  if (h > 23 || min > 59) return null;
   return h * 60 + min;
 }
 
-/** True when `now` falls inside quiet hours. Handles ranges that cross midnight. */
+/** True for a real "HH:MM" time. */
+export function isValidClock(hhmm: unknown): hhmm is string {
+  return readClock(hhmm) !== null;
+}
+
+/** "20:30" → minutes after midnight. Throws on a bad time; use readClock where that could happen. */
+export function parseClock(hhmm: string): number {
+  const total = readClock(hhmm);
+  if (total === null) throw new Error(`Bad time: ${hhmm}`);
+  return total;
+}
+
+/**
+ * True when `now` falls inside quiet hours. Handles ranges that cross midnight.
+ * Start and end the same means there is no quiet window.
+ *
+ * If a saved time is broken (it shouldn't be: settings are repaired when they load), this
+ * answers "quiet" rather than crashing. For a kids app, wrongly pausing videos is the safer
+ * mistake: a parent notices and fixes the times in Settings, while wrongly allowing videos at
+ * night would quietly remove a limit the parent set.
+ */
 export function isQuietTime(now: Date, quiet: { enabled: boolean; start: string; end: string }): boolean {
   if (!quiet.enabled) return false;
-  const start = parseClock(quiet.start);
-  const end = parseClock(quiet.end);
+  const start = readClock(quiet.start);
+  const end = readClock(quiet.end);
+  if (start === null || end === null) return true;
   if (start === end) return false;
   const t = now.getHours() * 60 + now.getMinutes();
   return start < end ? t >= start && t < end : t >= start || t < end;
 }
 
-/** "20:30" → "8:30 pm" for parents and read-aloud. */
+/** "20:30" → "8:30 pm" for parents and read-aloud. A broken time is shown as it is instead of crashing. */
 export function formatClock(hhmm: string): string {
-  const total = parseClock(hhmm);
+  const total = readClock(hhmm);
+  if (total === null) return String(hhmm);
   const h = Math.floor(total / 60);
   const m = total % 60;
   const suffix = h < 12 ? 'am' : 'pm';

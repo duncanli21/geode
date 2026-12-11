@@ -8,6 +8,8 @@ import {
   defaultSettings,
   upgradeSettings,
   endSession,
+  sessionsLeft,
+  SETTINGS_VERSION,
   finishVideo,
   localDay,
   markPuzzleUsed,
@@ -32,6 +34,7 @@ import { ParentGate } from './screens/ParentGate';
 import { SettingsScreen } from './screens/Settings';
 import { LockdownGuide } from './screens/LockdownGuide';
 import { About } from './screens/About';
+import { ErrorBoundary } from './components/ErrorBoundary';
 
 export type View =
   | { name: 'loading' }
@@ -67,7 +70,16 @@ function useNow(ms = 20_000) {
   return now;
 }
 
+/** The whole app, inside a safety net that shows a calm screen if something breaks. */
 export function App() {
+  return (
+    <ErrorBoundary>
+      <GeodeApp />
+    </ErrorBoundary>
+  );
+}
+
+function GeodeApp() {
   const now = useNow();
   const [view, setViewRaw] = useState<View>({ name: 'loading' });
   const [settings, setSettings] = useState<Settings>();
@@ -97,13 +109,17 @@ export function App() {
         void saveSession(undefined);
       }
       setSession(active);
-      // Settings saved by an older version get defaults for anything added since.
-      setSettings(
-        s.settings
-          ? upgradeSettings(s.settings, defaultSettings(defaultRoomsFor(catalog, s.settings.ageBand), defaultGames, allRoomIds))
-          : undefined,
-      );
-      setViewRaw(!s.settings ? { name: 'setup' } : active ? { name: 'session' } : { name: 'home' });
+      // Saved settings without a PIN can't be used (the parent could never get back in), so
+      // they count as no settings and setup runs again.
+      const saved = s.settings && typeof s.settings.pinHash === 'string' ? s.settings : undefined;
+      // Settings saved by an older version get defaults for anything added since, and anything
+      // broken is repaired. If that changed them, save them so the upgrade only happens once.
+      const upgraded = saved
+        ? upgradeSettings(saved, defaultSettings(defaultRoomsFor(catalog, saved.ageBand), defaultGames, allRoomIds))
+        : undefined;
+      if (saved && upgraded && saved.settingsVersion !== SETTINGS_VERSION) void saveSettings(upgraded);
+      setSettings(upgraded);
+      setViewRaw(!upgraded ? { name: 'setup' } : active ? { name: 'session' } : { name: 'home' });
     });
   }, []);
 
@@ -239,7 +255,7 @@ export function App() {
         <DoneScreen
           session={session}
           settings={settings}
-          sessionsLeft={Math.max(0, settings.sessionsPerDay - usage.sessions)}
+          sessionsLeft={sessionsLeft(settings.sessionsPerDay, usage.sessions)}
           onFinish={() => {
             applySession(undefined);
             setView({ name: 'home' });
@@ -265,7 +281,7 @@ export function App() {
       <Home
         settings={settings}
         availability={avail}
-        sessionsLeft={Math.max(0, settings.sessionsPerDay - usage.sessions)}
+        sessionsLeft={sessionsLeft(settings.sessionsPerDay, usage.sessions)}
         onOpenRoom={(roomId) => setView({ name: 'room', roomId })}
         onPickPalette={(palette) => updateSettings({ ...settings, palette })}
         onParent={openParent}

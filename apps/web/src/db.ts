@@ -67,6 +67,26 @@ export const saveSettings = (s: Settings) => put('settings', s);
 export const saveUsage = (u: Usage) => put('usage', u);
 export const saveTower = (t: TowerLevel) => put('tower', t);
 export const saveBests = (b: Bests) => put('bests', b);
+/**
+ * Wrong PIN tries, kept in storage so leaving the PIN screen or reloading the app doesn't
+ * reset the wait. `waitUntil` is the time (in ms) the PIN pad opens again; 0 means no wait.
+ */
+export interface PinLockout {
+  fails: number;
+  waitUntil: number;
+}
+export async function loadPinLockout(): Promise<PinLockout> {
+  try {
+    const v = await get<PinLockout>('pinLockout');
+    const fails = typeof v?.fails === 'number' && v.fails >= 0 ? v.fails : 0;
+    const waitUntil = typeof v?.waitUntil === 'number' ? v.waitUntil : 0;
+    return { fails, waitUntil };
+  } catch {
+    return { fails: 0, waitUntil: 0 };
+  }
+}
+export const savePinLockout = (l: PinLockout) => put('pinLockout', l);
+
 export async function saveSession(s: ActiveSession | undefined) {
   if (s) await put('session', s);
   else await db.kv.delete('session').catch(() => undefined);

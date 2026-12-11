@@ -6,8 +6,13 @@ name: Deploy
 #   2. Settings → Secrets and variables → Actions → Variables → New variable DEPLOY_TO_PAGES = true
 # GitHub Pages is free once the repo is public. See docs/going-public.md.
 
+# It runs only after the CI workflow (ci.yml: catalog check, lint, unit and browser tests) has
+# passed for a push to main, and publishes exactly the commit CI tested. If CI fails, nothing
+# is published. "Run workflow" on the Actions tab can also publish main by hand.
 on:
-  push:
+  workflow_run:
+    workflows: [CI]
+    types: [completed]
     branches: [main]
   workflow_dispatch:
 
@@ -22,10 +27,24 @@ concurrency:
 
 jobs:
   build:
-    if: vars.DEPLOY_TO_PAGES == 'true'
+    # Publish only when hosting is turned on, and either:
+    #  - CI passed for a push to main in this repo (not a pull request, not a fork), or
+    #  - someone ran this by hand on main.
+    if: >-
+      vars.DEPLOY_TO_PAGES == 'true' && (
+        (github.event_name == 'workflow_run' &&
+         github.event.workflow_run.conclusion == 'success' &&
+         github.event.workflow_run.event == 'push' &&
+         github.event.workflow_run.head_branch == 'main' &&
+         github.event.workflow_run.head_repository.full_name == github.repository) ||
+        (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main')
+      )
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # The exact commit CI tested (or, when run by hand, the latest main).
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
       - uses: pnpm/action-setup@v4
       - uses: actions/setup-node@v4
         with:
