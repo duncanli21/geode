@@ -770,11 +770,14 @@
       "stimulation": "lively",
       "sponsor_segments": [],
       "made_for_kids": true,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "add-video-tool",
+        "ai-first-pass",
+        "owner"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
     },
     {
       "id": "yt:YbAWny7FV3w",
@@ -792,11 +795,14 @@
       "stimulation": "lively",
       "sponsor_segments": [],
       "made_for_kids": true,
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
-        "add-video-tool"
+        "add-video-tool",
+        "ai-first-pass",
+        "owner"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
     },
     {
       "id": "yt:21bZx0vBI9s",

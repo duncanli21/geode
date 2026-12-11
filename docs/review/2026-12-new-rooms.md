@@ -5,8 +5,8 @@ all on probation and not yet reviewed. The `pnpm shortlist` tool then picked eac
 4 to 20 minutes long and passed the checks (public, embeddable, not live, not age-restricted): 114 videos. Claude
 drafted the calm titles, summaries, age fit, depth and energy level from YouTube's title and the first 600 characters
 of the description only, **without watching**. Some descriptions are nothing but links, so a few drafts rest on the
-title alone; the notes say where. Every one is still `pending`, so none show in the app. Nothing here has been
-approved.
+title alone; the notes say where. On 2026-12-11 the owner approved the 95 marked ok,
+together and without watching; each keeps a `review_notes` line saying so. The 19 skips stay `pending`.
 
 Recommendations: **ok** means nothing in the title or description is a concern; **skip** gives the reason.
 95 are marked ok and 19 skip.

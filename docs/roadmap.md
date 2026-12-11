@@ -15,13 +15,14 @@ and add a line to the decisions log if a decision was made along the way.
 ## Now
 
 ### Videos
-- **Watch the 825 approved videos.** None has been watched yet; most were approved after an AI first
+- **Watch the 920 approved videos.** None has been watched yet; most were approved after an AI first
   pass ([how videos are chosen](how-videos-are-chosen.md)). Anyone can help; see
   [Adding a video](adding-a-video.md#watching-an-approved-video).
-- **Decide the pending videos:** the new-rooms batch (95 ok, 19 skip) and the 33 suggested skips from
-  the first batch.
-- **Fill the rooms that are still thin.** Art and Drawing, Vehicles, Music, Sports, Jobs, World and
-  Food have under 8 approved videos for at least one age band.
+- **Decide the pending videos:** the suggested skips (19 from the new-rooms batch, 33 from the first
+  batch). They stay hidden until then.
+- **Fill the rooms that are still thin.** Music, Sports, Jobs, World and Food have under 8 approved
+  videos for at least one age band, so they stay hidden even when turned on. A room needs 8 so a kid
+  can come back to it and still find something new.
 - **Try AI help on the pending videos.** `pnpm ai-review` drafts notes from each video's metadata
   for a person to check ([how](adding-a-video.md#ai-help-with-reviewing)). It needs an Anthropic
   API key first, and a decision on who pays once it runs often.
