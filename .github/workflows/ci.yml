@@ -35,7 +35,7 @@ jobs:
       # the run's summary page and opened to see what went wrong.
       - name: Keep the browser test report
         if: failure()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: playwright-report
           path: apps/web/playwright-report/
