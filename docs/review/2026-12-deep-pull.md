@@ -4,9 +4,9 @@ The third batch, at the owner's request: many more videos from nine large, estab
 
 **How they were picked.** Every upload of each channel was listed with the YouTube Data API (868 quota units of the 10,000 daily allowance). Videos 3 to 40 minutes long that are public, embeddable, not live, not age-restricted and not already in the catalog were kept: about 13,800. Titles about fights, hunting, death, war, livestreams and press events were dropped, and the 150 most-watched of the rest per channel went to a first-pass review by Claude Haiku. It read only the title, description and tags, **without watching**, and chose a room, a calm title, a summary, age fit, depth and energy, and ok, check or skip. Only **ok** videos were kept. A second pass moved anything whose description mentioned killing, death, blood, war, mating, drugs, poison and similar words out of the batch, and eight Smithsonian fashion and reality-show clips were removed by hand. At most 100 per channel, most-watched first.
 
-**Result:** 717 videos, all `pending`. None show in the app until approved. Each has a review note saying it was an AI first pass.
+**Result:** 717 videos. On 2026-12-11 the owner **approved all of them** on trust in these channels, without watching. Each keeps a review note saying it was an AI first pass and is not watched yet. Watching them is still the next step.
 
-## Rooms if all of these are approved
+## Rooms after approval
 
 | Room | New videos | Ages 10–11 (all approved) | Ages 12–14 (all approved) |
 | --- | --- | --- | --- |

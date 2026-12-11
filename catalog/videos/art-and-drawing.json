@@ -282,13 +282,14 @@
       "duration_s": 353,
       "made_for_kids": true,
       "sponsor_segments": [],
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
         "deep-pull",
-        "ai-first-pass"
+        "ai-first-pass",
+        "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
     },
     {
       "id": "yt:PMerSm2ToFY",
@@ -306,13 +307,14 @@
       "duration_s": 279,
       "made_for_kids": false,
       "sponsor_segments": [],
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
         "deep-pull",
-        "ai-first-pass"
+        "ai-first-pass",
+        "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
     },
     {
       "id": "yt:klu7TNy-7qw",
@@ -330,13 +332,14 @@
       "duration_s": 396,
       "made_for_kids": true,
       "sponsor_segments": [],
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
         "deep-pull",
-        "ai-first-pass"
+        "ai-first-pass",
+        "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
     },
     {
       "id": "yt:IplXimG5nUc",
@@ -354,13 +357,14 @@
       "duration_s": 265,
       "made_for_kids": false,
       "sponsor_segments": [],
-      "decision": "pending",
+      "decision": "approved",
       "decided_by": [
         "deep-pull",
-        "ai-first-pass"
+        "ai-first-pass",
+        "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "AI first pass (Claude Haiku) from the title and description only, without watching. Marked ok; a person still decides."
+      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
     }
   ]
 }
