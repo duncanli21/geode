@@ -6,6 +6,11 @@
  *   YOUTUBE_API_KEY=... pnpm shortlist                          # every real channel, 3 each
  *   YOUTUBE_API_KEY=... pnpm shortlist --per-channel 5 --channel yt:UC...
  *   YOUTUBE_API_KEY=... pnpm shortlist --report out.json        # also save titles and descriptions
+ *   YOUTUBE_API_KEY=... pnpm shortlist --channel yt:UC... --room history --query history
+ *
+ * --room puts the videos in another of the channel's rooms (default: its first room), and --query
+ * only looks at videos matching those words. Together they pull, say, just the history lessons
+ * from a channel that covers every subject.
  *
  * Costs about 101 API units per channel (a search is 100). The free daily quota is 10,000.
  */
@@ -28,6 +33,8 @@ const opt = (name: string) => {
 const perChannel = Number(opt('--per-channel') ?? 3);
 const onlyChannel = opt('--channel');
 const reportFile = opt('--report');
+const onlyRoom = opt('--room');
+const query = opt('--query');
 const key = process.env.YOUTUBE_API_KEY;
 if (!key) {
   console.error('Set YOUTUBE_API_KEY to your YouTube Data API key first.');
@@ -69,7 +76,11 @@ async function main() {
 
   for (const channel of channels) {
     const channelId = channel.id.replace(/^yt:/, '');
-    const room = channel.rooms[0]!;
+    if (onlyRoom && !channel.rooms.includes(onlyRoom)) {
+      console.error(`${channel.name} isn't in the ${onlyRoom} room. Add the room to its channel file first.`);
+      process.exit(1);
+    }
+    const room = onlyRoom ?? channel.rooms[0]!;
     const found = await youtube<{ items: { id: { videoId: string } }[] }>('search', {
       part: 'id',
       channelId,
@@ -77,6 +88,7 @@ async function main() {
       order: 'viewCount',
       videoDuration: 'medium',
       maxResults: '15',
+      ...(query ? { q: query } : {}),
     });
     const ids = found.items.map((i) => i.id.videoId).filter((id) => !known.has(`yt:${id}`));
     if (!ids.length) continue;
@@ -95,8 +107,10 @@ async function main() {
       if (channel.age_band === '12-14') entry.age_fit = '12+';
       const text = `${v.snippet?.title ?? ''} ${v.snippet?.description ?? ''} ${(v.snippet?.tags ?? []).join(' ')}`;
       if (gameRooms.has(room) && /minecraft/i.test(text)) entry.game = 'minecraft';
-      const file = roomFiles.get(room);
-      if (!file) throw new Error(`No videos file for room ${room}`);
+      // A room's first videos start its file.
+      if (!rooms.rooms.some((r) => r.id === room)) throw new Error(`No room called ${room} in rooms.json`);
+      const file: VideosFile = roomFiles.get(room) ?? ({ $schema: '../schema/videos.schema.json', room, videos: [] } as VideosFile);
+      roomFiles.set(room, file);
       file.videos.push(entry);
       known.add(entry.id);
       kept++;
