@@ -1,9 +1,4 @@
-<h1>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme-banner-dark.png">
-    <img alt="Geode: crack open the good stuff. Reviewed videos for kids aged 10 to 14, in sessions that end." src="docs/assets/readme-banner-light.png" width="720">
-  </picture>
-</h1>
+![Geode: crack open the good stuff. Reviewed videos for kids aged 10 to 14, in sessions that end.](docs/assets/readme-banner-dark.png)
 
 A free, open-source web app that gives kids aged 10 to 14 a calm, reviewed alternative to YouTube.
 Kids pick a short session of 2 to 4 videos from topic rooms, take an optional puzzle break between

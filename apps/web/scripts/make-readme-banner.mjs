@@ -1,5 +1,6 @@
-// Draws the banner at the top of README.md, in a light and a dark version
-// (GitHub shows the one that matches the reader's theme). See docs/brand.md.
+// Draws the banner at the top of README.md. See docs/brand.md.
+// One dark banner with its own background, so it reads the same in GitHub's light and dark themes
+// and in the GitHub phone app (which ignores <picture> light/dark switching).
 // Run from the repo root: node apps/web/scripts/make-readme-banner.mjs
 import { mkdirSync, readFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
@@ -16,7 +17,6 @@ const outDir = fileURLToPath(new URL('../../../docs/assets/', import.meta.url));
 mkdirSync(outDir, { recursive: true });
 
 const themes = {
-  light: { bg: '#EDE6DA', ink: '#1D1724', muted: '#4A4055', rim: '#241C2E' },
   dark: { bg: '#15111A', ink: '#F3EEF8', muted: '#C9BEDA', rim: '#EDE6DA' },
 };
 
