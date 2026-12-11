@@ -25,6 +25,18 @@ describe('upgrading saved settings', () => {
     expect(upgradeSettings({ ...d, palette: 'calm' }, d).palette).toBe('calm');
   });
 
+  it('adds the long watch setting, off, to settings saved before it existed', () => {
+    const d = defaultSettings(['space'], []);
+    expect(d.longWatch).toBe('off');
+    const { longWatch: _l, ...old } = d;
+    const up = upgradeSettings({ ...old, settingsVersion: 4 }, d);
+    expect(up.longWatch).toBe('off');
+    expect(up.settingsVersion).toBe(SETTINGS_VERSION);
+    expect(SETTINGS_VERSION).toBe(5);
+    // A parent's choice sticks after that.
+    expect(upgradeSettings({ ...up, longWatch: 'weekends' }, d).longWatch).toBe('weekends');
+  });
+
   it('turns on rooms added since the settings were saved, but not rooms the parent turned off', () => {
     const before = defaultSettings(['space', 'history'], []);
     const parentTurnedOffHistory = { ...before, rooms: ['space'] };

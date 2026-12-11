@@ -1,10 +1,12 @@
 /**
  * Finds candidate videos for channels already in the catalog and adds them as *pending* entries
- * for a person to review. For each channel it takes the most-watched videos between 4 and 20
- * minutes long, runs the same checks as the add-a-video tool, and keeps the first few that pass.
+ * for a person to review. For each channel it takes the most-watched videos from 3 minutes up to
+ * --max-minutes long (default 40), runs the same checks as the add-a-video tool, and keeps the
+ * first few that pass.
  *
  *   YOUTUBE_API_KEY=... pnpm shortlist                          # every real channel, 3 each
  *   YOUTUBE_API_KEY=... pnpm shortlist --per-channel 5 --channel yt:UC...
+ *   YOUTUBE_API_KEY=... pnpm shortlist --max-minutes 90         # longer videos, like documentaries
  *   YOUTUBE_API_KEY=... pnpm shortlist --report out.json        # also save titles and descriptions
  *   YOUTUBE_API_KEY=... pnpm shortlist --channel yt:UC... --room history --query history
  *
@@ -12,12 +14,18 @@
  * only looks at videos matching those words. Together they pull, say, just the history lessons
  * from a channel that covers every subject.
  *
- * Costs about 101 API units per channel (a search is 100). The free daily quota is 10,000.
+ * YouTube's search only filters by length group: 'medium' (4 to 20 minutes) and 'long' (over 20).
+ * With a limit over 20 minutes both groups are searched, and anything over the limit is dropped.
+ * A video over 30 minutes gets parts drafted from its chapters (see draftParts), so a kid can
+ * watch it in a shorter session.
+ *
+ * Costs about 101 API units per channel (a search is 100), or about 201 when both length groups
+ * are searched. The free daily quota is 10,000.
  */
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { checkVideo, draftEntry, type ApiVideo } from '@geode/shared/tools';
+import { checkVideo, draftEntry, fitsMaxMinutes, readMaxMinutes, searchLengths, type ApiVideo } from '@geode/shared/tools';
 import { localDay } from '../src/time';
 import type { Channel, RoomsFile, VideoEntry, VideosFile } from '../src/types';
 
@@ -35,6 +43,13 @@ const onlyChannel = opt('--channel');
 const reportFile = opt('--report');
 const onlyRoom = opt('--room');
 const query = opt('--query');
+const readMax = readMaxMinutes(opt('--max-minutes'));
+if (readMax === null) {
+  console.error('--max-minutes needs a whole number of minutes, 4 or more (like --max-minutes 40).');
+  process.exit(1);
+}
+/** The longest video to keep, in minutes. */
+const maxMinutes: number = readMax;
 const key = process.env.YOUTUBE_API_KEY;
 if (!key) {
   console.error('Set YOUTUBE_API_KEY to your YouTube Data API key first.');
@@ -73,6 +88,7 @@ async function main() {
   const known = new Set([...roomFiles.values()].flatMap((r) => r.videos.map((v) => v.id)));
   const today = localDay(new Date());
   const report: { room: string; channel: string; entry: VideoEntry; youtubeTitle: string; description: string }[] = [];
+  console.log(`Looking for videos from 3 to ${maxMinutes} minutes long.\n`);
 
   for (const channel of channels) {
     const channelId = channel.id.replace(/^yt:/, '');
@@ -81,28 +97,34 @@ async function main() {
       process.exit(1);
     }
     const room = onlyRoom ?? channel.rooms[0]!;
-    const found = await youtube<{ items: { id: { videoId: string } }[] }>('search', {
-      part: 'id',
-      channelId,
-      type: 'video',
-      order: 'viewCount',
-      videoDuration: 'medium',
-      maxResults: '15',
-      ...(query ? { q: query } : {}),
-    });
-    const ids = found.items.map((i) => i.id.videoId).filter((id) => !known.has(`yt:${id}`));
+    // One search per length group, most watched first. Videos already in the catalog are skipped.
+    const ids: string[] = [];
+    for (const length of searchLengths(maxMinutes)) {
+      const found = await youtube<{ items: { id: { videoId: string } }[] }>('search', {
+        part: 'id',
+        channelId,
+        type: 'video',
+        order: 'viewCount',
+        videoDuration: length,
+        maxResults: '15',
+        ...(query ? { q: query } : {}),
+      });
+      for (const i of found.items) if (!known.has(`yt:${i.id.videoId}`) && !ids.includes(i.id.videoId)) ids.push(i.id.videoId);
+    }
     if (!ids.length) continue;
     const { items } = await youtube<{ items: ApiVideoFull[] }>('videos', {
-      part: 'snippet,contentDetails,status,liveStreamingDetails',
+      part: 'snippet,contentDetails,status,liveStreamingDetails,statistics',
       id: ids.join(','),
     });
-    // videos.list doesn't keep the search order, so put it back (most watched first).
-    items.sort((a, b) => ids.indexOf(a.id) - ids.indexOf(b.id));
+    // The two searches each come most-watched first, so put the two lists together by views.
+    const views = (v: ApiVideoFull) => Number(v.statistics?.viewCount ?? 0);
+    items.sort((a, b) => views(b) - views(a));
     let kept = 0;
     for (const v of items) {
       if (kept >= perChannel) break;
       const check = checkVideo(v, { id: v.id, shortsLink: false });
       if (check.blockers.length || v.snippet?.channelId !== channelId) continue;
+      if (!fitsMaxMinutes(check.durationS, maxMinutes)) continue;
       const entry = draftEntry(v, check, room, today);
       if (channel.age_band === '12-14') entry.age_fit = '12+';
       const text = `${v.snippet?.title ?? ''} ${v.snippet?.description ?? ''} ${(v.snippet?.tags ?? []).join(' ')}`;

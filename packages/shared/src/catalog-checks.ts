@@ -1,4 +1,5 @@
 import type { Channel, RoomsFile, VideosFile } from './types';
+import { checkParts } from './parts';
 
 export interface LoadedCatalog {
   rooms: RoomsFile | undefined;
@@ -45,6 +46,10 @@ export function checkCatalogLinks(c: LoadedCatalog): string[] {
       if (v.decision === 'approved' && /\bTODO\b/.test(`${v.title} ${v.summary}`)) {
         problems.push(`${at}: is approved but its title or summary still says TODO`);
       }
+      if (v.decision === 'approved' && v.review_notes && /\bTODO\b/.test(v.review_notes)) {
+        problems.push(`${at}: is approved but its review_notes still say TODO`);
+      }
+      if (v.parts) for (const p of checkParts(v.parts, v.duration_s)) problems.push(`${at}: ${p}`);
       for (const s of v.sponsor_segments) {
         if (s.end_s <= s.start_s) problems.push(`${at}: sponsor segment ends before it starts`);
         if (s.end_s > v.duration_s) problems.push(`${at}: sponsor segment runs past the end of the video`);

@@ -6,25 +6,41 @@ import { loadYouTubeApi, YT_STATE, type YTPlayer } from '../youtube';
  * YouTube's official embedded player on the privacy-enhanced youtube-nocookie.com domain.
  * No autoplay: the kid presses play. When the video ends we leave at once, before YouTube
  * can show suggested videos. YouTube's own ads are never blocked or hidden.
+ *
+ * `start` and `end` play only part of the video, using the player's own start and end times.
+ * Reaching `end` counts as the video ending.
  */
-export function YouTubePlayer({ videoId, captions, skipSegments, onEnded, onError, onSkip }: {
+export function YouTubePlayer({ videoId, start, end, captions, skipSegments, onEnded, onError, onSkip, onProgress }: {
   videoId: string;
+  /** Where to start, in seconds. */
+  start?: number;
+  /** Where to stop, in seconds: the end of a part. Leave out to play to the end of the video. */
+  end?: number;
   captions: boolean;
   /** Sponsor segments to jump past. Empty unless the parent turned skipping on. */
   skipSegments: SponsorSegment[];
   onEnded: () => void;
   onError: (code: number | 'load') => void;
   onSkip?: () => void;
+  /** Where playback is now, in seconds, reported about twice a second while playing. */
+  onProgress?: (seconds: number) => void;
 }) {
   const holder = useRef<HTMLDivElement>(null);
   const [ready, setReady] = useState(false);
-  const cb = useRef({ onEnded, onError, onSkip });
-  cb.current = { onEnded, onError, onSkip };
+  const cb = useRef({ onEnded, onError, onSkip, onProgress });
+  cb.current = { onEnded, onError, onSkip, onProgress };
 
   useEffect(() => {
     let player: YTPlayer | undefined;
     let poll: ReturnType<typeof setInterval> | undefined;
     let cancelled = false;
+    // Ending is reported once, whether YouTube says so or the clock reaches the end of the part.
+    let ended = false;
+    const finish = () => {
+      if (ended) return;
+      ended = true;
+      cb.current.onEnded();
+    };
     const el = document.createElement('div');
     holder.current?.appendChild(el);
 
@@ -41,6 +57,8 @@ export function YouTubePlayer({ videoId, captions, skipSegments, onEnded, onErro
             rel: 0,
             playsinline: 1,
             iv_load_policy: 3,
+            ...(start ? { start: Math.floor(start) } : {}),
+            ...(end ? { end: Math.ceil(end) } : {}),
             cc_load_policy: captions ? 1 : 0,
             fs: 1,
             enablejsapi: 1,
@@ -49,22 +67,30 @@ export function YouTubePlayer({ videoId, captions, skipSegments, onEnded, onErro
           events: {
             onReady: () => setReady(true),
             onStateChange: (e) => {
-              if (e.data === YT_STATE.ENDED) cb.current.onEnded();
+              if (e.data === YT_STATE.ENDED) finish();
             },
             onError: (e) => cb.current.onError(e.data),
           },
         });
-        if (skipSegments.length) {
-          poll = setInterval(() => {
-            const p = player;
-            if (!p || p.getPlayerState() !== YT_STATE.PLAYING) return;
-            const target = sponsorSkipTarget(p.getCurrentTime(), skipSegments);
-            if (target !== null) {
-              p.seekTo(target, true);
-              cb.current.onSkip?.();
-            }
-          }, 500);
-        }
+        // Twice a second while playing: report the place, stop at the end of a part, and jump
+        // past sponsor segments.
+        poll = setInterval(() => {
+          const p = player;
+          if (!p || p.getPlayerState() !== YT_STATE.PLAYING) return;
+          const now = p.getCurrentTime();
+          cb.current.onProgress?.(now);
+          // The end of a part: stop here, before the next part can start playing.
+          if (end && now >= end - 0.25) {
+            p.pauseVideo();
+            finish();
+            return;
+          }
+          const target = sponsorSkipTarget(now, skipSegments);
+          if (target !== null) {
+            p.seekTo(target, true);
+            cb.current.onSkip?.();
+          }
+        }, 500);
       })
       .catch(() => !cancelled && cb.current.onError('load'));
 
@@ -78,7 +104,7 @@ export function YouTubePlayer({ videoId, captions, skipSegments, onEnded, onErro
       }
       el.remove();
     };
-  }, [videoId, captions, skipSegments]);
+  }, [videoId, start, end, captions, skipSegments]);
 
   return <div ref={holder} aria-busy={!ready} style={{ width: '100%', height: '100%' }} />;
 }

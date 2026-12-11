@@ -3,9 +3,11 @@ import {
   clampLevel,
   endSession,
   finishVideo,
+  itemsForRoom,
+  longWatchToday,
+  sessionMinutes,
   sessionsLeft,
   unwatchedFirst,
-  videosForRoom,
   visibleRooms,
   watchedIds,
   watchedShelf,
@@ -89,12 +91,15 @@ function GeodeApp() {
   // Kid screens. A session in progress always comes first, whatever screen was asked for.
   const avail = availability(now, settings, usage.sessions);
   const left = sessionsLeft(settings.sessionsPerDay, usage.sessions);
+  // The limit for a session started now: longer for the day's first session on a long-watch day.
+  const limit = { minutes: sessionMinutes(now, settings, usage.sessions), longWatch: longWatchToday(now, settings, usage.sessions) };
 
   // Watched videos go after unwatched ones in each room, and on the kid's Watched shelf, which
-  // only lists videos from rooms the kid can open right now.
+  // only lists videos from rooms the kid can open right now. A long video with parts is picked
+  // part by part, and each part counts as watched on its own.
   const watched = watchedIds(app.history);
   const rooms = visibleRooms(catalog, settings);
-  const shelf = watchedShelf(app.history, rooms.flatMap((r) => videosForRoom(catalog, settings, r.id)));
+  const shelf = watchedShelf(app.history, rooms.flatMap((r) => itemsForRoom(catalog, settings, r.id)));
   /** A session started from the shelf belongs to the first video's room (for its try-this challenge). */
   const shelfRoomFor = (videoId: string) =>
     rooms.find((r) => videoById(videoId)?.rooms.includes(r.id))?.id ?? rooms[0]!.id;
@@ -103,8 +108,12 @@ function GeodeApp() {
   if (session?.phase === 'playing') {
     kid = (
       <PlayerScreen
+        key={`${session.startedAt}-${session.index}`}
         session={session}
         settings={settings}
+        resume={app.resume}
+        onRemember={app.rememberStop}
+        onForget={app.forgetStop}
         onEnded={(watched) => {
           if (watched) app.recordWatched(session.videoIds[session.index]!);
           app.applySession(finishVideo(session));
@@ -130,9 +139,10 @@ function GeodeApp() {
     kid = (
       <RoomScreen
         room={roomById(view.roomId)!}
-        videos={unwatchedFirst(videosForRoom(catalog, settings, view.roomId), watched)}
+        videos={unwatchedFirst(itemsForRoom(catalog, settings, view.roomId), watched)}
         watched={watched}
         settings={settings}
+        sessionLimit={limit}
         onBack={() => setView({ name: 'home' })}
         onStart={(ids) => app.startRoomSession(view.roomId, ids)}
       />
@@ -142,8 +152,9 @@ function GeodeApp() {
       <RoomScreen
         room={WATCHED_SHELF}
         videos={shelf}
-        watched={new Set()}
+        watched={watched}
         settings={settings}
+        sessionLimit={limit}
         onBack={() => setView({ name: 'home' })}
         onStart={(ids) => app.startRoomSession(shelfRoomFor(ids[0]!), ids)}
       />

@@ -39,10 +39,20 @@ The key is read from the environment only. Never put it in a file in the repo.
 
     YOUTUBE_API_KEY=your-key pnpm shortlist --per-channel 3
 
-For every real channel in the catalog, this adds its most-watched videos that are 4 to 20 minutes
-long and pass the same checks, all as pending. It costs about 101 of the 10,000 free daily API units
-per channel. Use `--channel yt:UC...` for one channel and `--report file.json` to save the YouTube
-titles and descriptions for drafting.
+For every real channel in the catalog, this adds its most-watched videos that are 3 to 40 minutes
+long and pass the same checks, all as pending. Use `--channel yt:UC...` for one channel and
+`--report file.json` to save the YouTube titles and descriptions for drafting.
+
+`--max-minutes` sets the longest video it looks for. The default, 40, fits the default 45-minute
+session. For longer videos, such as full documentaries, use a bigger number:
+
+    YOUTUBE_API_KEY=your-key pnpm shortlist --channel yt:UC... --max-minutes 90
+
+YouTube's search only sorts videos into length groups: "medium" (4 to 20 minutes) and "long" (over
+20 minutes). With a limit over 20 minutes the tool searches both and drops anything over the limit.
+That costs about 201 of the 10,000 free daily API units per channel; with `--max-minutes 20` or
+less it searches only "medium", for about 101. The 3-minute minimum always holds. A video over 30
+minutes gets parts drafted for it (see "Long videos in parts" below).
 
 ## AI help with reviewing
 
@@ -156,8 +166,41 @@ Put a comma between entries. What each field means:
 | `decided_by` | Your GitHub name |
 | `decided_at` | Today's date, as `YYYY-MM-DD` |
 | `game` | Only for Game Design videos about one game, like `"minecraft"` |
+| `parts` | Optional. Splits a long video into parts. See "Long videos in parts" below |
+| `review_notes` | Optional notes for reviewers. Never sent to tablets. An approved video's notes can't say `TODO` |
 
 Age fit and depth are separate on purpose: a video can be advanced (`deep`) and still fine for a 10-year-old (`10+`).
+
+### Long videos in parts
+
+A video longer than a kid's session can never be picked whole. Parents choose 30, 45 or 60-minute
+sessions, so a 50-minute documentary only fits if it is split into parts. Each part becomes its own
+card in the room, such as "Planet of the seas, part 2 of 3", and plays only its own stretch of the
+video in YouTube's player. Each part counts as watched on its own, and the next part never starts
+by itself.
+
+```json
+"duration_s": 2700,
+"parts": [
+  { "title": "The open ocean", "start_s": 0, "end_s": 900 },
+  { "title": "Coral reefs", "start_s": 900, "end_s": 1800 },
+  { "title": "Into the deep", "start_s": 1800, "end_s": 2700 }
+]
+```
+
+The catalog check makes sure that:
+
+- there are at least 2 parts, in order, each starting where the one before ends (no gaps, no overlaps)
+- the first starts at 0 and the last ends at `duration_s`, so together they cover the whole video
+- each part is at least 3 minutes (180 s) and at most 30 minutes (1800 s), the shortest session
+
+Pick breaks at natural pauses, and give each part a short, calm title (at most 60 characters).
+
+The add-a-video and shortlist tools draft parts for any video over 30 minutes. They group the
+creator's chapters (the timestamps in the description) into parts of about 10 to 25 minutes. With
+no usable chapters they split the video evenly, at about 15-minute marks, and add a `review_notes`
+entry starting with `TODO`. Move the breaks to sensible points while watching, then remove the note:
+the catalog check won't let the video be approved until you do.
 
 ### 4. Save as a pull request
 

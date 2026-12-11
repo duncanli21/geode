@@ -53,6 +53,16 @@ export interface SponsorSegment {
   end_s: number;
 }
 
+/**
+ * One part of a long video, played with the official player's start and end times. Parts let a
+ * kid watch a video that is longer than their session, one part per pick.
+ */
+export interface VideoPart {
+  title: string;
+  start_s: number;
+  end_s: number;
+}
+
 export interface VideoEntry {
   id: string;
   /** What kind of item this is. Only video exists so far; audio, read-alongs and live events come later. */
@@ -73,6 +83,14 @@ export interface VideoEntry {
   decided_at: string;
   /** Which game the video is about, for the Game Design room. */
   game?: string;
+  /**
+   * Splits a long video into parts. Each part is its own card in a room, and the whole video is
+   * never offered. Parts are in order, don't overlap, cover the whole video, and each is 3 to 30
+   * minutes long (see checkParts).
+   */
+  parts?: VideoPart[];
+  /** Notes for reviewers, like "check the part breaks". Never sent to tablets. */
+  review_notes?: string;
   /** Placeholder entry: there is no real video behind it. */
   sample?: boolean;
 }
@@ -96,6 +114,11 @@ export type PuzzleType = 'tower';
 export type DepthSetting = 'intro-curious' | 'all';
 /** 'system' follows the device's light or dark setting. */
 export type ThemeSetting = 'system' | 'light' | 'dark';
+/**
+ * When the first session of the day may be a long watch (up to 90 minutes), so a kid can watch a
+ * full documentary. Off unless a parent turns it on.
+ */
+export type LongWatchSetting = 'off' | 'weekends' | 'every-day';
 /** Colour themes, all available from the start. Nothing is earned or unlocked. */
 export type PaletteId = 'geode' | 'calm' | 'ocean' | 'sunset' | 'galaxy';
 
@@ -117,6 +140,8 @@ export interface Settings {
   sessionsPerDay: number;
   videosPerSession: number;
   maxSessionMinutes: 30 | 45 | 60;
+  /** Lets the day's first session run up to 90 minutes, on the days chosen. Every other limit still holds. */
+  longWatch: LongWatchSetting;
   quietHours: { enabled: boolean; start: string; end: string };
   puzzles: { enabled: boolean; difficulty: PuzzleDifficulty; types: PuzzleType[] };
   scores: ScoresMode;

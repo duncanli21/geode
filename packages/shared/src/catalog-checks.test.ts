@@ -41,4 +41,24 @@ describe('catalog link checks', () => {
     v.decision = 'pending';
     expect(checkCatalogLinks(c)).toEqual([]);
   });
+  it('checks parts: in order, covering the video, each 3 to 30 minutes', () => {
+    const c = good();
+    const v = c.videoFiles[0]!.data.videos[0]!;
+    v.duration_s = 2700;
+    v.sponsor_segments = [];
+    v.parts = [{ title: 'a', start_s: 0, end_s: 900 }, { title: 'b', start_s: 900, end_s: 2700 }];
+    expect(checkCatalogLinks(c)).toEqual([]);
+    v.parts = [{ title: 'a', start_s: 0, end_s: 900 }, { title: 'b', start_s: 800, end_s: 2600 }];
+    const problems = checkCatalogLinks(c).join('\n');
+    expect(problems).toMatch(/yt:abcdefghijk\): part 2 starts at 800 s/);
+    expect(problems).toMatch(/must cover the whole video/);
+  });
+  it('refuses approved videos whose review notes still say TODO', () => {
+    const c = good();
+    const v = c.videoFiles[0]!.data.videos[0]!;
+    v.review_notes = 'TODO: check the part breaks';
+    expect(checkCatalogLinks(c).join('\n')).toMatch(/review_notes still say TODO/);
+    v.review_notes = 'Breaks checked while watching.';
+    expect(checkCatalogLinks(c)).toEqual([]);
+  });
 });

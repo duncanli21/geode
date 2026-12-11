@@ -7,6 +7,7 @@ export const LINES = {
   'room.pick': 'Pick your videos. Then press Start.',
   'room.full': 'Your session is full. Press Start, or take one out.',
   'room.too-long': 'That one would make the session too long. Try a shorter video.',
+  'room.long-watch': 'This session is a long watch. It can be up to 90 minutes.',
   'player.sample': 'This is a sample video. Press Finish when you are ready.',
   'pause.rest': 'Stretch. Get water. Or try the puzzle.',
   'pause.time-up': 'Time is up for this session.',

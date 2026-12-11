@@ -1,5 +1,15 @@
 import Dexie, { type Table } from 'dexie';
-import { cleanHistory, localDay, type ActiveSession, type DailyUsage, type Settings, type TowerLevel, type WatchRecord } from '@geode/shared';
+import {
+  cleanHistory,
+  cleanResume,
+  localDay,
+  type ActiveSession,
+  type DailyUsage,
+  type ResumeMap,
+  type Settings,
+  type TowerLevel,
+  type WatchRecord,
+} from '@geode/shared';
 
 /** Everything lives in this browser's IndexedDB. Nothing is sent anywhere. */
 interface KV {
@@ -42,16 +52,19 @@ export interface Stored {
   tower: TowerLevel;
   bests: Bests;
   history: WatchRecord[];
+  /** Where the kid stopped videos partway, to pick up from next time. */
+  resume: ResumeMap;
 }
 
 export async function loadAll(now: Date): Promise<Stored> {
-  const [settings, usage, session, tower, bests, history] = await Promise.all([
+  const [settings, usage, session, tower, bests, history, resume] = await Promise.all([
     get<Settings>('settings'),
     get<Usage>('usage'),
     get<ActiveSession>('session'),
     get<TowerLevel>('tower'),
     get<Bests>('bests'),
     get<unknown>('history'),
+    get<unknown>('resume'),
   ]);
   const today = localDay(now);
   return {
@@ -61,6 +74,7 @@ export async function loadAll(now: Date): Promise<Stored> {
     tower: tower ?? { disks: 3, solvedInARow: 0 },
     bests: bests ?? {},
     history: cleanHistory(history),
+    resume: cleanResume(resume),
   };
 }
 
@@ -70,6 +84,20 @@ export const saveTower = (t: TowerLevel) => put('tower', t);
 export const saveBests = (b: Bests) => put('bests', b);
 /** What the kid watched, newest first. Saved on this device only. */
 export const saveHistory = (h: WatchRecord[]) => put('history', h);
+/** Where the kid stopped videos partway. Saved on this device only. */
+export const saveResume = (r: ResumeMap) => put('resume', r);
+
+/** A parent's "Clear history": forgets what was watched and where videos were stopped, together. */
+export async function clearWatchData() {
+  try {
+    await db.transaction('rw', db.kv, async () => {
+      await db.kv.put({ key: 'history', value: [] });
+      await db.kv.put({ key: 'resume', value: {} });
+    });
+  } catch {
+    // Storage unavailable; the app keeps working for this visit.
+  }
+}
 /**
  * Wrong PIN tries, kept in storage so leaving the PIN screen or reloading the app doesn't
  * reset the wait. `waitUntil` is the time (in ms) the PIN pad opens again; 0 means no wait.

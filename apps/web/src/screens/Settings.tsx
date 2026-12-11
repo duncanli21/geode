@@ -86,7 +86,7 @@ function WatchHistory({ history, onClear }: { history: WatchRecord[]; onClear: (
       ) : null}
       {confirming ? (
         <div className="row gap-12 wrap center-y">
-          <span>Clear all {history.length} watches? Rooms will show every video as new.</span>
+          <span>Clear all {history.length} watches? Rooms will show every video as new, and videos stopped partway start from the top.</span>
           <button type="button" className="btn btn-primary" onClick={() => { onClear(); setConfirming(false); }}>Yes, clear</button>
           <button type="button" className="btn btn-quiet" onClick={() => setConfirming(false)}>Cancel</button>
         </div>
@@ -177,6 +177,13 @@ export function SettingsScreen({ settings: s, usage, history, onChange, onGiveBa
         </div>
         <Select id="vps" label="Videos per session" value={s.videosPerSession} options={[[2, '2'], [3, '3'], [4, '4']]} onChange={(v) => set('videosPerSession', v)} />
         <Select id="max" label="Max session length" value={s.maxSessionMinutes} options={[[30, '30 min'], [45, '45 min'], [60, '60 min']]} onChange={(v) => set('maxSessionMinutes', v)} />
+        <Select id="long-watch" label="Long watch" value={s.longWatch}
+          options={[['off', 'Off'], ['weekends', 'Weekends'], ['every-day', 'Every day']]} onChange={(v) => set('longWatch', v)} />
+        <p className="muted small">
+          On the days you pick, the first session of the day can run up to 90 minutes, long enough for a full
+          documentary. Sessions per day, videos per session, quiet hours and the pause between videos still apply,
+          and the session still ends.
+        </p>
         <Check label="Quiet hours (no videos)" checked={s.quietHours.enabled} onChange={(v) => set('quietHours', { ...s.quietHours, enabled: v })} />
         {s.quietHours.enabled ? (
           <div className="row gap-12 wrap">
@@ -239,7 +246,8 @@ export function SettingsScreen({ settings: s, usage, history, onChange, onGiveBa
       <Section title="Watch history">
         <p className="muted small">
           What your kid watched on this device, newest first. It never leaves the device. Watched videos show
-          after new ones in each room, and on the kid’s Watched shelf.
+          after new ones in each room, and on the kid’s Watched shelf. A video stopped partway carries on from
+          that place next time. Clearing the history forgets those places too.
         </p>
         <WatchHistory history={history} onClear={onClearHistory} />
       </Section>

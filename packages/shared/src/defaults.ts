@@ -13,8 +13,9 @@ export const SOURCE_URL = 'https://github.com/duncanli21/geode';
  * 2: sponsor skipping turned on by default.
  * 3: settings remember which rooms existed, so new default rooms turn on by themselves.
  * 4: the default colours changed from Calm to Geode, so tablets still on Calm move to Geode once.
+ * 5: the long watch setting was added, off (sanitizeSettings fills it in for older settings).
  */
-export const SETTINGS_VERSION = 4;
+export const SETTINGS_VERSION = 5;
 
 /** The colour theme a new tablet starts with: the Geode brand colours (docs/brand.md). */
 export const DEFAULT_PALETTE: PaletteId = 'geode';
@@ -34,6 +35,8 @@ export function upgradeSettings<T extends Partial<Settings>>(saved: T, defaults:
   if (from < 2) merged.skipSponsors = true;
   // Before version 4, Calm was the default, so a tablet still on Calm moves to the new default once.
   if (from < 4 && merged.palette === 'calm') merged.palette = DEFAULT_PALETTE;
+  // Before version 5 there was no long watch. It starts off; only a parent turns it on.
+  if (from < 5) merged.longWatch = 'off';
   const known = new Set(Array.isArray(saved.knownRooms) ? merged.knownRooms : ROOMS_BEFORE_V3);
   const rooms = [...merged.rooms];
   for (const r of defaults.rooms) {
@@ -62,6 +65,7 @@ const SCORES = ['off', 'personal-bests', 'family'] as const;
 const PUZZLE_DIFFICULTIES = ['auto', 'easier', 'harder'] as const;
 const PUZZLE_TYPES = ['tower'] as const;
 const AGE_BANDS = ['10-11', '12-14'] as const;
+const LONG_WATCH = ['off', 'weekends', 'every-day'] as const;
 
 /** `value` if it is one of `allowed`, otherwise `fallback`. */
 function oneOf<T>(value: unknown, allowed: readonly T[], fallback: T): T {
@@ -107,6 +111,7 @@ export function sanitizeSettings(saved: unknown, defaults: Omit<Settings, 'pinHa
     sessionsPerDay: clampNumber(s.sessionsPerDay, LIMITS.sessionsPerDay.min, LIMITS.sessionsPerDay.max, defaults.sessionsPerDay),
     videosPerSession: clampNumber(s.videosPerSession, LIMITS.videosPerSession.min, LIMITS.videosPerSession.max, defaults.videosPerSession),
     maxSessionMinutes: oneOf(s.maxSessionMinutes, LIMITS.maxSessionMinutes, defaults.maxSessionMinutes),
+    longWatch: oneOf(s.longWatch, LONG_WATCH, defaults.longWatch),
     quietHours: {
       enabled: bool(quiet.enabled, defaults.quietHours.enabled),
       start: isValidClock(quiet.start) ? quiet.start : defaults.quietHours.start,
@@ -152,6 +157,7 @@ export function defaultSettings(
     sessionsPerDay: 2,
     videosPerSession: 3,
     maxSessionMinutes: 45,
+    longWatch: 'off',
     quietHours: { enabled: true, start: '20:30', end: '07:00' },
     puzzles: { enabled: true, difficulty: 'auto', types: ['tower'] },
     scores: 'personal-bests',

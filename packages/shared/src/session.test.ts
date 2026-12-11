@@ -8,10 +8,13 @@ import {
   finishVideo,
   freshUsage,
   giveBackSession,
+  LONG_WATCH_MINUTES,
+  longWatchToday,
   markPuzzleUsed,
   minutesElapsed,
   restoreSession,
   rollUsage,
+  sessionMinutes,
   sessionsLeft,
   sponsorSkipTarget,
   startSession,
@@ -324,5 +327,69 @@ describe('sponsor skipping', () => {
     expect(sponsorSkipTarget(94.9, segs)).toBeNull();
     expect(sponsorSkipTarget(159.7, segs)).toBeNull();
     expect(sponsorSkipTarget(300, [])).toBeNull();
+  });
+});
+
+describe('a long watch', () => {
+  // 12 December 2026 is a Saturday, 13 a Sunday, 14 a Monday; 10 is a Thursday.
+  const day = (date: number, h = 10) => new Date(2026, 11, date, h);
+  const weekends = { longWatch: 'weekends' as const, maxSessionMinutes: 45 as const };
+  const everyDay = { longWatch: 'every-day' as const, maxSessionMinutes: 45 as const };
+  const off = { longWatch: 'off' as const, maxSessionMinutes: 45 as const };
+
+  it('is off unless a parent turns it on', () => {
+    expect(longWatchToday(day(12), off, 0)).toBe(false);
+    expect(sessionMinutes(day(12), off, 0)).toBe(45);
+  });
+
+  it('on weekends, applies on Saturday and Sunday only', () => {
+    expect(longWatchToday(day(12), weekends, 0)).toBe(true);
+    expect(longWatchToday(day(13), weekends, 0)).toBe(true);
+    expect(longWatchToday(day(14), weekends, 0)).toBe(false);
+    expect(longWatchToday(day(10), weekends, 0)).toBe(false);
+  });
+
+  it('every day, applies on weekdays too', () => {
+    expect(longWatchToday(day(10), everyDay, 0)).toBe(true);
+  });
+
+  it('is only ever the first session of the day', () => {
+    expect(longWatchToday(day(12), everyDay, 1)).toBe(false);
+    expect(sessionMinutes(day(12), everyDay, 1)).toBe(45);
+  });
+
+  it('lets the session run up to 90 minutes', () => {
+    expect(LONG_WATCH_MINUTES).toBe(90);
+    expect(sessionMinutes(day(12), everyDay, 0)).toBe(90);
+  });
+
+  it('lets a kid pick up to 90 minutes, but still no more videos than the parent allows', () => {
+    const long = { videosPerSession: 3, maxSessionMinutes: sessionMinutes(day(12), everyDay, 0) };
+    expect(canAddVideo([], v('doc', 85), long)).toEqual({ ok: true });
+    expect(canAddVideo([], v('doc', 85), settings)).toEqual({ ok: false, reason: 'too-long' });
+    expect(canAddVideo([v('a', 30), v('b', 30)], v('c', 31), long)).toEqual({ ok: false, reason: 'too-long' });
+    expect(canAddVideo([v('a', 5), v('b', 5), v('c', 5)], v('d', 5), long)).toEqual({ ok: false, reason: 'full' });
+  });
+
+  it('keeps its own limit for the whole session, whatever happens later in the day', () => {
+    const s = startSession('space', ['a', 'b'], at(10), 90);
+    expect(s.maxMinutes).toBe(90);
+    const paused = finishVideo(s);
+    // 60 minutes in: past the parent's 45, but within the long watch.
+    expect(continueBlock(paused, at(11), settings)).toBeNull();
+    // 90 minutes in, the session is over as usual.
+    expect(continueBlock(paused, at(11, 30), settings)).toBe('time-up');
+    expect(watchNext(paused, at(11, 30), settings).phase).toBe('done');
+  });
+
+  it('still stops for quiet hours', () => {
+    const s = finishVideo(startSession('space', ['a', 'b'], at(20), 90));
+    expect(continueBlock(s, at(20, 31), settings)).toBe('quiet');
+  });
+
+  it('leaves sessions saved before long watches on the parent\'s limit', () => {
+    const s = finishVideo(startSession('space', ['a', 'b'], at(10)));
+    expect(s.maxMinutes).toBeUndefined();
+    expect(continueBlock(s, at(10, 45), settings)).toBe('time-up');
   });
 });

@@ -112,6 +112,10 @@ button { cursor: pointer; }
 /* A video the kid has already watched: a tick and a word, not colour alone. */
 .watched-tag { display: inline-flex; align-items: center; gap: 4px; padding: 2px 8px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-ink); font-size: 0.8125rem; font-weight: 600; white-space: nowrap; }
 .video-card:has(.watched-tag) .still { opacity: 0.7; }
+/* A long-watch session, shown in the room tray with an icon and words, not colour alone. */
+.long-watch-tag { align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-ink); font-size: 0.875rem; font-weight: 600; white-space: nowrap; }
+/* One part of a long video: small bars with this part filled in, and the words. */
+.part-tag { align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--ink); font-size: 0.8125rem; font-weight: 600; white-space: nowrap; }
 /* Parent settings: the watch history list. */
 .history-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; }
 .history-list li { display: flex; flex-direction: column; gap: 2px; padding: 10px 0; border-top: 1px solid var(--line); }
@@ -127,6 +131,8 @@ button { cursor: pointer; }
 .sample-player h2 { color: var(--stage-ink); }
 .sample-player p { color: var(--stage-muted); }
 
+/* Carrying on where the kid stopped last time, with a way to start over. */
+.resume-bar { margin: -8px 0 12px; font-weight: 500; }
 .skip-note { min-height: 1.5em; margin: -12px 0 0; display: flex; align-items: center; gap: 6px; font-size: 0.875rem; font-weight: 500; color: var(--accent-ink); }
 
 /* Pause / done */

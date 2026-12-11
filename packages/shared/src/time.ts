@@ -76,3 +76,12 @@ export function formatClock(hhmm: string): string {
 export function minutesOf(seconds: number): number {
   return Math.max(1, Math.round(seconds / 60));
 }
+
+/** A place in a video, like YouTube writes it: 905 → "15:05", 3723 → "1:02:03". */
+export function formatPosition(seconds: number): string {
+  const s = Math.max(0, Math.round(seconds));
+  const h = Math.floor(s / 3600);
+  const m = Math.floor((s % 3600) / 60);
+  const ss = String(s % 60).padStart(2, '0');
+  return h ? `${h}:${String(m).padStart(2, '0')}:${ss}` : `${m}:${ss}`;
+}

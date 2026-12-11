@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { canAddVideo, minutesOf, totalSeconds, type Room, type Settings, type VideoEntry } from '@geode/shared';
+import { canAddVideo, minutesOf, totalSeconds, type PartInfo, type PlayItem, type Room, type Settings } from '@geode/shared';
 import { Icon } from '../components/Icon';
 import { Still } from '../components/Still';
 import { RoomIcon } from '../components/RoomIcon';
@@ -7,29 +7,50 @@ import { KidHeading, SpeakButton } from '../reading';
 import { speak } from '../speech';
 
 /**
- * Pick videos for a session. Used for each room, and for the kid's Watched shelf (which passes
- * its own heading and list). Videos in `watched` get a "Watched" mark; the caller puts them last.
+ * Which part of a long video a card is: a row of small bars with this part's bar filled in, and
+ * the words, so it works without reading and without colour.
  */
-export function RoomScreen({ room, videos, watched, settings, onBack, onStart }: {
+function PartBadge({ part }: { part: PartInfo }) {
+  return (
+    <span className="part-tag">
+      <svg width={part.count * 8} height={12} viewBox={`0 0 ${part.count * 8} 12`} aria-hidden="true" focusable="false">
+        {Array.from({ length: part.count }, (_, i) => (
+          <rect key={i} x={i * 8 + 1} y={2} width={6} height={8} rx={1.5}
+            fill={i + 1 === part.number ? 'currentColor' : 'none'} stroke="currentColor" strokeWidth={1.5} />
+        ))}
+      </svg>
+      Part {part.number} of {part.count}
+    </span>
+  );
+}
+
+/**
+ * Pick videos for a session. Used for each room, and for the kid's Watched shelf (which passes
+ * its own heading and list). Videos in `watched` get a "Watched" mark; in a room, the caller puts
+ * them last. A long video with parts shows one card per part, each with a part badge.
+ */
+export function RoomScreen({ room, videos, watched, settings, sessionLimit, onBack, onStart }: {
   room: Room;
-  videos: VideoEntry[];
+  videos: PlayItem[];
   watched: Set<string>;
   settings: Settings;
+  /** How long a session started now can run, and whether that makes it a long watch. */
+  sessionLimit: { minutes: number; longWatch: boolean };
   onBack: () => void;
   onStart: (videoIds: string[]) => void;
 }) {
-  const [picked, setPicked] = useState<VideoEntry[]>([]);
+  const [picked, setPicked] = useState<PlayItem[]>([]);
   const [notice, setNotice] = useState<'full' | 'too-long' | null>(null);
   const limit = settings.videosPerSession;
   const total = minutesOf(totalSeconds(picked));
 
-  const toggle = (v: VideoEntry) => {
+  const toggle = (v: PlayItem) => {
     if (picked.some((p) => p.id === v.id)) {
       setPicked(picked.filter((p) => p.id !== v.id));
       setNotice(null);
       return;
     }
-    const check = canAddVideo(picked, v, settings);
+    const check = canAddVideo(picked, v, { videosPerSession: limit, maxSessionMinutes: sessionLimit.minutes });
     if (check.ok) {
       setPicked([...picked, v]);
       setNotice(null);
@@ -51,7 +72,11 @@ export function RoomScreen({ room, videos, watched, settings, onBack, onStart }:
             <Icon name="back" />
           </button>
           <RoomIcon room={room} size={48} iconSize={26} radius={12} />
-          <KidHeading sayKey={`room-${room.id}`} say={[{ text: room.name }, { line: 'room.pick' }]} sub={`Pick up to ${limit} videos.`}>
+          <KidHeading
+            sayKey={`room-${room.id}`}
+            say={[{ text: room.name }, { line: 'room.pick' }, ...(sessionLimit.longWatch ? [{ line: 'room.long-watch' as const }] : [])]}
+            sub={`Pick up to ${limit} videos.`}
+          >
             {room.name}
           </KidHeading>
         </div>
@@ -70,9 +95,16 @@ export function RoomScreen({ room, videos, watched, settings, onBack, onStart }:
                 <Still video={v} room={room} />
                 <div className="video-body">
                   <div className="row gap-12 between">
-                    <span className="video-title">{v.title}</span>
-                    <SpeakButton say={{ text: `${v.title}. ${v.summary} ${mins} minutes.${seen ? ' You watched this one.' : ''}` }} label={`Read aloud: ${v.title}`} />
+                    <span className="col" style={{ gap: 4 }}>
+                      <span className="video-title">{v.title}</span>
+                      {v.part ? <span className="muted small">{v.part.title}</span> : null}
+                    </span>
+                    <SpeakButton
+                      say={{ text: `${v.title}.${v.part ? ` ${v.part.title}.` : ''} ${v.summary} ${mins} minutes.${seen ? ' You watched this one.' : ''}` }}
+                      label={`Read aloud: ${v.title}`}
+                    />
                   </div>
+                  {v.part ? <PartBadge part={v.part} /> : null}
                   <div className="row between center-y gap-12" style={{ marginTop: 'auto' }}>
                     <span className="row gap-8 center-y">
                       <span className="muted">{mins} min</span>
@@ -99,6 +131,11 @@ export function RoomScreen({ room, videos, watched, settings, onBack, onStart }:
         <div className="col gap-8">
           <strong>Your session</strong>
           <span className="muted" data-testid="tray">{trayText}</span>
+          {sessionLimit.longWatch ? (
+            <span className="long-watch-tag" data-testid="long-watch">
+              <Icon name="film" size={16} /> Long watch: up to {sessionLimit.minutes} min
+            </span>
+          ) : null}
           {notice ? (
             <span className="notice small" role="status">
               {notice === 'full' ? 'Your session is full.' : 'That would make the session too long.'}

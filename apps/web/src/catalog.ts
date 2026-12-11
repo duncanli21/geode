@@ -1,4 +1,4 @@
-import type { Catalog, VideoEntry } from '@geode/shared';
+import { playItems, type Catalog, type PlayItem } from '@geode/shared';
 import builtCatalog from 'virtual:geode-catalog';
 
 // The catalog is bundled into the app at build time, so it works offline. The only things
@@ -19,7 +19,10 @@ export const catalog: Catalog = {
   videos: builtCatalog.videos.filter((v) => v.decision === 'approved'),
 };
 
-const byId = new Map<string, VideoEntry>(catalog.videos.map((v) => [v.id, v]));
+// Every video by its id, and every part of a long video by its part id ("yt:abc#2"), so a
+// session, the watch history and the settings screen can look up either kind the same way.
+const byId = new Map<string, PlayItem>(catalog.videos.flatMap((v) => [[v.id, v], ...playItems(v).map((i) => [i.id, i] as const)]));
+/** A video, or one part of a video, by its id. */
 export const videoById = (id: string) => byId.get(id);
 export const roomById = (id: string) => catalog.rooms.find((r) => r.id === id);
 export const allRoomIds = catalog.rooms.map((r) => r.id);

@@ -18,13 +18,36 @@ export function availability(
   return 'ok';
 }
 
+/** How long a long-watch session can run, in minutes: long enough for a full documentary. */
+export const LONG_WATCH_MINUTES = 90;
+
+/**
+ * Whether the session about to start is a long watch: the parent turned it on for today (every
+ * day, or Saturdays and Sundays for "weekends") and no session has been used yet today. Only the
+ * day's first session can be one; the daily count, quiet hours and pauses all still apply.
+ */
+export function longWatchToday(now: Date, settings: Pick<Settings, 'longWatch'>, usedToday: number): boolean {
+  if (usedToday > 0) return false;
+  if (settings.longWatch === 'every-day') return true;
+  const weekday = now.getDay();
+  return settings.longWatch === 'weekends' && (weekday === 0 || weekday === 6);
+}
+
+/** The longest the session about to start can run, in minutes: 90 for a long watch, or the parent's limit. */
+export function sessionMinutes(now: Date, settings: Pick<Settings, 'longWatch' | 'maxSessionMinutes'>, usedToday: number): number {
+  return longWatchToday(now, settings, usedToday) ? Math.max(LONG_WATCH_MINUTES, settings.maxSessionMinutes) : settings.maxSessionMinutes;
+}
+
 export type AddCheck = { ok: true } | { ok: false; reason: 'full' | 'too-long' | 'already' };
 
-/** Can this video join the session being picked? */
+/**
+ * Can this video join the session being picked? `maxSessionMinutes` is the limit for this
+ * session (see sessionMinutes), which is longer for a long watch.
+ */
 export function canAddVideo(
   picked: Pick<VideoEntry, 'id' | 'duration_s'>[],
   video: Pick<VideoEntry, 'id' | 'duration_s'>,
-  settings: Pick<Settings, 'videosPerSession' | 'maxSessionMinutes'>,
+  settings: { videosPerSession: number; maxSessionMinutes: number },
 ): AddCheck {
   if (picked.some((p) => p.id === video.id)) return { ok: false, reason: 'already' };
   if (picked.length >= settings.videosPerSession) return { ok: false, reason: 'full' };
@@ -52,9 +75,15 @@ export interface ActiveSession {
   puzzleUsedThisPause: boolean;
   /** Whether this session has been counted against the daily budget. */
   counted: boolean;
+  /**
+   * The longest this session can run, in minutes, fixed when it starts (see sessionMinutes).
+   * Sessions saved before long watches existed don't have it and use the parent's limit.
+   */
+  maxMinutes?: number;
 }
 
-export function startSession(roomId: string, videoIds: string[], now: Date): ActiveSession {
+/** `maxMinutes` is this session's limit (see sessionMinutes); leave it out to use the parent's limit. */
+export function startSession(roomId: string, videoIds: string[], now: Date, maxMinutes?: number): ActiveSession {
   if (videoIds.length === 0) throw new Error('A session needs at least one video');
   return {
     roomId,
@@ -65,6 +94,7 @@ export function startSession(roomId: string, videoIds: string[], now: Date): Act
     day: localDay(now),
     puzzleUsedThisPause: false,
     counted: false,
+    ...(maxMinutes ? { maxMinutes } : {}),
   };
 }
 
@@ -89,7 +119,7 @@ export function continueBlock(
 ): ContinueBlock {
   if (s.index >= s.videoIds.length - 1) return 'last-video';
   if (isQuietTime(now, settings.quietHours)) return 'quiet';
-  if (minutesElapsed(s, now) >= settings.maxSessionMinutes) return 'time-up';
+  if (minutesElapsed(s, now) >= (s.maxMinutes ?? settings.maxSessionMinutes)) return 'time-up';
   return null;
 }
 

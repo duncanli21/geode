@@ -3,6 +3,7 @@
  * video, refuses Shorts, livestreams, private and unembeddable videos, and adds a *pending*
  * entry to the room's file (plus a channel file on probation if the channel is new).
  * Pending entries never show in the app. A person finishes the entry and approves it.
+ * A video over 30 minutes gets parts drafted from the creator's chapters, for the person to check.
  *
  *   YOUTUBE_API_KEY=... pnpm add-video <link> --room space
  *   YOUTUBE_API_KEY=... pnpm add-video <link> --room space --dry-run   # only check, write nothing
@@ -20,7 +21,7 @@ import {
   parseYouTubeLink,
   type ApiVideo,
 } from '@geode/shared/tools';
-import { localDay } from '../src/time';
+import { formatPosition, localDay } from '../src/time';
 import type { Channel, RoomsFile, VideosFile } from '../src/types';
 
 const API = 'https://youtube.googleapis.com/youtube/v3';
@@ -94,6 +95,12 @@ async function main() {
 
   const today = localDay(new Date());
   const entry = draftEntry(video, check, room, today);
+  // A video over 30 minutes is longer than the shortest session, so it gets parts drafted.
+  if (entry.parts) {
+    console.log(`\nIt is over 30 minutes, so it is split into ${entry.parts.length} parts:`);
+    for (const p of entry.parts) console.log(`  ${formatPosition(p.start_s)} to ${formatPosition(p.end_s)}  ${p.title}`);
+    console.log(`! ${entry.review_notes}`);
+  }
 
   const channelsDir = path.join(catalog, 'channels');
   const channels = fs
@@ -131,6 +138,7 @@ async function main() {
   console.log('  1. Watch it.');
   console.log('  2. Write a calm title and a one-sentence summary (replace the TODO).');
   console.log('  3. Set age_fit, depth and stimulation, and add any sponsor_segments.');
+  if (entry.parts) console.log('     Check the part breaks and titles, and clear review_notes once they are right.');
   if (newChannel) console.log('  4. Review the new channel and fill in its review_notes.');
   console.log(`  ${newChannel ? 5 : 4}. Change "decision" to "approved" and put your name in decided_by.\n`);
 }
