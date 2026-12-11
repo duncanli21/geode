@@ -5,6 +5,9 @@ fixed spec; when a decision here differs from it, this log wins.
 
 | Date | Decision | Notes |
 | --- | --- | --- |
+| 2026-12-11 | Host on **GitHub Pages** once the repo is public | Free for public repos; the deploy workflow is ready. |
+| 2026-12-11 | The repo will be **public** | Ready except for the license; see docs/going-public.md. |
+| 2026-12-11 | 108 recommended videos approved | On the owner's go-ahead, from Claude's drafts (docs/review/2026-12-shortlist.md). The suggested skips stay pending. |
 | 2026-12-11 | An **Outdoors** room | Camping, cabins, hiking and wilderness skills. Primitive Technology moved here from Engineering. New rooms turn on by themselves on tablets set up earlier; a room a parent turned off stays off. |
 | 2026-12-11 | The project is named **Geode** | Replaces the working names "Kids Video" and "Curio". The GitHub repo is to be renamed `geode` by the owner. |
 | 2026-12-11 | Sponsor segments are skipped by default | Only creators' own sponsor reads listed in the catalog. YouTube's ads are never blocked or hidden. Parents can turn it off. |
@@ -17,8 +20,8 @@ fixed spec; when a decision here differs from it, this log wins.
 
 | Question | Blocks |
 | --- | --- |
-| License: AGPL or MIT | Making the repo public |
-| Hosting: GitHub Pages (needs a paid plan for a private repo) or Cloudflare Pages | A live URL families can install |
+| License for the code, and for the catalog | Making the repo public |
 | Who records the fixed voice lines | Replacing synthetic speech |
 | How to get transcripts within YouTube's terms | AI review in the pipeline |
 | Who pays for AI review once volume grows | Running the pipeline at scale |
+| How often to refresh YouTube data in the catalog (YouTube's API policies limit how long some API data may be stored) | Keeping the public catalog within YouTube's terms |

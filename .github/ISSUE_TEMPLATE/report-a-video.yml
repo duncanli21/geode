@@ -1,0 +1,34 @@
+name: Report a video
+description: A video in Geode isn't right for kids.
+title: "Video report: "
+labels: ["video report"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for looking out for kids. Please don't include anything about your child.
+  - type: input
+    id: link
+    attributes:
+      label: Video
+      description: The video's title as Geode shows it, or its YouTube link.
+    validations:
+      required: true
+  - type: dropdown
+    id: reason
+    attributes:
+      label: What's wrong?
+      options:
+        - Not suitable for the age it's shown to
+        - Scary, violent or upsetting
+        - Swearing or crude content
+        - Wrong room or wrong description
+        - Too much advertising or sponsorship
+        - Video is broken or removed
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Roughly when in the video, and what happens.

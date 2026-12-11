@@ -73,7 +73,11 @@ These are product rules, not style preferences:
 - Accessible by default: real buttons and labels, 44 px targets, 4.5:1 contrast.
 - No secrets in the client.
 
+## Contributing
+
+Suggestions, video reports and code are all welcome. Start with [CONTRIBUTING.md](CONTRIBUTING.md).
+Security problems go through [SECURITY.md](SECURITY.md), not public issues.
+
 ## License
 
-Not chosen yet (AGPL or MIT is an open decision for the project owner). Until a license is added, all
-rights are reserved.
+Not chosen yet; the owner is deciding. Until a LICENSE file is added, all rights are reserved.

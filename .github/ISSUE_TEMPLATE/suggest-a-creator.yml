@@ -1,0 +1,27 @@
+name: Suggest a creator
+description: A YouTube channel or video that would suit kids aged 10 to 14.
+title: "Suggestion: "
+labels: ["suggestion"]
+body:
+  - type: input
+    id: channel
+    attributes:
+      label: Channel or video link
+    validations:
+      required: true
+  - type: dropdown
+    id: room
+    attributes:
+      label: Which room?
+      options: [Engineering, Space, Animals, Outdoors, How Things Work, History, Game Design, A new room]
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why kids would like it
+  - type: textarea
+    id: watch-for
+    attributes:
+      label: Anything parents should know
+      description: Swearing, scary scenes, heavy sponsorship, stunts kids might copy, and so on.

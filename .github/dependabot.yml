@@ -1,0 +1,12 @@
+# Weekly dependency updates, grouped so they arrive as a few pull requests.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule: { interval: weekly }
+    groups:
+      dev-tools: { dependency-type: development }
+      app: { dependency-type: production }
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: { interval: weekly }
