@@ -15,7 +15,7 @@ export function About({ onBack }: { onBack: () => void }) {
       <h1>About {APP_NAME}</h1>
       <section className="section">
         <h2>What it is</h2>
-        <p>A free, open-source video app for kids aged 10 to 14. Kids pick a short session of videos, take a puzzle break between them, and finish with a clear end. A person approves every video. No autoplay, no recommendations, no endless feed, no streaks.</p>
+        <p>A free, open-source video app for kids aged 10 to 14. Kids pick a short session of videos, take a puzzle break between them, and finish with a clear end. Every video comes from a channel people chose and is approved by a person. No autoplay, no recommendations, no endless feed, no streaks.</p>
       </section>
       <section className="section">
         <h2>Privacy</h2>
@@ -34,7 +34,7 @@ export function About({ onBack }: { onBack: () => void }) {
       </section>
       <section className="section">
         <h2>The catalog</h2>
-        <p>Every video is listed in the project’s public catalog. A person approved each one from its title, its description and research on its channel. Watching each one from start to finish is the next step.{samples ? ` Right now ${samples} entries are samples: placeholders that stand in for real videos.` : ''}</p>
+        <p>Every video is listed in the project’s public catalog. None has been watched from start to finish for Geode yet. A person approved each one from its title, its description and research on its channel, most after a first pass by an AI model that read the same text. Watching them is the next step.{samples ? ` Right now ${samples} entries are samples: placeholders that stand in for real videos.` : ''}</p>
       </section>
       <section className="section">
         <h2>Open source</h2>

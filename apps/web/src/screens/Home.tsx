@@ -101,7 +101,7 @@ export function Home({ settings, availability, sessionsLeft, hasWatched, onOpenR
       )}
       {picker}
       <div className="footer-note col gap-8">
-        <p>No autoplay, no endless feed. Every video here was picked by people.</p>
+        <p>No autoplay, no endless feed. Every video here comes from a channel people chose.</p>
         <YouTubeNotice />
       </div>
     </main>

@@ -1,7 +1,8 @@
 # Contributing to Geode
 
 Thanks for helping. Geode is a calm, free video app for kids aged 10 to 14. A person approves every
-video in it, and Geode collects nothing about a child.
+video in it, though most were approved without being watched yet
+([how videos are chosen](docs/how-videos-are-chosen.md)). Geode collects nothing about a child.
 
 ## Ways to help
 

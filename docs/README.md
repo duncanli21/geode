@@ -2,6 +2,7 @@
 
 | Guide | For |
 | --- | --- |
+| [How videos are chosen](how-videos-are-chosen.md) | How each batch was picked and approved, honestly |
 | [Adding a video](adding-a-video.md) | Anyone adding catalog entries, or watching the approved videos |
 | [Starter creators](research/starter-creators.csv) | The researched list the first channel files came from |
 | [Shortlist review, Dec 2026](review/2026-12-shortlist.md) | The first 141 candidate videos, with recommendations |

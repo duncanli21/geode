@@ -1,0 +1,40 @@
+# How videos are chosen
+
+This page says plainly how the videos in Geode got there. It is kept up to date with each batch.
+
+## The short version
+
+Every video comes from a YouTube channel that a person chose, and every video was approved by a
+person before it could show in the app. **None of them has been watched from start to finish for
+Geode yet.** Approvals so far were made from each video's title and description, research on its
+channel and, for most videos, a first pass by an AI model. Watching them is the next step, and
+[anyone can help](adding-a-video.md#watching-an-approved-video).
+
+## The batches so far (December 2026)
+
+| Batch | Videos approved | How they were picked | How they were approved |
+| --- | --- | --- | --- |
+| [Starter shortlist](review/2026-12-shortlist.md) | 108 | Each starter channel's most-watched videos, 4 to 20 minutes long, that passed the automatic checks | Claude drafted the titles, summaries and ratings from YouTube's title and description. The owner read the drafts and approved them one by one, without watching. |
+| [Deep pull](review/2026-12-deep-pull.md) | 717 | Every upload of nine large, established channels (BBC Earth, BBC Earth Kids, TED-Ed, PBS Eons, Deep Look, Crash Course Kids, SciShow, Smithsonian Channel, NASA) was listed and filtered by length and title words. Claude Haiku sorted the 150 most-watched per channel from the title and description, and only the ones it marked ok, that also passed a second word check, were kept. | The owner approved all of them together, on trust in these channels, without looking at each one. |
+| [New rooms](review/2026-12-new-rooms.md) | 0 so far | 23 newly researched channels, most-watched 4 to 20 minute videos, drafted by Claude | Waiting for the owner's decision |
+
+Each video added by the deep pull keeps a `review_notes` line in the catalog saying it came from an
+AI first pass and hasn't been watched.
+
+## What every video has passed
+
+Before any video can be added, a tool checks it with YouTube's API and refuses it if it is a Short,
+under 3 minutes, a livestream, private, age-restricted, or not allowed to play inside other apps.
+The app then never shows a video marked as intense, or one rated for older kids to a younger kid.
+
+## What an AI first pass can and can't do
+
+The AI reads only a video's title, description and tags (and a transcript the creator published,
+where there is one). It never watches the video. It can catch topics, sponsors named in the
+description, and videos in the wrong room. It can't catch swearing, what is on screen, or anything
+the creator didn't describe. That is why watching still matters.
+
+## If you find a problem
+
+[Report a video](https://github.com/duncanli21/geode/issues/new?template=report-a-video.yml) and it
+will be looked at and taken out if it isn't right for kids.

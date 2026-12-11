@@ -5,8 +5,8 @@ Kids pick a room, watch a short session of 2 to 4 videos with an optional puzzle
 a clear end screen. Parents set the limits behind a PIN.
 
 **Why it exists.** YouTube has wonderful videos for curious kids, wrapped in a feed that is built to
-keep them watching. Geode keeps the good videos and leaves out the feed. Every video is approved by
-a person, and every session ends.
+keep them watching. Geode keeps the good videos and leaves out the feed. Every video comes from a channel
+a person chose and was approved by a person, and every session ends.
 
 **Try it.** Open <https://duncanli21.github.io/geode/> on a tablet or phone. It's an early test
 version. You can also [run it on your own computer](#run-it).
@@ -20,11 +20,13 @@ version. You can also [run it on your own computer](#run-it).
 - [Watch a video and tell us what you found](https://github.com/duncanli21/geode/issues/new?template=watched-a-video.yml).
   This is the most useful help right now. The next paragraph says why.
 
-**Where things stand (December 2026).** Early days. The catalog has 108 approved videos from 47
-channels, and 33 more waiting for a decision. 7 of the 17 rooms have videos so far. A person
-approved each video from its title, its description and research on its channel. They have not yet
-been watched from start to finish for Geode. Watching each one is the next step, and
-[anyone can help](docs/adding-a-video.md#watching-an-approved-video).
+**Where things stand (December 2026).** Early days. The catalog has 825 approved videos from 70
+channels, and more waiting for a decision. **None has been watched from start to finish for Geode
+yet.** 108 were approved one by one from drafts of their titles and descriptions. 717 came from
+nine large channels such as BBC Earth, TED-Ed and NASA: an AI model sorted them from their titles
+and descriptions, and the owner approved that whole set on trust in those channels.
+[How videos are chosen](docs/how-videos-are-chosen.md) has the details. Watching each video is the
+next step, and [anyone can help](docs/adding-a-video.md#watching-an-approved-video).
 
 ## What a kid gets
 

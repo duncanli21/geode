@@ -4,8 +4,9 @@
 
 This is the most useful help right now, and you can do it from a phone.
 
-The 108 approved videos were approved by a person from their titles, descriptions and research on
-their channels. They have not yet been watched from start to finish for Geode. To help:
+None of the approved videos has been watched from start to finish for Geode yet. They were approved
+from their titles, descriptions and channel research, most of them after an AI first pass
+([how videos are chosen](how-videos-are-chosen.md)). To help:
 
 1. Open a room's file in `catalog/videos/` and pick a video whose `decision` is `approved`. The
    11 characters after `yt:` in its `id` are the YouTube video ID, so the video is at
@@ -28,7 +29,8 @@ It asks YouTube about the video and refuses anything that can't go in Geode: Sho
 apps play. If the video is fine, it adds a **pending** entry to the room's file (and a channel file
 on probation if the channel is new). Pending videos never show in the app.
 
-Then a person watches the whole video, writes a calm title and a one-sentence summary in place of the
+Then a person checks the video (ideally by watching all of it; see
+[how videos are chosen](how-videos-are-chosen.md) for how the batches so far were approved), writes a calm title and a one-sentence summary in place of the
 `TODO`, sets the age fit, depth and stimulation, and changes `decision` to `approved`. The catalog
 check refuses an approved video that still says `TODO`. Add `--dry-run` to check a video without
 writing anything.
@@ -57,7 +59,9 @@ minutes gets parts drafted for it (see "Long videos in parts" below).
 ## AI help with reviewing
 
 `pnpm ai-review` asks Claude to draft review notes for pending videos, to make a person's review
-quicker. It is a helper, not a reviewer: **a person still watches each video and decides.**
+quicker. It is a helper, not a reviewer: **a person decides.** It can't replace watching. The deep pull
+of December 2026 used the same kind of first pass, run as Claude Haiku subagents in a Claude Code
+session instead of this script ([how videos are chosen](how-videos-are-chosen.md)).
 
 **What it reads.** Only what we're allowed to read about a video:
 

@@ -155,7 +155,7 @@ export function SettingsScreen({ settings: s, usage, history, onChange, onGiveBa
         {gamesRoom && catalog.games.length ? (
           <div className="col">
             <span className="label" style={{ fontWeight: 500 }}>Games in {gamesRoom.name}</span>
-            <p className="muted small">Each game is checked by the community first. Turn on the ones you’re happy with.</p>
+            <p className="muted small">Turn on the games you’re happy for your kid to see videos about.</p>
             {catalog.games.map((g) => (
               <Check key={g.id} label={g.name} checked={s.games.includes(g.id)}
                 onChange={(on) => set('games', on ? [...s.games, g.id] : s.games.filter((x) => x !== g.id))} />

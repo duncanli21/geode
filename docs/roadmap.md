@@ -15,11 +15,13 @@ and add a line to the decisions log if a decision was made along the way.
 ## Now
 
 ### Videos
-- **Watch the 108 approved videos.** They were approved from their titles, descriptions and channel
-  research, not by watching. Anyone can help; see [Adding a video](adding-a-video.md#watching-an-approved-video).
-- **Fill the thin rooms.** A room stays hidden until it has 8 videos. Space has 7, so it's hidden.
-  Game Design and History have 11 each, and Animals has 14.
-- **Decide the 33 suggested skips.** They're still pending in the catalog.
+- **Watch the 825 approved videos.** None has been watched yet; most were approved after an AI first
+  pass ([how videos are chosen](how-videos-are-chosen.md)). Anyone can help; see
+  [Adding a video](adding-a-video.md#watching-an-approved-video).
+- **Decide the pending videos:** the new-rooms batch (95 ok, 19 skip) and the 33 suggested skips from
+  the first batch.
+- **Fill the rooms that are still thin.** Art and Drawing, Vehicles, Music, Sports, Jobs, World and
+  Food have under 8 approved videos for at least one age band.
 - **Try AI help on the pending videos.** `pnpm ai-review` drafts notes from each video's metadata
   for a person to check ([how](adding-a-video.md#ai-help-with-reviewing)). It needs an Anthropic
   API key first, and a decision on who pays once it runs often.
