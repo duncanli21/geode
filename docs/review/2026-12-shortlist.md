@@ -2,8 +2,10 @@
 
 The `pnpm shortlist` tool picked each starter channel's three most-watched videos that are 4 to 20 minutes long
 and passed the checks (public, embeddable, not live, not age-restricted). Claude drafted the calm titles, summaries,
-depth and energy level from YouTube's title and description only, **without watching**. Every one is `pending`, so
-none shows in the app until a person approves it.
+depth and energy level from YouTube's title and description only, **without watching**. Every one started as
+`pending`. Since then the owner has approved the 108 marked **ok**, also without watching them. The 33 marked
+**skip** are still `pending`, so they don't show in the app. Watching each approved video is the next step; see
+[Watching an approved video](../adding-a-video.md#watching-an-approved-video).
 
 Recommendations: **ok** means nothing in the title or description is a concern; **skip** gives the reason.
 

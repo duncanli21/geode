@@ -1,7 +1,7 @@
 # Contributing to Geode
 
-Thanks for helping. Geode is a calm, free video app for kids aged 10 to 14. Every video in it was
-picked by people, and nothing about a child ever leaves their device.
+Thanks for helping. Geode is a calm, free video app for kids aged 10 to 14. A person approves every
+video in it, and Geode collects nothing about a child.
 
 ## Ways to help
 
@@ -9,17 +9,22 @@ picked by people, and nothing about a child ever leaves their device.
   to code.
 - **Report a video.** If something in Geode isn't right for kids, use the "Report a video" form.
   Please don't include anything about your child.
-- **Add or review videos.** See [docs/adding-a-video.md](docs/adding-a-video.md). It works from
-  github.com on a phone.
+- **Watch an approved video and tell us what you found.** This is the most useful help right now.
+  The 108 approved videos were approved from their titles, descriptions and research on their
+  channels. They have not yet been watched from start to finish for Geode. Pick one, watch it, and
+  use the "I watched a video" form. See
+  [Watching an approved video](docs/adding-a-video.md#watching-an-approved-video).
+- **Add videos.** See [docs/adding-a-video.md](docs/adding-a-video.md). It works from github.com on
+  a phone.
 - **Fix a bug or build something.** Open an issue first for anything bigger than a small fix, so we
   can agree on the approach.
 
 ## Ground rules
 
-These come from the project's guardrails and aren't up for debate in a pull request:
+These are promises the project keeps, so a pull request can't change them:
 
-- **No data collection.** No analytics, accounts, trackers or ads. Settings and history stay on the
-  device.
+- **No data collection.** No analytics, accounts or trackers, and no ads of Geode's own. Settings and
+  history stay on the device.
 - **Follow YouTube's API terms.** Use the official embedded player, never block or hide YouTube's
   ads, never download or re-host video, and check Made for Kids before embedding.
 - **No engagement traps.** No autoplay, endless feeds, streaks or rewards for watching more.
@@ -29,7 +34,7 @@ These come from the project's guardrails and aren't up for debate in a pull requ
 
 ## Working on the code
 
-You need Node 22 and pnpm 10.
+You need Node.js 22 and pnpm 10.
 
     pnpm install
     pnpm dev      # the app at http://localhost:5173
@@ -42,11 +47,13 @@ Before opening a pull request, run `pnpm check` and `pnpm e2e`. CI runs both.
 - Shared logic (sessions, puzzles, catalog rules) goes in `packages/shared` with unit tests.
 - Write any words kids see plainly and calmly, and give fixed lines an id in
   `apps/web/src/lines.ts` so they can be read aloud.
+- New colour themes go in `apps/web/src/palettes.ts` and must pass the accessibility tests in light
+  and dark mode.
 
 ## Licensing your contribution
 
 By contributing, you agree that your code is shared under the project's
-[AGPL-3.0-or-later](LICENSE) license, and catalog entries and reviews under
+[AGPL-3.0-or-later](LICENSE) license, and catalog entries and review notes under
 [CC BY 4.0](catalog/LICENSE).
 
 ## Code of conduct

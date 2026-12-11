@@ -2,10 +2,9 @@
 
 | Guide | For |
 | --- | --- |
-| [Adding a video](adding-a-video.md) | Anyone adding or replacing catalog entries |
+| [Adding a video](adding-a-video.md) | Anyone adding catalog entries, or watching the approved videos |
 | [Starter creators](research/starter-creators.csv) | The researched list the first channel files came from |
-| [Shortlist review, Dec 2026](review/2026-12-shortlist.md) | The first 120 candidate videos, with recommendations |
-| [Going public](going-public.md) | The owner's checklist for making the repo public and turning on hosting |
+| [Shortlist review, Dec 2026](review/2026-12-shortlist.md) | The first 141 candidate videos, with recommendations |
 | [Decisions log](decisions.md) | What the owner has decided, and what's still open |
 | [Brand](brand.md) | The logo, colours and type, and how to redraw the app icons |
 

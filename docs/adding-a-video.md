@@ -1,5 +1,22 @@
 # Adding a video
 
+## Watching an approved video
+
+This is the most useful help right now, and you can do it from a phone.
+
+The 108 approved videos were approved by a person from their titles, descriptions and research on
+their channels. They have not yet been watched from start to finish for Geode. To help:
+
+1. Open a room's file in `catalog/videos/` and pick a video whose `decision` is `approved`. The
+   11 characters after `yt:` in its `id` are the YouTube video ID, so the video is at
+   `https://www.youtube.com/watch?v=` followed by those characters.
+2. Watch all of it, with a kid aged 10 to 14 in mind.
+3. Fill in the "I watched a video" issue form. Say whether it is fine as it is, or what should
+   change: the age fit, the title or summary, when a sponsor read starts and ends, or whether it
+   should come out.
+
+Please leave out anything about your child.
+
 ## The quick way: the add-a-video tool
 
 If you have a computer with the project set up (or ask Claude to do it), run:
@@ -11,7 +28,7 @@ It asks YouTube about the video and refuses anything that can't go in Geode: Sho
 apps play. If the video is fine, it adds a **pending** entry to the room's file (and a channel file
 on probation if the channel is new). Pending videos never show in the app.
 
-Then a person watches the video, writes a calm title and a one-sentence summary in place of the
+Then a person watches the whole video, writes a calm title and a one-sentence summary in place of the
 `TODO`, sets the age fit, depth and stimulation, and changes `decision` to `approved`. The catalog
 check refuses an approved video that still says `TODO`. Add `--dry-run` to check a video without
 writing anything.
@@ -33,7 +50,7 @@ You don't need to be a developer. You can do all of this on github.com, even fro
 
 ### 1. Check the channel is in the catalog
 
-Every video belongs to a channel, and every channel was reviewed by people first.
+Every video belongs to a channel, and a channel needs its own file before its videos go in.
 Look in `catalog/channels/` for a file for the channel. If there isn't one, add a channel file
 (see "Adding a channel" below) before adding its videos.
 
@@ -134,7 +151,7 @@ Create a new file in `catalog/channels/`, named after the channel (for example `
   "rooms": ["engineering"],
   "age_band": "10-11",
   "trust_tier": "probation",
-  "review_notes": "What the reviewers checked and found, in a sentence or two.",
+  "review_notes": "What you checked and found, in a sentence or two.",
   "last_reviewed": "2026-12-10"
 }
 ```
