@@ -4,6 +4,8 @@ import {
   endSession,
   finishVideo,
   itemsForRoom,
+  longWatchToday,
+  sessionMinutes,
   sessionsLeft,
   unwatchedFirst,
   visibleRooms,
@@ -89,6 +91,8 @@ function GeodeApp() {
   // Kid screens. A session in progress always comes first, whatever screen was asked for.
   const avail = availability(now, settings, usage.sessions);
   const left = sessionsLeft(settings.sessionsPerDay, usage.sessions);
+  // The limit for a session started now: longer for the day's first session on a long-watch day.
+  const limit = { minutes: sessionMinutes(now, settings, usage.sessions), longWatch: longWatchToday(now, settings, usage.sessions) };
 
   // Watched videos go after unwatched ones in each room, and on the kid's Watched shelf, which
   // only lists videos from rooms the kid can open right now. A long video with parts is picked
@@ -138,6 +142,7 @@ function GeodeApp() {
         videos={unwatchedFirst(itemsForRoom(catalog, settings, view.roomId), watched)}
         watched={watched}
         settings={settings}
+        sessionLimit={limit}
         onBack={() => setView({ name: 'home' })}
         onStart={(ids) => app.startRoomSession(view.roomId, ids)}
       />
@@ -149,6 +154,7 @@ function GeodeApp() {
         videos={shelf}
         watched={watched}
         settings={settings}
+        sessionLimit={limit}
         onBack={() => setView({ name: 'home' })}
         onStart={(ids) => app.startRoomSession(shelfRoomFor(ids[0]!), ids)}
       />

@@ -177,6 +177,13 @@ export function SettingsScreen({ settings: s, usage, history, onChange, onGiveBa
         </div>
         <Select id="vps" label="Videos per session" value={s.videosPerSession} options={[[2, '2'], [3, '3'], [4, '4']]} onChange={(v) => set('videosPerSession', v)} />
         <Select id="max" label="Max session length" value={s.maxSessionMinutes} options={[[30, '30 min'], [45, '45 min'], [60, '60 min']]} onChange={(v) => set('maxSessionMinutes', v)} />
+        <Select id="long-watch" label="Long watch" value={s.longWatch}
+          options={[['off', 'Off'], ['weekends', 'Weekends'], ['every-day', 'Every day']]} onChange={(v) => set('longWatch', v)} />
+        <p className="muted small">
+          On the days you pick, the first session of the day can run up to 90 minutes, long enough for a full
+          documentary. Sessions per day, videos per session, quiet hours and the pause between videos still apply,
+          and the session still ends.
+        </p>
         <Check label="Quiet hours (no videos)" checked={s.quietHours.enabled} onChange={(v) => set('quietHours', { ...s.quietHours, enabled: v })} />
         {s.quietHours.enabled ? (
           <div className="row gap-12 wrap">

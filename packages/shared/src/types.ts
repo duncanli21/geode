@@ -114,6 +114,11 @@ export type PuzzleType = 'tower';
 export type DepthSetting = 'intro-curious' | 'all';
 /** 'system' follows the device's light or dark setting. */
 export type ThemeSetting = 'system' | 'light' | 'dark';
+/**
+ * When the first session of the day may be a long watch (up to 90 minutes), so a kid can watch a
+ * full documentary. Off unless a parent turns it on.
+ */
+export type LongWatchSetting = 'off' | 'weekends' | 'every-day';
 /** Colour themes, all available from the start. Nothing is earned or unlocked. */
 export type PaletteId = 'geode' | 'calm' | 'ocean' | 'sunset' | 'galaxy';
 
@@ -135,6 +140,8 @@ export interface Settings {
   sessionsPerDay: number;
   videosPerSession: number;
   maxSessionMinutes: 30 | 45 | 60;
+  /** Lets the day's first session run up to 90 minutes, on the days chosen. Every other limit still holds. */
+  longWatch: LongWatchSetting;
   quietHours: { enabled: boolean; start: string; end: string };
   puzzles: { enabled: boolean; difficulty: PuzzleDifficulty; types: PuzzleType[] };
   scores: ScoresMode;

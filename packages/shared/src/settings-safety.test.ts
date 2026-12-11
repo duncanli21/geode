@@ -13,6 +13,11 @@ describe('repairing saved settings', () => {
     expect(sanitizeSettings(good, d)).toEqual(good);
   });
 
+  it('turns an unknown long watch choice off', () => {
+    expect(sanitizeSettings({ longWatch: 'always' }, d).longWatch).toBe('off');
+    expect(sanitizeSettings({ longWatch: 'every-day' }, d).longWatch).toBe('every-day');
+  });
+
   it('keeps numbers inside the limits', () => {
     expect(sanitizeSettings({ sessionsPerDay: 99, videosPerSession: 0 }, d)).toMatchObject({ sessionsPerDay: 5, videosPerSession: 2 });
     expect(sanitizeSettings({ sessionsPerDay: -3, videosPerSession: 3.6 }, d)).toMatchObject({ sessionsPerDay: 1, videosPerSession: 4 });

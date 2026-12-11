@@ -15,6 +15,7 @@ import {
   rememberPosition,
   restoreSession,
   rollUsage,
+  sessionMinutes,
   SETTINGS_VERSION,
   startSession,
   upgradeSettings,
@@ -180,10 +181,14 @@ export function useAppState() {
     void saveUsage(u);
   };
 
-  /** The kid picked videos in a room. Starts only if a session is still allowed right now. */
+  /**
+   * The kid picked videos in a room. Starts only if a session is still allowed right now. The
+   * session's time limit is fixed here: 90 minutes for a long watch, or the parent's limit.
+   */
   const startRoomSession = (roomId: string, videoIds: string[]) => {
-    if (!settings || availability(new Date(), settings, usage.sessions) !== 'ok') return setView({ name: 'home' });
-    applySession(startSession(roomId, videoIds, new Date()));
+    const at = new Date();
+    if (!settings || availability(at, settings, usage.sessions) !== 'ok') return setView({ name: 'home' });
+    applySession(startSession(roomId, videoIds, at, sessionMinutes(at, settings, usage.sessions)));
     setView({ name: 'session' });
   };
 

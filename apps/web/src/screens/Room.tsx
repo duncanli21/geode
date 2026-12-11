@@ -29,11 +29,13 @@ function PartBadge({ part }: { part: PartInfo }) {
  * its own heading and list). Videos in `watched` get a "Watched" mark; in a room, the caller puts
  * them last. A long video with parts shows one card per part, each with a part badge.
  */
-export function RoomScreen({ room, videos, watched, settings, onBack, onStart }: {
+export function RoomScreen({ room, videos, watched, settings, sessionLimit, onBack, onStart }: {
   room: Room;
   videos: PlayItem[];
   watched: Set<string>;
   settings: Settings;
+  /** How long a session started now can run, and whether that makes it a long watch. */
+  sessionLimit: { minutes: number; longWatch: boolean };
   onBack: () => void;
   onStart: (videoIds: string[]) => void;
 }) {
@@ -48,7 +50,7 @@ export function RoomScreen({ room, videos, watched, settings, onBack, onStart }:
       setNotice(null);
       return;
     }
-    const check = canAddVideo(picked, v, settings);
+    const check = canAddVideo(picked, v, { videosPerSession: limit, maxSessionMinutes: sessionLimit.minutes });
     if (check.ok) {
       setPicked([...picked, v]);
       setNotice(null);
@@ -70,7 +72,11 @@ export function RoomScreen({ room, videos, watched, settings, onBack, onStart }:
             <Icon name="back" />
           </button>
           <RoomIcon room={room} size={48} iconSize={26} radius={12} />
-          <KidHeading sayKey={`room-${room.id}`} say={[{ text: room.name }, { line: 'room.pick' }]} sub={`Pick up to ${limit} videos.`}>
+          <KidHeading
+            sayKey={`room-${room.id}`}
+            say={[{ text: room.name }, { line: 'room.pick' }, ...(sessionLimit.longWatch ? [{ line: 'room.long-watch' as const }] : [])]}
+            sub={`Pick up to ${limit} videos.`}
+          >
             {room.name}
           </KidHeading>
         </div>
@@ -125,6 +131,11 @@ export function RoomScreen({ room, videos, watched, settings, onBack, onStart }:
         <div className="col gap-8">
           <strong>Your session</strong>
           <span className="muted" data-testid="tray">{trayText}</span>
+          {sessionLimit.longWatch ? (
+            <span className="long-watch-tag" data-testid="long-watch">
+              <Icon name="film" size={16} /> Long watch: up to {sessionLimit.minutes} min
+            </span>
+          ) : null}
           {notice ? (
             <span className="notice small" role="status">
               {notice === 'full' ? 'Your session is full.' : 'That would make the session too long.'}

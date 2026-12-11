@@ -142,3 +142,49 @@ test('a video stopped partway carries on from there, with Start over, and Clear 
   await expect(page.getByText('Nothing watched yet.')).toBeVisible();
   await expect.poll(() => stored(page, 'resume')).toEqual({});
 });
+
+test('a parent\'s weekend long watch lets the first session of a Saturday run up to 90 minutes, and only the first', async ({ page }) => {
+  // Saturday 12 December 2026.
+  await page.clock.setFixedTime(new Date('2026-12-12T10:00:00'));
+  await setUp(page, '3690');
+
+  // Off by default: no long watch in the room.
+  await page.getByRole('button', { name: /^Animals/ }).click();
+  await expect(page.getByTestId('long-watch')).toHaveCount(0);
+  await page.getByRole('button', { name: 'Back to rooms' }).click();
+
+  await page.getByRole('button', { name: 'Parent settings' }).click();
+  await typePin(page, '3690');
+  await expect(page.getByLabel('Long watch')).toHaveValue('off');
+  await page.getByLabel('Long watch').selectOption('weekends');
+  await page.getByRole('button', { name: 'Lock and hand back' }).click();
+
+  // The tray says this session is a long watch, with an icon and words.
+  await page.getByRole('button', { name: /^Animals/ }).click();
+  await expect(page.getByTestId('long-watch')).toHaveText('Long watch: up to 90 min');
+  await expect(page.getByTestId('long-watch').locator('svg')).toHaveCount(1);
+  await checkA11y(page, 'room with a long watch');
+  // 54 minutes: more than the parent's 45, within the long watch.
+  await page.getByRole('button', { name: 'Add: The secret life of ant colonies' }).click();
+  await page.getByRole('button', { name: 'Add: How whales talk across oceans' }).click();
+  await page.getByRole('button', { name: 'Add: Planet of the seas, part 1 of 3' }).click();
+  await expect(page.getByTestId('tray')).toHaveText('3 of 3 videos · 54 min');
+  await page.getByRole('button', { name: /^Start/ }).click();
+
+  // 50 minutes in, past the usual 45, the kid can still choose to watch the next one.
+  await page.getByRole('button', { name: 'Finish sample' }).click();
+  await page.clock.setFixedTime(new Date('2026-12-12T10:50:00'));
+  await page.getByRole('button', { name: 'Watch next' }).click();
+  await expect(page.getByText('Video 2 of 3')).toBeVisible();
+  await page.getByRole('button', { name: 'Stop video' }).click();
+  await page.getByRole('button', { name: 'End session' }).click();
+  await page.getByRole('button', { name: 'Done' }).click();
+
+  // The second session of the day is an ordinary one again.
+  await page.getByRole('button', { name: /^Animals/ }).click();
+  await expect(page.getByTestId('long-watch')).toHaveCount(0);
+  await page.getByRole('button', { name: 'Add: The secret life of ant colonies' }).click();
+  await page.getByRole('button', { name: 'Add: Planet of the seas, part 2 of 3' }).click();
+  await page.getByRole('button', { name: 'Add: Why cats land on their feet' }).click();
+  await expect(page.getByText('That would make the session too long.')).toBeVisible();
+});
