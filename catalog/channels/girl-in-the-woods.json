@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCWcHR3r4UTdEhKn9BUX72Gw",
+  "source": "youtube",
+  "name": "Girl in the Woods",
+  "rooms": [
+    "outdoors"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. No age rating found yet. Why kids like it: Brooke Whipple's practical wilderness skills. Watch for: No content review found. Research: Mentioned by Screenwise, Oct 2026 without an age rating. The @GirlintheWoods handle is an empty account; this is @therealgirlinthewoods (634k subscribers). Confirm it is Brooke Whipple.",
+  "last_reviewed": "2026-12-11"
+}

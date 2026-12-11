@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCmor-2SRB1E9dHMbcr397_Q",
+  "source": "youtube",
+  "name": "MyLifeOutdoors",
+  "rooms": [
+    "outdoors"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. No age rating found yet. Why kids like it: A Texas dad backpacking, testing gear and laughing at trail mishaps. Watch for: No content review found. Activity (Dec 2026): Active; filmed with Luke Nichols Dec 2025. Research: Hilltop Packs profile, 2022; Express Tribune, Dec 2025.",
+  "last_reviewed": "2026-12-11"
+}

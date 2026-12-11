@@ -1,0 +1,535 @@
+{
+  "$schema": "../schema/videos.schema.json",
+  "room": "outdoors",
+  "videos": [
+    {
+      "id": "yt:SAMPLE-outdoors-1",
+      "source": "youtube",
+      "channel": "yt:SAMPLE-outdoors-channel",
+      "title": "Building a shelter from branches",
+      "summary": "How to lean branches against a fallen log to make a simple, dry shelter.",
+      "duration_s": 840,
+      "rooms": [
+        "outdoors"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "sample"
+      ],
+      "decided_at": "2026-12-11",
+      "sample": true
+    },
+    {
+      "id": "yt:SAMPLE-outdoors-2",
+      "source": "youtube",
+      "channel": "yt:SAMPLE-outdoors-channel",
+      "title": "Finding north without a compass",
+      "summary": "Three ways to work out direction using the sun, a stick and the stars.",
+      "duration_s": 600,
+      "rooms": [
+        "outdoors"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "sample"
+      ],
+      "decided_at": "2026-12-11",
+      "sample": true
+    },
+    {
+      "id": "yt:SAMPLE-outdoors-3",
+      "source": "youtube",
+      "channel": "yt:SAMPLE-outdoors-channel",
+      "title": "Why some wood burns better",
+      "summary": "Why dry, dead branches burn well and green wood mostly smokes.",
+      "duration_s": 720,
+      "rooms": [
+        "outdoors"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "sample"
+      ],
+      "decided_at": "2026-12-11",
+      "sample": true
+    },
+    {
+      "id": "yt:SAMPLE-outdoors-4",
+      "source": "youtube",
+      "channel": "yt:SAMPLE-outdoors-channel",
+      "title": "A week alone in a log cabin",
+      "summary": "A quiet look at daily life in a cabin built by hand in the woods.",
+      "duration_s": 1080,
+      "rooms": [
+        "outdoors"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "sample"
+      ],
+      "decided_at": "2026-12-11",
+      "sample": true
+    },
+    {
+      "id": "yt:P73REgj-3UE",
+      "source": "youtube",
+      "channel": "yt:UCAL3JXZSzSm8AlZyD3nQdBA",
+      "title": "Building a hut with a tiled roof",
+      "summary": "One person builds a hut with a fired clay tile roof using only handmade tools.",
+      "duration_s": 849,
+      "rooms": [
+        "outdoors"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:ZEl-Y1NvBVI",
+      "source": "youtube",
+      "channel": "yt:UCAL3JXZSzSm8AlZyD3nQdBA",
+      "title": "Making a pump drill by hand",
+      "summary": "A spinning cord drill is upgraded to a pump drill, made from wood and stone.",
+      "duration_s": 504,
+      "rooms": [
+        "outdoors"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:SLoukoBs8TE",
+      "source": "youtube",
+      "channel": "yt:UCAL3JXZSzSm8AlZyD3nQdBA",
+      "title": "Making a bow and arrow by hand",
+      "summary": "A bow and arrows made from wood and stone, then tested on a target.",
+      "duration_s": 354,
+      "rooms": [
+        "outdoors"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:138djJZRkdY",
+      "source": "youtube",
+      "channel": "yt:UCfpCQ89W9wjkHc8J_6eTbBg",
+      "title": "A Nerf battle in a giant block fort",
+      "summary": "Parents and kids battle with foam darts around a two-storey fort of toy blocks.",
+      "duration_s": 630,
+      "rooms": [
+        "outdoors"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "intense",
+      "sponsor_segments": [],
+      "made_for_kids": true,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:ELmtrn0krCU",
+      "source": "youtube",
+      "channel": "yt:UCfpCQ89W9wjkHc8J_6eTbBg",
+      "title": "A huge Nerf battle",
+      "summary": "A family battle with 60 foam-dart guns in a giant block fort.",
+      "duration_s": 370,
+      "rooms": [
+        "outdoors"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "intense",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:XJ8cjTOasxA",
+      "source": "youtube",
+      "channel": "yt:UCfpCQ89W9wjkHc8J_6eTbBg",
+      "title": "Camping with no gear and hunting dinner",
+      "summary": "A solo camping trip with almost no gear, hunting for food with coyotes nearby.",
+      "duration_s": 1166,
+      "rooms": [
+        "outdoors"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "lively",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:Ae2CojnvNwg",
+      "source": "youtube",
+      "channel": "yt:UCiLW00N3_Qe5yazpDk8xxjA",
+      "title": "Crabbing and fishing in Alaska",
+      "summary": "Tom and his family catch crabs and fish for salmon and cod in Homer, Alaska.",
+      "duration_s": 1174,
+      "rooms": [
+        "outdoors"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "lively",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:AvZPW4N12D0",
+      "source": "youtube",
+      "channel": "yt:UCiLW00N3_Qe5yazpDk8xxjA",
+      "title": "Three days fishing from the shore",
+      "summary": "Three brothers camp on an Alaska beach and fish for cod and halibut.",
+      "duration_s": 1083,
+      "rooms": [
+        "outdoors"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "lively",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:tHLsiHvOPto",
+      "source": "youtube",
+      "channel": "yt:UCiLW00N3_Qe5yazpDk8xxjA",
+      "title": "Sledding and camping in the mountains",
+      "summary": "Tom and his dad camp at a friend's gold claim and sled down Alaska mountains.",
+      "duration_s": 793,
+      "rooms": [
+        "outdoors"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "lively",
+      "sponsor_segments": [],
+      "made_for_kids": true,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:WmYCUljsrDg",
+      "source": "youtube",
+      "channel": "yt:UCIMXKin1fXXCeq2UJePJEog",
+      "title": "One person builds a log cabin",
+      "summary": "A no-talking time-lapse of one man building a log cabin, from the first tree to the floor.",
+      "duration_s": 299,
+      "rooms": [
+        "outdoors"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:wtw9fjrgtDM",
+      "source": "youtube",
+      "channel": "yt:UCIMXKin1fXXCeq2UJePJEog",
+      "title": "Building a log sauna by hand",
+      "summary": "A no-talking time-lapse of a small log sauna built from scratch in the forest.",
+      "duration_s": 280,
+      "rooms": [
+        "outdoors"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:Qb7dPpDDgq8",
+      "source": "youtube",
+      "channel": "yt:UCIMXKin1fXXCeq2UJePJEog",
+      "title": "Christmas at a cabin in the woods",
+      "summary": "A family spends Christmas at their log cabin in the Canadian wilderness.",
+      "duration_s": 676,
+      "rooms": [
+        "outdoors"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:E_GVQDQjbUw",
+      "source": "youtube",
+      "channel": "yt:UCmor-2SRB1E9dHMbcr397_Q",
+      "title": "How an igloo keeps you warm",
+      "summary": "Why packed snow walls trap body heat and block wind inside an igloo.",
+      "duration_s": 307,
+      "rooms": [
+        "outdoors"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:-Ogv5_xT6S4",
+      "source": "youtube",
+      "channel": "yt:UCmor-2SRB1E9dHMbcr397_Q",
+      "title": "Why more layers can make you colder",
+      "summary": "How sweat soaks clothes in winter, and how to layer to stay dry and warm.",
+      "duration_s": 490,
+      "rooms": [
+        "outdoors"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:aPxddfPf5UQ",
+      "source": "youtube",
+      "channel": "yt:UCmor-2SRB1E9dHMbcr397_Q",
+      "title": "How to sleep well outdoors",
+      "summary": "What keeps you warm and comfortable sleeping in a tent.",
+      "duration_s": 401,
+      "rooms": [
+        "outdoors"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:GzVqEL3-ZU4",
+      "source": "youtube",
+      "channel": "yt:UCWcHR3r4UTdEhKn9BUX72Gw",
+      "title": "Building a log cabin in Alaska",
+      "summary": "Progress on an off-grid Alaska cabin built with logs stood upright, stockade style.",
+      "duration_s": 476,
+      "rooms": [
+        "outdoors"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:9LMO8T0MeRY",
+      "source": "youtube",
+      "channel": "yt:UCWcHR3r4UTdEhKn9BUX72Gw",
+      "title": "Putting in an outdoor shower",
+      "summary": "Building a simple shower at an off-grid cabin with no running water.",
+      "duration_s": 433,
+      "rooms": [
+        "outdoors"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:wdMmaWIC1tU",
+      "source": "youtube",
+      "channel": "yt:UCWcHR3r4UTdEhKn9BUX72Gw",
+      "title": "Putting in a water well by hand",
+      "summary": "A hand-pump well driven into sandy ground with a sledgehammer at an off-grid cabin.",
+      "duration_s": 1057,
+      "rooms": [
+        "outdoors"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:6A5HY7hDeQA",
+      "source": "youtube",
+      "channel": "yt:UCpnuadQ_w3r6f4Q_NRlqd-w",
+      "title": "A 60-mile hike alone in Iceland",
+      "summary": "A quiet, mostly wordless film of four days hiking through Iceland's far north.",
+      "duration_s": 805,
+      "rooms": [
+        "outdoors"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:iMvgjOhdAl8",
+      "source": "youtube",
+      "channel": "yt:UCpnuadQ_w3r6f4Q_NRlqd-w",
+      "title": "Hiking alone in Nepal",
+      "summary": "A quiet film of a four-day trek toward the Himalayan mountains in Nepal.",
+      "duration_s": 890,
+      "rooms": [
+        "outdoors"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:LbTJan-zHjw",
+      "source": "youtube",
+      "channel": "yt:UCpnuadQ_w3r6f4Q_NRlqd-w",
+      "title": "Hiking alone in Kyrgyzstan",
+      "summary": "A quiet film of a mountain traverse in Kyrgyzstan, with yurts and river crossings.",
+      "duration_s": 1047,
+      "rooms": [
+        "outdoors"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    }
+  ]
+}

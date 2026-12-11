@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCfpCQ89W9wjkHc8J_6eTbBg",
+  "source": "youtube",
+  "name": "Outdoor Boys",
+  "rooms": [
+    "outdoors"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Starter list suggests 10+. Why kids like it: A dad and his sons camping, fishing and traveling in Alaska and beyond. Watch for: Hunting, cleaning and cooking animals; occasional guns; others' swearing is bleeped; a few crude jokes. Activity (Dec 2026): Stopped regular videos May 2025; one guest video Dec 2025. Large archive. Research: KSL, May 2025: stepped back over unwanted attention on his family, to help his son's channel Outdoor Tom. Plugged In review, 2023: generally clean family fun. Screenwise, Oct 2026 rates 6+; supervise fire-starting. Express Tribune, Dec 2025.",
+  "last_reviewed": "2026-12-11"
+}

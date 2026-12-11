@@ -32,6 +32,16 @@
       }
     },
     {
+      "id": "outdoors",
+      "name": "Outdoors",
+      "blurb": "Camping, cabins and skills for the wild.",
+      "challenge": "Find three different leaves outside. Can you work out which tree each came from?",
+      "icon": {
+        "path": "M2 20l6-10 4 6 3-4 7 8zM17 3a2 2 0 1 1 0 4 2 2 0 0 1 0-4z",
+        "tint": "#E3EEE6"
+      }
+    },
+    {
       "id": "how-things-work",
       "name": "How Things Work",
       "blurb": "The hidden machinery of everyday stuff.",

@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCpnuadQ_w3r6f4Q_NRlqd-w",
+  "source": "youtube",
+  "name": "Kraig Adams",
+  "rooms": [
+    "outdoors"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. No age rating found yet. Why kids like it: Calm solo hiking films around the world, with little talking. Watch for: No content review found. Research: Found in search results only; no review read yet. Light on words, which suits struggling readers.",
+  "last_reviewed": "2026-12-11"
+}

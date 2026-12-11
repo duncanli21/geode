@@ -5,6 +5,7 @@ fixed spec; when a decision here differs from it, this log wins.
 
 | Date | Decision | Notes |
 | --- | --- | --- |
+| 2026-12-11 | An **Outdoors** room | Camping, cabins, hiking and wilderness skills. Primitive Technology moved here from Engineering. New rooms turn on by themselves on tablets set up earlier; a room a parent turned off stays off. |
 | 2026-12-11 | The project is named **Geode** | Replaces the working names "Kids Video" and "Curio". The GitHub repo is to be renamed `geode` by the owner. |
 | 2026-12-11 | Sponsor segments are skipped by default | Only creators' own sponsor reads listed in the catalog. YouTube's ads are never blocked or hidden. Parents can turn it off. |
 | 2026-12-11 | Colour themes for fun: Calm, Ocean, Sunset, Galaxy | Kids pick from the home screen; parents can choose for them and hide the button. All available from the start; never earned or unlocked. |

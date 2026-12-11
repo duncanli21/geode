@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCiLW00N3_Qe5yazpDk8xxjA",
+  "source": "youtube",
+  "name": "Outdoor Tom",
+  "rooms": [
+    "outdoors"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Starter list suggests 10+. Why kids like it: Luke Nichols' son's camping, fishing and survival builds, often with Luke. Watch for: Expect the same as Outdoor Boys: fishing and game, tools and fire. Activity (Dec 2026): Posting regularly as of Nov 2025. Research: News roundup, Nov 2025: about 1.6 million subscribers. A thin source; confirm in creator review. The @OutdoorTom handle belongs to an unrelated account; this is @outdoortom9675 (2.3M subscribers). Confirm it.",
+  "last_reviewed": "2026-12-11"
+}

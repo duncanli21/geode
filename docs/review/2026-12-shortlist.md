@@ -28,9 +28,6 @@ Recommendations: **ok** means nothing in the title or description is a concern; 
 | ok | [How groundwater flows around buildings](https://www.youtube.com/watch?v=bY1E2IkvQ3k) (14 min, 10+, calm) | Practical Engineering |  |
 | ok | [How sinkholes form](https://www.youtube.com/watch?v=e-DVIQPqS8E) (6 min, 10+, calm) | Practical Engineering |  |
 | ok | [The hidden engineering of landfills](https://www.youtube.com/watch?v=HRx_dZawN44) (17 min, 10+, calm) | Practical Engineering |  |
-| ok | [Building a hut with a tiled roof](https://www.youtube.com/watch?v=P73REgj-3UE) (14 min, 10+, calm) | Primitive Technology | No talking. |
-| ok | [Making a pump drill by hand](https://www.youtube.com/watch?v=ZEl-Y1NvBVI) (8 min, 10+, calm) | Primitive Technology | No talking. |
-| ok | [Making a bow and arrow by hand](https://www.youtube.com/watch?v=SLoukoBs8TE) (5 min, 10+, calm) | Primitive Technology | Kids may want to copy it. |
 | ok | [The engineering of the SR-71 Blackbird](https://www.youtube.com/watch?v=3hYSnyVLmGE) (18 min, 12+, calm) | Real Engineering | A spy plane, but the video is about speed and heat. |
 | ok | [Floating weightless for 7 minutes](https://www.youtube.com/watch?v=u9pkjHWAZLs) (6 min, 12+, lively) | Simone Giertz |  |
 | ok | [A coffee table made of 20,000 matches](https://www.youtube.com/watch?v=DCTNlh-3hKw) (14 min, 12+, lively) | Simone Giertz | Check for swearing. |
@@ -112,6 +109,9 @@ Recommendations: **ok** means nothing in the title or description is a concern; 
 | ok | [Ranking lizards like game characters](https://www.youtube.com/watch?v=cPZP-yC6j70) (14 min, 10+, lively) | TierZoo | Predator and prey footage. |
 | ok | [Are humans the strongest animal?](https://www.youtube.com/watch?v=ImYu9dJM4kQ) (8 min, 10+, lively) | TierZoo |  |
 | ok | [Are scorpions overpowered?](https://www.youtube.com/watch?v=uiHlmppdbbg) (9 min, 10+, lively) | TierZoo |  |
+| ok | [Inside an underwater science lab](https://www.youtube.com/watch?v=v3qqO8yQswg) (4 min, 10+, calm) | Jonathan Bird's Blue World |  |
+| ok | [Swimming with bull sharks](https://www.youtube.com/watch?v=vrkkQO9zVfA) (14 min, 10+, lively) | Jonathan Bird's Blue World | Sharks up close; framed as science, not danger. |
+| ok | [Snakes that live in the sea](https://www.youtube.com/watch?v=8eTtciy0fok) (7 min, 10+, calm) | Jonathan Bird's Blue World |  |
 | **skip** | [Stung by a velvet ant](https://www.youtube.com/watch?v=EF-oSVCCqzU) (15 min, 12+, intense) | Brave Wilderness | Deliberate painful sting; exactly the stunt the research notes warn kids might copy. |
 | **skip** | [Digging for bloodworms](https://www.youtube.com/watch?v=o7aM5gU8mFY) (19 min, 12+, lively) | Brave Wilderness | Deliberate bite on camera, shouty clickbait style. |
 | **skip** | [A fall into a cactus](https://www.youtube.com/watch?v=dJzTse9Dsaw) (8 min, 12+, intense) | Brave Wilderness | Injury as entertainment. |
@@ -119,6 +119,32 @@ Recommendations: **ok** means nothing in the title or description is a concern; 
 | **skip** | [The Vajont dam disaster](https://www.youtube.com/watch?v=lkGnnc8Ezlk) (4 min, 10+, calm) | Smithsonian Channel | A disaster with many deaths; better for an older room later. |
 | **skip** | [Catching the coyote that took the chickens](https://www.youtube.com/watch?v=y0LhEdB5aFo) (11 min, 10+, lively) | The Urban Rescue Ranch | Chickens killed and hand-catching a wild animal; says 'do not attempt'. |
 | **skip** | [Catching a coyote by hand](https://www.youtube.com/watch?v=w2zH2pOWZaE) (11 min, 10+, lively) | The Urban Rescue Ranch | Hand-catching a wild animal; says 'do not attempt'. |
+
+## Outdoors
+
+| | Video | Channel | Note |
+| --- | --- | --- | --- |
+| ok | [Building a hut with a tiled roof](https://www.youtube.com/watch?v=P73REgj-3UE) (14 min, 10+, calm) | Primitive Technology | No talking. |
+| ok | [Making a pump drill by hand](https://www.youtube.com/watch?v=ZEl-Y1NvBVI) (8 min, 10+, calm) | Primitive Technology | No talking. |
+| ok | [Making a bow and arrow by hand](https://www.youtube.com/watch?v=SLoukoBs8TE) (5 min, 10+, calm) | Primitive Technology | Kids may want to copy it. |
+| ok | [Crabbing and fishing in Alaska](https://www.youtube.com/watch?v=Ae2CojnvNwg) (19 min, 10+, lively) | Outdoor Tom | Fish are caught, cleaned and eaten. |
+| ok | [Three days fishing from the shore](https://www.youtube.com/watch?v=AvZPW4N12D0) (18 min, 10+, lively) | Outdoor Tom | Fish are caught, cleaned and eaten. |
+| ok | [Sledding and camping in the mountains](https://www.youtube.com/watch?v=tHLsiHvOPto) (13 min, 10+, lively) | Outdoor Tom |  |
+| ok | [One person builds a log cabin](https://www.youtube.com/watch?v=WmYCUljsrDg) (4 min, 10+, calm) | My Self Reliance | No talking. |
+| ok | [Building a log sauna by hand](https://www.youtube.com/watch?v=wtw9fjrgtDM) (4 min, 10+, calm) | My Self Reliance | No talking. |
+| ok | [How an igloo keeps you warm](https://www.youtube.com/watch?v=E_GVQDQjbUw) (5 min, 10+, calm) | MyLifeOutdoors |  |
+| ok | [Why more layers can make you colder](https://www.youtube.com/watch?v=-Ogv5_xT6S4) (8 min, 10+, calm) | MyLifeOutdoors |  |
+| ok | [Building a log cabin in Alaska](https://www.youtube.com/watch?v=GzVqEL3-ZU4) (7 min, 10+, calm) | Girl in the Woods |  |
+| ok | [Putting in an outdoor shower](https://www.youtube.com/watch?v=9LMO8T0MeRY) (7 min, 10+, calm) | Girl in the Woods |  |
+| ok | [Putting in a water well by hand](https://www.youtube.com/watch?v=wdMmaWIC1tU) (17 min, 10+, calm) | Girl in the Woods |  |
+| ok | [A 60-mile hike alone in Iceland](https://www.youtube.com/watch?v=6A5HY7hDeQA) (13 min, 10+, calm) | Kraig Adams | Little talking. |
+| ok | [Hiking alone in Nepal](https://www.youtube.com/watch?v=iMvgjOhdAl8) (14 min, 10+, calm) | Kraig Adams | Little talking. |
+| ok | [Hiking alone in Kyrgyzstan](https://www.youtube.com/watch?v=LbTJan-zHjw) (17 min, 10+, calm) | Kraig Adams | Little talking. |
+| **skip** | [A Nerf battle in a giant block fort](https://www.youtube.com/watch?v=138djJZRkdY) (10 min, 10+, intense) | Outdoor Boys | Not outdoors; a fast, shouty toy-gun battle. |
+| **skip** | [A huge Nerf battle](https://www.youtube.com/watch?v=ELmtrn0krCU) (6 min, 10+, intense) | Outdoor Boys | Not outdoors; a fast toy-gun battle. |
+| **skip** | [Camping with no gear and hunting dinner](https://www.youtube.com/watch?v=XJ8cjTOasxA) (19 min, 10+, lively) | Outdoor Boys | Hunting and cleaning an animal; better to pick his calmer camping videos by hand. |
+| **skip** | [Christmas at a cabin in the woods](https://www.youtube.com/watch?v=Qb7dPpDDgq8) (11 min, 10+, calm) | My Self Reliance | A holiday family vlog rather than outdoor skills. |
+| **skip** | [How to sleep well outdoors](https://www.youtube.com/watch?v=aPxddfPf5UQ) (6 min, 10+, calm) | MyLifeOutdoors | Mostly a gear roundup with shopping links. |
 
 ## History
 

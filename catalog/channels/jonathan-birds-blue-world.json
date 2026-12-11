@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/channel.schema.json",
+  "id": "yt:UCFH-Qa1s6rQRTrQjFg8N84Q",
+  "source": "youtube",
+  "name": "Jonathan Bird's Blue World",
+  "rooms": [
+    "animals"
+  ],
+  "age_band": "10-11",
+  "trust_tier": "probation",
+  "review_notes": "NOT REVIEWED YET. Starter list suggests 10+. Why kids like it: Underwater adventures with sharks, whales and reefs. Watch for: Few concerns found. Activity (Dec 2026): Running since 2008; current season unconfirmed. Research: Wikipedia: Emmy-winning public TV series with standards-aligned lesson plans. Channel is @blueworldtv.",
+  "last_reviewed": "2026-12-11"
+}

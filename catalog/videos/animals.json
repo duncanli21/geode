@@ -467,6 +467,69 @@
         "add-video-tool"
       ],
       "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:v3qqO8yQswg",
+      "source": "youtube",
+      "channel": "yt:UCFH-Qa1s6rQRTrQjFg8N84Q",
+      "title": "Inside an underwater science lab",
+      "summary": "A tour of Aquarius, a lab on the sea floor off Florida where scientists live for days.",
+      "duration_s": 286,
+      "rooms": [
+        "animals"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:vrkkQO9zVfA",
+      "source": "youtube",
+      "channel": "yt:UCFH-Qa1s6rQRTrQjFg8N84Q",
+      "title": "Swimming with bull sharks",
+      "summary": "Jonathan dives with bull sharks in Mexico, wearing a chain-mail suit to learn how they behave.",
+      "duration_s": 854,
+      "rooms": [
+        "animals"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "lively",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
+    },
+    {
+      "id": "yt:8eTtciy0fok",
+      "source": "youtube",
+      "channel": "yt:UCFH-Qa1s6rQRTrQjFg8N84Q",
+      "title": "Snakes that live in the sea",
+      "summary": "Sea snakes in Australia and the Philippines, and how they breathe and hunt underwater.",
+      "duration_s": 448,
+      "rooms": [
+        "animals"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [],
+      "made_for_kids": false,
+      "decision": "pending",
+      "decided_by": [
+        "add-video-tool"
+      ],
+      "decided_at": "2026-12-11"
     }
   ]
 }
