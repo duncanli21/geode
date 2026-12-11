@@ -185,7 +185,7 @@
         "10-11",
         "12-14"
       ],
-      "onByDefault": false,
+      "onByDefault": true,
       "icon": {
         "path": "M2 7h11v9H2zM13 10h4l3 3v3h-7M6 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM17 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4z",
         "tint": "#E2E8EE"
@@ -293,7 +293,7 @@
         "10-11",
         "12-14"
       ],
-      "onByDefault": false,
+      "onByDefault": true,
       "icon": {
         "path": "M10 4a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM14.5 14.5L20 20",
         "tint": "#E6E4EF"
@@ -311,7 +311,7 @@
         "10-11",
         "12-14"
       ],
-      "onByDefault": false,
+      "onByDefault": true,
       "icon": {
         "path": "M7 7l10 10M5 9a2 2 0 1 1 2-4 2 2 0 1 1 4 2M19 15a2 2 0 1 1-2 4 2 2 0 1 1-4-2",
         "tint": "#EFE8DC"

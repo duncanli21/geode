@@ -99,13 +99,13 @@ describe('which rooms a kid sees', () => {
     expect(visibleRooms(deepOnly, { ...kid, depth: 'intro-curious' })).toEqual([]);
   });
 
-  it('never shows more than 9 rooms', () => {
-    const ids = Array.from({ length: 12 }, (_, i) => `r${i}`);
+  it('never shows more than 12 rooms', () => {
+    const ids = Array.from({ length: 15 }, (_, i) => `r${i}`);
     const big: Catalog = { ...c, rooms: ids.map((id) => room(id)), videos: ids.flatMap((id) => many(id, 8)) };
     expect(visibleRooms(big, { ...kid, rooms: ids })).toHaveLength(MAX_ROOMS_ON);
   });
 
-  it('starts each age band with its default rooms, at most 9', () => {
+  it('starts each age band with its default rooms, at most 12', () => {
     expect(defaultRoomsFor(c, '10-11')).toEqual(['full', 'thin']);
     expect(defaultRoomsFor(c, '12-14')).toEqual(['full', 'thin', 'older']);
   });

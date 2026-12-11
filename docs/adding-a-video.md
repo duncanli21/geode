@@ -229,7 +229,7 @@ change. Each room has a name, a one-line `blurb` (read aloud to kids), a few off
 `challenges`, the `ageBands` it suits, whether it is `onByDefault`, and an icon drawn as an SVG path
 on a 24×24 grid with a soft `tint`.
 
-- Parents turn on up to 9 rooms. A new tablet starts with the `onByDefault` rooms for its age band.
+- Parents turn on up to 12 rooms. A new tablet starts with the `onByDefault` rooms for its age band.
 - A room stays hidden from a kid until it has 8 videos they could watch (their age, depth and
   games settings count). Set `minItemsToShow` to change that for one room.
 

@@ -5,7 +5,7 @@ import { RoomIcon } from './RoomIcon';
 type Filters = Pick<Settings, 'ageBand' | 'depth' | 'games'>;
 
 /**
- * The parent's list of rooms for one age band. Up to 9 can be on. Rooms without enough videos yet
+ * The parent's list of rooms for one age band. Up to MAX_ROOMS_ON can be on. Rooms without enough videos yet
  * can still be turned on; they stay hidden from the kid until they fill up.
  */
 export function RoomPicker({ filters, rooms, onChange }: { filters: Filters; rooms: string[]; onChange: (rooms: string[]) => void }) {

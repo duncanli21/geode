@@ -15,7 +15,7 @@ export const SOURCE_URL = 'https://github.com/duncanli21/geode';
  * 4: the default colours changed from Calm to Geode, so tablets still on Calm move to Geode once.
  * 5: the long watch setting was added, off (sanitizeSettings fills it in for older settings).
  */
-export const SETTINGS_VERSION = 5;
+export const SETTINGS_VERSION = 6;
 
 /** The colour theme a new tablet starts with: the Geode brand colours (docs/brand.md). */
 export const DEFAULT_PALETTE: PaletteId = 'geode';
@@ -23,10 +23,14 @@ export const DEFAULT_PALETTE: PaletteId = 'geode';
 /** The rooms the app had before settings remembered them (version 3). */
 const ROOMS_BEFORE_V3 = ['engineering', 'space', 'animals', 'how-things-work', 'history', 'game-design'];
 
+/** Rooms that were already in the catalog but only started on by default in version 6, once they had enough videos. */
+const ROOMS_ON_SINCE_V6 = ['vehicles-and-machines', 'mysteries-and-puzzles', 'dinosaurs-and-deep-time'];
+
 /**
  * Brings settings saved by an older version up to date. `defaults.rooms` is the starting set of
  * rooms for the kid's age band and `defaults.knownRooms` every room there is. A starting-set room
- * added since the settings were saved turns on, while fewer than 9 rooms are on.
+ * added since the settings were saved turns on, while fewer than MAX_ROOMS_ON rooms are on. So do
+ * the rooms that joined the starting set in version 6.
  */
 export function upgradeSettings<T extends Partial<Settings>>(saved: T, defaults: Omit<Settings, 'pinHash' | 'pinSalt' | 'ageBand'>): T & typeof defaults {
   // Fix anything broken first, so a bad saved value can never crash the app.
@@ -40,7 +44,8 @@ export function upgradeSettings<T extends Partial<Settings>>(saved: T, defaults:
   const known = new Set(Array.isArray(saved.knownRooms) ? merged.knownRooms : ROOMS_BEFORE_V3);
   const rooms = [...merged.rooms];
   for (const r of defaults.rooms) {
-    if (!known.has(r) && !rooms.includes(r) && rooms.length < MAX_ROOMS_ON) rooms.push(r);
+    const newlyOn = from < 6 && ROOMS_ON_SINCE_V6.includes(r);
+    if ((!known.has(r) || newlyOn) && !rooms.includes(r) && rooms.length < MAX_ROOMS_ON) rooms.push(r);
   }
   merged.rooms = rooms;
   merged.knownRooms = [...defaults.knownRooms];

@@ -32,7 +32,7 @@ describe('upgrading saved settings', () => {
     const up = upgradeSettings({ ...old, settingsVersion: 4 }, d);
     expect(up.longWatch).toBe('off');
     expect(up.settingsVersion).toBe(SETTINGS_VERSION);
-    expect(SETTINGS_VERSION).toBe(5);
+    expect(SETTINGS_VERSION).toBe(6);
     // A parent's choice sticks after that.
     expect(upgradeSettings({ ...up, longWatch: 'weekends' }, d).longWatch).toBe('weekends');
   });
@@ -48,6 +48,17 @@ describe('upgrading saved settings', () => {
     expect(upgradeSettings({ ...up, rooms: ['space'] }, now).rooms).toEqual(['space']);
   });
 
+  it('turns on Vehicles, Mysteries and Dinosaurs once for tablets set up before version 6', () => {
+    const all = ['space', 'history', 'vehicles-and-machines', 'mysteries-and-puzzles', 'dinosaurs-and-deep-time', 'music'];
+    // Version 5: the three rooms were known but off by default.
+    const saved = { ...defaultSettings(['space', 'history'], [], all), settingsVersion: 5 };
+    const now = defaultSettings(['space', 'history', 'vehicles-and-machines', 'mysteries-and-puzzles', 'dinosaurs-and-deep-time'], [], all);
+    const up = upgradeSettings(saved, now);
+    expect(up.rooms).toEqual(['space', 'history', 'vehicles-and-machines', 'mysteries-and-puzzles', 'dinosaurs-and-deep-time']);
+    // A parent who turns one off afterwards keeps it off.
+    expect(upgradeSettings({ ...up, rooms: ['space', 'history'] }, now).rooms).toEqual(['space', 'history']);
+  });
+
   it('treats settings from before version 3 as knowing the original six rooms', () => {
     const six = ['engineering', 'space', 'animals', 'how-things-work', 'history', 'game-design'];
     const { knownRooms: _k, settingsVersion: _v, ...old } = defaultSettings(six, []);
@@ -57,11 +68,11 @@ describe('upgrading saved settings', () => {
 });
 
 describe('upgrading saved settings with a full set of rooms', () => {
-  it('does not turn on a new room when 9 are already on', () => {
-    const nine = Array.from({ length: 9 }, (_, i) => `r${i}`);
-    const saved = defaultSettings(nine, []);
-    const up = upgradeSettings(saved, defaultSettings([...nine, 'new'], [], [...nine, 'new']));
-    expect(up.rooms).toEqual(nine);
+  it('does not turn on a new room when 12 are already on', () => {
+    const full = Array.from({ length: 12 }, (_, i) => `r${i}`);
+    const saved = defaultSettings(full, []);
+    const up = upgradeSettings(saved, defaultSettings([...full, 'new'], [], [...full, 'new']));
+    expect(up.rooms).toEqual(full);
     expect(up.knownRooms).toContain('new');
   });
 });

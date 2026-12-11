@@ -152,19 +152,19 @@ test('closing the app on the done screen still counts the session once', async (
   await expect(page.getByText('1 session left today', { exact: true })).toBeVisible();
 });
 
-test('setup starts with 9 rooms on and won\'t let a parent pick a tenth', async ({ page }) => {
+test('setup starts with 12 rooms on and won\'t let a parent pick a thirteenth', async ({ page }) => {
   await page.goto('/');
   await typePin(page, '1357');
   await expect(page.getByText('Type the same PIN again')).toBeVisible();
   await typePin(page, '1357');
   await page.getByRole('button', { name: '10 to 11' }).click();
-  await expect(page.getByText('9 of 9 on.')).toBeVisible();
-  const vehicles = page.getByRole('checkbox', { name: /Vehicles and Machines/ });
-  await expect(vehicles).not.toBeChecked();
-  await expect(vehicles).toBeDisabled();
+  await expect(page.getByText('12 of 12 on.')).toBeVisible();
+  const music = page.getByRole('checkbox', { name: /Music/ });
+  await expect(music).not.toBeChecked();
+  await expect(music).toBeDisabled();
   // Turning one off frees a slot.
   await page.getByRole('checkbox', { name: /Life Skills/ }).uncheck();
-  await expect(vehicles).toBeEnabled();
+  await expect(music).toBeEnabled();
 });
 
 test('watched videos move to the end of the room, show on the Watched shelf, and parents can clear them', async ({ page }) => {

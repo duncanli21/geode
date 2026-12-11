@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { APP_NAME, defaultRoomsFor, defaultSettings, type AgeBand, type Settings } from '@geode/shared';
+import { APP_NAME, defaultRoomsFor, MAX_ROOMS_ON, defaultSettings, type AgeBand, type Settings } from '@geode/shared';
 import { allRoomIds, catalog, defaultGames } from '../catalog';
 import { Logo } from '../components/Logo';
 import { NewPinFlow } from '../components/NewPinFlow';
@@ -73,7 +73,7 @@ export function Setup({ onDone, onGuide }: { onDone: (s: Settings) => void; onGu
       {header}
       <div className="col gap-8">
         <h1>Pick the rooms</h1>
-        <p className="muted">Topics your kid can choose from, up to 9. A starting set is on. Rooms with only a few videos stay hidden from your kid until they fill up.</p>
+        <p className="muted">Topics your kid can choose from, up to {MAX_ROOMS_ON}. A starting set is on. Rooms with only a few videos stay hidden from your kid until they fill up.</p>
       </div>
       <div className="section">
         {ageBand ? <RoomPicker filters={{ ageBand, depth: 'all', games: defaultGames }} rooms={rooms} onChange={setRooms} /> : null}

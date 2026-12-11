@@ -7,7 +7,7 @@ const AGE_FITS_FOR_BAND: Record<AgeBand, AgeFit[]> = {
 };
 
 /** A kid never sees more than this many rooms, so parents choose which are on. */
-export const MAX_ROOMS_ON = 9;
+export const MAX_ROOMS_ON = 12;
 
 /** A room with fewer videos than this, for this kid, stays hidden so kids never open an empty room. */
 export const MIN_ITEMS_TO_SHOW = 8;
@@ -29,7 +29,7 @@ export function roomIsReady(catalog: Catalog, settings: Omit<KidFilters, 'rooms'
   return roomItemCount(catalog, settings, room.id) >= (room.minItemsToShow ?? MIN_ITEMS_TO_SHOW);
 }
 
-/** Rooms a kid sees: turned on, meant for their age, and with enough videos. In catalog order, at most 9. */
+/** Rooms a kid sees: turned on, meant for their age, and with enough videos. In catalog order, at most MAX_ROOMS_ON. */
 export function visibleRooms(catalog: Catalog, settings: KidFilters): Room[] {
   return catalog.rooms
     .filter((r) => settings.rooms.includes(r.id) && roomSuits(r, settings.ageBand) && roomIsReady(catalog, settings, r))

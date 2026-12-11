@@ -55,9 +55,6 @@ December 2026.
 
 ### Videos
 - **Mark watched videos in the catalog,** so the app can tell watched videos from approved ones.
-- **Turn on the rooms that are now full.** Vehicles and Machines, Mysteries and Puzzles, and
-  Dinosaurs and Deep Time are off by default but now have well over 8 videos each. Decide whether
-  they should be on for every kid.
 
 ## Later
 
