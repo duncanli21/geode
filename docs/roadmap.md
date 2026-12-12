@@ -52,6 +52,13 @@ December 2026.
 ### Privacy and YouTube's terms
 - **Thumbnails.** Choose between loading them from YouTube's image server and using local stills
   that don't contact YouTube.
+- **A YouTube Premium option for parents.** A parent-only setting, off by default, for families who
+  pay for YouTube Premium, so videos play without ads. Geode's player uses YouTube's privacy-enhanced
+  domain (youtube-nocookie.com), which may not recognise a Premium sign-in, so the setting would switch
+  the player to youtube.com and explain how to sign in to YouTube in the device's browser. Geode would
+  never see the account or the password; YouTube handles the sign-in. First check that Premium really
+  removes ads in an embedded player, and spell out the privacy trade-off for parents: with the setting
+  on, YouTube can link what's watched in Geode to that Google account.
 - **Refresh catalog data.** Set how often YouTube data in the catalog gets refreshed, to stay within
   YouTube's limits on keeping API data.
 
