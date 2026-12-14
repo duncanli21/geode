@@ -5,6 +5,7 @@
  */
 import type { Channel, VideoEntry } from '@geode/shared';
 import { draftParts } from './part-drafts';
+import type { ApiVideo } from './youtube-api';
 
 const ID = /^[A-Za-z0-9_-]{11}$/;
 
@@ -45,28 +46,6 @@ export function parseIsoDuration(iso: string): number | null {
   if (!m || iso === 'P' || iso.endsWith('T')) return null;
   const [d, h, min, s] = m.slice(1).map((x) => Number(x ?? 0)) as [number, number, number, number];
   return ((d * 24 + h) * 60 + min) * 60 + s;
-}
-
-/** The parts of a videos.list item the tool asks for. */
-export interface ApiVideo {
-  id: string;
-  snippet?: {
-    title?: string;
-    channelId?: string;
-    channelTitle?: string;
-    liveBroadcastContent?: string;
-    /** Read for the creator's chapter list, when the video needs parts. */
-    description?: string;
-  };
-  contentDetails?: {
-    duration?: string;
-    contentRating?: { ytRating?: string };
-    regionRestriction?: { allowed?: string[]; blocked?: string[] };
-  };
-  status?: { privacyStatus?: string; embeddable?: boolean; madeForKids?: boolean };
-  liveStreamingDetails?: object;
-  /** Asked for by the shortlist tool, to put the most-watched videos first. */
-  statistics?: { viewCount?: string };
 }
 
 export interface VideoCheck {
