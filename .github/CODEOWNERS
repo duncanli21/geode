@@ -1,0 +1,41 @@
+# Who must review changes to Geode.
+#
+# A person approves every video in the catalog, and the ground rules in CONTRIBUTING.md are promises a
+# pull request can't change. This file makes sure the owner is asked to review both.
+#
+# It only blocks merging into main once "Require review from Code Owners" is turned on in the branch
+# protection settings for main. Until then GitHub just requests the review.
+#
+# The last pattern that matches a file wins. A leading / means the path starts at the repo root.
+
+# Everything, by default.
+*                                   @duncanli21
+
+# The catalog: every video and channel decision, the rooms, the schemas and the catalog license.
+/catalog/                           @duncanli21
+
+# CI, deploy, issue forms, the pull request template and this file.
+/.github/                           @duncanli21
+
+# The documents that state the project's promises and decisions.
+/README.md                          @duncanli21
+/CONTRIBUTING.md                    @duncanli21
+/SECURITY.md                        @duncanli21
+/CODE_OF_CONDUCT.md                 @duncanli21
+/LICENSE                            @duncanli21
+/docs/decisions.md                  @duncanli21
+/docs/how-videos-are-chosen.md      @duncanli21
+/docs/transcript-review.md          @duncanli21
+
+# The code that keeps unapproved videos and reviewers' notes off tablets, and the catalog checks.
+/apps/web/vite.config.ts            @duncanli21
+/apps/web/src/catalog.ts            @duncanli21
+/packages/shared/src/catalog.ts     @duncanli21
+/packages/shared/src/catalog-checks.ts @duncanli21
+/packages/shared/scripts/validate-catalog.ts @duncanli21
+
+# The parent PIN, session limits and quiet hours, and their defaults.
+/packages/shared/src/pin.ts         @duncanli21
+/packages/shared/src/session.ts     @duncanli21
+/packages/shared/src/time.ts        @duncanli21
+/packages/shared/src/defaults.ts    @duncanli21
