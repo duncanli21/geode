@@ -4,26 +4,41 @@ import { defineConfig, loadEnv, type Plugin } from 'vite';
 import react from '@vitejs/plugin-react';
 import { VitePWA } from 'vite-plugin-pwa';
 // Not '@geode/shared': Vite bundles this file but leaves package imports for Node to load, and
-// Node can't follow the package's extensionless .ts imports, so the file is imported by path.
+// Node can't follow the package's extensionless .ts imports, so these files are imported by path.
 import { APP_NAME } from '../../packages/shared/src/defaults';
+import { shippedCatalog, type CatalogFiles } from '../../packages/shared/src/shipped-catalog';
 import { allPalettesCss, DEFAULT_PALETTE_ENTRY } from './src/theme/palettes';
 import brand from './src/theme/brand/colors.json';
 
 const catalogDir = fileURLToPath(new URL('../../catalog/', import.meta.url));
 
-// Fields that only matter to the people reviewing videos and channels. The app never shows them,
-// so they are left out of what gets sent to tablets.
-const REVIEW_ONLY_FIELDS = ['$schema', 'decided_by', 'decided_at', 'reviews', 'review_notes', 'last_reviewed'];
-
 const readJson = (file: string) => JSON.parse(readFileSync(file, 'utf8')) as Record<string, unknown>;
-const withoutReviewFields = (entry: Record<string, unknown>) =>
-  Object.fromEntries(Object.entries(entry).filter(([key]) => !REVIEW_ONLY_FIELDS.includes(key)));
+
+/**
+ * Reads the catalog files. rooms.json always comes from catalog/; channels and videos come from
+ * `base` (catalog/ or catalog/samples/). `watch` is told every file read, so a change rebuilds.
+ */
+function readCatalogFiles(base: string, watch: (file: string) => void): CatalogFiles {
+  // Reads every .json file in a folder, in name order.
+  const readFolder = (folder: string) =>
+    readdirSync(base + folder)
+      .filter((f) => f.endsWith('.json'))
+      .sort()
+      .map((f) => {
+        watch(base + folder + f);
+        return readJson(base + folder + f);
+      });
+  watch(catalogDir + 'rooms.json');
+  const rooms = readJson(catalogDir + 'rooms.json') as unknown as CatalogFiles['rooms'];
+  return { rooms, channels: readFolder('channels/'), videoFiles: readFolder('videos/') };
+}
 
 /**
  * Builds the catalog the app ships with, as a module the app imports as 'virtual:geode-catalog'
- * (see src/catalog.ts). Only approved videos go in, and review-only fields are taken out, so
- * pending videos and reviewers' notes never reach a tablet. The app still checks each video's
- * decision when it shows it, as a second safety net.
+ * (see src/catalog.ts). What goes in is decided by shippedCatalog in
+ * packages/shared/src/shipped-catalog.ts, which has unit tests: only approved videos, with
+ * review-only fields taken out, so pending videos and reviewers' notes never reach a tablet. The
+ * app still checks each video's decision when it shows it, as a second safety net.
  *
  * useSamples: use catalog/samples (placeholder videos for the browser tests) instead.
  */
@@ -35,24 +50,8 @@ function approvedCatalog(useSamples: boolean): Plugin {
     load(source) {
       if (source !== '\0' + id) return;
       const base = useSamples ? `${catalogDir}samples/` : catalogDir;
-      // Reads every .json file in a folder, in name order, and rebuilds when one changes.
-      const readFolder = (folder: string) =>
-        readdirSync(base + folder)
-          .filter((f) => f.endsWith('.json'))
-          .sort()
-          .map((f) => {
-            this.addWatchFile(base + folder + f);
-            return readJson(base + folder + f);
-          });
-      this.addWatchFile(catalogDir + 'rooms.json');
-      const roomsFile = readJson(catalogDir + 'rooms.json');
-      const channels = readFolder('channels/').map(withoutReviewFields);
-      const videos = readFolder('videos/')
-        .flatMap((f) => f.videos as Record<string, unknown>[])
-        .filter((v) => v.decision === 'approved')
-        .map(withoutReviewFields);
-      const catalog = { rooms: roomsFile.rooms, games: roomsFile.games, channels, videos };
-      return `export default ${JSON.stringify(catalog)};`;
+      const files = readCatalogFiles(base, (file) => this.addWatchFile(file));
+      return `export default ${JSON.stringify(shippedCatalog(files))};`;
     },
   };
 }
