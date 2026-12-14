@@ -3,6 +3,8 @@ import { fileURLToPath } from 'node:url';
 import { defineConfig, loadEnv, type Plugin } from 'vite';
 import react from '@vitejs/plugin-react';
 import { VitePWA } from 'vite-plugin-pwa';
+// Not '@geode/shared': Vite bundles this file but leaves package imports for Node to load, and
+// Node can't follow the package's extensionless .ts imports, so the file is imported by path.
 import { APP_NAME } from '../../packages/shared/src/defaults';
 import { allPalettesCss, DEFAULT_PALETTE_ENTRY } from './src/palettes';
 import brand from './src/brand/colors.json';
