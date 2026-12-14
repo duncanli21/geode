@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { defaultSettings, sanitizeSettings, upgradeSettings, SETTINGS_VERSION } from './defaults';
+import { defaultSettings, sanitizeSettings, upgradeSettings, SETTINGS_VERSION } from './settings';
 import { formatClock, isQuietTime, isValidClock, readClock } from './time';
 import { availability } from './session';
 import type { Settings } from './types';

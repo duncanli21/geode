@@ -1,7 +1,8 @@
 // Everything the app (and the tests) share. Catalog tooling that only runs in Node
 // (adding videos, checking the catalog) is its own package, packages/catalog-tools.
 export * from './types';
-export * from './defaults';
+export * from './constants';
+export * from './settings';
 export * from './time';
 export * from './catalog';
 export * from './session';
