@@ -69,10 +69,11 @@ session instead of this script ([how videos are chosen](how-videos-are-chosen.md
 - a transcript the creator published themselves (say, on their website), if you saved it as a
   text file and pass it with `--transcript`
 
-**What it can't see.** It never watches the video. We can't get YouTube's captions (YouTube only
-serves them to the video's owner), and downloading audio or scraping captions would break
-YouTube's terms. So it can't detect swearing, what's on screen, or anything the creator didn't
-describe. Every report says so.
+**What it can't see.** It never watches the video, and YouTube's API only gives captions to the
+video's owner. So it can't detect swearing, what's on screen, or anything the creator didn't
+describe. Every report says so. That's what the [transcript review](transcript-review.md) is for:
+it reads captions and preview pictures on the owner's computer, and is the main check before a
+video is approved. Its tools aren't in the repo.
 
 **What you get.** A report in `docs/review/` with one table per room, like the
 [December shortlist review](review/2026-12-shortlist.md), and details for each video:

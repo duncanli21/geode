@@ -97,10 +97,10 @@ needed, big buttons under the player, and paused time not counting toward the se
 - Recorded voice lines, to replace the device's built-in speech. First decide who records them.
 
 ### Review pipeline
-- Run AI review drafts as part of the pipeline, once who pays is decided. The one-off
-  [transcript review](review/2026-12-transcript-review.md) read captions and preview frames
-  fetched with yt-dlp; whether new videos get the same review is an open question in the
-  decisions log.
+- Run the [transcript review](transcript-review.md) on every new video before approval, and keep
+  refining its rubric. Next: a bigger second-look sample of the videos it keeps, and consistent
+  calls on similar videos (such as the two tiger-cub videos).
+- Run the metadata-only AI drafts (`pnpm ai-review`) as a shortlist step, once who pays is decided.
 - Act on the transcript review's leftovers: the 6 videos left for a person to watch, and the 25
   it suggests moving to another room.
 - Make the [comment review](review/2026-12-comment-review.md) a repeatable tool, and run it on new

@@ -28,7 +28,8 @@ and descriptions, and the owner approved that whole set on trust in those channe
 the newer rooms, were drafted the same way as the first 108 and approved together. 31 draw-along
 lessons were checked with their descriptions and viewer comments and approved together. Then every
 approved video went through a transcript review: AI models read what each one says and looked at
-preview frames from it, and 84 were taken out.
+preview frames from it, and 84 were taken out. That
+[transcript review](docs/transcript-review.md) is now the main check for new videos too.
 [How videos are chosen](docs/how-videos-are-chosen.md) has the details. Watching each video is the
 next step, and [anyone can help](docs/adding-a-video.md#watching-an-approved-video).
 
@@ -55,8 +56,9 @@ next step, and [anyone can help](docs/adding-a-video.md#watching-an-approved-vid
   the catalog are skipped, and parents can turn that off.
 - Videos play in YouTube's privacy-enhanced embedded player. The room screen also loads video
   thumbnails from YouTube's image server (i.ytimg.com). YouTube is the only outside service Geode talks to.
-- The project hosts only a list of video IDs with notes about each one. It never downloads or
-  stores video.
+- The project hosts only a list of video IDs with notes about each one. The app never downloads or
+  stores video. To check videos, the [transcript review](docs/transcript-review.md) reads their
+  captions and preview pictures on the reviewer's own computer; none of that is published.
 
 ## Run it
 
@@ -115,8 +117,10 @@ A few promises the project keeps, whatever else changes:
 
 - No data collection: no analytics, tracking pixels, crash reporters or third-party SDKs beyond
   YouTube's player.
-- Follow YouTube's API terms: never block or hide YouTube ads, never download or re-host video, use the
-  official embedded player, show that the app uses YouTube's API and link Google's privacy policy.
+- Follow YouTube's terms in the app: never block, mute or hide YouTube ads, never download or re-host
+  video in the app, use the official embedded player, show that the app uses YouTube's API and link Google's privacy policy.
+- Review downloads stay private: the [transcript review](docs/transcript-review.md) reads captions
+  and preview pictures on the reviewer's own computer, and never commits or publishes them.
 - No engagement traps: no autoplay, countdowns, streaks, login rewards, random rewards, notifications or
   suggested videos.
 - The session always ends. Puzzles count within the session.

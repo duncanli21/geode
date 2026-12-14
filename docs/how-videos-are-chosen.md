@@ -8,8 +8,9 @@ Every video comes from a YouTube channel that a person chose, and every video wa
 person before it could show in the app. **None of them has been watched from start to finish for
 Geode yet.** Approvals were first made from each video's title and description, research on its
 channel and, for most videos, a first pass by an AI model. In December 2026 every approved video
-then went through a [transcript review](#transcript-review): AI models read what is said in it and
-looked at preview frames from it. Watching them is still the next step, and
+then went through a [transcript review](transcript-review.md): AI models read what is said in it and
+looked at preview frames from it, against a written rubric. That is now the main check before any
+new video is approved. Watching them is still the next step, and
 [anyone can help](adding-a-video.md#watching-an-approved-video).
 
 ## The batches so far (December 2026)
@@ -51,7 +52,8 @@ drama, or videos pitched at preschoolers or college students. Claude Opus checke
 a sample of the rest. 84 videos were rejected, 6 were left for a person to watch, and most of the
 others got new titles and summaries written from what the video says, corrected ratings, and
 sponsor segments to skip. Nobody watched the videos, and a brief shot between preview frames can
-still be missed.
+still be missed. [Transcript review](transcript-review.md) explains the process, what is and isn't
+kept, and the full rubric.
 
 ## What every video has passed
 
@@ -61,8 +63,9 @@ The app then never shows a video marked as intense, or one rated for older kids 
 
 ## What an AI first pass can and can't do
 
-This section is about the first passes from titles and descriptions. The transcript review above
-went further: it read what is said in each video and looked at frames from it.
+This section is about the first passes from titles and descriptions, which now only shortlist
+videos. The [transcript review](transcript-review.md) goes further: it reads what is said in each
+video and looks at frames from it.
 
 The AI reads only a video's title, description and tags (and a transcript the creator published,
 where there is one). It never watches the video. It can catch topics, sponsors named in the

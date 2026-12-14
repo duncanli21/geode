@@ -26,8 +26,11 @@ These are promises the project keeps, so a pull request can't change them:
 
 - **No data collection.** No analytics, accounts or trackers, and no ads of Geode's own. Settings and
   history stay on the device.
-- **Follow YouTube's API terms.** Use the official embedded player, never block or hide YouTube's
-  ads, never download or re-host video, and check Made for Kids before embedding.
+- **Follow YouTube's terms in the app.** Use the official embedded player, never block, mute or hide
+  YouTube's ads, never download or re-host video in the app, and check Made for Kids before embedding.
+- **Review downloads stay private.** The [transcript review](docs/transcript-review.md) reads
+  captions and preview pictures on the reviewer's own computer. They are never committed or
+  published, and the tools that fetch them stay out of the repo and out of CI.
 - **No engagement traps.** No autoplay, endless feeds, streaks or rewards for watching more.
   Sessions always end.
 - **Kid screens work without reading** and pass the accessibility tests in light and dark mode.

@@ -34,7 +34,7 @@ export function About({ onBack }: { onBack: () => void }) {
       </section>
       <section className="section">
         <h2>The catalog</h2>
-        <p>Every video is listed in the project’s public catalog. None has been watched from start to finish for Geode yet. A person approved each one from its title, its description and research on its channel, most after a first pass by an AI model that read the same text. Watching them is the next step.{samples ? ` Right now ${samples} entries are samples: placeholders that stand in for real videos.` : ''}</p>
+        <p>Every video is listed in the project’s public catalog. None has been watched from start to finish for Geode yet. A person chose each channel and approved each video. Then AI models read what each video says and looked at small pictures from it, against a written list of what {APP_NAME} doesn’t allow, and the ones that didn’t fit were taken out. The project’s documents explain how. Watching them is the next step.{samples ? ` Right now ${samples} entries are samples: placeholders that stand in for real videos.` : ''}</p>
       </section>
       <section className="section">
         <h2>Open source</h2>
