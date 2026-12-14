@@ -72,8 +72,11 @@ pnpm dev                # app at http://localhost:5173, also reachable from a ta
 Other commands:
 
 ```sh
+pnpm check              # catalog check, lint and typecheck, unit tests and build
 pnpm validate-catalog   # check every catalog file
-YOUTUBE_API_KEY=... pnpm add-video <link> --room space   # add a video as pending
+YOUTUBE_API_KEY=... pnpm add-video <link> --room space     # add a video as pending
+YOUTUBE_API_KEY=... pnpm shortlist                         # find more videos from catalog channels, as pending
+YOUTUBE_API_KEY=... ANTHROPIC_API_KEY=... pnpm ai-review   # draft review notes for pending videos
 pnpm lint               # lint and typecheck
 pnpm test               # unit tests (session and puzzle logic)
 pnpm e2e                # browser tests: a full session, limits, quiet hours, accessibility
@@ -87,10 +90,10 @@ The first time you run `pnpm e2e` you may need `pnpm --filter web exec playwrigh
 | Folder | What it holds |
 | --- | --- |
 | `apps/web/` | The kid and parent app (React + TypeScript, Vite, installable PWA) |
-| `packages/shared/` | Types, session rules, puzzle logic, PIN hashing and the catalog checker, with unit tests |
-| `catalog/rooms.json` | The 18 rooms as data: names, blurbs, icons, challenges, age bands and starting set, and games for Game Design. 7 have videos so far |
+| `packages/shared/` | Types, session rules, puzzle logic, PIN hashing and the catalog checker, with unit tests. Also the add-video, shortlist and AI review tools |
+| `catalog/rooms.json` | The 18 rooms as data: names, blurbs, icons, challenges, age bands and starting set, and games for Game Design |
 | `catalog/channels/` | One file per channel |
-| `catalog/videos/` | One file per room that has videos, listing them, approved and pending |
+| `catalog/videos/` | One file per room, listing its videos: approved, pending and rejected |
 | `catalog/samples/` | Placeholder videos for the tests and offline previews; never shown on real tablets |
 | `catalog/schema/` | JSON Schemas for the files above |
 | `pipeline/` | Ingest and review scripts (Milestone 3, not built yet) |
