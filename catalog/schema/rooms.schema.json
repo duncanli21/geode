@@ -33,7 +33,8 @@
         "properties": {
           "id": {
             "type": "string",
-            "pattern": "^[a-z][a-z0-9-]*$"
+            "pattern": "^[a-z][a-z0-9-]*$",
+            "description": "Never changes once the room has shipped, even if its name does (Art keeps the id art-and-drawing). Saved settings on each device, the video and channel files, and the video file's name all refer to it."
           },
           "name": {
             "type": "string",
@@ -118,7 +119,8 @@
         "properties": {
           "id": {
             "type": "string",
-            "pattern": "^[a-z][a-z0-9-]*$"
+            "pattern": "^[a-z][a-z0-9-]*$",
+            "description": "Never changes once the game has shipped, even if its name does. Saved settings on each device and the videos' game field refer to it."
           },
           "name": {
             "type": "string",
