@@ -25,6 +25,9 @@ jobs:
         run: pnpm lint
       - name: Unit tests
         run: pnpm test
+      # The browser tests build with the sample catalog, so build the real one here too.
+      - name: Build with the real catalog
+        run: pnpm build
       - name: Install browser for end-to-end tests
         run: pnpm --filter web exec playwright install --with-deps chromium
       - name: End-to-end tests (builds the app)
