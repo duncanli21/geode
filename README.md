@@ -79,7 +79,7 @@ YOUTUBE_API_KEY=... pnpm shortlist                         # find more videos fr
 YOUTUBE_API_KEY=... ANTHROPIC_API_KEY=... pnpm ai-review   # draft review notes for pending videos
 pnpm lint               # lint and typecheck
 pnpm test               # unit tests (session and puzzle logic)
-pnpm e2e                # browser tests: a full session, limits, quiet hours, accessibility
+pnpm e2e                # browser tests: a full session, limits, quiet hours, accessibility, starting offline
 pnpm build              # production build in apps/web/dist
 ```
 

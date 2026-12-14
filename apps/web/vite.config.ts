@@ -40,6 +40,10 @@ function readCatalogFiles(base: string, watch: (file: string) => void): CatalogF
  * review-only fields taken out, so pending videos and reviewers' notes never reach a tablet. The
  * app still checks each video's decision when it shows it, as a second safety net.
  *
+ * In a build it becomes a file of its own, catalog.js (see `build` below). Its export is always
+ * called 'catalog', whatever the app code looks like, so the app code of one build still works
+ * with the catalog.js of another.
+ *
  * useSamples: use catalog/samples (placeholder videos for the browser tests) instead.
  */
 function approvedCatalog(useSamples: boolean): Plugin {
@@ -51,7 +55,7 @@ function approvedCatalog(useSamples: boolean): Plugin {
       if (source !== '\0' + id) return;
       const base = useSamples ? `${catalogDir}samples/` : catalogDir;
       const files = readCatalogFiles(base, (file) => this.addWatchFile(file));
-      return `export default ${JSON.stringify(shippedCatalog(files))};`;
+      return `const catalog = ${JSON.stringify(shippedCatalog(files))};\nexport { catalog as default };`;
     },
   };
 }
@@ -111,6 +115,25 @@ export default defineConfig(({ mode }) => {
         },
       }),
     ],
+    // The catalog goes in a file of its own, catalog.js next to index.html, so app code and
+    // catalog are downloaded and cached apart: adding a video doesn't make every tablet fetch the
+    // app code again, and a code change doesn't make it fetch the catalog again. index.html
+    // preloads it together with the app code.
+    // - Its name has no hash on purpose: the app code imports it by name, so a hash in the name
+    //   would change the app code (and its own hash) with every catalog edit.
+    // - Tablets still get each new catalog: the service worker (sw.js) keeps a fingerprint of
+    //   every file without a hash and fetches it again when that changes. It is not in assets/
+    //   because the service worker takes every file there to have a hash and never refetches it.
+    // - minifyInternalExports off keeps its export called 'catalog' (see approvedCatalog).
+    build: {
+      rollupOptions: {
+        output: {
+          manualChunks: (id) => (id === '\0virtual:geode-catalog' ? 'catalog' : undefined),
+          chunkFileNames: (c) => (c.name === 'catalog' ? 'catalog.js' : 'assets/[name]-[hash].js'),
+          minifyInternalExports: false,
+        },
+      },
+    },
     server: { fs: { allow: ['../..'] } },
   };
 });
