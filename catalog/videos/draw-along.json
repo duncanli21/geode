@@ -36,8 +36,8 @@
       "type": "video",
       "source": "youtube",
       "channel": "yt:UC5XMF3Inoi8R9nSI8ChOsdQ",
-      "title": "Drawing Stitch step by step",
-      "summary": "A draw-along lesson for the cartoon character Stitch, one step at a time.",
+      "title": "Drawing Stitch step by step with markers",
+      "summary": "A father and child draw Stitch's head, ears, body and paws step by step with markers, then describe how to colour him in blue.",
       "duration_s": 504,
       "rooms": [
         "draw-along"
@@ -54,11 +54,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet.",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Gentle, clear draw-along with no concerns; tone is friendly and slightly young but not babyish.",
       "supplies": [
         "paper",
-        "markers",
-        "coloured-pencils"
+        "markers"
       ],
       "difficulty": "easy"
     },
@@ -67,8 +66,8 @@
       "type": "video",
       "source": "youtube",
       "channel": "yt:UC5XMF3Inoi8R9nSI8ChOsdQ",
-      "title": "A folding surprise drawing of a puppy",
-      "summary": "A draw-along on folded paper, so a puppy appears from a present when the paper opens.",
+      "title": "Drawing a folding puppy surprise",
+      "summary": "A draw-along where a gift box drawn on folded paper opens to reveal a puppy peeking out.",
       "duration_s": 697,
       "rooms": [
         "draw-along"
@@ -76,7 +75,12 @@
       "age_fit": "10+",
       "depth": "intro",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 0,
+          "end_s": 25
+        }
+      ],
       "made_for_kids": true,
       "decision": "approved",
       "decided_by": [
@@ -85,7 +89,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet.",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm puppy draw-along with a short YouTube Kids partner mention at the start.",
       "supplies": [
         "paper",
         "markers"
@@ -98,7 +102,7 @@
       "source": "youtube",
       "channel": "yt:UC5XMF3Inoi8R9nSI8ChOsdQ",
       "title": "Drawing a folding shark puppet",
-      "summary": "A draw-along that turns a folded sheet of paper into a shark puppet.",
+      "summary": "A draw-along where a folded sheet of paper becomes a shark with an open mouth, then a hand puppet.",
       "duration_s": 446,
       "rooms": [
         "draw-along"
@@ -115,7 +119,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet.",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm step-by-step shark draw-along; tone leans younger but is fine for 10.",
       "supplies": [
         "paper",
         "markers"
@@ -128,7 +132,7 @@
       "source": "youtube",
       "channel": "yt:UCno-YPZ8BiLrN0Wbl8qICFA",
       "title": "Drawing a realistic eye",
-      "summary": "A comic artist draws a realistic eye, one stage at a time.",
+      "summary": "An artist draws a realistic eye in pencil, from the eyelid and iris to lashes and shading, with some time-lapsed sections.",
       "duration_s": 616,
       "rooms": [
         "draw-along"
@@ -145,10 +149,9 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet.",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, useful pencil drawing lesson that suits 10 to 14.",
       "supplies": [
         "pencil",
-        "eraser",
         "paper"
       ],
       "difficulty": "medium"
@@ -158,8 +161,8 @@
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCno-YPZ8BiLrN0Wbl8qICFA",
-      "title": "Drawing faces at different ages",
-      "summary": "How to draw a female face as a baby, a teenager and an adult.",
+      "title": "Drawing the same face as baby, teen and adult",
+      "summary": "An artist draws one female face at three ages, explaining how eye size, nose, chin and proportions change; much of the drawing is sped up.",
       "duration_s": 1199,
       "rooms": [
         "draw-along"
@@ -167,7 +170,12 @@
       "age_fit": "10+",
       "depth": "curious",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 1115,
+          "end_s": 1171
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
@@ -176,21 +184,21 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet.",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good proportion lessons, but an AARP website plug and book plug near the end should be cut.",
       "supplies": [
         "pencil",
         "eraser",
         "paper"
       ],
-      "difficulty": "challenge"
+      "difficulty": "medium"
     },
     {
       "id": "yt:lJ25OngOLts",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCno-YPZ8BiLrN0Wbl8qICFA",
-      "title": "Drawing an eye that looks like a photo",
-      "summary": "A longer, more detailed lesson on drawing an eye so that it looks like a photograph.",
+      "title": "Drawing a photorealistic eye with pencil",
+      "summary": "An artist draws a photorealistic human eye in pencil, with tips on iris, eyelid and eyelash detail; much of the drawing is shown in time-lapse.",
       "duration_s": 878,
       "rooms": [
         "draw-along"
@@ -198,7 +206,12 @@
       "age_fit": "10+",
       "depth": "deep",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 841,
+          "end_s": 860
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
@@ -207,7 +220,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet.",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, skilled pencil lesson with a short book plug at the end; sponsor segment is worth trimming.",
       "supplies": [
         "pencil",
         "eraser",
@@ -221,7 +234,7 @@
       "source": "youtube",
       "channel": "yt:UCVQxmyIOutGT4lmWlDN9pmA",
       "title": "3D trick-art numbers on lined paper",
-      "summary": "A drawing trick that makes the numbers 2022 seem to stand up from a sheet of lined paper.",
+      "summary": "A silent time-lapse of drawing the numbers 2022 so they appear to stand up in 3D from a sheet of lined paper.",
       "duration_s": 435,
       "rooms": [
         "draw-along"
@@ -238,12 +251,13 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet.",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. No narration so it cannot be fully judged from text, but the frames show a clean, calm pencil drawing demo.",
       "supplies": [
         "pencil",
         "eraser",
         "paper",
-        "ruler"
+        "ruler",
+        "sharpener"
       ],
       "difficulty": "medium"
     },
@@ -253,7 +267,7 @@
       "source": "youtube",
       "channel": "yt:UCVQxmyIOutGT4lmWlDN9pmA",
       "title": "A 3D trick-art building on lined paper",
-      "summary": "How to draw a building that seems to rise out of lined paper, using a perspective trick.",
+      "summary": "A silent time-lapse of drawing a tall building that seems to rise out of lined paper using perspective lines and shading.",
       "duration_s": 391,
       "rooms": [
         "draw-along"
@@ -270,7 +284,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet.",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A wordless but harmless perspective drawing demo.",
       "supplies": [
         "pencil",
         "eraser",
@@ -285,7 +299,7 @@
       "source": "youtube",
       "channel": "yt:UCVQxmyIOutGT4lmWlDN9pmA",
       "title": "Drawing a city in two-point perspective",
-      "summary": "A lesson on drawing a city using two vanishing points.",
+      "summary": "A silent step-by-step pen drawing of a city street with buildings, explained briefly at the start with a horizon line and two vanishing points.",
       "duration_s": 570,
       "rooms": [
         "draw-along"
@@ -302,10 +316,9 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet.",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Safe and on topic, but only the first two minutes are narrated and the supplies list needs a quick look.",
       "supplies": [
-        "pencil",
-        "eraser",
+        "pen",
         "paper",
         "ruler"
       ],
@@ -316,8 +329,8 @@
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCVQxmyIOutGT4lmWlDN9pmA",
-      "title": "Drawing a modern house in perspective",
-      "summary": "A narrated lesson on drawing a modern house using two vanishing points.",
+      "title": "Drawing a modern house in two-point perspective",
+      "summary": "A narrated pencil lesson that builds a modern flat-roofed house using a horizon line and two vanishing points, then adds three tones of shading.",
       "duration_s": 689,
       "rooms": [
         "draw-along"
@@ -334,12 +347,11 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet.",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good perspective lesson; only brief subscribe plugs. Supplies list should drop the ruler.",
       "supplies": [
         "pencil",
         "eraser",
-        "paper",
-        "ruler"
+        "paper"
       ],
       "difficulty": "medium"
     },
@@ -348,8 +360,8 @@
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCO_DaPp4ifhMAmiyybSLx9w",
-      "title": "How to draw a raccoon",
-      "summary": "A step-by-step drawing of a raccoon.",
+      "title": "Draw a raccoon and its birthday party mess",
+      "summary": "An artist draws a raccoon step by step with raccoon facts, then adds a scene of it ruining a birthday party.",
       "rooms": [
         "draw-along"
       ],
@@ -366,26 +378,27 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet.",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Friendly raccoon drawing with two brief mild remarks (tipsy raccoons, 'bum'); supplies and difficulty need correcting.",
       "supplies": [
         "paper",
+        "pen",
         "markers"
       ],
-      "difficulty": "easy"
+      "difficulty": "medium"
     },
     {
       "id": "yt:6nQBMmyVspA",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UC5XMF3Inoi8R9nSI8ChOsdQ",
-      "title": "Drawing a realistic wolf",
-      "summary": "Draw a wolf step by step with a marker, then shade its fur with grey and black coloured pencils.",
+      "title": "Drawing a realistic wolf step by step",
+      "summary": "Draw a standing wolf with a marker one step at a time, then shade its short fur with grey and black coloured pencils.",
       "duration_s": 870,
       "rooms": [
         "draw-along"
       ],
       "age_fit": "10+",
-      "depth": "curious",
+      "depth": "intro",
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": true,
@@ -395,7 +408,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched. Approved by the owner from this check, without watching.",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear drawing lesson with nothing concerning.",
       "supplies": [
         "paper",
         "markers",
@@ -408,8 +421,8 @@
       "type": "video",
       "source": "youtube",
       "channel": "yt:UC5XMF3Inoi8R9nSI8ChOsdQ",
-      "title": "Drawing a realistic sea turtle",
-      "summary": "A step-by-step drawing of a sea turtle, from the shell pattern to the flippers, then coloured in.",
+      "title": "Drawing a realistic sea turtle, step by step",
+      "summary": "An artist and an 11-year-old draw a sea turtle with a marker, adding the shell pattern and flippers, then colour and shade it.",
       "duration_s": 619,
       "rooms": [
         "draw-along"
@@ -425,11 +438,11 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched. Approved by the owner from this check, without watching.",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A friendly, clear step-by-step turtle drawing suited to 10-year-olds, with only a brief channel plug.",
       "supplies": [
         "paper",
         "markers",
-        "coloured-pencils"
+        "pencil"
       ],
       "difficulty": "medium"
     },
@@ -438,41 +451,9 @@
       "type": "video",
       "source": "youtube",
       "channel": "yt:UC5XMF3Inoi8R9nSI8ChOsdQ",
-      "title": "Drawing an ice dragon",
-      "summary": "A longer, harder lesson: sketch an ice dragon in pencil, ink it, then colour it in.",
+      "title": "Drawing an ice dragon with pencil and markers",
+      "summary": "Two presenters draw an ice dragon with icicle wings in pencil and marker, then colour it in blues, with tips for simplifying.",
       "duration_s": 1032,
-      "rooms": [
-        "draw-along"
-      ],
-      "age_fit": "10+",
-      "depth": "deep",
-      "stimulation": "calm",
-      "sponsor_segments": [],
-      "made_for_kids": true,
-      "decision": "approved",
-      "decided_by": [
-        "draw-along-research",
-        "owner"
-      ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched. Approved by the owner from this check, without watching.",
-      "supplies": [
-        "pencil",
-        "eraser",
-        "paper",
-        "markers",
-        "coloured-pencils"
-      ],
-      "difficulty": "challenge"
-    },
-    {
-      "id": "yt:lIOjk00njxM",
-      "type": "video",
-      "source": "youtube",
-      "channel": "yt:UC5XMF3Inoi8R9nSI8ChOsdQ",
-      "title": "Drawing a waterfall landscape",
-      "summary": "Draw a whole scene step by step: rocks, trees and a waterfall pouring into a pool.",
-      "duration_s": 654,
       "rooms": [
         "draw-along"
       ],
@@ -487,7 +468,45 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched. Approved by the owner from this check, without watching.",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A friendly, clear, safe drawing lesson; difficulty is closer to medium than challenge.",
+      "supplies": [
+        "pencil",
+        "eraser",
+        "paper",
+        "markers",
+        "coloured-pencils",
+        "crayons"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "yt:lIOjk00njxM",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "title": "Drawing a waterfall landscape with trees",
+      "summary": "Two hosts draw a waterfall, rocks, mist and evergreen trees step by step with markers, then talk about colouring it.",
+      "duration_s": 654,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [
+        {
+          "start_s": 603,
+          "end_s": 654
+        }
+      ],
+      "made_for_kids": true,
+      "decision": "approved",
+      "decided_by": [
+        "draw-along-research",
+        "owner"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good drawing lesson, but the last 50 seconds promote the channel's website and paid membership and could be trimmed.",
       "supplies": [
         "paper",
         "markers",
@@ -500,8 +519,8 @@
       "type": "video",
       "source": "youtube",
       "channel": "yt:UC5XMF3Inoi8R9nSI8ChOsdQ",
-      "title": "Drawing a sports car from the front",
-      "summary": "Draw a Lamborghini Huracan seen from the front, with its sharp lines and lights, step by step.",
+      "title": "Drawing a Lamborghini from the front",
+      "summary": "A host and a young helper draw a front view of a Lamborghini step by step with markers, then colour it with markers and coloured pencils.",
       "duration_s": 779,
       "rooms": [
         "draw-along"
@@ -517,7 +536,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched. Approved by the owner from this check, without watching.",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A friendly step-by-step car drawing lesson with nothing unsuitable.",
       "supplies": [
         "paper",
         "markers",
@@ -530,8 +549,8 @@
       "type": "video",
       "source": "youtube",
       "channel": "yt:UC5XMF3Inoi8R9nSI8ChOsdQ",
-      "title": "Drawing an arctic fox",
-      "summary": "Draw a fluffy arctic fox one step at a time, then colour it and add a snowy background.",
+      "title": "Drawing a cute arctic fox step by step",
+      "summary": "An artist draws an arctic fox with marker, then colours it with white, light blue and pink pencils for shading and rosy cheeks.",
       "duration_s": 527,
       "rooms": [
         "draw-along"
@@ -547,7 +566,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched. Approved by the owner from this check, without watching.",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear drawing lesson with nothing inappropriate.",
       "supplies": [
         "paper",
         "markers",
@@ -560,16 +579,21 @@
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCno-YPZ8BiLrN0Wbl8qICFA",
-      "title": "Drawing a wolf with a comic artist",
-      "summary": "A comic artist draws a realistic wolf in pencil and explains each step as he goes.",
+      "title": "Drawing a wolf's face in pencil",
+      "summary": "An artist draws a wolf's face step by step with guide squares, explaining eyes, nose, mouth, ears and fur direction, then time-lapses the shading.",
       "duration_s": 1104,
       "rooms": [
         "draw-along"
       ],
       "age_fit": "10+",
-      "depth": "deep",
+      "depth": "curious",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 1068,
+          "end_s": 1086
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
@@ -577,11 +601,11 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched. Approved by the owner from this check, without watching.",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm instructional wolf-face drawing with a brief book plug at the end; title and sponsor times need correcting.",
       "supplies": [
         "pencil",
         "eraser",
-        "paper"
+        "coloured-pencils"
       ],
       "difficulty": "challenge"
     },
@@ -590,8 +614,8 @@
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCno-YPZ8BiLrN0Wbl8qICFA",
-      "title": "Drawing a dog, narrated step by step",
-      "summary": "A comic artist draws a dog in pencil, from simple shapes to shaded fur, talking through each step.",
+      "title": "Drawing a collie's face, step by step",
+      "summary": "An artist draws a collie's head in pencil, from guidelines to fur direction, teeth, and light and dark shading, with time-lapse polishing.",
       "duration_s": 1189,
       "rooms": [
         "draw-along"
@@ -599,7 +623,12 @@
       "age_fit": "10+",
       "depth": "curious",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 1143,
+          "end_s": 1161
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
@@ -607,11 +636,12 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched. Approved by the owner from this check, without watching.",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, useful drawing lesson; only a short book plug at the end could be trimmed.",
       "supplies": [
         "pencil",
         "eraser",
-        "paper"
+        "paper",
+        "coloured-pencils"
       ],
       "difficulty": "medium"
     },
@@ -620,8 +650,8 @@
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCno-YPZ8BiLrN0Wbl8qICFA",
-      "title": "Drawing a koi fish",
-      "summary": "Draw a koi fish step by step: its body shape, fins and scale pattern, with shading at the end.",
+      "title": "Drawing a koi fish with colored pencils",
+      "summary": "Step-by-step drawing of a decorative koi fish on gray paper: outline, fins, face, scale grid, then coloring with orange, white and black colored pencils.",
       "duration_s": 955,
       "rooms": [
         "draw-along"
@@ -629,7 +659,12 @@
       "age_fit": "10+",
       "depth": "curious",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 908,
+          "end_s": 935
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
@@ -637,11 +672,12 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched. Approved by the owner from this check, without watching.",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, safe draw-along; only the brief book plug at the end could be trimmed.",
       "supplies": [
         "pencil",
         "eraser",
-        "paper"
+        "paper",
+        "coloured-pencils"
       ],
       "difficulty": "medium"
     },
@@ -650,16 +686,25 @@
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCno-YPZ8BiLrN0Wbl8qICFA",
-      "title": "Drawing a dragon's head",
-      "summary": "A comic artist draws a detailed dragon's head in pencil, with horns, scales and shading.",
+      "title": "Drawing a dragon's head in pencil",
+      "summary": "An artist draws a dragon's head in pencil, from box guidelines through jaw, horns, teeth and neck, with the final detailing sped up.",
       "duration_s": 1130,
       "rooms": [
         "draw-along"
       ],
       "age_fit": "10+",
-      "depth": "deep",
+      "depth": "curious",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 0,
+          "end_s": 36
+        },
+        {
+          "start_s": 1048,
+          "end_s": 1105
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
@@ -667,13 +712,14 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched. Approved by the owner from this check, without watching.",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A good pencil dragon tutorial, but it opens and closes with book promotion that should be cut.",
       "supplies": [
         "pencil",
         "eraser",
-        "paper"
+        "paper",
+        "ruler"
       ],
-      "difficulty": "challenge"
+      "difficulty": "medium"
     },
     {
       "id": "yt:3zh9GYCFe-0",
@@ -681,7 +727,7 @@
       "source": "youtube",
       "channel": "yt:UCno-YPZ8BiLrN0Wbl8qICFA",
       "title": "Drawing a manga eye, line by line",
-      "summary": "A short lesson that builds a manga-style eye one line at a time.",
+      "summary": "An artist draws a manga-style eye step by step with a pencil, covering the iris, eyelashes, highlights and shading.",
       "duration_s": 448,
       "rooms": [
         "draw-along"
@@ -689,7 +735,12 @@
       "age_fit": "10+",
       "depth": "intro",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 385,
+          "end_s": 422
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
@@ -697,7 +748,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched. Approved by the owner from this check, without watching.",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, suitable drawing lesson; only the closing plug for his own manga series should be cut.",
       "supplies": [
         "pencil",
         "eraser",
@@ -711,7 +762,7 @@
       "source": "youtube",
       "channel": "yt:UCno-YPZ8BiLrN0Wbl8qICFA",
       "title": "Drawing a background in one-point perspective",
-      "summary": "How to draw a street background using one vanishing point, so the scene has depth.",
+      "summary": "Mark Crilley builds a ruined-highway scene on one vanishing point, with road, embankment and overpass pillars, then adds detail and watercolour.",
       "duration_s": 862,
       "rooms": [
         "draw-along"
@@ -719,7 +770,12 @@
       "age_fit": "10+",
       "depth": "curious",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 817,
+          "end_s": 845
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
@@ -727,22 +783,24 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched. Approved by the owner from this check, without watching.",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm drawing lesson with a post-apocalyptic scene and a short book plug at the end; trim the plug and mark it as hard to follow.",
       "supplies": [
         "pencil",
         "eraser",
         "paper",
-        "ruler"
+        "ruler",
+        "paint",
+        "brush"
       ],
-      "difficulty": "medium"
+      "difficulty": "challenge"
     },
     {
       "id": "yt:9HAgTRYf-r0",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCno-YPZ8BiLrN0Wbl8qICFA",
-      "title": "Drawing a happy chibi character",
-      "summary": "Draw a small, cute chibi character with a big head and a happy face, step by step.",
+      "title": "Drawing a happy chibi maid character",
+      "summary": "An artist draws a chibi-style character with a big head, small body and maid outfit, step by step with pencil, explaining proportions of the face and body.",
       "duration_s": 694,
       "rooms": [
         "draw-along"
@@ -750,7 +808,12 @@
       "age_fit": "10+",
       "depth": "intro",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 635,
+          "end_s": 692
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
@@ -758,13 +821,14 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched. Approved by the owner from this check, without watching.",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A fine drawing lesson, but the closing minute of self-promotion could be trimmed.",
       "supplies": [
         "pencil",
         "eraser",
-        "paper"
+        "paper",
+        "sharpener"
       ],
-      "difficulty": "easy"
+      "difficulty": "medium"
     },
     {
       "id": "yt:qOojGBEsWQw",
@@ -772,7 +836,7 @@
       "source": "youtube",
       "channel": "yt:UCVQxmyIOutGT4lmWlDN9pmA",
       "title": "Drawing a room in one-point perspective",
-      "summary": "A beginner lesson: draw a room with a door and a table using one vanishing point and a ruler.",
+      "summary": "A step-by-step pencil lesson drawing a room with a door, table, window and floorboards using one vanishing point and a horizon line, followed by quiet shading.",
       "duration_s": 604,
       "rooms": [
         "draw-along"
@@ -788,7 +852,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched. Approved by the owner from this check, without watching.",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear beginner perspective drawing lesson that fits Draw Along, with only a brief subscribe ask.",
       "supplies": [
         "pencil",
         "eraser",
@@ -802,8 +866,8 @@
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCVQxmyIOutGT4lmWlDN9pmA",
-      "title": "Drawing an impossible 3D star",
-      "summary": "A narrated lesson on drawing a star shape that looks solid but could never exist.",
+      "title": "Drawing an impossible five-pointed star",
+      "summary": "A step-by-step lesson on drawing a star made of parallel lines that looks solid in 2D but could not exist in 3D.",
       "duration_s": 365,
       "rooms": [
         "draw-along"
@@ -819,28 +883,27 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched. Approved by the owner from this check, without watching.",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear step-by-step drawing lesson that suits 10 to 14.",
       "supplies": [
         "pencil",
-        "eraser",
         "paper",
         "ruler"
       ],
-      "difficulty": "easy"
+      "difficulty": "medium"
     },
     {
       "id": "yt:lpbW3Aq0PB0",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCVQxmyIOutGT4lmWlDN9pmA",
-      "title": "Drawing a glass of water",
-      "summary": "Draw a glass of water from life, looking for light and dark shapes, with soft pencil shading.",
+      "title": "Drawing a glass of water in pencil",
+      "summary": "A silent time-lapse of realistic pencil drawing of a glass of water, building up shading, reflections and shadow.",
       "duration_s": 398,
       "rooms": [
         "draw-along"
       ],
       "age_fit": "10+",
-      "depth": "deep",
+      "depth": "curious",
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
@@ -850,7 +913,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched. Approved by the owner from this check, without watching.",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Transcript is empty (silent drawing); sheets show a safe, steady pencil drawing, but a person should confirm it works without instruction.",
       "supplies": [
         "pencil",
         "eraser",
@@ -863,8 +926,8 @@
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCVQxmyIOutGT4lmWlDN9pmA",
-      "title": "Drawing the Taj Mahal",
-      "summary": "Draw the Taj Mahal from simple shapes, a square, a rectangle and an onion dome, then shade it.",
+      "title": "Drawing the Taj Mahal step by step",
+      "summary": "An artist sketches the Taj Mahal from a square, dome and perspective lines, then adds tone with soft pencils; early steps are sped up.",
       "duration_s": 851,
       "rooms": [
         "draw-along"
@@ -880,7 +943,41 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched. Approved by the owner from this check, without watching.",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm step-by-step pencil drawing of the Taj Mahal with brief narration.",
+      "supplies": [
+        "pencil",
+        "paper"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "yt:R3fRwrZhiMg",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCVQxmyIOutGT4lmWlDN9pmA",
+      "title": "Drawing a train tunnel in one-point perspective",
+      "summary": "A slow, step-by-step pencil drawing of a railway track running into a stone tunnel using one-point perspective, with brief opening instructions and silent drawing after.",
+      "duration_s": 901,
+      "rooms": [
+        "draw-along"
+      ],
+      "age_fit": "10+",
+      "depth": "intro",
+      "stimulation": "calm",
+      "sponsor_segments": [
+        {
+          "start_s": 150,
+          "end_s": 170
+        }
+      ],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "draw-along-research",
+        "owner"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clean drawing tutorial with a brief course plug and nothing unsuitable.",
       "supplies": [
         "pencil",
         "eraser",
@@ -890,43 +987,12 @@
       "difficulty": "medium"
     },
     {
-      "id": "yt:R3fRwrZhiMg",
-      "type": "video",
-      "source": "youtube",
-      "channel": "yt:UCVQxmyIOutGT4lmWlDN9pmA",
-      "title": "Drawing a train track and tunnel",
-      "summary": "Use one-point perspective to draw a railway line running into a tunnel.",
-      "duration_s": 901,
-      "rooms": [
-        "draw-along"
-      ],
-      "age_fit": "10+",
-      "depth": "intro",
-      "stimulation": "calm",
-      "sponsor_segments": [],
-      "made_for_kids": false,
-      "decision": "approved",
-      "decided_by": [
-        "draw-along-research",
-        "owner"
-      ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched. Approved by the owner from this check, without watching.",
-      "supplies": [
-        "pencil",
-        "eraser",
-        "paper",
-        "ruler"
-      ],
-      "difficulty": "easy"
-    },
-    {
       "id": "yt:WNCdRwdlfZI",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCVQxmyIOutGT4lmWlDN9pmA",
-      "title": "Drawing a Celtic knot",
-      "summary": "Draw the triquetra, an old Celtic knot with a circle woven through it, step by step.",
+      "title": "Drawing a triquetra Celtic knot step by step",
+      "summary": "An artist draws a triquetra knot from an equilateral triangle, then adds a circle, bridges and tunnels, and shading.",
       "duration_s": 399,
       "rooms": [
         "draw-along"
@@ -942,7 +1008,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched. Approved by the owner from this check, without watching.",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear drawing tutorial with only a brief subscribe plug at the end.",
       "supplies": [
         "pencil",
         "eraser",
@@ -955,8 +1021,8 @@
       "type": "video",
       "source": "youtube",
       "channel": "yt:UC9P11cZhuPyBb8yILrsl_Gw",
-      "title": "Drawing a monarch butterfly",
-      "summary": "A children's book illustrator shows an easy way to draw a monarch butterfly and its wing pattern.",
+      "title": "Drawing a monarch butterfly step by step",
+      "summary": "An artist draws a monarch butterfly in pencil, inks it, then colours the orange wings and black borders.",
       "duration_s": 363,
       "rooms": [
         "draw-along"
@@ -964,7 +1030,12 @@
       "age_fit": "10+",
       "depth": "intro",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 335,
+          "end_s": 355
+        }
+      ],
       "made_for_kids": true,
       "decision": "approved",
       "decided_by": [
@@ -972,21 +1043,22 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched. Approved by the owner from this check, without watching.",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A gentle butterfly drawing lesson; the Patreon plug at the end should be trimmed and the summary corrected.",
       "supplies": [
         "pencil",
         "eraser",
-        "paper"
+        "paper",
+        "pen"
       ],
-      "difficulty": "easy"
+      "difficulty": "medium"
     },
     {
       "id": "yt:5wIc6Y4cSr4",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UC9P11cZhuPyBb8yILrsl_Gw",
-      "title": "Drawing an ancient Greek pot",
-      "summary": "Draw an amphora, a tall ancient Greek pot, with an easy step-by-step method.",
+      "title": "Drawing an ancient Greek amphora jar",
+      "summary": "Draw a tall Greek amphora in pencil, add a pattern band and a running athlete figure, then ink and shade it.",
       "duration_s": 486,
       "rooms": [
         "draw-along"
@@ -1002,11 +1074,13 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched. Approved by the owner from this check, without watching.",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm drawing lesson; only a short end Patreon plug and a harmless mention of a naked athlete figure, which is drawn as a silhouette.",
       "supplies": [
         "pencil",
         "eraser",
-        "paper"
+        "paper",
+        "pen",
+        "paint"
       ],
       "difficulty": "easy"
     },
@@ -1015,8 +1089,8 @@
       "type": "video",
       "source": "youtube",
       "channel": "yt:UC9P11cZhuPyBb8yILrsl_Gw",
-      "title": "Drawing a Mayan pyramid temple",
-      "summary": "Draw the stepped pyramid temple at Chichen Itza in Mexico, one level at a time.",
+      "title": "Drawing a stepped Mesoamerican pyramid temple",
+      "summary": "An artist draws a stepped pyramid temple in pencil and ink, covering the staircases, dragon-head balusters, doorways and shading.",
       "duration_s": 489,
       "rooms": [
         "draw-along"
@@ -1024,7 +1098,12 @@
       "age_fit": "10+",
       "depth": "intro",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 450,
+          "end_s": 480
+        }
+      ],
       "made_for_kids": true,
       "decision": "approved",
       "decided_by": [
@@ -1032,21 +1111,22 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched. Approved by the owner from this check, without watching.",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, suitable drawing lesson; only brief self-promo to trim and a minor Aztec/Maya mix-up in the narration.",
       "supplies": [
         "pencil",
         "eraser",
-        "paper"
+        "paper",
+        "pen"
       ],
-      "difficulty": "easy"
+      "difficulty": "medium"
     },
     {
       "id": "yt:jSdvpGXEsLg",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UC9P11cZhuPyBb8yILrsl_Gw",
-      "title": "Drawing a Saturn V rocket",
-      "summary": "Draw the giant Saturn V rocket that carried astronauts to the Moon, section by section.",
+      "title": "Drawing a Saturn V rocket step by step",
+      "summary": "An artist folds paper into guide sections, then draws the Saturn V rocket in pencil and ink, naming each stage and part as he goes.",
       "duration_s": 591,
       "rooms": [
         "draw-along"
@@ -1054,7 +1134,12 @@
       "age_fit": "10+",
       "depth": "curious",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 255,
+          "end_s": 275
+        }
+      ],
       "made_for_kids": true,
       "decision": "approved",
       "decided_by": [
@@ -1062,12 +1147,12 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched. Approved by the owner from this check, without watching.",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm rocket drawing lesson with a brief subscribe plug mid-video worth cutting.",
       "supplies": [
         "pencil",
         "eraser",
         "paper",
-        "ruler"
+        "pen"
       ],
       "difficulty": "medium"
     },
@@ -1076,8 +1161,8 @@
       "type": "video",
       "source": "youtube",
       "channel": "yt:UC9P11cZhuPyBb8yILrsl_Gw",
-      "title": "Drawing a triceratops",
-      "summary": "An easy step-by-step drawing of a triceratops, with its frill and three horns.",
+      "title": "Drawing a triceratops step by step",
+      "summary": "An artist draws a triceratops in pencil, inks it with a pen, erases the pencil and adds shading and grass, with a few dinosaur facts.",
       "duration_s": 423,
       "rooms": [
         "draw-along"
@@ -1093,9 +1178,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched. Approved by the owner from this check, without watching.",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm step-by-step dinosaur drawing lesson with a brief subscribe mention.",
       "supplies": [
         "pencil",
+        "pen",
         "eraser",
         "paper"
       ],
@@ -1107,7 +1193,7 @@
       "source": "youtube",
       "channel": "yt:UC3dEvA1is6-0_yuei9iCdEw",
       "title": "Drawing and colouring a rose",
-      "summary": "Draw a rose with a simple method that makes the petals easier, then colour it with markers.",
+      "summary": "Draw a rose with a simple vase-shape method for the petals, add leaves and a stem, then colour it with markers and add shading with coloured pencil.",
       "duration_s": 452,
       "rooms": [
         "draw-along"
@@ -1123,13 +1209,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched. Approved by the owner from this check, without watching.",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, suitable rose drawing lesson; only the supply list needs correcting.",
       "supplies": [
-        "pencil",
-        "eraser",
-        "paper",
-        "pen",
-        "markers"
+        "markers",
+        "coloured-pencils"
       ],
       "difficulty": "easy"
     },
@@ -1138,8 +1221,8 @@
       "type": "video",
       "source": "youtube",
       "channel": "yt:UC3dEvA1is6-0_yuei9iCdEw",
-      "title": "Drawing a cartoon puppy",
-      "summary": "Draw a cute Labrador or golden retriever puppy step by step, then colour it in.",
+      "title": "Drawing a cartoon retriever puppy",
+      "summary": "Draw a cute Labrador or golden retriever puppy step by step with a black marker, starting from the eyes and nose and finishing with ears, collar, legs and tail.",
       "duration_s": 605,
       "rooms": [
         "draw-along"
@@ -1155,12 +1238,8 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched. Approved by the owner from this check, without watching.",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, kid-friendly drawing lesson; only the summary (no colouring) and supply list need correcting.",
       "supplies": [
-        "pencil",
-        "eraser",
-        "paper",
-        "pen",
         "markers"
       ],
       "difficulty": "easy"
@@ -1170,14 +1249,14 @@
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCoBapgfK_m6G7airg1rdn8w",
-      "title": "Drawing trees in pen and ink",
-      "summary": "How to draw trees in pen, building the shape and then the texture of leaves and bark.",
+      "title": "Drawing trees in pen and ink with six stroke styles",
+      "summary": "An artist explains shapes, shadows and strokes for pen-and-ink trees, then draws six trees each with a different stroke.",
       "duration_s": 677,
       "rooms": [
         "draw-along"
       ],
-      "age_fit": "12+",
-      "depth": "deep",
+      "age_fit": "10+",
+      "depth": "curious",
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
@@ -1187,14 +1266,13 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched. Approved by the owner from this check, without watching.",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm pen-and-ink tree tutorial suitable for 10 and up; ratings should be eased from 12+/challenge/deep.",
       "supplies": [
         "pencil",
-        "eraser",
         "paper",
         "pen"
       ],
-      "difficulty": "challenge"
+      "difficulty": "medium"
     },
     {
       "id": "yt:YjjuLlV9bNA",
@@ -1202,13 +1280,13 @@
       "source": "youtube",
       "channel": "yt:UCoBapgfK_m6G7airg1rdn8w",
       "title": "Drawing clouds in pen and ink",
-      "summary": "Draw four kinds of cloud with simple pen lines and shading.",
+      "summary": "Shows how to draw four groups of clouds in pen by repeating rounded outlines and shading crescent shapes on the lower side.",
       "duration_s": 682,
       "rooms": [
         "draw-along"
       ],
-      "age_fit": "12+",
-      "depth": "curious",
+      "age_fit": "10+",
+      "depth": "intro",
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
@@ -1218,27 +1296,25 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched. Approved by the owner from this check, without watching.",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, easy cloud tutorial that suits 10 and up; the 12+ rating is too high.",
       "supplies": [
         "pencil",
-        "eraser",
-        "paper",
         "pen"
       ],
-      "difficulty": "medium"
+      "difficulty": "easy"
     },
     {
       "id": "yt:X6497XcnavY",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCoBapgfK_m6G7airg1rdn8w",
-      "title": "Nine ways to shade with a pen",
-      "summary": "Try nine different ways to shade with a pen, from cross-hatching to dots.",
+      "title": "Nine ways to shade a sphere with a pen",
+      "summary": "An artist shades nine egg-shaped forms with different pen strokes, keeping light, shadow and volume consistent in each.",
       "duration_s": 514,
       "rooms": [
         "draw-along"
       ],
-      "age_fit": "12+",
+      "age_fit": "10+",
       "depth": "curious",
       "stimulation": "calm",
       "sponsor_segments": [],
@@ -1249,7 +1325,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched. Approved by the owner from this check, without watching.",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm pen-shading tutorial suitable for 10 and up; the catalog's 12+ rating looks too strict, and narration is sparse during the drawing.",
       "supplies": [
         "paper",
         "pen"
@@ -1261,13 +1337,13 @@
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCoBapgfK_m6G7airg1rdn8w",
-      "title": "Drawing sea shells",
-      "summary": "Draw sea shells from basic shapes in pencil, then finish them in pen.",
+      "title": "Drawing three sea shells from basic forms",
+      "summary": "An artist sketches three seashells in pencil using basic shapes and a line of balance, then inks them in pen.",
       "duration_s": 578,
       "rooms": [
         "draw-along"
       ],
-      "age_fit": "12+",
+      "age_fit": "10+",
       "depth": "curious",
       "stimulation": "calm",
       "sponsor_segments": [],
@@ -1278,22 +1354,21 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title, description and top 20 comments from the YouTube API; not watched. Approved by the owner from this check, without watching.",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, harmless shell drawing lesson that suits 10-year-olds; the inking half is silent.",
       "supplies": [
         "pencil",
-        "eraser",
         "paper",
         "pen"
       ],
-      "difficulty": "medium"
+      "difficulty": "easy"
     },
     {
       "id": "yt:ffK69n9sdls",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCO_DaPp4ifhMAmiyybSLx9w",
-      "title": "Drawing a funny chicken",
-      "summary": "A quick, jokey lesson on drawing a cartoon chicken on skis with markers, with chicken facts.",
+      "title": "Drawing a chicken in under three minutes",
+      "summary": "An artist draws a cartoon chicken step by step with a marker, shares chicken facts, then adds skis and a comic winter-sports mishap.",
       "duration_s": 338,
       "rooms": [
         "draw-along"
@@ -1309,7 +1384,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Claude read the title and description; comments are off (made for kids); not watched. Approved by the owner from this check, without watching.",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A jokey, easy cartoon drawing lesson; only one very mild 'bum' mention and slapstick cartoon chaos.",
       "supplies": [
         "paper",
         "markers"

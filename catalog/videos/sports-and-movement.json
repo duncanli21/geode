@@ -8,7 +8,7 @@
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
       "title": "What makes muscles grow",
-      "summary": "Explains how sleep, nutrition and exercise help muscles grow.",
+      "summary": "Explains how muscle damage and repair, protein, hormones and sleep make muscles grow and how unused muscles shrink.",
       "rooms": [
         "sports-and-movement"
       ],
@@ -25,7 +25,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm accurate explainer on how muscles grow, with only a brief clinical hormone mention."
     },
     {
       "id": "yt:g1pb2aK2we4",
@@ -33,7 +33,7 @@
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
       "title": "How stretching changes your muscles",
-      "summary": "Explains what stretching does to muscles and how to improve flexibility.",
+      "summary": "Describes how muscle stretches, why flexibility gains fade within minutes, and how regular stretching builds lasting flexibility.",
       "rooms": [
         "sports-and-movement"
       ],
@@ -50,15 +50,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate animated explainer on stretching with nothing unsuitable."
     },
     {
       "id": "yt:eEWa7cpiyD8",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "Do you really need 10,000 steps a day?",
-      "summary": "Explains the health benefits of walking and how many steps are useful.",
+      "title": "Why walking more is good for you",
+      "summary": "Describes the physical, mental and community benefits of walking and why any extra steps help, not just 10,000, plus how cities can be made more walkable.",
       "rooms": [
         "sports-and-movement"
       ],
@@ -67,7 +67,12 @@
       "stimulation": "calm",
       "duration_s": 326,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 305,
+          "end_s": 326
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -75,15 +80,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, useful walking explainer; only the end funder credit may be cut."
     },
     {
       "id": "yt:wUEl8KrMz14",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "Why sitting is bad for you",
-      "summary": "Explains the health risks of sitting for long periods.",
+      "title": "What too much sitting does to your body",
+      "summary": "Explains how long periods of sitting affect the spine, lungs, circulation, brain and long-term health, and suggests moving more and posture changes.",
       "rooms": [
         "sports-and-movement"
       ],
@@ -100,7 +105,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm animated health explainer on why moving matters, fine for 10 and up."
     }
   ]
 }

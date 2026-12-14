@@ -18,21 +18,20 @@
       "stimulation": "lively",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
-        "duncanli21",
-        "claude-draft"
+        "transcript-review"
       ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Hidden on 2026-12-11 after the comment review (Claude Haiku read the top viewer comments): a \"human bowling\" stunt that kids might copy, with nothing showing it was done safely. The owner judged copyable stunts like this fine and approved it again. Not watched yet."
+      "decided_at": "2026-12-14",
+      "review_notes": "Rejected by the transcript review: The 3:48 'Damn you, liar.' is a clear spoken swear, so removal under the owner's any-swearing bar is right, and it also ends on an unresolved 'help me figure out what the heck just happened' cliffhanger. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:F_bZV7hdHMQ",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UC77s-P2jk9BGprZxf1T75VA",
-      "title": "Building a maglev with magnets",
-      "summary": "A hands-on lesson about how magnets can lift and push a train without touching the track.",
+      "title": "Testing how strongly a big magnet pulls and pushes",
+      "summary": "Kids and a host test a very strong magnet's attraction and repulsion at different distances, then begin planning a small maglev train; the video ends before it is built.",
       "duration_s": 501,
       "rooms": [
         "engineering"
@@ -47,7 +46,8 @@
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Engaging magnet demos, but the title promises a built maglev and the video ends as a setup for a later part."
     },
     {
       "id": "yt:Syv7aVEdZZ0",
@@ -65,20 +65,20 @@
       "stimulation": "lively",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
-        "duncanli21",
-        "claude-draft"
+        "transcript-review"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-14",
+      "review_notes": "Rejected by the transcript review: A GeoGuessr banter bonus clip with 'Damn it' at 1:13, wrongly cataloged as a maglev engineering challenge and with little teaching, so remove. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:ZQy89tZ-mRU",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCp68_FLety0O-n9QU6phsgw",
-      "title": "A backyard bunker, five years later",
-      "summary": "Colin revisits the underground room he dug under his garden and shows how it has held up.",
+      "title": "A backyard bunker, five years on",
+      "summary": "Colin Furze shows his garden bunker five years after building it, covering its size, concrete roof, ventilation, uses and answers to viewer questions.",
       "duration_s": 603,
       "rooms": [
         "engineering"
@@ -93,15 +93,16 @@
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A friendly bunker tour with light engineering content; brief mentions of flamethrowers and fireworks, fine for 12+."
     },
     {
       "id": "yt:AshvBTw5Z84",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCp68_FLety0O-n9QU6phsgw",
-      "title": "A giant homemade hydraulic suit",
-      "summary": "Colin builds a 3-metre walking suit powered by hydraulics, mostly from second-hand parts.",
+      "title": "Building a giant Hulkbuster suit from eBay parts",
+      "summary": "Colin Furze shows a 3.2-metre hydraulic Hulkbuster suit built from eBay parts, with flame, punching and box-smashing demos.",
       "duration_s": 278,
       "rooms": [
         "engineering"
@@ -116,15 +117,16 @@
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Fun giant-suit build, but it is mostly a showcase with flame and swinging-person stunts and an on-screen eBay promotion, so it needs a human look."
     },
     {
       "id": "yt:KO25JYAaJC0",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCp68_FLety0O-n9QU6phsgw",
-      "title": "Finishing the underground garden room",
-      "summary": "The finished underground room Colin built beneath his garden shed, with its hidden entrance.",
+      "title": "Touring the finished underground bunker",
+      "summary": "Colin Furze tours his finished underground bunker, showing the kitchen, water, waste, power and bed, plus novelty extras such as a drum kit and games room.",
       "duration_s": 304,
       "rooms": [
         "engineering"
@@ -132,14 +134,28 @@
       "age_fit": "12+",
       "depth": "intro",
       "stimulation": "lively",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 207,
+          "end_s": 210
+        },
+        {
+          "start_s": 240,
+          "end_s": 247
+        },
+        {
+          "start_s": 257,
+          "end_s": 265
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Fun bunker tour but with apocalypse and fighting-off-attackers jokes, replica weapons, and a short sponsor and subscribe plug to trim."
     },
     {
       "id": "yt:mm1NfUUCJgc",
@@ -147,7 +163,7 @@
       "source": "youtube",
       "channel": "yt:UCbNvfx3rYYxEopnRGxfu53Q",
       "title": "A machine that makes a sandwich",
-      "summary": "Five small machines build a peanut butter sandwich and feed it to the inventor.",
+      "summary": "A chain of small machines builds a peanut butter and jelly sandwich step by step, with no narration beyond a dedication.",
       "duration_s": 278,
       "rooms": [
         "engineering"
@@ -155,22 +171,28 @@
       "age_fit": "10+",
       "depth": "intro",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 187,
+          "end_s": 278
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Harmless build video, but its last 90 seconds are a Patreon plug that should be cut and the captions are thin."
     },
     {
       "id": "yt:RnNdyCbwzn0",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCbNvfx3rYYxEopnRGxfu53Q",
-      "title": "Guess where the ball goes",
-      "summary": "Six puzzle machines; guess which door the ball will reach before it runs.",
+      "title": "Guess where the ball goes: puzzle machines",
+      "summary": "Six Rube Goldberg-style puzzles where viewers guess which door, gift, appliance or crater the ball reaches before the machine runs.",
       "duration_s": 269,
       "rooms": [
         "engineering"
@@ -178,22 +200,28 @@
       "age_fit": "10+",
       "depth": "intro",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 201,
+          "end_s": 258
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Harmless puzzle-machine game, but the last minute is a Patreon plug that should be cut."
     },
     {
       "id": "yt:nORRgU8sGdE",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCbNvfx3rYYxEopnRGxfu53Q",
-      "title": "A machine that passes the salt",
-      "summary": "A chain-reaction machine carries salt from one end of a long table to the other.",
+      "title": "A chain-reaction machine that passes the salt",
+      "summary": "A long chain-reaction machine of books, cups and gadgets carries a salt shaker down a table to a man at dinner; there is no narration.",
       "duration_s": 267,
       "rooms": [
         "engineering"
@@ -208,7 +236,8 @@
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, wordless chain-reaction machine; the only note is a glass of wine at the dinner table in the intro and outro."
     },
     {
       "id": "yt:aZ4MKhqvz2w",
@@ -237,8 +266,8 @@
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCRix1GJvSBNDpEFY561eSzw",
-      "title": "A boat motor powered by a drill",
-      "summary": "Laura builds a small boat motor that runs on a cordless drill.",
+      "title": "Building a boat motor from a cordless drill",
+      "summary": "Laura Kampf rescues an old boat from a lake and builds a small outboard motor driven by a cordless drill, with almost no spoken explanation.",
       "duration_s": 506,
       "rooms": [
         "engineering"
@@ -253,7 +282,8 @@
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Transcript is almost all music so the build cannot be judged from words; sheets look harmless but a person should confirm."
     },
     {
       "id": "yt:zjqWvpdNbms",
@@ -261,7 +291,7 @@
       "source": "youtube",
       "channel": "yt:UCRix1GJvSBNDpEFY561eSzw",
       "title": "Building a small tabletop workbench",
-      "summary": "Laura builds a compact workbench that sits on a table for small projects.",
+      "summary": "Laura Kampf works wood in a workshop, with no spoken words, to build a compact workbench for small projects.",
       "duration_s": 388,
       "rooms": [
         "engineering"
@@ -276,15 +306,16 @@
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. The transcript is only music, so a person should confirm the build; the frames show ordinary woodworking."
     },
     {
       "id": "yt:DPZzrlFCD_I",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCY1kMZp36IQSyNx_9h4mpCg",
-      "title": "Can you swim in a jelly pool?",
-      "summary": "Mark fills a pool with jelly to find out what swimming in it is really like.",
+      "title": "Building a swimming pool full of real jelly",
+      "summary": "Mark Rober and his brother plan, heat, cool and fill a backyard pool with gelatin, then belly flop and play in it, discussing heat transfer and convection cooling.",
       "duration_s": 628,
       "rooms": [
         "engineering"
@@ -299,7 +330,8 @@
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Fun, harmless engineering stunt, but it has a brief gross snot joke, a mild 'freaking' and an Office gag, so a person should decide."
     },
     {
       "id": "yt:My4RA5I0FKs",
@@ -307,7 +339,7 @@
       "source": "youtube",
       "channel": "yt:UCY1kMZp36IQSyNx_9h4mpCg",
       "title": "Sand that acts like a liquid",
-      "summary": "Blowing air through sand makes it behave like water, and Mark builds a tub of it.",
+      "summary": "Mark Rober builds a fluidized bed of sand with air-drilled pipes, then explains the balance of forces and buoyancy behind it.",
       "duration_s": 549,
       "rooms": [
         "engineering"
@@ -315,14 +347,20 @@
       "age_fit": "10+",
       "depth": "intro",
       "stimulation": "lively",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 166,
+          "end_s": 171
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good engineering demo with a short SponsorBlock self-promo to cut; nothing unsuitable otherwise."
     },
     {
       "id": "yt:P4gNS0Iiu0Q",
@@ -340,35 +378,45 @@
       "stimulation": "lively",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
-        "duncanli21",
-        "claude-draft"
+        "transcript-review"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-14",
+      "review_notes": "Rejected by the transcript review: Cut-off swear at 0:19 and repeated fart-spray gag (7:42-8:01) meet the owner bar on swearing and crude jokes, plus long CrunchLabs plugs. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:bY1E2IkvQ3k",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCMOqf8ab-42UUQIdVoKwjlQ",
-      "title": "How groundwater flows around buildings",
-      "summary": "Tabletop demos of how water moves underground around dams and walls.",
+      "title": "How groundwater flows around dams and buildings",
+      "summary": "Tabletop sand-and-dye demos show how groundwater creates uplift and seepage under dams and caissons, and how cutoff walls, drains and wells control it.",
       "duration_s": 842,
       "rooms": [
         "engineering"
       ],
-      "age_fit": "10+",
+      "age_fit": "12+",
       "depth": "deep",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 63,
+          "end_s": 69
+        },
+        {
+          "start_s": 721,
+          "end_s": 819
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Strong dam and groundwater explainer for older kids, but it has a sponsor ad to cut and is dense for 10-year-olds."
     },
     {
       "id": "yt:e-DVIQPqS8E",
@@ -376,7 +424,7 @@
       "source": "youtube",
       "channel": "yt:UCMOqf8ab-42UUQIdVoKwjlQ",
       "title": "How sinkholes form",
-      "summary": "How water wears away rock underground until the ground above collapses.",
+      "summary": "Explains how flowing groundwater dissolves rock or leaks from broken pipes to carry soil away underground, using a small model to show how a sinkhole opens.",
       "duration_s": 401,
       "rooms": [
         "engineering"
@@ -384,22 +432,32 @@
       "age_fit": "10+",
       "depth": "curious",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 34,
+          "end_s": 39
+        },
+        {
+          "start_s": 341,
+          "end_s": 389
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good calm explainer, but it carries two Blue Apron sponsor reads that should be cut."
     },
     {
       "id": "yt:HRx_dZawN44",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCMOqf8ab-42UUQIdVoKwjlQ",
-      "title": "The hidden engineering of landfills",
-      "summary": "How landfills are built to keep rubbish and its runoff away from water and soil.",
+      "title": "How modern landfills are engineered",
+      "summary": "Explains how landfills are sited, lined, drained, covered and closed, with a scale model showing leachate collection, daily cover and gas capture.",
       "duration_s": 1024,
       "rooms": [
         "engineering"
@@ -407,14 +465,24 @@
       "age_fit": "10+",
       "depth": "curious",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 899,
+          "end_s": 1001
+        },
+        {
+          "start_s": 1003,
+          "end_s": 1024
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Strong calm engineering explainer; the final 2 minutes are a Nebula streaming ad that should be cut."
     },
     {
       "id": "yt:wk6Qr6OO5Xo",
@@ -443,8 +511,8 @@
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCR1IuLEqb6UEA_zQ81kwXfg",
-      "title": "The engineering of the SR-71 Blackbird",
-      "summary": "How the fastest jet ever built handled the heat and speed of its flights.",
+      "title": "How the SR-71 Blackbird engines and materials work",
+      "summary": "Explains the SR-71 turbojet-ramjet engines, inlet spike, fuel and range, and why titanium and black paint let it fly at Mach 3.2.",
       "duration_s": 1135,
       "rooms": [
         "engineering"
@@ -452,14 +520,20 @@
       "age_fit": "12+",
       "depth": "deep",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 1036,
+          "end_s": 1117
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Strong, calm engineering explainer, but dense and carries a one-minute sponsor read that should be cut."
     },
     {
       "id": "yt:saCdvAp5cow",
@@ -499,12 +573,12 @@
       "stimulation": "lively",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
-        "duncanli21",
-        "claude-draft"
+        "transcript-review"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-14",
+      "review_notes": "Rejected by the transcript review: Uncensored 'fucking' (1:42, 3:35) and 'motherfuckers' (4:24), 'GODDAMN GRAVITY' title card, 'queef' and 'asstronaut' merch plug: clear removal. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:2VVRUckX5UU",
@@ -544,43 +618,49 @@
       "stimulation": "lively",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
-        "duncanli21",
-        "claude-draft"
+        "transcript-review"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-14",
+      "review_notes": "Rejected by the transcript review: Four [ __ ] swears (2:53, 3:10, 10:25, 11:19) match the owner's no-swearing bar; the sponsor and Patreon plugs are secondary. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:myO8fxhDRW0",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCj1VqrHhDte54oLgPG4xpuQ",
-      "title": "A basketball hoop that moves to catch",
-      "summary": "Shane builds a hoop that tracks the ball and moves so every shot goes in.",
+      "title": "Building a basketball hoop that moves to catch the ball",
+      "summary": "Shane builds a belt-driven hoop and backboard that tracks a thrown ball with a depth camera and moves to catch it, covering the design, software, failures and tests.",
       "duration_s": 823,
       "rooms": [
         "engineering"
       ],
       "age_fit": "10+",
       "depth": "deep",
-      "stimulation": "calm",
-      "sponsor_segments": [],
+      "stimulation": "lively",
+      "sponsor_segments": [
+        {
+          "start_s": 739,
+          "end_s": 822
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Strong engineering build; the Keeps hair-loss ad at the end should be cut."
     },
     {
       "id": "yt:_7vPNcnYWQ4",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCj1VqrHhDte54oLgPG4xpuQ",
-      "title": "Trying to build a lock no one can pick",
-      "summary": "Shane designs a new kind of lock and invites expert lock pickers to try it.",
+      "title": "Building a lock designed to resist picking",
+      "summary": "Shane explains how pin locks are picked, builds a lock that stops pins being set one at a time, and has a locksmith try to open it.",
       "duration_s": 790,
       "rooms": [
         "engineering"
@@ -588,45 +668,61 @@
       "age_fit": "10+",
       "depth": "deep",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 641,
+          "end_s": 772
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good engineering video, but it has a two-minute sponsor read and an end plug that should be cut, and the content is fairly deep."
     },
     {
       "id": "yt:1MkrNVic7pw",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCj1VqrHhDte54oLgPG4xpuQ",
-      "title": "A bow that aims itself at moving targets",
-      "summary": "Shane builds a robotic bow that tracks and hits flying targets.",
+      "title": "Building a bow that aims itself",
+      "summary": "An engineer builds a robot-aided bow that uses motion-tracking cameras to hit bullseyes and moving targets, debugging it along the way.",
       "duration_s": 1056,
       "rooms": [
         "engineering"
       ],
       "age_fit": "10+",
       "depth": "deep",
-      "stimulation": "calm",
-      "sponsor_segments": [],
+      "stimulation": "lively",
+      "sponsor_segments": [
+        {
+          "start_s": 874,
+          "end_s": 986
+        },
+        {
+          "start_s": 1022,
+          "end_s": 1039
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Strong engineering content with a two-minute Formlabs job ad to cut, a mild 'hell' and 'crappy', and a stunt of shooting arrows near a person."
     },
     {
       "id": "yt:77omYd0JOeA",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UClZbmi9JzfnB2CEb0fG8iew",
-      "title": "How Venice was built on water",
-      "summary": "How people fleeing to a lagoon built Venice on water, and the engineering behind it.",
+      "title": "How Venice was built on wooden piles in a lagoon",
+      "summary": "A 3D-model tour of how Venetians built a city on soft lagoon clay: timber pile foundations, light flexible buildings, the Rialto bridge, rainwater wells and tidal waste tunnels.",
       "duration_s": 568,
       "rooms": [
         "engineering"
@@ -634,7 +730,16 @@
       "age_fit": "10+",
       "depth": "curious",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 226,
+          "end_s": 292
+        },
+        {
+          "start_s": 535,
+          "end_s": 565
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
@@ -643,20 +748,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A clear explainer of Venice's engineering; the sponsor ad and closing giveaway should be cut."
     },
     {
       "id": "yt:dDsmbwOrHJs",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UC-3SbfTPJsL8fJAPKiVqBLg",
-      "title": "Tiny swarming robots",
-      "summary": "Kilobots are tiny robots that coordinate without a leader, like natural swarms.",
+      "title": "Kilobots: tiny robots that swarm like nature",
+      "summary": "Harvard kilobots, quarter-sized robots with simple rules, copy natural patterns like cell differentiation, flashing fireflies and bacteria finding food.",
       "rooms": [
         "engineering"
       ],
       "age_fit": "10+",
-      "depth": "deep",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 225,
       "made_for_kids": false,
@@ -668,7 +773,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, clear explainer on swarm robots with nothing inappropriate."
     },
     {
       "id": "yt:owHF9iLyxic",
@@ -676,7 +781,7 @@
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
       "title": "What engineers do",
-      "summary": "Introduces engineers and the many kinds of work they do.",
+      "summary": "Explains that engineers design things to solve problems, with examples from civil, electrical, mechanical, software and aerospace engineering.",
       "rooms": [
         "engineering"
       ],
@@ -693,7 +798,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A clear, friendly introduction to engineering that suits 10-year-olds."
     },
     {
       "id": "yt:fxJWin195kU",
@@ -701,12 +806,12 @@
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
       "title": "The engineering process",
-      "summary": "Walks through the steps engineers follow to solve a problem in order.",
+      "summary": "Walks through the steps engineers follow: define the problem, research, design, build a prototype, test and evaluate, using the telephone, dynamite and air conditioning as examples.",
       "rooms": [
         "engineering"
       ],
       "age_fit": "10+",
-      "depth": "deep",
+      "depth": "intro",
       "stimulation": "calm",
       "duration_s": 317,
       "made_for_kids": true,
@@ -718,7 +823,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A clear, safe intro to the engineering process; only the depth rating needs lowering."
     },
     {
       "id": "yt:OyTEfLaRn98",
@@ -726,12 +831,12 @@
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
       "title": "Defining an engineering problem",
-      "summary": "Explains how engineers identify and define the problem they need to solve.",
+      "summary": "Explains why engineers turn a vague problem into a specific, solvable question, using a canyon-crossing example, as the first step of the engineering process.",
       "rooms": [
         "engineering"
       ],
       "age_fit": "10+",
-      "depth": "curious",
+      "depth": "intro",
       "stimulation": "calm",
       "duration_s": 220,
       "made_for_kids": true,
@@ -743,21 +848,21 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate lesson on defining an engineering problem, suitable for 10+."
     },
     {
       "id": "yt:DkJLbCCI6Zs",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
-      "title": "Architecture and building structures",
-      "summary": "Introduces architecture and how buildings are designed to stand up.",
+      "title": "Using the engineering process to design a treehouse",
+      "summary": "A host applies the engineering steps, variables and failure points to design a private treehouse, introducing architecture as engineers who design buildings.",
       "rooms": [
         "engineering"
       ],
       "age_fit": "10+",
-      "depth": "curious",
-      "stimulation": "calm",
+      "depth": "intro",
+      "stimulation": "lively",
       "duration_s": 267,
       "made_for_kids": true,
       "sponsor_segments": [],
@@ -768,20 +873,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. The host's running burping jokes are crude humour, which the owner's bar treats as grounds for removal."
     },
     {
       "id": "yt:gnnUid8Hof0",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
-      "title": "Planning a city",
-      "summary": "Walks through a city-planning challenge using engineering steps.",
+      "title": "Planning a city with the engineering process",
+      "summary": "A host walks through designing a whole city as an engineering challenge, covering location, neighbourhoods, services and transport.",
       "rooms": [
         "engineering"
       ],
       "age_fit": "10+",
-      "depth": "curious",
+      "depth": "intro",
       "stimulation": "calm",
       "duration_s": 253,
       "made_for_kids": true,
@@ -793,20 +898,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, safe city-planning intro that fits Engineering, though its tone is on the young side for 10 to 14."
     },
     {
       "id": "yt:XyFUqFQfl30",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
-      "title": "How engineers know a problem is solved",
-      "summary": "Explains how to decide what success looks like for a solution.",
+      "title": "How engineers decide what makes a solution successful",
+      "summary": "Explains that engineers list criteria for a problem and pick the solution that meets most of them, using a made-up canyon hang-glider example.",
       "rooms": [
         "engineering"
       ],
       "age_fit": "10+",
-      "depth": "deep",
+      "depth": "intro",
       "stimulation": "calm",
       "duration_s": 239,
       "made_for_kids": true,
@@ -818,20 +923,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Friendly, clear engineering explainer that fits the room."
     },
     {
       "id": "yt:TcUX6eNT2j4",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
-      "title": "Learning from failure",
-      "summary": "Explains why engineers test for failure to improve designs.",
+      "title": "Learning from failure points in engineering",
+      "summary": "Explains what a failure point is, using a bowling ramp, a small bridge and a bulldozer, and the collapse of the Tacoma Narrows Bridge in 1940.",
       "rooms": [
         "engineering"
       ],
       "age_fit": "10+",
-      "depth": "deep",
+      "depth": "intro",
       "stimulation": "calm",
       "duration_s": 246,
       "made_for_kids": true,
@@ -843,15 +948,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A safe, calm short explainer of failure points; simple for the age group but worthwhile."
     },
     {
       "id": "yt:BXFU86GNmrg",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
-      "title": "Isolating variables",
-      "summary": "Shows how changing one variable at a time gives reliable test results.",
+      "title": "Isolating variables when testing a solution",
+      "summary": "Explains testing one variable at a time, using a marshmallow slingshot and a bowling example with a ramp to keep the ball's speed constant.",
       "rooms": [
         "engineering"
       ],
@@ -868,20 +973,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Clear, calm science-method lesson suited to 10 to 14."
     },
     {
       "id": "yt:WGESd7O4_Uk",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
-      "title": "Finding multiple solutions",
-      "summary": "Explains that a problem can have more than one solution and how to find them.",
+      "title": "Finding more than one solution to a problem",
+      "summary": "Uses a cartoon gorge-crossing problem with a hang glider, balloons and an umbrella to show that engineering problems usually have several possible solutions.",
       "rooms": [
         "engineering"
       ],
       "age_fit": "10+",
-      "depth": "curious",
+      "depth": "intro",
       "stimulation": "calm",
       "duration_s": 241,
       "made_for_kids": true,
@@ -893,20 +998,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Friendly, calm intro to the engineering process that fits the room and age."
     },
     {
       "id": "yt:3X9lnUAjlGM",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
-      "title": "Using trials to improve solutions",
-      "summary": "Explains how repeated trials help when a first solution does not work.",
+      "title": "Testing one variable at a time with bowling",
+      "summary": "Uses a bowling ramp example to show how engineers isolate one variable, run several trials and check results against criteria.",
       "rooms": [
         "engineering"
       ],
       "age_fit": "10+",
-      "depth": "curious",
+      "depth": "intro",
       "stimulation": "calm",
       "duration_s": 181,
       "made_for_kids": true,
@@ -918,7 +1023,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Safe and calm, but a short, young-toned episode that leans on an earlier one."
     },
     {
       "id": "yt:s__sgOHWNIA",
@@ -936,22 +1041,20 @@
       "duration_s": 264,
       "made_for_kids": true,
       "sponsor_segments": [],
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
-        "deep-pull",
-        "ai-first-pass",
-        "owner"
+        "transcript-review"
       ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "decided_at": "2026-12-14",
+      "review_notes": "Rejected by the transcript review: A Crash Course Kids season-finale recap that only lists topics from past episodes, mostly life and earth science, so it teaches little on its own and barely fits Engineering. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:eB7GTjAFaE4",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
-      "title": "Designing trials",
-      "summary": "Explains how to design trials that reveal failure points.",
+      "title": "Designing fair trials with a ring toss",
+      "summary": "Recaps criteria, variables and failure points, then plans a ring toss test that changes one variable at a time to find where a solution stops working.",
       "rooms": [
         "engineering"
       ],
@@ -968,21 +1071,21 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear engineering-method explainer with nothing inappropriate."
     },
     {
       "id": "yt:2GaKPMlkdO4",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
-      "title": "Variables and what-ifs",
-      "summary": "Introduces variables and how controlled and uncontrolled conditions affect results.",
+      "title": "Variables and what-if questions in engineering",
+      "summary": "Explains variables as conditions engineers can or cannot control, using a bouncing ball and a hang glider example.",
       "rooms": [
         "engineering"
       ],
       "age_fit": "10+",
       "depth": "curious",
-      "stimulation": "calm",
+      "stimulation": "lively",
       "duration_s": 235,
       "made_for_kids": true,
       "sponsor_segments": [],
@@ -993,20 +1096,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Friendly engineering lesson with no concerns."
     },
     {
       "id": "yt:0OtbV8-Mdr4",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
-      "title": "Fixing failure points",
-      "summary": "Shows how to use models and trials to find and fix failure points.",
+      "title": "How engineers find and fix failure points",
+      "summary": "Explains planning tests, isolating one variable and running trials on a model bridge to find failure points, with the Tacoma Narrows Bridge as an example.",
       "rooms": [
         "engineering"
       ],
       "age_fit": "10+",
-      "depth": "curious",
+      "depth": "intro",
       "stimulation": "calm",
       "duration_s": 242,
       "made_for_kids": true,
@@ -1018,7 +1121,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear engineering lesson suitable for 10-year-olds with nothing objectionable."
     },
     {
       "id": "yt:8Uznr8uiVh0",
@@ -1026,13 +1129,13 @@
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
       "title": "Testing with what you have",
-      "summary": "Shows how to run tests when you lack the ideal materials and how to isolate variables.",
+      "summary": "Shows how to design several tests for the same ring toss goal by changing one variable at a time and tracking trials in tables.",
       "rooms": [
         "engineering"
       ],
       "age_fit": "10+",
-      "depth": "curious",
-      "stimulation": "calm",
+      "depth": "intro",
+      "stimulation": "lively",
       "duration_s": 284,
       "made_for_kids": true,
       "sponsor_segments": [],
@@ -1043,15 +1146,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Clear, calm science episode on fair testing and variables."
     },
     {
       "id": "yt:zz6v6OfoQvs",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
-      "title": "The deepest hole in the world",
-      "summary": "A look at Russia's Kola Superdeep Borehole, who dug it, and what scientists learned from it.",
+      "title": "The Kola Superdeep Borehole, the deepest hole on Earth",
+      "summary": "Covers the Soviet Kola Superdeep Borehole, how it was drilled to over 12 km, what it found about water, microfossils and heat, and how small a fraction of the Earth it reached.",
       "rooms": [
         "engineering"
       ],
@@ -1060,7 +1163,12 @@
       "stimulation": "calm",
       "duration_s": 241,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 206,
+          "end_s": 232
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1068,24 +1176,29 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate explainer on the deepest borehole, suitable for 10 to 14, but the 3:26 to 3:52 outro self-promotion should be cut."
     },
     {
       "id": "yt:az6oYcd-SfU",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
-      "title": "Nine materials of the future",
-      "summary": "New building materials, including aerogels and self-healing concrete.",
+      "title": "Nine future materials, from aerogel to self-healing concrete",
+      "summary": "Host explains how aerogels, metallic glass, metal foams, hyperdiamonds, transparent aluminum and self-healing concrete work and what they could be used for.",
       "rooms": [
         "engineering"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 516,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 492,
+          "end_s": 516
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1093,21 +1206,21 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, clear materials-science explainer suitable for 10+; only needs the short Patreon end plug marked and depth raised to curious."
     },
     {
       "id": "yt:OoetqEJafy0",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
-      "title": "The future of supersonic flight",
-      "summary": "How supersonic travel works and where it may be headed.",
+      "title": "How supersonic flight works and where it is heading",
+      "summary": "Explains the sound barrier, sonic booms, Concorde and hypersonic flight, and what engineers are doing to bring back supersonic passenger planes.",
       "rooms": [
         "engineering"
       ],
       "age_fit": "10+",
       "depth": "intro",
-      "stimulation": "calm",
+      "stimulation": "lively",
       "duration_s": 497,
       "made_for_kids": false,
       "sponsor_segments": [],
@@ -1118,15 +1231,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Clear, kid-suitable explainer on supersonic flight with a short end Patreon plug."
     },
     {
       "id": "yt:llbIzbOStt4",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
-      "title": "A tour inside the SpaceX Crew Dragon",
-      "summary": "NASA astronauts show the inside of the Crew Dragon spacecraft before their trip to the station.",
+      "title": "A tour inside the SpaceX Crew Dragon capsule",
+      "summary": "Two NASA astronauts show the Crew Dragon cockpit, windows and zero gravity floating after launch, and thank the teams.",
       "rooms": [
         "engineering"
       ],
@@ -1143,7 +1256,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A friendly astronaut tour of the Crew Dragon capsule with nothing inappropriate."
     },
     {
       "id": "yt:m1wwzwvfsC0",
@@ -1161,22 +1274,20 @@
       "duration_s": 463,
       "made_for_kids": false,
       "sponsor_segments": [],
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
-        "deep-pull",
-        "ai-first-pass",
-        "owner"
+        "transcript-review"
       ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "decided_at": "2026-12-14",
+      "review_notes": "Rejected by the transcript review: Remove is right, but because it is rambling astronaut-training footage with frank anatomical and waste-handling detail aimed at adult crew, not because it is a joke video. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:Gc_XtRnVLQ8",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
-      "title": "How the Artemis I rocket was built",
-      "summary": "A documentary on assembling the Space Launch System rocket.",
+      "title": "How the Artemis I rocket was stacked",
+      "summary": "NASA staff describe how the Space Launch System boosters, core stage, upper stage and Orion capsule were brought to Kennedy Space Center and stacked in the Vehicle Assembly Building.",
       "rooms": [
         "engineering"
       ],
@@ -1193,15 +1304,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, informative NASA look at how the Artemis I rocket was assembled."
     },
     {
       "id": "yt:rlG7W0gkjjE",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
-      "title": "The Space Shuttle, narrated by William Shatner",
-      "summary": "A narrated history of the space shuttle's design and flights.",
+      "title": "How the Space Shuttle was built and flown",
+      "summary": "A NASA documentary on how the space shuttle came to be, from early design tests and Enterprise to Columbia's first flight and the final launch preparations of Endeavour.",
       "rooms": [
         "engineering"
       ],
@@ -1218,15 +1329,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, factual NASA history of how the space shuttle was designed, tested and launched."
     },
     {
       "id": "yt:25Jhy_0fowo",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
-      "title": "The Orion spacecraft for Artemis I",
-      "summary": "A documentary on the Orion spacecraft being prepared for the Artemis I flight.",
+      "title": "Building the Orion spacecraft for Artemis I",
+      "summary": "NASA engineers describe how the Orion crew and service modules were assembled, tested, fueled and readied for the Artemis I flight around the Moon.",
       "rooms": [
         "engineering"
       ],
@@ -1243,7 +1354,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, informative NASA tour of how the Orion spacecraft was built and tested."
     }
   ]
 }

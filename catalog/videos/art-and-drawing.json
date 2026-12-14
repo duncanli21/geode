@@ -7,8 +7,8 @@
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCno-YPZ8BiLrN0Wbl8qICFA",
-      "title": "Painting a realistic eye",
-      "summary": "A lesson on adding colour to a picture of an eye so that it looks real.",
+      "title": "Coloring a realistic eye with mixed media",
+      "summary": "An artist draws a realistic eye in time-lapse, then colors it with watercolor, colored pencil, pastel and white gouache highlights.",
       "duration_s": 293,
       "rooms": [
         "art-and-drawing"
@@ -16,7 +16,12 @@
       "age_fit": "10+",
       "depth": "curious",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 258,
+          "end_s": 276
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
@@ -25,20 +30,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm art demo of coloring a realistic eye with several media; only a brief plug for the artist's own books at the end."
     },
     {
       "id": "yt:PMerSm2ToFY",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "The unexpected math behind Van Gogh's Starry Night",
-      "summary": "Explains the swirling patterns in Starry Night through turbulence and maths.",
+      "title": "The turbulence hidden in Van Gogh's Starry Night",
+      "summary": "Explains how luminance in Impressionist paintings and Kolmogorov's turbulence maths relate to the swirls in Van Gogh's Starry Night, with a nod to the painter's mental illness.",
       "rooms": [
         "art-and-drawing"
       ],
-      "age_fit": "10+",
-      "depth": "intro",
+      "age_fit": "12+",
+      "depth": "deep",
       "stimulation": "calm",
       "duration_s": 279,
       "made_for_kids": false,
@@ -50,7 +55,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm and substantive, but dense university-level turbulence maths and a brief mention of Van Gogh mutilating his ear make it better for 12 and up."
     },
     {
       "id": "yt:IplXimG5nUc",
@@ -68,14 +73,12 @@
       "duration_s": 265,
       "made_for_kids": false,
       "sponsor_segments": [],
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
-        "deep-pull",
-        "ai-first-pass",
-        "owner"
+        "transcript-review"
       ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "decided_at": "2026-12-14",
+      "review_notes": "Rejected by the transcript review: Calling her 'sexy' (1:38) and wondering about an affair with Picasso (2:36) is adult romance and gossip about real people, both on the owner's bar, and there is little actual art content, so remove is right. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:gKfjHTk8KrY",

@@ -29,8 +29,8 @@
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCNepEAWZH0TBu7dkxIbluDw",
-      "title": "How to unclog a bathtub drain",
-      "summary": "A dad clears a blocked bathtub drain with two cheap tools.",
+      "title": "Removing a bathtub stopper and clearing the drain",
+      "summary": "A dad shows how to remove a tub stopper, clear hair with a hook tool, coat hanger or snake, and reseal the drain with plumber's putty, on a drain that is not actually clogged.",
       "duration_s": 348,
       "rooms": [
         "life-skills"
@@ -47,7 +47,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Safe, practical home-repair demo, but rambling and it never clears a real clog, so the catalog summary needed correcting."
     },
     {
       "id": "yt:BsPDMKmZ6hU",
@@ -65,22 +65,20 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
-        "add-video-tool",
-        "ai-first-pass",
-        "owner"
+        "transcript-review"
       ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "decided_at": "2026-12-14",
+      "review_notes": "Rejected by the transcript review: Under the owner's strict no-swearing/toilet-humour bar the 0:38 'crap' plus the 0:18 'flushed' toilet pun justify removal, though the how-to itself is useful and this is close to the line. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:V2s-RJdNkok",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCNepEAWZH0TBu7dkxIbluDw",
-      "title": "How to unclog a bathroom sink",
-      "summary": "How to clear the drain of a bathroom sink that has stopped emptying.",
+      "title": "How to unclog a bathroom sink drain",
+      "summary": "A homeowner removes and cleans the P-trap and drain stopper of a bathroom sink, then reassembles it and tests for leaks.",
       "duration_s": 598,
       "rooms": [
         "life-skills"
@@ -97,23 +95,28 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A clear, calm sink-repair walkthrough with sensible safety advice about gloves and chemicals."
     },
     {
       "id": "yt:UkZxPIZ1ngY",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzaZ1sPWEuZN-I8_XT6AH8g",
-      "title": "Adjusting a bike's rear gears",
-      "summary": "How to set the limit screws and indexing on a rear derailleur so a bike shifts cleanly.",
+      "title": "Adjusting a bike's rear derailleur step by step",
+      "summary": "A Park Tool mechanic shows how to set the H and L limit screws, index with the barrel adjuster and check the B screw so a rear derailleur shifts cleanly.",
       "duration_s": 967,
       "rooms": [
         "life-skills"
       ],
       "age_fit": "10+",
-      "depth": "deep",
+      "depth": "curious",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 925,
+          "end_s": 942
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
@@ -122,15 +125,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good repair tutorial; only a short end plug for other Park Tool videos should be trimmed."
     },
     {
       "id": "yt:ZNG7g83lI-s",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzaZ1sPWEuZN-I8_XT6AH8g",
-      "title": "Adjusting a bike's front gears",
-      "summary": "How to set up a front derailleur to stop rubbing, noise and slow shifting.",
+      "title": "Adjusting a bike's front derailleur",
+      "summary": "Step-by-step guide to checking derailleur height and rotation, setting limit screws, and tuning cable tension for front shifting.",
       "duration_s": 824,
       "rooms": [
         "life-skills"
@@ -147,15 +150,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Clear, calm bike repair tutorial; only a brief like-and-share request at the end."
     },
     {
       "id": "yt:eqR6nlZNeU8",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzaZ1sPWEuZN-I8_XT6AH8g",
-      "title": "Changing a bike tyre and tube",
-      "summary": "How to take a tyre and inner tube off a bike wheel, work out what caused the flat, and fit them again.",
+      "title": "Changing a bike tyre and inner tube",
+      "summary": "Park Tool shows how to remove a tyre and tube, inspect for the cause of a flat, and refit and inflate them, including different valve types.",
       "duration_s": 579,
       "rooms": [
         "life-skills"
@@ -172,15 +175,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, practical bike repair tutorial with only a brief end subscribe line."
     },
     {
       "id": "yt:5MzIiv7pewE",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzaZ1sPWEuZN-I8_XT6AH8g",
-      "title": "Wrapping road bike handlebars",
-      "summary": "A full walkthrough of wrapping bar tape around a road bike's handlebars.",
+      "title": "How to wrap road bike handlebars",
+      "summary": "A mechanic demonstrates wrapping drop handlebars with bar tape, including starting direction, getting past the levers, trimming, and finishing touches.",
       "duration_s": 987,
       "rooms": [
         "life-skills"
@@ -197,21 +200,21 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, useful bike maintenance tutorial; only a brief lighter and knife step to do with care."
     },
     {
       "id": "yt:ZYoYffXWiwk",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCTvYEid8tmg0jqGPDkehc_Q",
-      "title": "A light and creamy cheesecake",
-      "summary": "A step-by-step cheesecake with a biscuit and pecan crust, baked so the top does not crack.",
+      "title": "How to make a creamy cheesecake with a nut crust",
+      "summary": "A step-by-step baking demo of a big cheesecake with a graham cracker and pecan crust, room-temperature cream cheese filling, and a two-stage bake to avoid cracks.",
       "duration_s": 542,
       "rooms": [
         "life-skills"
       ],
       "age_fit": "10+",
-      "depth": "curious",
+      "depth": "intro",
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
@@ -222,15 +225,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Friendly, clear baking tutorial; only a brief subscribe ask at the end."
     },
     {
       "id": "yt:Fp1mMF2-hMo",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCTvYEid8tmg0jqGPDkehc_Q",
-      "title": "Soft cinnamon rolls from scratch",
-      "summary": "How to make soft cinnamon rolls with a cream cheese glaze, the same day or overnight.",
+      "title": "Soft cinnamon rolls with cream cheese glaze",
+      "summary": "Step-by-step enriched yeast dough for cinnamon rolls: mixing, kneading, proofing, filling, cutting with dental floss, an overnight fridge rise, baking and a cream cheese glaze.",
       "duration_s": 869,
       "rooms": [
         "life-skills"
@@ -238,7 +241,12 @@
       "age_fit": "10+",
       "depth": "curious",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 838,
+          "end_s": 869
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
@@ -247,15 +255,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A clear, friendly baking lesson; trim the closing plug, and note one tiny toilet-word slip."
     },
     {
       "id": "yt:EYXQmbZNhy8",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCTvYEid8tmg0jqGPDkehc_Q",
-      "title": "A vanilla cake from scratch",
-      "summary": "A simple vanilla cake made from scratch with a handful of ingredients.",
+      "title": "A simple vanilla layer cake from scratch",
+      "summary": "Step-by-step recipe for a two-layer vanilla cake with buttercream, covering ingredients, mixing, baking and decorating.",
       "duration_s": 418,
       "rooms": [
         "life-skills"
@@ -272,7 +280,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A clear, calm baking tutorial with only a brief like-and-subscribe request."
     },
     {
       "id": "yt:87V4nizNJiE",
@@ -323,14 +331,14 @@
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsP7Bpw36J666Fct5M8u-ZA",
-      "title": "A Minecraft village made of cake",
-      "summary": "A food scientist builds a Minecraft-style village out of cake.",
+      "title": "Making a Minecraft village out of chocolate and cake",
+      "summary": "Step-by-step tutorial for making chocolate blocks and assembling a Minecraft village cake with trees, buildings and figures.",
       "duration_s": 610,
       "rooms": [
         "life-skills"
       ],
       "age_fit": "10+",
-      "depth": "curious",
+      "depth": "intro",
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
@@ -341,15 +349,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm baking tutorial; only a short subscribe prompt at the end."
     },
     {
       "id": "yt:0SCMs-xIu2U",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsP7Bpw36J666Fct5M8u-ZA",
-      "title": "A chocolate lava cake with a twist",
-      "summary": "A chocolate dessert with a flowing ganache centre, made differently from the usual half-baked lava cake.",
+      "title": "Chocolate brownie dessert with ganache centre",
+      "summary": "Shows how to make a simplified chocolate dessert with a foil-set chocolate disc, cut brownie ring, ice cream and warm ganache poured over.",
       "duration_s": 300,
       "rooms": [
         "life-skills"
@@ -366,7 +374,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Friendly cooking video; has a short mention of marsala wine in the brownie and the title should be corrected."
     },
     {
       "id": "yt:SbGpjrHcsIk",
@@ -406,14 +414,12 @@
       "duration_s": 342,
       "made_for_kids": false,
       "sponsor_segments": [],
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
-        "deep-pull",
-        "ai-first-pass",
-        "owner"
+        "transcript-review"
       ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "decided_at": "2026-12-14",
+      "review_notes": "Rejected by the transcript review: Remove is right under the owner's bar: it quotes a president's 'sexual relations' denial and spends ~40s on John Edwards denying fathering a baby, real-person adult scandals used as main examples. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:xyQY8a-ng6g",
@@ -421,12 +427,12 @@
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
       "title": "How the food you eat affects your brain",
-      "summary": "Explains how food choices influence energy, mood and sleep.",
+      "summary": "Explains how fats, proteins, micronutrients and different carbohydrates in food affect the brain's mood, attention and energy.",
       "rooms": [
         "life-skills"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 293,
       "made_for_kids": false,
@@ -438,15 +444,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, useful explainer on how diet affects the brain; depth should be raised to curious."
     },
     {
       "id": "yt:OyK0oE5rwFY",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "The benefits of good posture",
-      "summary": "Explains how posture affects the spine and how the body moves.",
+      "title": "Why good posture matters and how to improve it",
+      "summary": "Explains how posture affects muscles, joints and the spine, what good posture looks like, and practical ways to improve it.",
       "rooms": [
         "life-skills"
       ],
@@ -463,15 +469,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate animated explainer on posture with practical tips suited to 10 to 14."
     },
     {
       "id": "yt:f2O6mQkFiiw",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "How to practise effectively",
-      "summary": "Explains how practice builds skill in the brain.",
+      "title": "How practice changes the brain and how to practise well",
+      "summary": "Explains how repeated practice thickens myelin around nerve fibres and gives tips: focus, go slowly, take breaks, and mentally rehearse.",
       "rooms": [
         "life-skills"
       ],
@@ -488,19 +494,19 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate TED-Ed explainer on effective practice with nothing objectionable."
     },
     {
       "id": "yt:dqONk48l5vY",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "What would happen if you did not sleep?",
-      "summary": "Explains what sleep loss does to the body and brain.",
+      "title": "What happens to the body without sleep",
+      "summary": "Describes the effects of sleep loss, why people need sleep, and how the brain clears waste while sleeping.",
       "rooms": [
         "life-skills"
       ],
-      "age_fit": "10+",
+      "age_fit": "12+",
       "depth": "curious",
       "stimulation": "calm",
       "duration_s": 275,
@@ -513,7 +519,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm and useful, but mentions of death from sleeplessness suggest 12+ rather than 10+."
     },
     {
       "id": "yt:p7HKvqRI_Bo",
@@ -521,7 +527,7 @@
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
       "title": "How the stock market works",
-      "summary": "Explains how the stock market works and why people trade shares.",
+      "summary": "Explains how companies raise money by selling shares, how buying and selling moves prices, and why most professionals favour long-term investing.",
       "rooms": [
         "life-skills"
       ],
@@ -530,7 +536,12 @@
       "stimulation": "calm",
       "duration_s": 270,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 248,
+          "end_s": 270
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -538,24 +549,29 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Clear animated stock-market explainer, but the last 22 seconds are a sponsor segment to cut."
     },
     {
       "id": "yt:pOLmD_WVY-E",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "Why incompetent people think they are amazing",
-      "summary": "Explains the Dunning-Kruger effect in self-assessment.",
+      "title": "The Dunning-Kruger effect and judging our own skills",
+      "summary": "Explains why people often overrate their abilities, how the Dunning-Kruger effect works, and how feedback and continued learning help.",
       "rooms": [
         "life-skills"
       ],
-      "age_fit": "12+",
+      "age_fit": "10+",
       "depth": "curious",
       "stimulation": "calm",
       "duration_s": 308,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 289,
+          "end_s": 299
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -563,15 +579,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, useful explainer on self-assessment; only a brief Patreon end plug needs marking."
     },
     {
       "id": "yt:dItUGF8GdTw",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "Five tips to improve critical thinking",
-      "summary": "Gives five steps for thinking more clearly about decisions.",
+      "title": "Five steps to improve critical thinking",
+      "summary": "Walks through a five-step process for making better decisions: form a question, gather information, apply it, consider implications and explore other views.",
       "rooms": [
         "life-skills"
       ],
@@ -588,24 +604,29 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, useful animated guide to thinking through decisions, suitable for 10 and up."
     },
     {
       "id": "yt:iNyUmbmQQZg",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "Is it normal to talk to yourself?",
-      "summary": "Explains why self-talk is common and when it can be a problem.",
+      "title": "Why we talk to ourselves and why it matters",
+      "summary": "Explains what self-talk is, how it develops in childhood, how kind or instructional self-talk helps focus and stress, and how harsh self-talk links to anxiety.",
       "rooms": [
         "life-skills"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 319,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 297,
+          "end_s": 319
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -613,7 +634,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, useful lesson on self-talk and being kind to yourself; only the closing credits segment needs trimming."
     },
     {
       "id": "yt:R9OCA6UFE-0",
@@ -621,7 +642,7 @@
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
       "title": "The philosophy of Stoicism",
-      "summary": "Introduces the ancient philosophy of Stoicism and its ideas about control.",
+      "summary": "Traces Stoicism from Zeno of Cyprus through Seneca, Marcus Aurelius and Mandela, covering its four virtues and its influence on modern therapy.",
       "rooms": [
         "life-skills"
       ],
@@ -638,15 +659,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm animated introduction to Stoic philosophy with nothing objectionable; abstract enough to suit 12+."
     },
     {
       "id": "yt:l_NYrWqUR40",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "Three tips to boost your confidence",
-      "summary": "Gives three ideas about where confidence comes from and how to build it.",
+      "title": "Three ways to build your confidence",
+      "summary": "Defines confidence and gives three tips: quick tricks, a growth mindset, and practising failure.",
       "rooms": [
         "life-skills"
       ],
@@ -663,20 +684,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, positive animated talk on building confidence, suitable for ages 10 to 14."
     },
     {
       "id": "yt:FWTNMzK9vG4",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "Why you procrastinate even when it feels bad",
-      "summary": "Explains what happens in the brain during procrastination and how to break the cycle.",
+      "title": "Why we procrastinate and how to break the cycle",
+      "summary": "Explains how the brain's stress response drives procrastination, why it is not laziness, and strategies like self-compassion and breaking tasks down.",
       "rooms": [
         "life-skills"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 346,
       "made_for_kids": false,
@@ -688,20 +709,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, useful explainer on procrastination with practical tips; mild mention of anxiety and depression."
     },
     {
       "id": "yt:CqgmozFr_GM",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "How to stay calm under pressure",
-      "summary": "Explains why people choke under pressure and how to focus.",
+      "title": "Why people choke under pressure and how to avoid it",
+      "summary": "Describes distraction and over-monitoring theories of choking under pressure and three research-backed ways to perform better.",
       "rooms": [
         "life-skills"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 269,
       "made_for_kids": false,
@@ -713,15 +734,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, useful explainer on performance anxiety suitable for 10 and up."
     },
     {
       "id": "yt:Ze4Qmpq48AQ",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "Is it bad to hold your pee?",
-      "summary": "Explains how the bladder works and the effects of holding urine.",
+      "title": "What happens when you hold your pee",
+      "summary": "Explains how the bladder, sphincters and nerves control urination, and why habitually holding it in can weaken pelvic floor muscles over time.",
       "rooms": [
         "life-skills"
       ],
@@ -738,7 +759,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clinical body-function explainer with one mildly cheeky closing line."
     },
     {
       "id": "yt:TjPFZaMe2yw",
@@ -746,12 +767,12 @@
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
       "title": "Three tips on how to study effectively",
-      "summary": "Explains how memory works and gives three study methods.",
+      "summary": "Explains how memories form in the brain and presents three study methods: self-testing, mixing subjects and spacing out review.",
       "rooms": [
         "life-skills"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 309,
       "made_for_kids": false,
@@ -763,7 +784,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear animated explainer on how memory works and how to study better."
     },
     {
       "id": "yt:2W85Dwxx218",
@@ -781,14 +802,12 @@
       "duration_s": 338,
       "made_for_kids": false,
       "sponsor_segments": [],
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
-        "deep-pull",
-        "ai-first-pass",
-        "owner"
+        "transcript-review"
       ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "decided_at": "2026-12-14",
+      "review_notes": "Rejected by the transcript review: Solid TED-Ed dream-theory survey, but the attractive-neighbour/reproductive-instinct joke with 'FLIRT' and 'LUST' visuals matches the owner's adult-romance bar, and it doesn't fit the Life Skills room. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:v-t1Z5-oPtU",
@@ -813,15 +832,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "A person should watch this: Calm, accurate TED-Ed explainer; the single clinical 'sexual dysfunction' word (3:53) is the only owner-bar issue and a human call is reasonable, frames are benign cartoons. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:W9H3gvnN468",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "Does your vote count? The Electoral College explained",
-      "summary": "Explains how votes are counted in the Electoral College.",
+      "title": "How the Electoral College works",
+      "summary": "Explains how electors are allocated, why 270 electoral votes win, and the arguments for and against the system, using examples up to 2008.",
       "rooms": [
         "life-skills"
       ],
@@ -838,7 +857,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A balanced, neutral explainer of US presidential elections, but dated and denser than most 10-year-olds need, so 12+ with a clearer title."
     },
     {
       "id": "yt:1RWOpQXTltA",
@@ -846,12 +865,12 @@
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
       "title": "Plato's allegory of the cave",
-      "summary": "Explains Plato's allegory about shadows and knowledge.",
+      "summary": "Retells Plato's story of prisoners watching shadows in a cave and discusses what it may mean for knowledge, reality and society.",
       "rooms": [
         "life-skills"
       ],
       "age_fit": "12+",
-      "depth": "curious",
+      "depth": "deep",
       "stimulation": "calm",
       "duration_s": 273,
       "made_for_kids": false,
@@ -863,15 +882,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm and substantive, but abstract and 12+, and it does not fit the Life Skills room."
     },
     {
       "id": "yt:ZQTQSbjecLg",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "How to build a fictional world",
-      "summary": "Explains how writers create consistent fictional worlds.",
+      "title": "How writers build a fictional world",
+      "summary": "Explains how authors set rules, history, society and daily life to make an invented world consistent, using examples from famous stories.",
       "rooms": [
         "life-skills"
       ],
@@ -888,24 +907,29 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Gentle TED-Ed creative-writing explainer, suitable for the age; room fit is a loose stretch."
     },
     {
       "id": "yt:iDbdXTMnOmE",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "How to manage your time more effectively",
-      "summary": "Uses algorithms to suggest ways to manage time.",
+      "title": "What computer scheduling can teach us about time",
+      "summary": "Uses ideas from computer scheduling, like priority buckets and grouping interruptions, to suggest ways to handle tasks, messages and distractions.",
       "rooms": [
         "life-skills"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 310,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 284,
+          "end_s": 304
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -913,20 +937,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, useful lesson about handling time and interruptions; the only change is cutting the Audible sponsor card at the end."
     },
     {
       "id": "yt:gedoSfZvBgE",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "The benefits of a good night's sleep",
-      "summary": "Explains how sleep supports memory and learning.",
+      "title": "How sleep helps your brain store memories",
+      "summary": "Explains memory consolidation, the hippocampus and the stages of sleep, with the case of patient H.M., and why sleeping after studying helps you remember.",
       "rooms": [
         "life-skills"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "deep",
       "stimulation": "calm",
       "duration_s": 345,
       "made_for_kids": false,
@@ -938,15 +962,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Clear animated sleep science, but vocabulary is more suited to older teens; a person should decide if it is too dense."
     },
     {
       "id": "yt:jDg8DQl7ZeQ",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "Food expiration dates do not mean what you think",
-      "summary": "Explains what food date labels mean and how to reduce food waste.",
+      "title": "What food date labels really mean",
+      "summary": "Explains that food date labels mostly signal freshness rather than safety, which foods stay safe past them, and how clearer labels and donation rules could cut food waste.",
       "rooms": [
         "life-skills"
       ],
@@ -955,7 +979,12 @@
       "stimulation": "calm",
       "duration_s": 306,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 285,
+          "end_s": 298
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -963,19 +992,19 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Suitable and useful; only the end-card self-promo segment should be cut."
     },
     {
       "id": "yt:jILgxeNBK_8",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "Why do competitors open their stores next to one another?",
-      "summary": "Uses game theory to explain why shops cluster together.",
+      "title": "Why competing shops open next to each other",
+      "summary": "Uses an ice cream cart example to explain Hotelling's model and Nash equilibrium, and why similar businesses cluster together.",
       "rooms": [
         "life-skills"
       ],
-      "age_fit": "12+",
+      "age_fit": "10+",
       "depth": "curious",
       "stimulation": "calm",
       "duration_s": 247,
@@ -988,7 +1017,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A short, clear animated lesson on game theory using ice cream carts, suitable for 10-year-olds."
     },
     {
       "id": "yt:idrbwnWLJ7w",
@@ -996,12 +1025,12 @@
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
       "title": "What staying up all night does to your brain",
-      "summary": "Explains how sleep loss affects the brain and thinking.",
+      "summary": "Follows a student through an all-nighter to show how sleep loss affects circadian rhythm, memory, coordination, mood and long-term health.",
       "rooms": [
         "life-skills"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 337,
       "made_for_kids": false,
@@ -1013,20 +1042,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, useful sleep explainer fine for 10+; only change is depth to curious."
     },
     {
       "id": "yt:1sISguPDlhY",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "How the food you eat affects your gut",
-      "summary": "Explains how gut bacteria help digest food and protect health.",
+      "title": "How the food you eat affects your gut bacteria",
+      "summary": "Explains the gut microbiome and how fibre, fresh and fermented foods, and low-fibre processed diets change the variety and health of gut bacteria.",
       "rooms": [
         "life-skills"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 310,
       "made_for_kids": false,
@@ -1038,15 +1067,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A clear animated lesson on how eating fibre and fermented foods helps gut bacteria; depth raised to curious."
     },
     {
       "id": "yt:wxzc_2c6GMg",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "How do carbohydrates affect your health?",
-      "summary": "Explains how carbohydrates affect blood sugar and health.",
+      "title": "How carbohydrates change your blood sugar",
+      "summary": "Explains simple and complex carbohydrates, starch versus fibre, the glycemic index, insulin and insulin resistance, and how eating lots of carbs links to metabolic syndrome.",
       "rooms": [
         "life-skills"
       ],
@@ -1063,15 +1092,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm animated explainer on how carbohydrates and insulin work; the vocabulary suits kids 12 and up."
     },
     {
       "id": "yt:zafiGBrFkRM",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "What is dyslexia?",
-      "summary": "Explains dyslexia as a difference in processing language.",
+      "title": "What dyslexia is and how the brain reads",
+      "summary": "Explains that dyslexia is a difference in processing the sounds of language, not seeing letters backwards, and how neurodiversity and reading support apply.",
       "rooms": [
         "life-skills"
       ],
@@ -1088,7 +1117,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, respectful explanation of dyslexia suitable for this age."
     },
     {
       "id": "yt:NOl0v54DaXo",
@@ -1106,14 +1135,12 @@
       "duration_s": 438,
       "made_for_kids": false,
       "sponsor_segments": [],
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
-        "deep-pull",
-        "ai-first-pass",
-        "owner"
+        "transcript-review"
       ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "decided_at": "2026-12-14",
+      "review_notes": "Rejected by the transcript review: Remove is right: 'old farts over 60' is a crude joke under the owner's bar and the talk is mostly the speaker's own story with the eight traits only listed at the end, a poor fit for Life Skills. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:D9N7QaIOkG8",
@@ -1121,12 +1148,12 @@
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
       "title": "Why is it so hard to escape poverty?",
-      "summary": "Explores how welfare programs can make it hard to leave poverty.",
+      "summary": "Explains welfare traps and other poverty traps, how means-tested benefits can discourage work, and fixes such as phased benefits and universal basic income.",
       "rooms": [
         "life-skills"
       ],
       "age_fit": "12+",
-      "depth": "curious",
+      "depth": "deep",
       "stimulation": "calm",
       "duration_s": 286,
       "made_for_kids": false,
@@ -1138,15 +1165,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Policy-economics lecture pitched at high-school or college level and a poor fit for Life Skills."
     },
     {
       "id": "yt:j5Sl8LyI7k8",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "What causes insomnia?",
-      "summary": "Explains what keeps people awake and how insomnia can form.",
+      "title": "What causes insomnia and how to break the cycle",
+      "summary": "Explains how stress and hyperarousal keep people awake in insomnia, and covers sleep habits, the body clock and a look-alike condition called delayed sleep phase disorder.",
       "rooms": [
         "life-skills"
       ],
@@ -1163,20 +1190,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate sleep-health explainer with practical tips; mentions of anxiety and pills are brief and clinical."
     },
     {
       "id": "yt:ISZLTJH5lYg",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "How do vitamins work?",
-      "summary": "Explains what vitamins do for the body.",
+      "title": "How vitamins work in the body",
+      "summary": "Explains the difference between water-soluble and fat-soluble vitamins, how the body absorbs and stores them, and what vitamins A, B, C, D, E and K do.",
       "rooms": [
         "life-skills"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 284,
       "made_for_kids": false,
@@ -1188,15 +1215,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate cartoon explainer on vitamins that suits 10-year-olds."
     },
     {
       "id": "yt:DMuBif1mJz0",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "What makes tattoos permanent?",
-      "summary": "Explains how tattoo ink stays in the skin.",
+      "title": "How tattoo ink stays in the skin",
+      "summary": "Animated explanation of how tattoo needles place ink in the dermis, how immune cells hold it there, why tattoos slowly fade, and how lasers remove them.",
       "rooms": [
         "life-skills"
       ],
@@ -1213,7 +1240,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm animated biology explainer about tattoo ink and the immune system, suitable at 12+ with only one brief cartoon cheeky image."
     },
     {
       "id": "yt:SBGfHk91Vrk",
@@ -1221,7 +1248,7 @@
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
       "title": "How to spot a pyramid scheme",
-      "summary": "Explains how pyramid schemes recruit members and how to spot them.",
+      "summary": "Explains how pyramid schemes use recruitment and exponential growth to take people's money, how they differ from MLMs, and red flags to watch for.",
       "rooms": [
         "life-skills"
       ],
@@ -1238,15 +1265,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm animated explainer on how pyramid schemes work and how to spot them; useful life skill."
     },
     {
       "id": "yt:8LfD_EKze2M",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
-      "title": "Resources we need to live",
-      "summary": "Introduces food, water and shelter as the resources people need to survive.",
+      "title": "Natural resources people need to live",
+      "summary": "Explains that food, water and energy come from Earth's resources and are transformed for use, using baking a cake as the example.",
       "rooms": [
         "life-skills"
       ],
@@ -1263,20 +1290,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Gentle, simple explainer on natural resources, fine for 10 and up."
     },
     {
       "id": "yt:PkWU-lMdnJg",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
-      "title": "Comparing and contrasting stories",
-      "summary": "Shows how to compare and contrast two versions of a fairy tale.",
+      "title": "Comparing and contrasting fairy tale versions",
+      "summary": "A detective host compares Little Red Riding Hood versions from Germany, China and South Africa to show how comparing and contrasting reveal a story's lesson.",
       "rooms": [
         "life-skills"
       ],
       "age_fit": "10+",
-      "depth": "curious",
+      "depth": "intro",
       "stimulation": "calm",
       "duration_s": 342,
       "made_for_kids": true,
@@ -1288,21 +1315,21 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear lesson on comparing stories using fairy tales, suitable for 10-year-olds."
     },
     {
       "id": "yt:QVw521JjRjA",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
-      "title": "Finding themes in stories",
-      "summary": "Explains how to find a theme in a story through characters, setting and plot.",
+      "title": "Finding themes in stories with A Wrinkle in Time",
+      "summary": "Defines theme as a central idea in a story, then finds themes such as being true to yourself and love in A Wrinkle in Time using evidence from the plot.",
       "rooms": [
         "life-skills"
       ],
       "age_fit": "10+",
-      "depth": "deep",
-      "stimulation": "calm",
+      "depth": "curious",
+      "stimulation": "lively",
       "duration_s": 329,
       "made_for_kids": true,
       "sponsor_segments": [],
@@ -1313,7 +1340,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A friendly, age-suitable literature lesson; only the depth rating (deep) and the title need correcting."
     },
     {
       "id": "yt:WrUX6j9MwUY",
@@ -1321,12 +1348,12 @@
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
       "title": "Character traits in stories",
-      "summary": "Explains how character traits build a story, using a short novel as an example.",
+      "summary": "Explains internal, external, static and dynamic character traits, then applies them to the characters in the novel King and the Dragonflies.",
       "rooms": [
         "life-skills"
       ],
-      "age_fit": "10+",
-      "depth": "curious",
+      "age_fit": "12+",
+      "depth": "intro",
       "stimulation": "calm",
       "duration_s": 345,
       "made_for_kids": true,
@@ -1338,7 +1365,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear lesson on character traits, but the example novel involves a sibling's death, an abusive father and homophobia, so 12+ is safer, and literature is a loose fit for Life Skills."
     },
     {
       "id": "yt:UpBqeT_HGH0",
@@ -1356,28 +1383,26 @@
       "duration_s": 221,
       "made_for_kids": true,
       "sponsor_segments": [],
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
-        "deep-pull",
-        "ai-first-pass",
-        "owner"
+        "transcript-review"
       ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "decided_at": "2026-12-14",
+      "review_notes": "Rejected by the transcript review: Bloopers reel with no lesson, filed in Life Skills where it has no fit; remove for weak substance and room, not for 'Oh, God'. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:ML2oX207Mwc",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
-      "title": "Learning from nonfiction",
-      "summary": "Explains how to combine information from two nonfiction books on one topic.",
+      "title": "Learning about one topic from two nonfiction books",
+      "summary": "Detective Abby explains nonfiction text features and compares two books about naturalist Maria Merian to show how combining sources builds understanding.",
       "rooms": [
         "life-skills"
       ],
       "age_fit": "10+",
-      "depth": "deep",
-      "stimulation": "calm",
+      "depth": "intro",
+      "stimulation": "lively",
       "duration_s": 360,
       "made_for_kids": true,
       "sponsor_segments": [],
@@ -1388,7 +1413,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, friendly upper-elementary lesson on reading nonfiction with nothing objectionable."
     },
     {
       "id": "yt:dysoXOCJ0Zc",
@@ -1406,22 +1431,20 @@
       "duration_s": 238,
       "made_for_kids": true,
       "sponsor_segments": [],
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
-        "deep-pull",
-        "ai-first-pass",
-        "owner"
+        "transcript-review"
       ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "decided_at": "2026-12-14",
+      "review_notes": "Rejected by the transcript review: Removal is right on quality and room fit (a four-minute blooper reel with no teaching, filed in Life Skills), not on age. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:pKyHX0zqynk",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
-      "title": "Why we procrastinate",
-      "summary": "The psychology behind procrastination.",
+      "title": "The psychology of why we procrastinate",
+      "summary": "Explains procrastination through executive function, mood regulation and genetics studies, with simple tips such as breaking tasks into chunks.",
       "rooms": [
         "life-skills"
       ],
@@ -1430,7 +1453,12 @@
       "stimulation": "calm",
       "duration_s": 516,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 498,
+          "end_s": 516
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1438,15 +1466,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Helpful, calm explainer on procrastination; only a short Patreon plug at the end to cut."
     },
     {
       "id": "yt:HsonXuJs8-s",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
-      "title": "Are cold showers good for you",
-      "summary": "Claims about cold showers, examined.",
+      "title": "Do cold showers really improve your health?",
+      "summary": "A look at the weak evidence behind claims that cold showers boost immunity and mood, drawn from a few small studies.",
       "rooms": [
         "life-skills"
       ],
@@ -1455,7 +1483,16 @@
       "stimulation": "calm",
       "duration_s": 252,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 0,
+          "end_s": 5
+        },
+        {
+          "start_s": 196,
+          "end_s": 251
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1463,7 +1500,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Fine content for 10 to 14, but it carries a Skillshare sponsor intro and a roughly 55 second ad read that should be cut."
     }
   ]
 }

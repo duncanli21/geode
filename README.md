@@ -20,13 +20,15 @@ version. You can also [run it on your own computer](#run-it).
 - [Watch a video and tell us what you found](https://github.com/duncanli21/geode/issues/new?template=watched-a-video.yml).
   This is the most useful help right now. The next paragraph says why.
 
-**Where things stand (December 2026).** Early days. The catalog has 940 approved videos from 73
+**Where things stand (December 2026).** Early days. The catalog has 856 approved videos from 73
 channels, and more waiting for a decision. **None has been watched from start to finish for Geode
 yet.** 108 were approved one by one from drafts of their titles and descriptions. 717 came from
 nine large channels such as BBC Earth, TED-Ed and NASA: an AI model sorted them from their titles
 and descriptions, and the owner approved that whole set on trust in those channels. 95 more, for
 the newer rooms, were drafted the same way as the first 108 and approved together. 31 draw-along
-lessons were checked with their descriptions and viewer comments and approved together.
+lessons were checked with their descriptions and viewer comments and approved together. Then every
+approved video went through a transcript review: AI models read what each one says and looked at
+preview frames from it, and 84 were taken out.
 [How videos are chosen](docs/how-videos-are-chosen.md) has the details. Watching each video is the
 next step, and [anyone can help](docs/adding-a-video.md#watching-an-approved-video).
 

@@ -6,8 +6,10 @@ This page says plainly how the videos in Geode got there. It is kept up to date 
 
 Every video comes from a YouTube channel that a person chose, and every video was approved by a
 person before it could show in the app. **None of them has been watched from start to finish for
-Geode yet.** Approvals so far were made from each video's title and description, research on its
-channel and, for most videos, a first pass by an AI model. Watching them is the next step, and
+Geode yet.** Approvals were first made from each video's title and description, research on its
+channel and, for most videos, a first pass by an AI model. In December 2026 every approved video
+then went through a [transcript review](#transcript-review): AI models read what is said in it and
+looked at preview frames from it. Watching them is still the next step, and
 [anyone can help](adding-a-video.md#watching-an-approved-video).
 
 ## The batches so far (December 2026)
@@ -38,6 +40,19 @@ On 2026-12-11 every approved video also went through a [comment review](review/2
 Claude Haiku read the top viewer comments from YouTube's API, looking for signs of scary scenes,
 swearing, sexual content or stunts kids might copy. 7 videos were flagged; the owner rejected 4 and kept the 3 copyable stunts.
 
+## Transcript review
+
+From 2026-12-11 to 2026-12-14 every approved video went through a
+[transcript review](review/2026-12-transcript-review.md). Its captions (or, where there were none,
+a transcript made from its audio on the owner's computer) and YouTube's small preview frames were
+read by Claude Sonnet, against a written rubric that includes the owner's own bar: no swearing,
+crude or toilet jokes, sex or dating jokes, gruesome animal close-ups, young animals in danger as
+drama, or videos pitched at preschoolers or college students. Claude Opus checked every removal and
+a sample of the rest. 84 videos were rejected, 6 were left for a person to watch, and most of the
+others got new titles and summaries written from what the video says, corrected ratings, and
+sponsor segments to skip. Nobody watched the videos, and a brief shot between preview frames can
+still be missed.
+
 ## What every video has passed
 
 Before any video can be added, a tool checks it with YouTube's API and refuses it if it is a Short,
@@ -45,6 +60,9 @@ under 3 minutes, a livestream, private, age-restricted, or not allowed to play i
 The app then never shows a video marked as intense, or one rated for older kids to a younger kid.
 
 ## What an AI first pass can and can't do
+
+This section is about the first passes from titles and descriptions. The transcript review above
+went further: it read what is said in each video and looked at frames from it.
 
 The AI reads only a video's title, description and tags (and a transcript the creator published,
 where there is one). It never watches the video. It can catch topics, sponsors named in the

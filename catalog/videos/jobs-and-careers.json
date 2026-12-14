@@ -7,8 +7,8 @@
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
-      "title": "How to become an astronaut",
-      "summary": "NASA explains how to apply to become an astronaut.",
+      "title": "NASA astronaut answers questions about applying",
+      "summary": "Astronaut Jasmin Moghbeli answers common questions about NASA's astronaut applications, required degrees, physical standards and training.",
       "rooms": [
         "jobs-and-careers"
       ],
@@ -25,15 +25,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A friendly NASA Q&A about what it takes to apply to be an astronaut."
     },
     {
       "id": "yt:q5T9iYjt6Lk",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
-      "title": "Becoming an Artemis-generation astronaut",
-      "summary": "NASA's newest astronaut class explains how they were chosen and what it takes to apply.",
+      "title": "Becoming a NASA astronaut: the 2017 class",
+      "summary": "NASA astronaut candidates describe their training, from T-38 flying and spacewalk practice to wilderness survival, then graduate and invite viewers to apply.",
       "rooms": [
         "jobs-and-careers"
       ],
@@ -50,15 +50,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, positive look at astronaut training and careers."
     },
     {
       "id": "yt:f-h_PHYgZ_M",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
-      "title": "Meet astronaut Reid Wiseman",
-      "summary": "Introduces Reid Wiseman, the Artemis II commander, and his earlier station flight.",
+      "title": "Meet Reid Wiseman, commander of Artemis II",
+      "summary": "NASA astronaut Reid Wiseman talks about the Moon, becoming a Navy pilot, facing fears and raising his daughters after his wife's death.",
       "rooms": [
         "jobs-and-careers"
       ],
@@ -75,20 +75,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, inspiring astronaut profile with one brief, gentle mention of his wife's death."
     },
     {
       "id": "yt:PDVkBV-dnkU",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
-      "title": "Alex Chin, an aerospace engineer at NASA",
-      "summary": "A profile of aerospace engineer Alex Chin for Asian American and Pacific Islander History Month.",
+      "title": "An aerospace engineer's work at NASA Armstrong",
+      "summary": "Engineer Alex Chin describes growing up near shuttle landings and his NASA work on flexible wings and flutter suppression on the X-56A.",
       "rooms": [
         "jobs-and-careers"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 241,
       "made_for_kids": false,
@@ -100,7 +100,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear profile of a NASA engineer's job and path, suitable for 10 to 14."
     }
   ]
 }

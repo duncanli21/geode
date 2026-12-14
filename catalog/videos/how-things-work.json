@@ -8,7 +8,7 @@
       "source": "youtube",
       "channel": "yt:UCdp4_l1vPmpN-gDbUwhaRUQ",
       "title": "How a phone stores your photos",
-      "summary": "A 3D animated tour inside a solid-state drive, showing how tiny cells hold the data on your phone.",
+      "summary": "A 3D animation zooms into a solid-state drive to show how charge trap flash cells, strings, pages and blocks store the bits of a photo.",
       "duration_s": 1075,
       "rooms": [
         "how-things-work"
@@ -23,30 +23,37 @@
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A clear, calm animated explainer of flash storage; dense but suited to a curious 12+, with only a short subscribe ask at the end."
     },
     {
       "id": "yt:SAaESb4wTCM",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCdp4_l1vPmpN-gDbUwhaRUQ",
-      "title": "How a computer mouse knows you moved it",
-      "summary": "Animations show the light, camera and chip inside an optical mouse that track every movement.",
+      "title": "How an optical computer mouse tracks movement",
+      "summary": "Animations show how an infrared LED, lenses and a 40 by 40 image sensor track movement, how cross-correlation and interpolation set DPI, and how gaming mice differ.",
       "duration_s": 724,
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "12+",
-      "depth": "curious",
+      "depth": "deep",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 637,
+          "end_s": 699
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Excellent calm explainer; trim the PCBWay sponsor and end asks."
     },
     {
       "id": "yt:9DnnxvS6BBQ",
@@ -54,7 +61,7 @@
       "source": "youtube",
       "channel": "yt:UCdp4_l1vPmpN-gDbUwhaRUQ",
       "title": "How electron microscopes see atoms",
-      "summary": "How electron microscopes use beams of electrons to take pictures of things far too small for light.",
+      "summary": "Explains how transmission and scanning electron microscopes use electron beams and magnetic lenses to image things far smaller than light can resolve.",
       "duration_s": 1194,
       "rooms": [
         "how-things-work"
@@ -62,22 +69,36 @@
       "age_fit": "12+",
       "depth": "deep",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 149,
+          "end_s": 171
+        },
+        {
+          "start_s": 952,
+          "end_s": 1030
+        },
+        {
+          "start_s": 1158,
+          "end_s": 1176
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A high-quality but advanced electron microscope explainer; rate 12+ and cut the sponsor segments."
     },
     {
       "id": "yt:PenTzO3t2T8",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCj7mQxv2dAm6mhyx8-kb5Xw",
-      "title": "Emily's flight to space",
-      "summary": "Engineer Emily Calandrelli shares her trip to space on a Blue Origin rocket.",
+      "title": "Training and launching on a Blue Origin rocket",
+      "summary": "Engineer Emily Calandrelli trains for and flies on Blue Origin's reusable New Shepherd rocket, explaining the capsule, seats, and launch along the way.",
       "duration_s": 963,
       "rooms": [
         "how-things-work"
@@ -92,7 +113,8 @@
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. An inspiring, calm astronaut-training and launch story with only a very mild word."
     },
     {
       "id": "yt:MjBBWqeB5ko",
@@ -100,30 +122,36 @@
       "source": "youtube",
       "channel": "yt:UCj7mQxv2dAm6mhyx8-kb5Xw",
       "title": "Make a bubble that won't pop",
-      "summary": "A simple kitchen experiment for a bubble that lasts far longer than usual.",
+      "summary": "Emily Calandrelli mixes distilled water, glycerin and dish soap, chills it, and explains why this makes a bubble last far longer.",
       "duration_s": 369,
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
       "depth": "intro",
-      "stimulation": "calm",
-      "sponsor_segments": [],
+      "stimulation": "lively",
+      "sponsor_segments": [
+        {
+          "start_s": 339,
+          "end_s": 358
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A safe, clear bubble experiment; only the closing book plug should be trimmed."
     },
     {
       "id": "yt:sRXpz3_FPJo",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCj7mQxv2dAm6mhyx8-kb5Xw",
-      "title": "Rainbow bouncy eggs",
-      "summary": "Soaking eggs in vinegar removes the shell and leaves a bouncy, see-through egg.",
+      "title": "Rainbow bouncy eggs with vinegar and food coloring",
+      "summary": "Soaking raw eggs in coloured vinegar dissolves the shell and, through osmosis, leaves a bigger, bouncy, coloured egg held together by its membrane.",
       "duration_s": 488,
       "rooms": [
         "how-things-work"
@@ -131,14 +159,20 @@
       "age_fit": "10+",
       "depth": "intro",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 467,
+          "end_s": 475
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear kitchen science experiment explaining vinegar reactions and osmosis, with only a brief book plug at the end."
     },
     {
       "id": "yt:SdL55HWNPRM",
@@ -168,13 +202,13 @@
       "source": "youtube",
       "channel": "yt:UCbsfyGlrjrKQC0gbzK0-EiA",
       "title": "How an electric motor spins",
-      "summary": "A 3D animation showing how electricity and magnets make a motor turn.",
+      "summary": "A 3D animation builds up from circuits and magnets to electromagnets, the armature, commutator and brushes of a DC motor.",
       "duration_s": 541,
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "curious",
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
@@ -183,15 +217,16 @@
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear animated explanation of how a DC motor works."
     },
     {
       "id": "yt:cFBRawYov00",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCbsfyGlrjrKQC0gbzK0-EiA",
-      "title": "Inside the Space Shuttle",
-      "summary": "A 3D tour of the inside of the Space Shuttle orbiter and how it worked.",
+      "title": "Inside the Space Shuttle orbiter",
+      "summary": "A 3D animated tour of the Space Shuttle orbiter, covering a typical mission, the crew compartment, engines and payload bay.",
       "duration_s": 761,
       "rooms": [
         "how-things-work"
@@ -206,7 +241,8 @@
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-explained 3D tour of how the Space Shuttle was built and flown, suitable for 10 and up."
     },
     {
       "id": "yt:IrdYueB9pY4",
@@ -257,16 +293,21 @@
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCFhXFikryT4aFcLkLw2LBLA",
-      "title": "Pulling DNA out of strawberries",
-      "summary": "A chemist extracts DNA from strawberries with simple supplies, then tastes it.",
+      "title": "Extracting DNA from strawberries at home",
+      "summary": "A chemist explains DNA structure, then extracts DNA from strawberries with soap, salt and cold alcohol, and tastes the dried result.",
       "duration_s": 738,
       "rooms": [
         "how-things-work"
       ],
-      "age_fit": "12+",
+      "age_fit": "10+",
       "depth": "curious",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 690,
+          "end_s": 738
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
@@ -274,7 +315,7 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Hidden on 2026-12-11 after the comment review (Claude Haiku read the top viewer comments): the presenter eats a strawberry DNA mix made with rubbing alcohol, which kids might copy. The owner judged copyable stunts like this fine and approved it again. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, clear DNA extraction demo with good science; only a short end Patreon plug to trim, and tasting is harmless."
     },
     {
       "id": "yt:oIkhgagvrjI",
@@ -303,31 +344,37 @@
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCoxcjq-8xIDTYp3uz647V5A",
-      "title": "A clever way to cut a cake",
-      "summary": "A cake-cutting trick from 1906 that keeps the leftover cake fresh.",
+      "title": "A clever way to cut a round cake",
+      "summary": "A mathematician shows a 1906 method of cutting a round cake in strips so the cut edges stay soft, using rubber bands to hold it together.",
       "duration_s": 309,
       "rooms": [
         "how-things-work"
       ],
-      "age_fit": "12+",
+      "age_fit": "10+",
       "depth": "intro",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 290,
+          "end_s": 309
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Safe and friendly cake-cutting demo; 12+ rating is unneeded and the closing book plug should be trimmed."
     },
     {
       "id": "yt:w-I6XTVZXww",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCoxcjq-8xIDTYp3uz647V5A",
-      "title": "Adding all numbers gives -1/12?",
-      "summary": "A surprising maths result about adding up every whole number.",
+      "title": "Why adding all numbers is said to give -1/12",
+      "summary": "Two mathematicians step through an algebra argument that the sum of all natural numbers equals -1/12 and mention its link to string theory.",
       "duration_s": 470,
       "rooms": [
         "how-things-work"
@@ -342,7 +389,8 @@
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Fun maths puzzle for curious teens, but it presents a debated 'proof' without caveats, so 12+ and deep."
     },
     {
       "id": "yt:JFFhD5HeByM",
@@ -360,26 +408,26 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
-        "duncanli21",
-        "claude-draft"
+        "transcript-review"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-14",
+      "review_notes": "Rejected by the transcript review: Strong science story, but the 'Goldilocks on cocaine' drug joke (12:22) and the cut-off 'this is bull okay' (13:37) are crude remarks under the owner's bar, on top of an 86 s BetterHelp therapy ad (284-370 s). Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:pnbJEg9r1o8",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UC7DdEm33SyaTDtWYGO2CwdA",
-      "title": "A strange vortex in a pool",
-      "summary": "A spinning vortex you can make in a sunny pool with a plate.",
+      "title": "A strange vortex that makes dark spots in a pool",
+      "summary": "Shows how dragging a plate through a sunlit pool makes a half vortex ring whose dips act like lenses and cast dark circles on the bottom.",
       "duration_s": 243,
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "curious",
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
@@ -388,30 +436,37 @@
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Curious, calm physics demo with nothing unsuitable."
     },
     {
       "id": "yt:PCuyCJocJWg",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UC7DdEm33SyaTDtWYGO2CwdA",
-      "title": "How scientists make antimatter",
-      "summary": "A visit to the CERN factory that makes antimatter, the rarest material on Earth.",
+      "title": "How scientists make antimatter at CERN",
+      "summary": "A tour of CERN's antiproton decelerator, with explanations of what antimatter is, how it was predicted and found, and why so little of it exists.",
       "duration_s": 690,
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
-      "depth": "deep",
+      "depth": "curious",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 588,
+          "end_s": 677
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good calm science explainer for this age; only the closing Patreon pitch (9:48 to 11:17) should be cut."
     },
     {
       "id": "yt:ckSoDW2-wrc",
@@ -440,31 +495,37 @@
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
-      "title": "Seven mysteries of the deep ocean",
-      "summary": "Seven questions about the deep sea that scientists still can't answer.",
+      "title": "Seven unsolved mysteries of the deep ocean",
+      "summary": "A host walks through seven open questions about the ocean, from the unmapped seafloor and brine pools to milky seas, the 52 hertz whale, Upsweep and deep-sea gigantism.",
       "duration_s": 631,
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
       "depth": "curious",
-      "stimulation": "calm",
-      "sponsor_segments": [],
+      "stimulation": "lively",
+      "sponsor_segments": [
+        {
+          "start_s": 602,
+          "end_s": 631
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate ocean-science list suitable for 10 to 14; only the closing Patreon plug should be cut."
     },
     {
       "id": "yt:LK5cPn6eGbc",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
-      "title": "The sharpest object can't cut anything",
-      "summary": "Why the sharpest thing ever made, a needle one atom wide, is useless for cutting.",
+      "title": "Why the sharpest object can't cut anything",
+      "summary": "Explores how sharpness is measured, from edge radius and wedge angle to cutting force, and why a one-atom needle is too brittle to cut.",
       "duration_s": 692,
       "rooms": [
         "how-things-work"
@@ -472,14 +533,24 @@
       "age_fit": "10+",
       "depth": "curious",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 0,
+          "end_s": 9
+        },
+        {
+          "start_s": 629,
+          "end_s": 681
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A good explainer on sharpness; the two Linode sponsor reads should be cut."
     },
     {
       "id": "yt:kxLoycj4pJY",
@@ -530,31 +601,37 @@
       "type": "video",
       "source": "youtube",
       "channel": "yt:UC6107grRI4m0o2-emgoDnAA",
-      "title": "The backwards brain bicycle",
-      "summary": "Learning to ride a bike that steers the opposite way shows how brains learn.",
+      "title": "Learning to ride a backwards bicycle",
+      "summary": "Destin Sandlin spends eight months learning a bike that steers backwards, then struggles to relearn a normal one, showing how brains learn and how knowledge differs from understanding.",
       "duration_s": 478,
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
       "depth": "intro",
-      "stimulation": "calm",
-      "sponsor_segments": [],
+      "stimulation": "lively",
+      "sponsor_segments": [
+        {
+          "start_s": 420,
+          "end_s": 454
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A clear, friendly experiment about how brains learn; only a short Audible plug at the end needs cutting."
     },
     {
       "id": "yt:jJL0XoNBaac",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCEIwxahdLz7bap-VDs9h35A",
-      "title": "The assassin's teapot",
-      "summary": "How an old trick teapot pours different drinks from one spout.",
+      "title": "The assassin's teapot and how it pours three drinks",
+      "summary": "Steve Mould shows a trick teapot that pours different liquids and explains it with air pressure and surface tension, plus a tangent on suction.",
       "duration_s": 552,
       "rooms": [
         "how-things-work"
@@ -562,14 +639,28 @@
       "age_fit": "10+",
       "depth": "curious",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 99,
+          "end_s": 103
+        },
+        {
+          "start_s": 341,
+          "end_s": 353
+        },
+        {
+          "start_s": 407,
+          "end_s": 526
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good science explainer with a long KiwiCo ad and a brief poison-joke framing; cut the ad."
     },
     {
       "id": "yt:wCxRHueX6jQ",
@@ -577,7 +668,7 @@
       "source": "youtube",
       "channel": "yt:UCEIwxahdLz7bap-VDs9h35A",
       "title": "A spiral pump that lifts water high",
-      "summary": "How a spinning coil pump uses trapped air to push water uphill.",
+      "summary": "Steve Mould explains how airlocks let a coiled Wirtz pump raise water well above its own height, visits a working garden pump and tests his own build.",
       "duration_s": 725,
       "rooms": [
         "how-things-work"
@@ -585,45 +676,61 @@
       "age_fit": "10+",
       "depth": "curious",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 591,
+          "end_s": 700
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A good, calm explanation of how a Wirtz pump works, but the Incogni sponsor segment near the end should be cut."
     },
     {
       "id": "yt:DAUl6upA3q4",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCEIwxahdLz7bap-VDs9h35A",
-      "title": "A material that heals itself",
-      "summary": "A polymer that sticks back together after it's cut.",
+      "title": "Why a self-healing polymer sticks back together",
+      "summary": "Explains why metals and plastics don't rejoin after a cut, and the possible chemistry behind a polymer that heals itself.",
       "duration_s": 588,
       "rooms": [
         "how-things-work"
       ],
-      "age_fit": "10+",
-      "depth": "curious",
+      "age_fit": "12+",
+      "depth": "deep",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 257,
+          "end_s": 268
+        },
+        {
+          "start_s": 484,
+          "end_s": 568
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Solid science video but chemistry is dense for 10-year-olds and it has a Wondrium sponsor read and Patreon plugs to cut."
     },
     {
       "id": "yt:9Bqg-6nzkzw",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UC1VLQPn9cYSqx8plbk9RxxQ",
-      "title": "Can you fill a Klein bottle?",
-      "summary": "A trick for filling a bottle with no inside or outside, and why it has no volume.",
+      "title": "Filling a Klein bottle with a vacuum chamber",
+      "summary": "A presenter fills a Klein bottle using a vacuum chamber, then explains why topology says it has no volume and why a true one needs four dimensions.",
       "duration_s": 421,
       "rooms": [
         "how-things-work"
@@ -631,45 +738,57 @@
       "age_fit": "10+",
       "depth": "curious",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 392,
+          "end_s": 411
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A good demo-and-explain video with only a short subscribe and merch plug at the end to trim."
     },
     {
       "id": "yt:ZPw9dSV6y2c",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UC1VLQPn9cYSqx8plbk9RxxQ",
-      "title": "Making an ant think it was dead",
-      "summary": "A chemical that ants use to mark their dead makes a living ant get carried away.",
+      "title": "Tricking an ant into thinking it is dead",
+      "summary": "Shows how oleic acid, the smell of dead ants, makes a living harvester ant get treated as dead, tested in an ant farm.",
       "duration_s": 464,
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
       "depth": "curious",
-      "stimulation": "calm",
-      "sponsor_segments": [],
+      "stimulation": "lively",
+      "sponsor_segments": [
+        {
+          "start_s": 404,
+          "end_s": 452
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A good calm ant experiment, but the final minute is a subscription-box pitch that should be cut."
     },
     {
       "id": "yt:rvVF5QWSYF4",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UC1VLQPn9cYSqx8plbk9RxxQ",
-      "title": "The shape that always rolls upright",
-      "summary": "A gömböc always rights itself, no matter how you set it down.",
+      "title": "The gömböc: a shape that rights itself",
+      "summary": "Explains stable and unstable equilibrium and shows the gömböc, a shape with one stable and one unstable point, plus turtles whose shells work similarly.",
       "duration_s": 302,
       "rooms": [
         "how-things-work"
@@ -684,20 +803,21 @@
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Short, calm, accurate demo of equilibrium and the gömböc; only a brief subscribe ask at the end."
     },
     {
       "id": "yt:uxPdPpi5W4o",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCHnyfMqiRRG1u-2MsSQLbXA",
-      "title": "Why 96 million balls cover a reservoir",
-      "summary": "A boat trip through millions of floating black balls to find out what they're for.",
+      "title": "Why Los Angeles covers a reservoir with shade balls",
+      "summary": "A boat trip across an LA reservoir explains how floating black balls stop sunlight turning bromide into bromate, and how they also cut algae and evaporation.",
       "duration_s": 727,
       "rooms": [
         "how-things-work"
       ],
-      "age_fit": "12+",
+      "age_fit": "10+",
       "depth": "curious",
       "stimulation": "calm",
       "sponsor_segments": [],
@@ -707,15 +827,16 @@
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good, calm science explainer that is fine for a 10-year-old, so the catalog's 12+ rating can be lowered to 10+."
     },
     {
       "id": "yt:AeJ9q45PfD0",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCHnyfMqiRRG1u-2MsSQLbXA",
-      "title": "The world's lightest solid",
-      "summary": "Aerogel is so light it's mostly air, yet it insulates well enough for Mars missions.",
+      "title": "Aerogel: the world's lightest solid",
+      "summary": "Visits an aerogel lab to show how the material is made by supercritical drying and why it insulates so well, with a chocolate-bunny heat test and Mars rover uses.",
       "duration_s": 722,
       "rooms": [
         "how-things-work"
@@ -730,21 +851,22 @@
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Well-explained science demo; lab flame experiment is supervised and the only caution is the 12+ density."
     },
     {
       "id": "yt:GcdB5bFwio4",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCHnyfMqiRRG1u-2MsSQLbXA",
-      "title": "Waterproofing a hand with aerogel",
-      "summary": "Experiments with aerogel powder that make skin repel water.",
+      "title": "Aerogel: insulating a finger from a blowtorch",
+      "summary": "Shows how aerogel insulates a finger from a blowtorch, how treated aerogel repels water, and what the material is used for.",
       "duration_s": 742,
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "12+",
-      "depth": "curious",
+      "depth": "deep",
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
@@ -753,15 +875,16 @@
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Interesting aerogel science, but a blowtorch-on-skin demo and dense chemistry make it 12+ with a person checking the risk."
     },
     {
       "id": "yt:R-Iak3Wvh9c",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
-      "title": "Weathering and erosion",
-      "summary": "How weathering breaks things down and erosion carries the pieces away.",
+      "title": "Weathering and erosion shape Earth's landforms",
+      "summary": "Explains mechanical and chemical weathering, how erosion carries pieces away, and shows Cape Cod coastline changes between 1984 and 2014.",
       "duration_s": 246,
       "rooms": [
         "how-things-work"
@@ -778,15 +901,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Clear short explainer with nothing unsuitable."
     },
     {
       "id": "yt:YbAWny7FV3w",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
-      "title": "Weather versus climate",
-      "summary": "The difference between weather and climate, and why both matter.",
+      "title": "The difference between weather and climate",
+      "summary": "Defines weather and climate, covers rain, snow, sleet and thunderstorms, and uses a month in Yuma, Arizona to show the difference.",
       "duration_s": 273,
       "rooms": [
         "how-things-work"
@@ -803,7 +926,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A clear, friendly weather versus climate explainer for upper-elementary level."
     },
     {
       "id": "yt:21bZx0vBI9s",
@@ -811,13 +934,13 @@
       "source": "youtube",
       "channel": "yt:UCwmZiChSryoWQCZMIQezgTg",
       "title": "Lava flows into the sea in Hawaii",
-      "summary": "A river of lava from Kilauea flows to the sea and bursts into steam.",
+      "summary": "Narrated footage of Kilauea's lava crossing the land, plunging off cliffs and meeting the ocean, where it cools and makes steam.",
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
-      "depth": "curious",
-      "stimulation": "lively",
+      "depth": "intro",
+      "stimulation": "calm",
       "duration_s": 251,
       "made_for_kids": false,
       "sponsor_segments": [],
@@ -828,7 +951,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate narration of lava reaching the sea with no unsuitable content."
     },
     {
       "id": "yt:DHyohubBwqM",
@@ -836,13 +959,13 @@
       "source": "youtube",
       "channel": "yt:UCO_DaPp4ifhMAmiyybSLx9w",
       "title": "How plants help you breathe",
-      "summary": "Plants produce the oxygen that people and animals need.",
+      "summary": "A presenter shows plants and algae making oxygen through photosynthesis, with a simple pondweed bubble experiment using baking soda.",
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
       "depth": "intro",
-      "stimulation": "calm",
+      "stimulation": "lively",
       "duration_s": 307,
       "made_for_kids": true,
       "sponsor_segments": [],
@@ -853,15 +976,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A friendly, safe photosynthesis demo; only the stimulation rating should be lively."
     },
     {
       "id": "yt:dQ47ocCsUPs",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCO_DaPp4ifhMAmiyybSLx9w",
-      "title": "Which falls faster, a bowling ball or a feather",
-      "summary": "A test of how a bowling ball and a feather fall.",
+      "title": "Why a feather falls slower than a bowling ball",
+      "summary": "A presenter explains gravity and air resistance, then shows a feather and bowling ball falling together in NASA's giant vacuum chamber.",
       "rooms": [
         "how-things-work"
       ],
@@ -878,20 +1001,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A clear, calm science explainer on gravity and air resistance with nothing inappropriate."
     },
     {
       "id": "yt:oT_fd03fz_A",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCO_DaPp4ifhMAmiyybSLx9w",
-      "title": "Is Everest the tallest mountain",
-      "summary": "A look at how mountain height depends on where it is measured from.",
+      "title": "Which mountain is really the tallest?",
+      "summary": "Shows how Everest, Denali, Mauna Kea and Chimborazo each count as tallest depending on whether height is measured from sea level, base or Earth's centre.",
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 242,
       "made_for_kids": true,
@@ -903,21 +1026,21 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate short explainer about measuring mountain heights."
     },
     {
       "id": "yt:ZpgBX5oKwaM",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCO_DaPp4ifhMAmiyybSLx9w",
-      "title": "How cave rocks form",
-      "summary": "Stalactites and stalagmites are explained as they form in caves.",
+      "title": "How stalactites and stalagmites form in caves",
+      "summary": "A presenter explains stalactites and stalagmites, record sizes and slow growth, and demonstrates dissolving limestone and evaporation with a quick sodium acetate experiment.",
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
       "depth": "intro",
-      "stimulation": "calm",
+      "stimulation": "lively",
       "duration_s": 503,
       "made_for_kids": true,
       "sponsor_segments": [],
@@ -928,21 +1051,21 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Clear, friendly explainer on how cave formations grow, with no concerns."
     },
     {
       "id": "yt:C6sjS4rdgi0",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCO_DaPp4ifhMAmiyybSLx9w",
-      "title": "Brain tricks to fool friends",
-      "summary": "Simple illusions and brain tricks are shown and explained.",
+      "title": "Three brain tricks to fool your friends",
+      "summary": "Three hands-on illusions (a reaction-time grab, the rubber hand and coloured apple juice) are shown and explained with simple brain science.",
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
       "depth": "intro",
-      "stimulation": "calm",
+      "stimulation": "lively",
       "duration_s": 314,
       "made_for_kids": true,
       "sponsor_segments": [],
@@ -953,7 +1076,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, friendly science video with simple brain illusions and no content problems for ages 10 to 14."
     },
     {
       "id": "yt:vUA39d3_y_o",
@@ -961,7 +1084,7 @@
       "source": "youtube",
       "channel": "yt:UCO_DaPp4ifhMAmiyybSLx9w",
       "title": "How a geyser works",
-      "summary": "A geyser is compared to a kettle heated by magma from deep underground.",
+      "summary": "A presenter explains how water, plumbing and underground heat combine to make a geyser erupt, using Yellowstone and Old Faithful as examples.",
       "rooms": [
         "how-things-work"
       ],
@@ -978,20 +1101,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear science explainer about geysers with nothing objectionable."
     },
     {
       "id": "yt:xKxrkht7CpY",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "How solar panels work",
-      "summary": "Explains how solar panels turn sunlight into electricity.",
+      "title": "How solar panels turn sunlight into electricity",
+      "summary": "Explains how silicon solar cells use p-n junctions and photons to make current, then covers efficiency, storage and whether solar could power the whole world.",
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
-      "depth": "curious",
+      "depth": "deep",
       "stimulation": "calm",
       "duration_s": 299,
       "made_for_kids": false,
@@ -1003,7 +1126,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate science explainer with nothing concerning; a little technical in the middle."
     },
     {
       "id": "yt:9iMGFqMmUFs",
@@ -1011,12 +1134,12 @@
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
       "title": "What happens if you do not drink water",
-      "summary": "Explains the role of water in the body and what happens without it.",
+      "summary": "Explains how much of the body is water, what dehydration and over-hydration do, and how much people need to drink.",
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 292,
       "made_for_kids": false,
@@ -1028,20 +1151,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm TED-Ed health explainer; brief clinical words only."
     },
     {
       "id": "yt:Y6e_m9iq-4Q",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "What are the floaty things in your eye?",
-      "summary": "Explains why tiny shapes drift across your field of vision.",
+      "title": "Why you see floaty shapes in your eyes",
+      "summary": "Explains floaters and the blue field entoptic phenomenon: what they are inside the eye and why they are easier to see against bright, even backgrounds.",
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 245,
       "made_for_kids": false,
@@ -1053,7 +1176,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate animated explanation of floaters and related eye effects, suitable for 10 and up."
     },
     {
       "id": "yt:A-QgGXbDyR0",
@@ -1061,7 +1184,7 @@
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
       "title": "Why perpetual motion machines never work",
-      "summary": "Explains why machines that run forever without energy are impossible.",
+      "summary": "Explains the first and second laws of thermodynamics and why designs for machines that run forever, like over-balanced wheels and magnet ramps, fail.",
       "rooms": [
         "how-things-work"
       ],
@@ -1078,7 +1201,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear animated explainer on energy laws, suitable for 10 and up."
     },
     {
       "id": "yt:Og5xAdC8EUI",
@@ -1086,16 +1209,21 @@
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
       "title": "How the digestive system works",
-      "summary": "Walks through how food is digested along the body's digestive organs.",
+      "summary": "Follows food through the digestive organs from mouth to colon, covering enzymes, bile, absorption and waste.",
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 297,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 279,
+          "end_s": 287
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1103,15 +1231,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clinical digestion explainer fine for 10+; a short end self-promo segment should be trimmed."
     },
     {
       "id": "yt:x6DUOokXZAo",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "What causes dandruff and how to treat it",
-      "summary": "Explains the scalp yeast linked to dandruff and how it is treated.",
+      "title": "What causes dandruff and how it is treated",
+      "summary": "Explains how a scalp yeast eating skin oils and the body's response cause dandruff, how antifungal shampoos help, and what scientists still don't know.",
       "rooms": [
         "how-things-work"
       ],
@@ -1128,7 +1256,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate animated explainer on why dandruff happens, suitable for 10 to 14."
     },
     {
       "id": "yt:TGLYcYCm2FM",
@@ -1136,12 +1264,12 @@
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
       "title": "Why some people are left-handed",
-      "summary": "Explores why a minority of people are left-handed.",
+      "summary": "TED-Ed explains how handedness runs in families and why a mathematical model says evolution keeps about one in ten people left-handed.",
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 307,
       "made_for_kids": false,
@@ -1153,15 +1281,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-explained animation on why left-handedness persists, with nothing inappropriate."
     },
     {
       "id": "yt:Wx9vPv-T51I",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "How tsunamis work",
-      "summary": "Explains what causes tsunamis and how scientists try to reduce their damage.",
+      "title": "How tsunamis form and how we reduce harm",
+      "summary": "Explains what causes tsunamis, how waves grow near shore, and how early warning systems help protect people.",
       "rooms": [
         "how-things-work"
       ],
@@ -1178,20 +1306,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, factual animated explainer on tsunamis; death tolls are mentioned without graphic detail."
     },
     {
       "id": "yt:WuyPuH9ojCE",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "How stress affects your brain",
-      "summary": "Explains how stress changes brain activity.",
+      "title": "How chronic stress changes the brain",
+      "summary": "Explains how long-term stress and cortisol affect the amygdala, hippocampus and genes, and how exercise and meditation can help.",
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
-      "depth": "curious",
+      "depth": "deep",
       "stimulation": "calm",
       "duration_s": 256,
       "made_for_kids": false,
@@ -1203,20 +1331,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, useful explainer on stress and the brain; only the depth rating should change to deep."
     },
     {
       "id": "yt:PzfLDi-sL3w",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "How does asthma work?",
-      "summary": "Describes the symptoms, causes and treatment of asthma.",
+      "title": "How asthma works and how inhalers help",
+      "summary": "Explains how triggers narrow and inflame the airways during asthma, why attacks cause wheezing, and how reliever and preventive inhalers treat it.",
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 310,
       "made_for_kids": false,
@@ -1228,20 +1356,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear animated health explainer suitable for 10 to 14."
     },
     {
       "id": "yt:jf_4z4AKwJg",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "Where does gold come from?",
-      "summary": "Explains how gold was formed in exploding stars.",
+      "title": "Where Earth's gold came from: exploding stars",
+      "summary": "Explains how supernovae forge gold by neutron capture, how it reached Earth, and why making gold in particle accelerators or mining the oceans is too costly.",
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 275,
       "made_for_kids": false,
@@ -1253,21 +1381,21 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm animated explanation of how gold forms in exploding stars; only the depth rating needs raising."
     },
     {
       "id": "yt:4OpBylwH9DU",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "The wacky history of cell theory",
-      "summary": "Traces how experiments built the foundations of cell biology.",
+      "title": "The weird history of cell theory",
+      "summary": "Follows Janssen, Leeuwenhoek, Hooke, Schleiden, Schwann and Virchow as their microscope work built the three parts of cell theory.",
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
       "depth": "curious",
-      "stimulation": "calm",
+      "stimulation": "lively",
       "duration_s": 372,
       "made_for_kids": false,
       "sponsor_segments": [],
@@ -1278,7 +1406,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate animated history of how cell theory developed, with nothing unsuitable for 10 to 14."
     },
     {
       "id": "yt:yQP4UJhNn0I",
@@ -1286,7 +1414,7 @@
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
       "title": "Just how small is an atom?",
-      "summary": "Gives a sense of how small atoms are and what they contain.",
+      "summary": "Uses blueberries, a grapefruit, a stadium and a box of cars to show how small and how empty and dense atoms and their nuclei are.",
       "rooms": [
         "how-things-work"
       ],
@@ -1303,7 +1431,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-made animated explainer on atom size that suits ages 10 to 14."
     },
     {
       "id": "yt:R3tbVHlsKhs",
@@ -1311,16 +1439,21 @@
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
       "title": "Does time exist?",
-      "summary": "Explores whether time is a real feature of the universe.",
+      "summary": "Explains how relativity, the arrow of time and entropy raise the question of whether time is fundamental or an emergent property.",
       "rooms": [
         "how-things-work"
       ],
-      "age_fit": "12+",
-      "depth": "deep",
+      "age_fit": "10+",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 316,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 294,
+          "end_s": 316
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1328,7 +1461,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-made physics explainer suitable for 10 to 14; only a trailing end-card segment is marked for trimming."
     },
     {
       "id": "yt:zGoBFU1q4g0",
@@ -1336,7 +1469,7 @@
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
       "title": "What causes cavities?",
-      "summary": "Explains how bacteria cause tooth decay.",
+      "summary": "Explains how sugar-loving mouth bacteria make acid that wears through tooth enamel, how ancient people treated cavities, and how fluoride and brushing help.",
       "rooms": [
         "how-things-work"
       ],
@@ -1353,15 +1486,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm cartoon dental-health explainer suitable for ages 10 and up."
     },
     {
       "id": "yt:AmFMJC45f1Q",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "How folding paper can get you to the Moon",
-      "summary": "Uses paper folding to explain exponential growth.",
+      "title": "Folding paper to the Moon: exponential growth",
+      "summary": "Doubling a very thin sheet of paper's thickness with each fold shows how exponential growth works: after about 45 folds it would reach the Moon.",
       "rooms": [
         "how-things-work"
       ],
@@ -1378,15 +1511,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear maths lesson on doubling; fine for 10+, but it belongs in a maths room rather than How Things Work."
     },
     {
       "id": "yt:W0GpIMNTPYg",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "What causes kidney stones?",
-      "summary": "Explains how kidney stones form in the body.",
+      "title": "What causes kidney stones and how they are treated",
+      "summary": "Explains how crystals in urine form kidney stones, why they hurt when they move, and how they are passed, broken up or prevented.",
       "rooms": [
         "how-things-work"
       ],
@@ -1403,21 +1536,21 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clinical animated explainer on kidney stones, suitable for 10 to 14."
     },
     {
       "id": "yt:keMF8YzQoRM",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "Why do we cry? The three types of tears",
-      "summary": "Explains the three types of tears and why we cry.",
+      "title": "The three types of tears and why we cry",
+      "summary": "A cartoon about a character named Iris explains basal, reflex and emotional tears and what each does for the eye and mood.",
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
       "depth": "intro",
-      "stimulation": "calm",
+      "stimulation": "lively",
       "duration_s": 239,
       "made_for_kids": false,
       "sponsor_segments": [],
@@ -1428,15 +1561,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good science, but the story is a cartoon dating and breakup, which may fall under the owner's no-romance rule."
     },
     {
       "id": "yt:XPDVmBg5DeE",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "How does laser eye surgery work?",
-      "summary": "Explains how LASIK reshapes the cornea to correct vision.",
+      "title": "How laser eye surgery works",
+      "summary": "Explains common vision errors, an early cornea-carving operation, and how modern LASIK reshapes the cornea with a laser.",
       "rooms": [
         "how-things-work"
       ],
@@ -1453,7 +1586,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm animated explainer on vision problems and LASIK; surgery description is clinical and not graphic."
     },
     {
       "id": "yt:7bUVjJWA6Vw",
@@ -1461,12 +1594,12 @@
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
       "title": "Why the metric system matters",
-      "summary": "Explains how standard units of measurement developed.",
+      "summary": "How the French Revolution created the metric system, how it spread worldwide, and why the United States still uses its own units.",
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 308,
       "made_for_kids": false,
@@ -1478,15 +1611,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, well-made TED-Ed history of measurement units suited to 10 to 14."
     },
     {
       "id": "yt:TLVwELDMDWs",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "How a wound heals itself",
-      "summary": "Explains the stages of wound healing in the skin.",
+      "title": "How the skin heals a wound in four stages",
+      "summary": "Describes the four stages of skin wound healing: clotting, inflammation, new tissue growth and remodeling, and why scars remain.",
       "rooms": [
         "how-things-work"
       ],
@@ -1503,15 +1636,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, cartoon-animated explainer of wound healing with no gore."
     },
     {
       "id": "yt:_GLb0s-FfZU",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "Why only Earth has fire",
-      "summary": "Explains why fire depends on the oxygen and plant life that exist only on Earth.",
+      "title": "Why Earth is the only planet with fire",
+      "summary": "How billions of years of photosynthesis made the oxygen and plant fuel that fire needs, and how fire has since shaped forests, pines and grasslands through Earth's history.",
       "rooms": [
         "how-things-work"
       ],
@@ -1520,7 +1653,20 @@
       "stimulation": "calm",
       "duration_s": 792,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 0,
+          "end_s": 4
+        },
+        {
+          "start_s": 638,
+          "end_s": 695
+        },
+        {
+          "start_s": 709,
+          "end_s": 740
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1528,24 +1674,33 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-made science story about fire and life on Earth; the VPN ad and end plugs should be cut and the room may need changing."
     },
     {
       "id": "yt:PzshAqowsyI",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "Why does caffeine exist?",
-      "summary": "Explores why plants and insects evolved caffeine and how it works.",
+      "title": "Why plants evolved caffeine",
+      "summary": "Explains how several plant groups independently evolved caffeine, how it defends against insects and rewards bees, and how it blocks adenosine in our brains.",
       "rooms": [
         "how-things-work"
       ],
-      "age_fit": "12+",
-      "depth": "deep",
+      "age_fit": "10+",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 642,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 0,
+          "end_s": 3
+        },
+        {
+          "start_s": 503,
+          "end_s": 621
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1553,7 +1708,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Well-told science on plant caffeine; cut the sponsor read and promos at the end."
     },
     {
       "id": "yt:29Ts7CsJDpg",
@@ -1561,12 +1716,12 @@
       "source": "youtube",
       "channel": "yt:UC-3SbfTPJsL8fJAPKiVqBLg",
       "title": "Why the Morpho butterfly looks blue",
-      "summary": "Morpho butterfly wings look blue because of nanoscale structures that scatter light.",
+      "summary": "Shows how ridged scales on Morpho butterfly wings create blue through structural colour and light interference rather than pigment.",
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
-      "depth": "deep",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 184,
       "made_for_kids": false,
@@ -1578,20 +1733,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate look at how butterfly wings make blue without pigment."
     },
     {
       "id": "yt:Gojddrb70N8",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UC-3SbfTPJsL8fJAPKiVqBLg",
-      "title": "Controlling how snowflakes grow",
-      "summary": "A physicist controls conditions in a lab to grow matching snowflakes.",
+      "title": "Growing matching snowflakes in a lab",
+      "summary": "A Caltech physicist grows snow crystals in a chamber, showing why snowflakes have six arms and how identical twins can form only under identical conditions.",
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
-      "depth": "deep",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 209,
       "made_for_kids": false,
@@ -1603,24 +1758,29 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good calm science explainer; only the depth rating should drop from deep to curious."
     },
     {
       "id": "yt:5UCQoFO9dIk",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UC-3SbfTPJsL8fJAPKiVqBLg",
-      "title": "How compound eyes see",
-      "summary": "A simulation shows how insect compound eyes see the world.",
+      "title": "How insects see with compound eyes",
+      "summary": "Explains how compound eyes are built from many tiny lenses, why insects see in low resolution but fast motion, and how they detect colour and ultraviolet light.",
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
-      "depth": "deep",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 618,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 597,
+          "end_s": 614
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1628,21 +1788,21 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. An excellent calm explainer on insect vision; only the brief end promo for other episodes could be trimmed."
     },
     {
       "id": "yt:ELchwUIlWa8",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
-      "title": "What is matter?",
-      "summary": "Explains matter and its three states, solid, liquid and gas, with a simple home experiment.",
+      "title": "What is matter? Solids, liquids and gases",
+      "summary": "A presenter explains that matter has weight and takes up space, covers solids, liquids and gases, and shows a balloon experiment proving air is matter.",
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
       "depth": "intro",
-      "stimulation": "calm",
+      "stimulation": "lively",
       "duration_s": 211,
       "made_for_kids": true,
       "sponsor_segments": [],
@@ -1653,21 +1813,21 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A cheerful, safe and clear intro to states of matter, good for the younger end of the range."
     },
     {
       "id": "yt:ljRlB6TuMOU",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
-      "title": "What gravity is",
-      "summary": "Explains gravity as a pulling force linked to mass and why things stay on the ground.",
+      "title": "What gravity is and how it pulls things down",
+      "summary": "A host explains gravity as the force pulling objects to Earth, retells the Newton apple story, and shows with a ball that things fall down in any direction.",
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
-      "depth": "curious",
-      "stimulation": "calm",
+      "depth": "intro",
+      "stimulation": "lively",
       "duration_s": 192,
       "made_for_kids": true,
       "sponsor_segments": [],
@@ -1678,20 +1838,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Simple, accurate gravity explainer suitable for ages 10 to 14."
     },
     {
       "id": "yt:37pir0ej_SE",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
-      "title": "Chemical changes in everyday life",
-      "summary": "Explains chemical changes, which cannot be undone, using examples like baking a cake.",
+      "title": "Chemical changes in the kitchen",
+      "summary": "Explains chemical changes as particles rearranging into a new substance, using a burning match and baking a cake as examples of colour, smell, gas and heat changes.",
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
-      "depth": "curious",
+      "depth": "intro",
       "stimulation": "calm",
       "duration_s": 231,
       "made_for_kids": true,
@@ -1703,20 +1863,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate Crash Course Kids explainer on chemical changes; the lit match is brief and warned against copying."
     },
     {
       "id": "yt:jA0PzblYPUM",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
-      "title": "Mixtures and solutions",
-      "summary": "Explains how substances combine into mixtures and solutions, using drinks as examples.",
+      "title": "Mixtures and solutions at a picnic",
+      "summary": "Uses picnic food and drinks to explain mixtures, solutions, solutes, solvents, solubility and saturation.",
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
-      "depth": "curious",
+      "depth": "intro",
       "stimulation": "calm",
       "duration_s": 251,
       "made_for_kids": true,
@@ -1728,20 +1888,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear Crash Course Kids explainer on mixtures and solutions that fits a 10-year-old."
     },
     {
       "id": "yt:npv74D2MO6Q",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
-      "title": "Matter and particles",
-      "summary": "Explains that everything is made of tiny particles and why that matters.",
+      "title": "Matter is made of particles",
+      "summary": "Explains that all matter is made of tiny particles and how their movement differs in solids, liquids and gases and changes with heating or cooling.",
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
-      "depth": "curious",
+      "depth": "intro",
       "stimulation": "calm",
       "duration_s": 230,
       "made_for_kids": true,
@@ -1753,7 +1913,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A friendly upper-elementary introduction to particles and states of matter."
     },
     {
       "id": "yt:z5G4NCwWUxY",
@@ -1761,7 +1921,7 @@
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
       "title": "The water cycle",
-      "summary": "Describes how water moves through evaporation, condensation and precipitation.",
+      "summary": "Explains evaporation, condensation and precipitation, with a kitchen demo showing a mini water cycle in a bowl.",
       "rooms": [
         "how-things-work"
       ],
@@ -1778,7 +1938,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate water-cycle explainer with a simple home experiment."
     },
     {
       "id": "yt:o_bbQ0m3wuM",
@@ -1796,28 +1956,26 @@
       "duration_s": 288,
       "made_for_kids": true,
       "sponsor_segments": [],
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
-        "deep-pull",
-        "ai-first-pass",
-        "owner"
+        "transcript-review"
       ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "decided_at": "2026-12-14",
+      "review_notes": "Rejected by the transcript review: The pee joke isn't a one-off: it is the hook (0:00), comes back at 2:30, 3:00 and 3:30 ('George Washington's pee'), and a 'glass of no pee' title card makes it a running toilet-humour bit, so remove under the owner's bar. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:nlSemv2fLN8",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
-      "title": "Identifying unknown substances",
-      "summary": "Explains how properties of matter can be used to identify an unknown substance.",
+      "title": "Identifying unknown substances by their properties",
+      "summary": "Shows how properties like solubility, hardness, malleability and magnetism can identify an unknown substance, using candy, sugar, sand and a hidden nail.",
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
-      "depth": "curious",
-      "stimulation": "calm",
+      "depth": "intro",
+      "stimulation": "lively",
       "duration_s": 267,
       "made_for_kids": true,
       "sponsor_segments": [],
@@ -1828,7 +1986,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Friendly upper-elementary science lesson with nothing unsuitable."
     },
     {
       "id": "yt:3lHHOiTdmK4",
@@ -1836,12 +1994,12 @@
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
       "title": "Where mass goes when water evaporates",
-      "summary": "Explains conservation of mass: matter does not vanish, it only changes form.",
+      "summary": "Explains physical and chemical changes and the conservation of mass, using evaporating water and dissolved sugar as examples.",
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
-      "depth": "curious",
+      "depth": "intro",
       "stimulation": "calm",
       "duration_s": 249,
       "made_for_kids": true,
@@ -1853,7 +2011,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear science explainer with nothing unsuitable for 10 to 14."
     },
     {
       "id": "yt:Fnd-2jetT1w",
@@ -1861,12 +2019,12 @@
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
       "title": "Oobleck and non-Newtonian fluids",
-      "summary": "Shows how some fluids act like solids or liquids depending on the force applied.",
+      "summary": "Reviews solids, liquids and gases, then shows how to make oobleck from cornstarch and water and why it acts like a solid under pressure.",
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
-      "depth": "curious",
+      "depth": "intro",
       "stimulation": "lively",
       "duration_s": 260,
       "made_for_kids": true,
@@ -1878,20 +2036,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A friendly, accurate science explainer with a safe kitchen activity."
     },
     {
       "id": "yt:tGfLhPslEjQ",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
-      "title": "Making better materials",
-      "summary": "Describes how materials scientists study and improve the materials we use.",
+      "title": "How scientists make materials better",
+      "summary": "Materials scientists improve existing materials, shown through iron becoming steel and glass becoming Gorilla Glass.",
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
-      "depth": "curious",
+      "depth": "intro",
       "stimulation": "calm",
       "duration_s": 277,
       "made_for_kids": true,
@@ -1903,20 +2061,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Friendly upper-elementary science explainer on improving materials, with no concerns."
     },
     {
       "id": "yt:dN2VDcmuTl4",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
-      "title": "Properties in a lunch bag",
-      "summary": "Uses an empty lunch bag to show how physical properties describe materials.",
+      "title": "Properties of matter in a lunch bag",
+      "summary": "Explains hardness, malleability, conductivity and magnetism using everyday lunch items.",
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
-      "depth": "curious",
+      "depth": "intro",
       "stimulation": "calm",
       "duration_s": 217,
       "made_for_kids": true,
@@ -1928,20 +2086,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, upper-elementary science explainer on physical properties of materials."
     },
     {
       "id": "yt:EstPeBt9CyU",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
-      "title": "How plants make energy",
-      "summary": "Explains photosynthesis as the process that turns sunlight into plant energy.",
+      "title": "How plants make energy from sunlight",
+      "summary": "Explains photosynthesis, chlorophyll and oxygen, with a simple light versus dark plant experiment.",
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
-      "depth": "curious",
+      "depth": "intro",
       "stimulation": "calm",
       "duration_s": 180,
       "made_for_kids": true,
@@ -1953,20 +2111,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Clear, friendly photosynthesis explainer suitable for 10 and up."
     },
     {
       "id": "yt:V6D5UvJv1Zo",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
-      "title": "Matter and LEGO blocks",
-      "summary": "Uses LEGO and simple mixtures to show conservation of mass in chemical reactions.",
+      "title": "Conservation of mass in chemical changes, with LEGO",
+      "summary": "Uses LEGO bricks and a vinegar-and-cream experiment to show that mass is conserved during chemical changes.",
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
-      "depth": "curious",
+      "depth": "intro",
       "stimulation": "lively",
       "duration_s": 233,
       "made_for_kids": true,
@@ -1978,7 +2136,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Safe, clear short lesson on conservation of mass, pitched a little young but acceptable."
     },
     {
       "id": "yt:dxcx35x5L9Y",
@@ -1986,12 +2144,12 @@
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
       "title": "Why heavy and light things fall alike",
-      "summary": "Explores why a hammer and a feather fall differently and what air resistance does.",
+      "summary": "Explains that air resistance, not weight, makes a feather fall slower than a hammer, with the 1971 moon demonstration and a crumpled-paper experiment.",
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
-      "depth": "curious",
+      "depth": "intro",
       "stimulation": "lively",
       "duration_s": 213,
       "made_for_kids": true,
@@ -2003,20 +2161,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A clear, accurate physics explainer with a safe home experiment."
     },
     {
       "id": "yt:MraHoI-Yik4",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
-      "title": "Making diamonds in a lab",
-      "summary": "Explains how materials scientists make lab diamonds from carbon.",
+      "title": "How scientists make diamonds in a lab",
+      "summary": "Material scientists explain how heat and pressure turn graphite into diamond, and why people make new materials to solve problems.",
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
-      "depth": "curious",
+      "depth": "intro",
       "stimulation": "calm",
       "duration_s": 282,
       "made_for_kids": true,
@@ -2028,20 +2186,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate explainer on lab-grown diamonds with nothing objectionable."
     },
     {
       "id": "yt:zD7W5O0BH7g",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
-      "title": "Organizing matter by properties",
-      "summary": "Shows how grouping materials by properties helps scientists sort them.",
+      "title": "Sorting materials by their properties",
+      "summary": "A presenter explains substances, molecules and elements, then groups backpack items by transparency, reflectivity and magnetism.",
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
-      "depth": "curious",
+      "depth": "intro",
       "stimulation": "calm",
       "duration_s": 272,
       "made_for_kids": true,
@@ -2053,20 +2211,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Simple, accurate science explainer on grouping materials by properties."
     },
     {
       "id": "yt:YCQXDegwnoE",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
-      "title": "Wood, water, and properties",
-      "summary": "Introduces properties such as reflectivity and temperature using wood and water.",
+      "title": "Properties of matter: water and wood",
+      "summary": "Defines properties of matter such as freezing, melting and boiling points, reflectivity and transparency, then compares water and wood.",
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
-      "depth": "curious",
+      "depth": "intro",
       "stimulation": "calm",
       "duration_s": 235,
       "made_for_kids": true,
@@ -2078,15 +2236,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Clear, calm upper-elementary science explainer, suitable for 10 and up."
     },
     {
       "id": "yt:T7hK6OMpvbE",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
-      "title": "Water in extreme places",
-      "summary": "Describes what happens to ordinary water on Mount Everest and in space.",
+      "title": "How water behaves on Everest and in space",
+      "summary": "Explains that low air pressure lowers water's boiling point on Mount Everest, and that in space water boils and then freezes.",
       "rooms": [
         "how-things-work"
       ],
@@ -2103,19 +2261,19 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Crash Course Kids science explainer; one brief mild pee joke."
     },
     {
       "id": "yt:TuliHTVEZXI",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
-      "title": "How beards grow, according to science",
-      "summary": "A short look at why some people grow fuller beards than others.",
+      "title": "How beards grow: hormones and genes",
+      "summary": "Explains that beard growth depends on testosterone and on how sensitive a person's hair follicles are, and that shaving does not make hair grow faster.",
       "rooms": [
         "how-things-work"
       ],
-      "age_fit": "12+",
+      "age_fit": "10+",
       "depth": "intro",
       "stimulation": "calm",
       "duration_s": 204,
@@ -2128,7 +2286,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Plain science of beard growth; fine for 10 and up, so the 12+ rating can be lowered."
     },
     {
       "id": "yt:QNJkcr7u2TY",
@@ -2146,14 +2304,12 @@
       "duration_s": 266,
       "made_for_kids": false,
       "sponsor_segments": [],
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
-        "deep-pull",
-        "ai-first-pass",
-        "owner"
+        "transcript-review"
       ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "decided_at": "2026-12-14",
+      "review_notes": "Rejected by the transcript review: Remove is right: the opening line 'redheads take a lot crap' is swearing under the owner's bar, and the intro's flippant 'burning ginger virgins' and 'fat of a flame-haired man' jokes add to it despite solid MC1R genetics later. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:uhkvihpdkRE",
@@ -2161,7 +2317,7 @@
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
       "title": "Why heavy elements decay into lead",
-      "summary": "How radioactive elements decay over time until they become stable lead.",
+      "summary": "Explains alpha and beta decay chains, the valley of stability and magic numbers to show why radioactive elements end up as lead.",
       "rooms": [
         "how-things-work"
       ],
@@ -2170,7 +2326,12 @@
       "stimulation": "calm",
       "duration_s": 830,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 796,
+          "end_s": 819
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2178,21 +2339,21 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Solid, calm physics explainer that is dense for 10-year-olds (12+); only a short Patreon plug to cut."
     },
     {
       "id": "yt:EHQ4n980evI",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
-      "title": "Seven organs you can live without",
-      "summary": "A look at organs people can live without, including the appendix.",
+      "title": "Seven organs the body can live without",
+      "summary": "Explains how people survive without part of the brain, a lung, stomach, spleen, gallbladder or a kidney, and how the liver regrows.",
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
-      "depth": "intro",
-      "stimulation": "calm",
+      "depth": "curious",
+      "stimulation": "lively",
       "duration_s": 619,
       "made_for_kids": false,
       "sponsor_segments": [],
@@ -2203,24 +2364,29 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm clinical health explainer; the only blemishes are two brief, mild toilet nods."
     },
     {
       "id": "yt:DRLkDafQbP8",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
-      "title": "People without an inner voice",
-      "summary": "Research on inner monologue and why some people do not have one.",
+      "title": "What science knows about inner speech",
+      "summary": "Explains what inner speech is, how researchers measure it, why it may exist, and how it relates to memory, problem solving and mental health.",
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "12+",
-      "depth": "curious",
+      "depth": "deep",
       "stimulation": "calm",
       "duration_s": 723,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 680,
+          "end_s": 713
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2228,21 +2394,21 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, solid psychology explainer suited to 12+, with a Patreon plug at the end that should be cut."
     },
     {
       "id": "yt:GhbuhT1GDpI",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
-      "title": "How to make a lemon battery",
-      "summary": "A simple experiment showing how a lemon can produce a small electric current.",
+      "title": "How a lemon battery really works",
+      "summary": "A SciShow demo of a lemon battery with a zinc nail and copper wire, explaining the chemistry of electrodes, electrolyte and electron flow.",
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
-      "depth": "intro",
-      "stimulation": "calm",
+      "depth": "deep",
+      "stimulation": "lively",
       "duration_s": 202,
       "made_for_kids": false,
       "sponsor_segments": [],
@@ -2253,20 +2419,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Real demo but the explanation is high-school chemistry delivered at a fast, lively pace with a muddled step."
     },
     {
       "id": "yt:2MDNvKXdLEM",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
-      "title": "The problem with willpower",
-      "summary": "A look at psychology research on willpower and self-control.",
+      "title": "Why the willpower 'ego depletion' idea failed to replicate",
+      "summary": "Explains the cookie-and-radish willpower experiment, later studies, and how failed replications showed the ego depletion effect may not exist.",
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "12+",
-      "depth": "curious",
+      "depth": "deep",
       "stimulation": "calm",
       "duration_s": 528,
       "made_for_kids": false,
@@ -2278,7 +2444,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate psychology explainer with a brief Patreon plug, but more suited to 12+ and only loosely fits How Things Work."
     },
     {
       "id": "yt:kp1bZEUgqVI",
@@ -2296,22 +2462,20 @@
       "duration_s": 569,
       "made_for_kids": false,
       "sponsor_segments": [],
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
-        "deep-pull",
-        "ai-first-pass",
-        "owner"
+        "transcript-review"
       ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "decided_at": "2026-12-14",
+      "review_notes": "Rejected by the transcript review: Unbleeped 'damn' (7:04), 'all hell breaks loose' and a childbirth 'pass a dictionary through that little pipe' joke match the owner's no-swearing/no-crude-jokes bar, so remove is correct. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:WgxO7vhlF7A",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
-      "title": "Why smoke follows you",
-      "summary": "Why smoke seems to drift toward you around a fire.",
+      "title": "Why smoke seems to follow you around a fire",
+      "summary": "Explains convection and how a person sitting by a fire blocks air flow, drawing smoke toward them, plus tips like smokeless fire pits.",
       "rooms": [
         "how-things-work"
       ],
@@ -2320,7 +2484,16 @@
       "stimulation": "calm",
       "duration_s": 326,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 0,
+          "end_s": 9
+        },
+        {
+          "start_s": 270,
+          "end_s": 315
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2328,7 +2501,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good, calm physics explainer; trim the two Brilliant sponsor reads."
     },
     {
       "id": "yt:pwNMvUXTgDY",
@@ -2336,12 +2509,12 @@
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
       "title": "Why we need sleep",
-      "summary": "How sleep works and what happens when people go without it.",
+      "summary": "Host explains theories for why animals sleep, how the brain uses sleep to store memories, and what happens to people who go without sleep.",
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 517,
       "made_for_kids": false,
@@ -2353,24 +2526,29 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A solid, calm science explainer on sleep with only trivial passing references."
     },
     {
       "id": "yt:TNUDBdv3jWI",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
-      "title": "Absolute zero",
-      "summary": "What absolute zero means and why it matters in physics.",
+      "title": "Absolute zero and the coldest places in the universe",
+      "summary": "Explains why absolute zero cannot be reached, how the Kelvin scale arose, superconductivity, and where the coldest natural places are.",
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 196,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 170,
+          "end_s": 185
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2378,24 +2556,29 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate science explainer; only the closing subscribe plug needs trimming."
     },
     {
       "id": "yt:tO8Kk0wIsrI",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
-      "title": "Five surprising brain facts",
-      "summary": "Facts about how the brain works and some common myths.",
+      "title": "Brain myths and how the brain really works",
+      "summary": "A SciShow compilation debunking phrenology, the 10 percent myth and left-brain/right-brain ideas, then covering neural plasticity and the senses of temperature, body position and balance.",
       "rooms": [
         "how-things-work"
       ],
-      "age_fit": "10+",
-      "depth": "intro",
-      "stimulation": "calm",
+      "age_fit": "12+",
+      "depth": "curious",
+      "stimulation": "lively",
       "duration_s": 1495,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 1464,
+          "end_s": 1481
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2403,7 +2586,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good science, but it covers scientific racism and slavery and a head injury; suggest 12+ and trimming the end plug."
     },
     {
       "id": "yt:GrPQv6QEI8Y",
@@ -2421,22 +2604,20 @@
       "duration_s": 269,
       "made_for_kids": false,
       "sponsor_segments": [],
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
-        "deep-pull",
-        "ai-first-pass",
-        "owner"
+        "transcript-review"
       ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "decided_at": "2026-12-14",
+      "review_notes": "Rejected by the transcript review: Coursework-level chemistry with a confirmed pH ratio error, weak room fit and a marijuana end-card promo justify remove. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:Jn4g_IsXZms",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
-      "title": "The strongest magnet we could make",
-      "summary": "How electric current and magnetism limit how strong a magnet can get.",
+      "title": "The strongest magnets humans have made",
+      "summary": "Five record-setting magnets, from MRI and fusion magnets to the LHC and a 1,200 tesla experiment, and how electric current limits magnet strength.",
       "rooms": [
         "how-things-work"
       ],
@@ -2445,7 +2626,16 @@
       "stimulation": "calm",
       "duration_s": 881,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 37,
+          "end_s": 49
+        },
+        {
+          "start_s": 795,
+          "end_s": 871
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2453,20 +2643,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A strong magnet explainer, but it has two Brilliant ad reads to cut and one mild crude phrase ('butt-load')."
     },
     {
       "id": "yt:EP0rH8IR22c",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
-      "title": "Vantablack, the darkest material",
-      "summary": "A material that absorbs almost all light and how it is made.",
+      "title": "Vantablack and how it absorbs almost all light",
+      "summary": "Explains how Vantablack, a forest of carbon nanotubes, traps light, how it compares with paint and NASA's super-black, and its uses in telescopes and space.",
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 233,
       "made_for_kids": false,
@@ -2478,24 +2668,33 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate science explainer with one brief, mild teen-flavoured joke near the end."
     },
     {
       "id": "yt:zJblFBwqjPo",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
-      "title": "What are superfluids",
-      "summary": "Superfluids and why they matter in physics.",
+      "title": "What superfluids are and how helium behaves",
+      "summary": "Explains how supercooled helium becomes a superfluid with zero friction, why helium-4 and helium-3 differ, and where superfluids may matter, such as neutron stars.",
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "12+",
-      "depth": "curious",
+      "depth": "deep",
       "stimulation": "calm",
       "duration_s": 431,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 0,
+          "end_s": 6
+        },
+        {
+          "start_s": 358,
+          "end_s": 419
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2503,15 +2702,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good, calm physics explainer but it needs the Brilliant sponsor spots cut and is advanced for 10 year olds."
     },
     {
       "id": "yt:qwQzTKHIkb4",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
-      "title": "Are humans losing their eyesight",
-      "summary": "How nearsightedness is rising and what might cause it.",
+      "title": "Why nearsightedness is rising and how sunlight may help",
+      "summary": "Explains what myopia is, why genes and close-up reading don't fully explain its rise, and studies suggesting time outdoors in bright light may protect children's eyes.",
       "rooms": [
         "how-things-work"
       ],
@@ -2520,7 +2719,12 @@
       "stimulation": "calm",
       "duration_s": 539,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 514,
+          "end_s": 528
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2528,49 +2732,29 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A clear science explainer on nearsightedness and time outdoors; only the short Patreon plug at the end needs trimming."
     },
     {
       "id": "yt:FOiV6pUF6lI",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
-      "title": "Could blue eyes go extinct",
-      "summary": "The genetics and physics behind eye color.",
-      "rooms": [
-        "how-things-work"
-      ],
-      "age_fit": "10+",
-      "depth": "intro",
-      "stimulation": "calm",
-      "duration_s": 242,
-      "made_for_kids": false,
-      "sponsor_segments": [],
-      "decision": "approved",
-      "decided_by": [
-        "deep-pull",
-        "ai-first-pass",
-        "owner"
-      ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
-    },
-    {
-      "id": "yt:LaNlfOCn0Uc",
-      "type": "video",
-      "source": "youtube",
-      "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
-      "title": "Why mercury is a liquid",
-      "summary": "The chemistry of mercury and why it stays liquid at room temperature.",
+      "title": "Why blue eyes are rarer but won't go extinct",
+      "summary": "Explains how one gene mutation produced blue eyes, why the iris looks blue by light scattering, and why blue eyes are becoming less common.",
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "10+",
       "depth": "curious",
       "stimulation": "calm",
-      "duration_s": 712,
+      "duration_s": 242,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 216,
+          "end_s": 242
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2578,15 +2762,45 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate science explainer; only a short supporter plug at the end to trim."
+    },
+    {
+      "id": "yt:LaNlfOCn0Uc",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
+      "title": "Why mercury is a liquid at room temperature",
+      "summary": "Uses electron subshells, Van der Waals forces and special relativity to explain why mercury melts at -39 degrees Celsius.",
+      "rooms": [
+        "how-things-work"
+      ],
+      "age_fit": "12+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "duration_s": 712,
+      "made_for_kids": false,
+      "sponsor_segments": [
+        {
+          "start_s": 679,
+          "end_s": 701
+        }
+      ],
+      "decision": "approved",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass",
+        "owner"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Coursework-style chemistry aimed at high school and older viewers, too advanced for 10 to 14."
     },
     {
       "id": "yt:cbN37yRV-ZY",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
-      "title": "The strongest acids in the world",
-      "summary": "Superacids used in chemistry labs.",
+      "title": "Superacids and how strong they get",
+      "summary": "Explains the pH scale, the Hammett acidity function and superacids such as magic acid and fluoroantimonic acid, with their uses and dangers.",
       "rooms": [
         "how-things-work"
       ],
@@ -2595,7 +2809,12 @@
       "stimulation": "calm",
       "duration_s": 289,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 268,
+          "end_s": 289
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2603,24 +2822,29 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate chemistry explainer; only the closing Patreon plug (4:28 to end) needs cutting."
     },
     {
       "id": "yt:hV2RYhXBWu4",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
-      "title": "Ten discoveries from 100 years ago",
-      "summary": "Ten scientific discoveries made in the last century.",
+      "title": "Ten scientific discoveries from the last century",
+      "summary": "A presenter walks through ten discoveries since about 1915, from neutrons and DNA structure to antibiotics, galaxies, plate tectonics and the ozone layer.",
       "rooms": [
         "how-things-work"
       ],
       "age_fit": "12+",
       "depth": "curious",
-      "stimulation": "calm",
+      "stimulation": "lively",
       "duration_s": 599,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 570,
+          "end_s": 599
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2628,15 +2852,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Solid science survey suitable for 12+, with a brief Patreon plug at the end to trim."
     },
     {
       "id": "yt:FX-FwK0IIrE",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
-      "title": "How to treat acne",
-      "summary": "Acne skin care and why popping pimples can cause problems.",
+      "title": "What causes acne and how it is treated",
+      "summary": "Explains how clogged pores, sebum, bacteria and hormones cause acne, the types of breakout, common treatments, and why popping pimples is a bad idea.",
       "rooms": [
         "how-things-work"
       ],
@@ -2645,7 +2869,12 @@
       "stimulation": "calm",
       "duration_s": 533,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 505,
+          "end_s": 533
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2653,15 +2882,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate acne explainer fit for 12+, with a short Patreon outro that should be trimmed."
     },
     {
       "id": "yt:eR4EuCdnPEc",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
-      "title": "How to forget things on purpose",
-      "summary": "Research on memory suppression.",
+      "title": "How people can forget memories on purpose",
+      "summary": "Explains studies on active forgetting, from word-pair brain scans to worm and rat gene experiments, and the ethics of erasing memories.",
       "rooms": [
         "how-things-work"
       ],
@@ -2670,7 +2899,12 @@
       "stimulation": "calm",
       "duration_s": 436,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 416,
+          "end_s": 436
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2678,7 +2912,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Solid memory-science explainer with one brief mild toilet anecdote and a short Patreon plug to trim."
     }
   ]
 }

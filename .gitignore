@@ -10,3 +10,6 @@ playwright-report/
 
 # Temporary working copies made by Claude Code helpers
 .claude/worktrees/
+
+# Transcript review working files (captions, frames, model output); never committed
+.cache/
