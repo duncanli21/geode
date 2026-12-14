@@ -4,7 +4,8 @@ import { ColoursPicker } from '../components/ColoursPicker';
 import { catalog } from '../catalog';
 import { Icon } from '../components/Icon';
 import { RoomIcon } from '../components/RoomIcon';
-import { KidHeading, SpeakButton } from '../speech/reading';
+import { KidHeading } from '../components/KidHeading';
+import { SpeakButton } from '../components/SpeakButton';
 import { YouTubeNotice } from '../components/YouTubeNotice';
 import { WATCHED_SHELF } from '../watched';
 

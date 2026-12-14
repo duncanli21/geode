@@ -3,7 +3,8 @@ import { canAddVideo, minutesOf, totalSeconds, type PartInfo, type PlayItem, typ
 import { Icon } from '../components/Icon';
 import { Still } from '../components/Still';
 import { RoomIcon } from '../components/RoomIcon';
-import { KidHeading, SpeakButton } from '../speech/reading';
+import { KidHeading } from '../components/KidHeading';
+import { SpeakButton } from '../components/SpeakButton';
 import { speak } from '../speech/speech';
 
 /**

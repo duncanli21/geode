@@ -3,7 +3,7 @@ import type { PaletteId } from '@geode/shared';
 import { PALETTES, swatch } from '../theme/palettes';
 import { isDarkNow } from '../theme/theme';
 import { Icon } from './Icon';
-import { KidHeading } from '../speech/reading';
+import { KidHeading } from './KidHeading';
 
 /** Lets a kid pick a colour theme. Purely for fun: every theme is there from the start. */
 export function ColoursPicker({ current, onPick, onClose }: { current: PaletteId; onPick: (id: PaletteId) => void; onClose: () => void }) {
