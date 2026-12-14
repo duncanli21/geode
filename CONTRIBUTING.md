@@ -42,10 +42,18 @@ You need Node.js 22 and pnpm 10.
 
     pnpm install
     pnpm dev      # the app at http://localhost:5173
-    pnpm check    # catalog check, icon check, lint, type check, unit tests and production build
+    pnpm format   # format the code with Prettier
+    pnpm check    # catalog check, icon check, format check, lint, type check, unit tests and production build
     pnpm e2e      # browser and accessibility tests
 
 Before opening a pull request, run `pnpm check` and `pnpm e2e`. CI runs both.
+
+Prettier formats the code (settings in `.prettierrc.json`, skipped files in `.prettierignore`). Run
+`pnpm format` before committing; `pnpm check` and CI fail on files it would change. The catalog data
+and the Markdown docs are not formatted by it. One commit reformatted the whole repo; to keep
+`git blame` pointing at the real change, run this once in your clone:
+
+    git config blame.ignoreRevsFile .git-blame-ignore-revs
 
 - Keep commits small, with a clear message about what changed and why.
 - Shared logic (sessions, puzzles, catalog rules) goes in `packages/shared` with unit tests.

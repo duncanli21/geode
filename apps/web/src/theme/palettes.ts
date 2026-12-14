@@ -27,6 +27,7 @@ export interface Palette {
 const disks = (c: string[]) => Object.fromEntries(c.map((v, i) => [`--disk-${i + 1}`, v]));
 
 // Calm's full colour set. It was the app's first look, before Geode became the default.
+// prettier-ignore
 const CALM_LIGHT: Vars = {
   '--bg': '#f4f5f2', '--card': '#ffffff', '--ink': '#1f2a2e', '--muted': '#4f5f64', '--line': '#dce0da',
   '--accent': '#2f6f6a', '--accent-hover': '#234f4b', '--on-accent': '#ffffff', '--accent-ink': '#234f4b',
@@ -35,6 +36,7 @@ const CALM_LIGHT: Vars = {
   '--hint': '#b7791f', '--label-bg': 'rgba(255, 255, 255, 0.92)',
   ...disks(['#b5d6d1', '#8fbdb6', '#6aa79f', '#4f938b', '#2f6f6a']),
 };
+// prettier-ignore
 const CALM_DARK: Vars = {
   '--bg': '#101719', '--card': '#182225', '--ink': '#e6ecea', '--muted': '#a7b4b2', '--line': '#2d3b3e',
   '--accent': '#6cc3b8', '--accent-hover': '#8ad3ca', '--on-accent': '#0b1b19', '--accent-ink': '#a9e1d9',
@@ -45,6 +47,7 @@ const CALM_DARK: Vars = {
 };
 
 
+// prettier-ignore
 export const PALETTES: Palette[] = [
   // Geode, the default: the brand colours from docs/brand.md. Stone and amethyst in light,
   // basalt and lilac in dark, with amber kept for small highlights.
@@ -128,6 +131,7 @@ export const DEFAULT_PALETTE_ENTRY = PALETTES[0]!;
 
 export const paletteById = (id: string) => PALETTES.find((p) => p.id === id) ?? DEFAULT_PALETTE_ENTRY;
 
+// prettier-ignore
 const rule = (selectors: string[], vars: Vars) =>
   `${selectors.join(',')}{${Object.entries(vars).map(([k, v]) => `${k}:${v}`).join(';')}}`;
 
