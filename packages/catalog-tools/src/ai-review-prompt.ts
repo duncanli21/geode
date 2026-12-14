@@ -10,7 +10,7 @@ import type { AgeFit, Depth, SponsorSegment, Stimulation } from '@geode/shared';
 /** Cheapest current model, and plenty for sorting short metadata into fixed categories. */
 export const AI_REVIEW_MODEL = 'claude-haiku-5-5';
 /** US dollars per million tokens for AI_REVIEW_MODEL, for prompts up to 100K tokens. */
-export const AI_REVIEW_PRICE = { input: 0.1, output: 0.5 };
+const AI_REVIEW_PRICE = { input: 0.1, output: 0.5 };
 /** Room for the model's (low-effort) thinking plus the JSON answer. */
 export const AI_REVIEW_MAX_TOKENS = 4096;
 /** A rough guess of output tokens per video, thinking included, for the estimate printed first. */
@@ -32,12 +32,8 @@ export const CONCERN_TYPES = [
   'off-topic for its room',
   'other',
 ] as const;
-export const RECOMMENDATIONS = ['ok', 'check', 'skip'] as const;
-export const CONFIDENCES = ['low', 'medium', 'high'] as const;
-
-export type ConcernType = (typeof CONCERN_TYPES)[number];
-export type Recommendation = (typeof RECOMMENDATIONS)[number];
-export type Confidence = (typeof CONFIDENCES)[number];
+const RECOMMENDATIONS = ['ok', 'check', 'skip'] as const;
+const CONFIDENCES = ['low', 'medium', 'high'] as const;
 
 /** Said in every report and for every video, whatever the model writes. */
 export const DID_NOT_WATCH =
@@ -70,7 +66,7 @@ export const ReviewOutputSchema = z.object({
   human_must_check: z.array(z.string()).describe('What a person must still check by watching.'),
 });
 
-export type ReviewOutput = z.infer<typeof ReviewOutputSchema>;
+type ReviewOutput = z.infer<typeof ReviewOutputSchema>;
 
 /** Everything about one video that goes into the prompt. */
 export interface ReviewInput {
@@ -178,7 +174,7 @@ Fill in every field:
 Write plainly and briefly, like a careful volunteer's notes.`;
 
 /** The per-video message. */
-export function buildUserPrompt(input: ReviewInput): string {
+function buildUserPrompt(input: ReviewInput): string {
   const chapters = parseChapters(input.description);
   const minutes = input.durationS === null ? 'unknown' : `${Math.round(input.durationS / 60)} min`;
   const parts = [

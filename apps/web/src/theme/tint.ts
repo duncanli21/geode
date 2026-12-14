@@ -1,7 +1,7 @@
 import type { CSSProperties } from 'react';
 
 /** A room's pale tint, plus a dark version with the same hue for dark mode. */
-export function darkTint(hex: string): string {
+function darkTint(hex: string): string {
   const n = parseInt(hex.slice(1), 16);
   const r = ((n >> 16) & 255) / 255, g = ((n >> 8) & 255) / 255, b = (n & 255) / 255;
   const max = Math.max(r, g, b), min = Math.min(r, g, b), d = max - min;

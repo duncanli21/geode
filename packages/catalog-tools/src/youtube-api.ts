@@ -5,7 +5,7 @@
  */
 import type { ApiVideo } from './youtube-check';
 
-export const YOUTUBE_API = 'https://youtube.googleapis.com/youtube/v3';
+const YOUTUBE_API = 'https://youtube.googleapis.com/youtube/v3';
 
 type Fetch = typeof fetch;
 

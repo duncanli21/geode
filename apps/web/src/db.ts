@@ -26,7 +26,7 @@ class AppDB extends Dexie {
   }
 }
 
-export const db = new AppDB();
+const db = new AppDB();
 
 async function get<T>(key: string): Promise<T | undefined> {
   return (await db.kv.get(key))?.value as T | undefined;
