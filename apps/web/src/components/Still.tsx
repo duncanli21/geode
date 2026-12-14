@@ -2,7 +2,7 @@ import type { CSSProperties } from 'react';
 import type { Room, VideoEntry } from '@geode/shared';
 import { youtubeId } from '@geode/shared';
 import { Icon } from './Icon';
-import { tintVars } from '../tint';
+import { tintVars } from '../theme/tint';
 
 /**
  * A still frame from the middle of the video (YouTube's auto-generated hq2 frame),

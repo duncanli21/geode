@@ -1,12 +1,12 @@
 // The Geode mark as SVG markup, for make-icons.mjs and make-readme-banner.mjs.
-// The shapes live in src/brand/mark.json, which the app's Logo component also draws from.
+// The shapes live in src/theme/brand/mark.json, which the app's Logo component also draws from.
 import { readFileSync } from 'node:fs';
 
-const shapes = JSON.parse(readFileSync(new URL('../src/brand/mark.json', import.meta.url), 'utf8'));
+const shapes = JSON.parse(readFileSync(new URL('../src/theme/brand/mark.json', import.meta.url), 'utf8'));
 
 // The brand colours (stone, basalt, the icon purple and so on), written down once in
-// src/brand/colors.json. The app's build settings (vite.config.ts) read the same file.
-export const brand = JSON.parse(readFileSync(new URL('../src/brand/colors.json', import.meta.url), 'utf8'));
+// src/theme/brand/colors.json. The app's build settings (vite.config.ts) read the same file.
+export const brand = JSON.parse(readFileSync(new URL('../src/theme/brand/colors.json', import.meta.url), 'utf8'));
 
 const draw = (list, colours) =>
   list

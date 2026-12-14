@@ -50,8 +50,8 @@ Before opening a pull request, run `pnpm check` and `pnpm e2e`. CI runs both.
 - Keep commits small, with a clear message about what changed and why.
 - Shared logic (sessions, puzzles, catalog rules) goes in `packages/shared` with unit tests.
 - Write any words kids see plainly and calmly, and give fixed lines an id in
-  `apps/web/src/lines.ts` so they can be read aloud.
-- New colour themes go in `apps/web/src/palettes.ts` and must pass the accessibility tests in light
+  `apps/web/src/speech/lines.ts` so they can be read aloud.
+- New colour themes go in `apps/web/src/theme/palettes.ts` and must pass the accessibility tests in light
   and dark mode.
 
 ## Licensing your contribution

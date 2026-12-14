@@ -1,6 +1,6 @@
 import { videoById } from '../catalog';
 import { Icon } from './Icon';
-import { SpeakButton } from '../reading';
+import { SpeakButton } from './SpeakButton';
 
 /** Whether the video at `index` of a session was a follow-along video (it lists supplies). */
 export function wasFollowAlong(videoIds: string[], index: number): boolean {

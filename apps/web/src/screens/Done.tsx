@@ -1,7 +1,8 @@
 import { dayNumber, minutesOf, videosReached, type ActiveSession, type Settings } from '@geode/shared';
 import { roomById, videoById } from '../catalog';
 import { Icon } from '../components/Icon';
-import { KidHeading, SpeakButton } from '../reading';
+import { KidHeading } from '../components/KidHeading';
+import { SpeakButton } from '../components/SpeakButton';
 import { ShowDrawing, wasFollowAlong } from '../components/ShowDrawing';
 
 /** The clear end. Nothing here leads to more video. */

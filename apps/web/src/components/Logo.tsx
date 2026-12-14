@@ -1,10 +1,10 @@
-import mark from '../brand/mark.json';
+import mark from '../theme/brand/mark.json';
 
 /**
  * The Geode mark: a cracked-open stone with a play-button crystal inside.
  * Decorative wherever the name "Geode" is written next to it, so it is hidden from screen readers.
  * Its colours are fixed brand colours, except the rim: dark on light screens, stone on dark ones
- * (.logo in styles.css). The shapes are in src/brand/mark.json, shared with the icon scripts.
+ * (.logo in styles.css). The shapes are in src/theme/brand/mark.json, shared with the icon scripts.
  * See docs/brand.md.
  */
 export function Logo({ size = 56 }: { size?: number }) {

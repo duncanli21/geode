@@ -15,7 +15,8 @@ import { RoomIcon } from '../components/RoomIcon';
 import { YouTubePlayer } from '../components/YouTubePlayer';
 import { YouTubeNotice } from '../components/YouTubeNotice';
 import { DrawAlongControls } from '../components/DrawAlongControls';
-import { KidHeading, SpeakButton } from '../reading';
+import { KidHeading } from '../components/KidHeading';
+import { SpeakButton } from '../components/SpeakButton';
 import type { YTPlayer } from '../youtube';
 import { GetReady } from './GetReady';
 

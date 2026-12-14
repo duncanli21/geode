@@ -8,7 +8,7 @@ lives on that canvas, not in this repo. This repo holds only what the app and th
 
 A cracked-open stone (a geode) with a crystal inside that is also a play button, and a small amber sparkle.
 
-- The shapes are written down once, in `apps/web/src/brand/mark.json`. The app and the scripts
+- The shapes are written down once, in `apps/web/src/theme/brand/mark.json`. The app and the scripts
   below all draw from that file.
 - In the app: `apps/web/src/components/Logo.tsx` (welcome and About screens).
 - The rim is dark (#241C2E) on light backgrounds and stone (#EDE6DA) on dark ones.
@@ -39,7 +39,7 @@ taken by a different browser build or machine can differ by a few pixels.
 
 ## Colours
 
-These are written down once, in `apps/web/src/brand/colors.json`. The icon and banner scripts,
+These are written down once, in `apps/web/src/theme/brand/colors.json`. The icon and banner scripts,
 the app's install settings (`apps/web/vite.config.ts`) and the logo's rim in the app all read
 that file, so change a colour there and run the two commands above (`pnpm check` fails until you do).
 
@@ -55,7 +55,7 @@ Three more colours are used only inside the mark: the dark hollow (#24163F) and 
 mid facets of the crystal (#D9C7FF and #9B74F7).
 
 In the app, the **Geode** colour theme uses these colours and is the default. Every theme's
-colours, Geode's included, are written down once in `apps/web/src/palettes.ts`:
+colours, Geode's included, are written down once in `apps/web/src/theme/palettes.ts`:
 stone and amethyst in light mode, basalt and lilac in dark mode, amber only for small highlights.
 Calm, Ocean, Sunset and Galaxy are still there to pick. Tablets set up before Geode existed that
 were on Calm (the old default) move to Geode once; any other pick is kept.

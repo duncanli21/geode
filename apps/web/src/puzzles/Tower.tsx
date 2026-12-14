@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { isSolved, move, newTower, nextBestMove, perfectMoves, type Pegs, type PuzzleResult, type ScoresMode } from '@geode/shared';
 import { Icon } from '../components/Icon';
-import { SpeakButton } from '../reading';
+import { SpeakButton } from '../components/SpeakButton';
 import type { Bests } from '../db';
 
 const PEG_NAMES = ['left', 'middle', 'right'];

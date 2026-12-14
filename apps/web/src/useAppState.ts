@@ -40,9 +40,9 @@ import {
   type Bests,
   type Usage,
 } from './db';
-import { stopSpeaking } from './speech';
+import { stopSpeaking } from './speech/speech';
 import { allRoomIds, catalog, defaultGames } from './catalog';
-import { applyTheme } from './theme';
+import { applyTheme } from './theme/theme';
 
 /** Which screen is showing. `back` is where the guide and about pages return to. */
 export type View =
