@@ -96,7 +96,8 @@ export default defineConfig(({ mode }) => {
         manifest: {
           name: APP_NAME,
           short_name: APP_NAME,
-          description: 'A calm video app for kids aged 10 to 14. Every video is approved by a person, and every session ends.',
+          description:
+            'A calm video app for kids aged 10 to 14. Every video is approved by a person, and every session ends.',
           start_url: '.',
           scope: '.',
           display: 'standalone',

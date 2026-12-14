@@ -34,8 +34,14 @@ export function longWatchToday(now: Date, settings: Pick<Settings, 'longWatch'>,
 }
 
 /** The longest the session about to start can run, in minutes: 90 for a long watch, or the parent's limit. */
-export function sessionMinutes(now: Date, settings: Pick<Settings, 'longWatch' | 'maxSessionMinutes'>, usedToday: number): number {
-  return longWatchToday(now, settings, usedToday) ? Math.max(LONG_WATCH_MINUTES, settings.maxSessionMinutes) : settings.maxSessionMinutes;
+export function sessionMinutes(
+  now: Date,
+  settings: Pick<Settings, 'longWatch' | 'maxSessionMinutes'>,
+  usedToday: number,
+): number {
+  return longWatchToday(now, settings, usedToday)
+    ? Math.max(LONG_WATCH_MINUTES, settings.maxSessionMinutes)
+    : settings.maxSessionMinutes;
 }
 
 export type AddCheck = { ok: true } | { ok: false; reason: 'full' | 'too-long' | 'already' };

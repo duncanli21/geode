@@ -5,10 +5,7 @@
   "description": "The topic rooms kids pick from, and the games vetted for the Game Design room.",
   "type": "object",
   "additionalProperties": false,
-  "required": [
-    "rooms",
-    "games"
-  ],
+  "required": ["rooms", "games"],
   "properties": {
     "$schema": {
       "type": "string"
@@ -21,15 +18,7 @@
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": [
-          "id",
-          "name",
-          "blurb",
-          "challenges",
-          "ageBands",
-          "onByDefault",
-          "icon"
-        ],
+        "required": ["id", "name", "blurb", "challenges", "ageBands", "onByDefault", "icon"],
         "properties": {
           "id": {
             "type": "string",
@@ -62,10 +51,7 @@
             "minItems": 1,
             "uniqueItems": true,
             "items": {
-              "enum": [
-                "10-11",
-                "12-14"
-              ]
+              "enum": ["10-11", "12-14"]
             },
             "description": "The age bands this room suits."
           },
@@ -81,10 +67,7 @@
           "icon": {
             "type": "object",
             "additionalProperties": false,
-            "required": [
-              "path",
-              "tint"
-            ],
+            "required": ["path", "tint"],
             "properties": {
               "path": {
                 "type": "string",
@@ -111,11 +94,7 @@
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": [
-          "id",
-          "name",
-          "defaultOn"
-        ],
+        "required": ["id", "name", "defaultOn"],
         "properties": {
           "id": {
             "type": "string",

@@ -68,7 +68,11 @@ const results: ReviewResult[] = [
   { input: gone, error: 'YouTube returned nothing for it (deleted, private, or a wrong id)' },
 ];
 
-const meta = { date: '2026-12-11', model: 'claude-haiku-5-5', usage: { input_tokens: 2400, output_tokens: 1500, cost_usd: 0.00099 } };
+const meta = {
+  date: '2026-12-11',
+  model: 'claude-haiku-5-5',
+  usage: { input_tokens: 2400, output_tokens: 1500, cost_usd: 0.00099 },
+};
 
 describe('the AI review report', () => {
   const md = renderMarkdown(results, meta);
@@ -80,8 +84,12 @@ describe('the AI review report', () => {
   });
 
   it('has one table per room, like the shortlist review', () => {
-    expect(md).toContain('## Space\n\n| | Video | Channel | Note |\n| --- | --- | --- | --- |\n| **check** | [A rocket test');
-    expect(md).toContain('| ok | [Why some bridges fall down](https://www.youtube.com/watch?v=AAAAAAAAAAA) (15 min, 10+, calm) |');
+    expect(md).toContain(
+      '## Space\n\n| | Video | Channel | Note |\n| --- | --- | --- | --- |\n| **check** | [A rocket test',
+    );
+    expect(md).toContain(
+      '| ok | [Why some bridges fall down](https://www.youtube.com/watch?v=AAAAAAAAAAA) (15 min, 10+, calm) |',
+    );
     expect(md).toContain('| **error** | [A deleted video]');
     // Creator text can't break a table row.
     expect(md).toContain('Brilliant \\| sponsor read at 1:35.');
@@ -95,7 +103,11 @@ describe('the AI review report', () => {
     const json = JSON.parse(renderJson(results, meta));
     expect(json.notice).toBe(DID_NOT_WATCH);
     expect(json.videos).toHaveLength(3);
-    expect(json.videos[1]).toMatchObject({ id: 'yt:AAAAAAAAAAA', used_transcript: true, review: { recommendation: 'ok' } });
+    expect(json.videos[1]).toMatchObject({
+      id: 'yt:AAAAAAAAAAA',
+      used_transcript: true,
+      review: { recommendation: 'ok' },
+    });
     expect(json.videos[2].error).toMatch(/deleted/);
   });
 });

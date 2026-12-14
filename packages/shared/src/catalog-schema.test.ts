@@ -79,7 +79,10 @@ const OBJECTS: Record<string, Record<string, Record<string, 'required' | 'option
       review_notes: 'optional',
       sample: 'optional',
     } satisfies Fields<VideoEntry>,
-    '/$defs/video/properties/sponsor_segments/items': { start_s: 'required', end_s: 'required' } satisfies Fields<SponsorSegment>,
+    '/$defs/video/properties/sponsor_segments/items': {
+      start_s: 'required',
+      end_s: 'required',
+    } satisfies Fields<SponsorSegment>,
     '/$defs/video/properties/parts/items': {
       title: 'required',
       start_s: 'required',
@@ -98,9 +101,7 @@ const ENUMS: Record<string, Record<string, Record<string, true>>> = {
   'channel.schema.json': {
     '/properties/source': { youtube: true } satisfies Values<Channel['source']>,
     '/properties/age_band': { '10-11': true, '12-14': true } satisfies Values<Channel['age_band']>,
-    '/properties/trust_tier': { probation: true, trusted: true, removed: true } satisfies Values<
-      Channel['trust_tier']
-    >,
+    '/properties/trust_tier': { probation: true, trusted: true, removed: true } satisfies Values<Channel['trust_tier']>,
   },
   'videos.schema.json': {
     '/$defs/video/properties/type': { video: true } satisfies Values<VideoEntry['type']>,

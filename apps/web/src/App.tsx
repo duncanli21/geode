@@ -65,9 +65,17 @@ function GeodeApp() {
   // Parent screens.
   switch (view.name) {
     case 'setup-done':
-      return <SetupDone onGuide={() => setView({ name: 'guide', back: view })} onStart={() => setView({ name: 'home' })} />;
+      return (
+        <SetupDone onGuide={() => setView({ name: 'guide', back: view })} onStart={() => setView({ name: 'home' })} />
+      );
     case 'gate':
-      return <ParentGate settings={settings} onCancel={() => setView({ name: 'home' })} onUnlock={() => setView({ name: 'settings' })} />;
+      return (
+        <ParentGate
+          settings={settings}
+          onCancel={() => setView({ name: 'home' })}
+          onUnlock={() => setView({ name: 'settings' })}
+        />
+      );
     case 'settings':
       return (
         <SettingsScreen
@@ -92,14 +100,20 @@ function GeodeApp() {
   const avail = availability(now, settings, usage.sessions);
   const left = sessionsLeft(settings.sessionsPerDay, usage.sessions);
   // The limit for a session started now: longer for the day's first session on a long-watch day.
-  const limit = { minutes: sessionMinutes(now, settings, usage.sessions), longWatch: longWatchToday(now, settings, usage.sessions) };
+  const limit = {
+    minutes: sessionMinutes(now, settings, usage.sessions),
+    longWatch: longWatchToday(now, settings, usage.sessions),
+  };
 
   // Watched videos go after unwatched ones in each room, and on the kid's Watched shelf, which
   // only lists videos from rooms the kid can open right now. A long video with parts is picked
   // part by part, and each part counts as watched on its own.
   const watched = watchedIds(app.history);
   const rooms = visibleRooms(catalog, settings);
-  const shelf = watchedShelf(app.history, rooms.flatMap((r) => itemsForRoom(catalog, settings, r.id)));
+  const shelf = watchedShelf(
+    app.history,
+    rooms.flatMap((r) => itemsForRoom(catalog, settings, r.id)),
+  );
   /** A session started from the shelf belongs to the first video's room (for its try-this challenge). */
   const shelfRoomFor = (videoId: string) =>
     rooms.find((r) => videoById(videoId)?.rooms.includes(r.id))?.id ?? rooms[0]!.id;
@@ -175,5 +189,9 @@ function GeodeApp() {
     );
   }
 
-  return <ReadingProvider value={{ mode: settings.readingMode, hintSeconds: settings.practiceHintSeconds }}>{kid}</ReadingProvider>;
+  return (
+    <ReadingProvider value={{ mode: settings.readingMode, hintSeconds: settings.practiceHintSeconds }}>
+      {kid}
+    </ReadingProvider>
+  );
 }

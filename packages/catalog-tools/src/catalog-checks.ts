@@ -36,7 +36,8 @@ export function checkCatalogLinks(c: LoadedCatalog): string[] {
       const at = `${file}: videos[${i}] (${v.id})`;
       if (videoIds.has(v.id)) problems.push(`${at}: this video id appears more than once in the catalog`);
       videoIds.add(v.id);
-      if (!v.rooms.includes(data.room)) problems.push(`${at}: is in ${name}.json but "${data.room}" is not in its rooms`);
+      if (!v.rooms.includes(data.room))
+        problems.push(`${at}: is in ${name}.json but "${data.room}" is not in its rooms`);
       for (const r of v.rooms) if (!roomIds.has(r)) problems.push(`${at}: unknown room "${r}"`);
       if (!channelIds.has(v.channel)) problems.push(`${at}: channel "${v.channel}" has no file in catalog/channels`);
       // A follow-along video starts with a Get ready step that shows what to fetch.

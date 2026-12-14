@@ -1,7 +1,7 @@
 name: I watched a video
 description: Tell us what you found after watching a video that is in Geode.
-title: "Watched: "
-labels: ["video review"]
+title: 'Watched: '
+labels: ['video review']
 body:
   - type: markdown
     attributes:

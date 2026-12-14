@@ -6,7 +6,15 @@ import { Icon } from './Icon';
 import { KidHeading } from './KidHeading';
 
 /** Lets a kid pick a colour theme. Purely for fun: every theme is there from the start. */
-export function ColoursPicker({ current, onPick, onClose }: { current: PaletteId; onPick: (id: PaletteId) => void; onClose: () => void }) {
+export function ColoursPicker({
+  current,
+  onPick,
+  onClose,
+}: {
+  current: PaletteId;
+  onPick: (id: PaletteId) => void;
+  onClose: () => void;
+}) {
   const ref = useRef<HTMLDialogElement>(null);
   useEffect(() => {
     const d = ref.current;
@@ -18,7 +26,11 @@ export function ColoursPicker({ current, onPick, onClose }: { current: PaletteId
   return (
     <dialog ref={ref} className="picker" aria-labelledby="colours-title" onClose={onClose}>
       <div className="row between center-y gap-12">
-        <div id="colours-title"><KidHeading sayKey="colours" say={{ line: 'colours.title' }}>Colours</KidHeading></div>
+        <div id="colours-title">
+          <KidHeading sayKey="colours" say={{ line: 'colours.title' }}>
+            Colours
+          </KidHeading>
+        </div>
         <button type="button" className="btn icon-btn" aria-label="Close" onClick={close}>
           <Icon name="close" size={20} />
         </button>
@@ -29,7 +41,12 @@ export function ColoursPicker({ current, onPick, onClose }: { current: PaletteId
           const on = p.id === current;
           return (
             <li key={p.id}>
-              <button type="button" className={`swatch ${on ? 'on' : ''}`} aria-pressed={on} onClick={() => onPick(p.id)}>
+              <button
+                type="button"
+                className={`swatch ${on ? 'on' : ''}`}
+                aria-pressed={on}
+                onClick={() => onPick(p.id)}
+              >
                 <span className="swatch-art" aria-hidden="true" style={{ background: c.bg }}>
                   <span style={{ background: c.card, borderColor: c.soft }} />
                   <span style={{ background: c.accent }} />

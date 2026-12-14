@@ -129,7 +129,13 @@ describe('shippedCatalog', () => {
   });
 
   it('passes every other field through unchanged', () => {
-    const extras = { game: 'minecraft', parts: [{ title: 'One', start_s: 0, end_s: 300 }], supplies: ['pencil'], difficulty: 'easy', sample: true };
+    const extras = {
+      game: 'minecraft',
+      parts: [{ title: 'One', start_s: 0, end_s: 300 }],
+      supplies: ['pencil'],
+      difficulty: 'easy',
+      sample: true,
+    };
     const shipped = shippedCatalog(files([video(extras)], [channel({ sample: true })]));
     const keep = (entry: Record<string, unknown>) =>
       Object.fromEntries(Object.entries(entry).filter(([key]) => !REVIEW_ONLY_FIELDS.includes(key)));
@@ -177,8 +183,25 @@ describe('catalog schema fields', () => {
 
   it('sorts every video field', () => {
     const shipped = [
-      'id', 'type', 'source', 'channel', 'title', 'summary', 'duration_s', 'rooms', 'age_fit', 'depth',
-      'stimulation', 'sponsor_segments', 'made_for_kids', 'decision', 'game', 'parts', 'supplies', 'difficulty', 'sample',
+      'id',
+      'type',
+      'source',
+      'channel',
+      'title',
+      'summary',
+      'duration_s',
+      'rooms',
+      'age_fit',
+      'depth',
+      'stimulation',
+      'sponsor_segments',
+      'made_for_kids',
+      'decision',
+      'game',
+      'parts',
+      'supplies',
+      'difficulty',
+      'sample',
     ];
     const video = readSchema('videos.schema.json').$defs?.video;
     if (!video) throw new Error('videos.schema.json has no video definition');
@@ -190,7 +213,18 @@ describe('catalog schema fields', () => {
   it('sorts every room and game field', () => {
     const rooms = readSchema('rooms.schema.json');
     const shipped: Record<string, string[]> = {
-      rooms: ['id', 'name', 'blurb', 'challenges', 'ageBands', 'onByDefault', 'minItemsToShow', 'icon', 'gamesRoom', 'followAlong'],
+      rooms: [
+        'id',
+        'name',
+        'blurb',
+        'challenges',
+        'ageBands',
+        'onByDefault',
+        'minItemsToShow',
+        'icon',
+        'gamesRoom',
+        'followAlong',
+      ],
       games: ['id', 'name', 'defaultOn'],
     };
     for (const [list, keep] of Object.entries(shipped)) {

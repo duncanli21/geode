@@ -67,19 +67,26 @@ export function checkVideo(v: ApiVideo, link: ParsedLink): VideoCheck {
   if (link.shortsLink) blockers.push('This is a YouTube Short. Geode only uses regular videos.');
   if (durationS === null) blockers.push('YouTube did not say how long the video is.');
   else if (durationS < MIN_DURATION_S) {
-    blockers.push(`It is only ${durationS} seconds long. Videos must be at least 3 minutes (shorter ones are usually Shorts).`);
+    blockers.push(
+      `It is only ${durationS} seconds long. Videos must be at least 3 minutes (shorter ones are usually Shorts).`,
+    );
   }
   const live = v.snippet?.liveBroadcastContent;
   if (live === 'live' || live === 'upcoming') blockers.push('It is a livestream that is live or has not happened yet.');
-  else if (v.liveStreamingDetails) warnings.push('It was recorded from a livestream. Check it is not mostly chat or waiting.');
-  if (v.status?.privacyStatus !== 'public') blockers.push(`It is ${v.status?.privacyStatus ?? 'not public'}, not public.`);
+  else if (v.liveStreamingDetails)
+    warnings.push('It was recorded from a livestream. Check it is not mostly chat or waiting.');
+  if (v.status?.privacyStatus !== 'public')
+    blockers.push(`It is ${v.status?.privacyStatus ?? 'not public'}, not public.`);
   if (v.status?.embeddable !== true) blockers.push('The creator does not allow it to be played inside other apps.');
-  if (v.contentDetails?.contentRating?.ytRating === 'ytAgeRestricted') blockers.push('YouTube marks it as age-restricted.');
-  if (v.status?.madeForKids === undefined) warnings.push('YouTube did not report its Made for Kids setting; it is saved as false.');
+  if (v.contentDetails?.contentRating?.ytRating === 'ytAgeRestricted')
+    blockers.push('YouTube marks it as age-restricted.');
+  if (v.status?.madeForKids === undefined)
+    warnings.push('YouTube did not report its Made for Kids setting; it is saved as false.');
   const region = v.contentDetails?.regionRestriction;
   if (region?.allowed || region?.blocked?.length) warnings.push('It cannot be watched in some countries.');
   const title = v.snippet?.title ?? '';
-  if (title.length > TITLE_MAX) warnings.push(`The YouTube title is over ${TITLE_MAX} characters, so it was cut. Write a calm one.`);
+  if (title.length > TITLE_MAX)
+    warnings.push(`The YouTube title is over ${TITLE_MAX} characters, so it was cut. Write a calm one.`);
   return { blockers, warnings, durationS };
 }
 

@@ -17,7 +17,8 @@ export const LINES = {
   'pause.rest': 'Stretch. Get water. Or try the puzzle.',
   'pause.time-up': 'Time is up for this session.',
   'pause.quiet': 'It is quiet time now. This session is over.',
-  'puzzle.how': 'Brain break. Move the tower to the last peg. A big disk never sits on a small one. Tap a peg to pick up its top disk, then tap where it goes.',
+  'puzzle.how':
+    'Brain break. Move the tower to the last peg. A big disk never sits on a small one. Tap a peg to pick up its top disk, then tap where it goes.',
   'done.title': 'Session complete. Nice work.',
   'done.takeaway': 'Tell someone one cool thing you learned. Say it out loud.',
   'out.title': 'No more videos today. Time for something else.',

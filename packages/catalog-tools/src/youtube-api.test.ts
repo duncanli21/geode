@@ -14,7 +14,9 @@ describe('YouTube API wrapper', () => {
   });
 
   it('explains YouTube errors', async () => {
-    const fetchImpl = vi.fn().mockResolvedValue(new Response(JSON.stringify({ error: { message: 'quota' } }), { status: 403 }));
+    const fetchImpl = vi
+      .fn()
+      .mockResolvedValue(new Response(JSON.stringify({ error: { message: 'quota' } }), { status: 403 }));
     await expect(youtubeGet('videos', {}, 'k', fetchImpl)).rejects.toThrow('YouTube said 403: quota');
   });
 

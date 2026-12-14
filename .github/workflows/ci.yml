@@ -23,7 +23,7 @@ jobs:
         run: pnpm validate-catalog
       - name: App icons and README banner match the mark and colours
         run: pnpm check-icons
-      - name: Lint and typecheck
+      - name: Format check, lint and typecheck
         run: pnpm lint
       - name: Unit tests
         run: pnpm test

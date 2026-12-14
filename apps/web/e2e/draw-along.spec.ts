@@ -12,7 +12,8 @@ test.beforeEach(async ({ page }) => {
 });
 
 async function typePin(page: Page, pin: string) {
-  for (const d of pin) await page.getByRole('group', { name: /PIN/ }).getByRole('button', { name: d, exact: true }).click();
+  for (const d of pin)
+    await page.getByRole('group', { name: /PIN/ }).getByRole('button', { name: d, exact: true }).click();
 }
 
 async function setUp(page: Page, pin: string) {
@@ -45,7 +46,9 @@ test('Draw Along is on from the start, and Art is not', async ({ page }) => {
   await expect(page.getByRole('button', { name: /^Art\b/ })).toHaveCount(0);
 });
 
-test('Get ready shows the supplies; cards tick on and off, and I’m ready works with only some ticked', async ({ page }) => {
+test('Get ready shows the supplies; cards tick on and off, and I’m ready works with only some ticked', async ({
+  page,
+}) => {
   await setUp(page, '2581');
   await startCat(page);
 
@@ -131,7 +134,9 @@ test('other rooms have no Get ready step and no draw-along buttons', async ({ pa
 });
 
 for (const colorScheme of ['light', 'dark'] as const) {
-  test(`Get ready and the player with its buttons pass accessibility checks in ${colorScheme} mode`, async ({ page }) => {
+  test(`Get ready and the player with its buttons pass accessibility checks in ${colorScheme} mode`, async ({
+    page,
+  }) => {
     await page.emulateMedia({ colorScheme });
     await setUp(page, '5814');
     await page.getByRole('button', { name: /^Draw Along/ }).click();

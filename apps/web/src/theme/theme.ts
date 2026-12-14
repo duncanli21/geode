@@ -39,4 +39,5 @@ export function applyTheme(mode: ThemeSetting, paletteId: PaletteId): () => void
 
 export const isDarkNow = () =>
   document.documentElement.dataset.theme === 'dark' ||
-  (document.documentElement.dataset.theme !== 'light' && Boolean(window.matchMedia?.('(prefers-color-scheme: dark)').matches));
+  (document.documentElement.dataset.theme !== 'light' &&
+    Boolean(window.matchMedia?.('(prefers-color-scheme: dark)').matches));

@@ -4,7 +4,13 @@ import { checkParts } from '@geode/shared';
 
 /** A description with chapters at the given minutes. */
 const withChapters = (minutes: number[]) =>
-  ['A film about the sea.', '', ...minutes.map((m, i) => `${Math.floor(m / 60)}:${String(m % 60).padStart(2, '0')}:00 Chapter ${i + 1}`), '', 'Thanks for watching!'].join('\n');
+  [
+    'A film about the sea.',
+    '',
+    ...minutes.map((m, i) => `${Math.floor(m / 60)}:${String(m % 60).padStart(2, '0')}:00 Chapter ${i + 1}`),
+    '',
+    'Thanks for watching!',
+  ].join('\n');
 
 describe('reading chapters', () => {
   it('reads timestamps at the start of lines', () => {
@@ -19,7 +25,7 @@ describe('reading chapters', () => {
     expect(parseChapters('Intro 0:00\nReefs - 2:30\nThe deep (10:00)').map((c) => c.start_s)).toEqual([0, 150, 600]);
   });
 
-  it('follows YouTube\'s rules: at least three, starting at 0:00, in order, 10 seconds apart', () => {
+  it("follows YouTube's rules: at least three, starting at 0:00, in order, 10 seconds apart", () => {
     expect(parseChapters('0:00 a\n5:00 b')).toEqual([]);
     expect(parseChapters('0:05 a\n5:00 b\n9:00 c')).toEqual([]);
     expect(parseChapters('0:00 a\n9:00 b\n5:00 c')).toEqual([]);
@@ -37,7 +43,10 @@ describe('drafting parts', () => {
     // 50 minutes, chapters every 5 minutes: two parts of 25 minutes.
     const d = draftParts(3000, withChapters([0, 5, 10, 15, 20, 25, 30, 35, 40, 45]))!;
     expect(d.note).toBe(CHAPTER_SPLIT_NOTE);
-    expect(d.parts.map((p) => [p.start_s, p.end_s])).toEqual([[0, 1500], [1500, 3000]]);
+    expect(d.parts.map((p) => [p.start_s, p.end_s])).toEqual([
+      [0, 1500],
+      [1500, 3000],
+    ]);
     expect(d.parts.map((p) => p.title)).toEqual(['Chapter 1', 'Chapter 6']);
     expect(checkParts(d.parts, 3000)).toEqual([]);
   });
@@ -55,11 +64,15 @@ describe('drafting parts', () => {
     const d = draftParts(2700, 'Just a description.')!;
     expect(d.note).toBe(EVEN_SPLIT_NOTE);
     expect(d.note).toMatch(/TODO/);
-    expect(d.parts.map((p) => [p.start_s, p.end_s])).toEqual([[0, 900], [900, 1800], [1800, 2700]]);
+    expect(d.parts.map((p) => [p.start_s, p.end_s])).toEqual([
+      [0, 900],
+      [900, 1800],
+      [1800, 2700],
+    ]);
     expect(d.parts.map((p) => p.title)).toEqual(['Part 1', 'Part 2', 'Part 3']);
   });
 
-  it('splits evenly when the chapters can\'t make parts of 10 to 25 minutes', () => {
+  it("splits evenly when the chapters can't make parts of 10 to 25 minutes", () => {
     // One chapter break near the very start is no help.
     const d = draftParts(2400, withChapters([0, 1, 2]))!;
     expect(d.note).toBe(EVEN_SPLIT_NOTE);

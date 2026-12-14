@@ -25,7 +25,12 @@ export function Still({ video, room }: { video: VideoEntry; room: Room }) {
       className="still"
       role="img"
       aria-label="Still frame from the video"
-      style={{ ...tintVars(room.icon.tint), backgroundImage: `url(https://i.ytimg.com/vi/${youtubeId(video.id)}/hq2.jpg)` } as CSSProperties}
+      style={
+        {
+          ...tintVars(room.icon.tint),
+          backgroundImage: `url(https://i.ytimg.com/vi/${youtubeId(video.id)}/hq2.jpg)`,
+        } as CSSProperties
+      }
     />
   );
 }

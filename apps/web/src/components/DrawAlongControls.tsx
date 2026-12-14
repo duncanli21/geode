@@ -6,7 +6,13 @@ import { SpeakButton } from './SpeakButton';
  * and play a little slower. They sit under YouTube's player, never on top of it, and YouTube's own
  * controls stay as they are.
  */
-export function DrawAlongControls({ playing, slow, onPlayPause, onBack, onSlow }: {
+export function DrawAlongControls({
+  playing,
+  slow,
+  onPlayPause,
+  onBack,
+  onSlow,
+}: {
   playing: boolean;
   slow: boolean;
   onPlayPause: () => void;
@@ -24,7 +30,11 @@ export function DrawAlongControls({ playing, slow, onPlayPause, onBack, onSlow }
       <button type="button" className={`btn btn-big ${slow ? 'btn-primary' : ''}`} aria-pressed={slow} onClick={onSlow}>
         <Icon name="slow" size={22} /> Slower
       </button>
-      <SpeakButton say={{ line: 'player.draw-buttons' }} label="Read aloud: what these buttons do" className="speak-big" />
+      <SpeakButton
+        say={{ line: 'player.draw-buttons' }}
+        label="Read aloud: what these buttons do"
+        className="speak-big"
+      />
     </div>
   );
 }

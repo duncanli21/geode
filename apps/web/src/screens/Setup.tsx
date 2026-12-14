@@ -19,7 +19,9 @@ export function Setup({ onDone, onGuide }: { onDone: (s: Settings) => void; onGu
     <div className="col gap-12">
       <p className="muted small">Setup · step {step} of 3</p>
       <div className="steps" aria-hidden="true">
-        {[1, 2, 3].map((i) => <span key={i} className={i <= step ? 'on' : ''} />)}
+        {[1, 2, 3].map((i) => (
+          <span key={i} className={i <= step ? 'on' : ''} />
+        ))}
       </div>
     </div>
   );
@@ -31,7 +33,9 @@ export function Setup({ onDone, onGuide }: { onDone: (s: Settings) => void; onGu
         <div className="col gap-8">
           <Logo size={64} />
           <h1>Welcome to {APP_NAME}</h1>
-          <p className="muted">Three quick steps, then hand it to your kid. First, pick a PIN only you know. It keeps settings locked.</p>
+          <p className="muted">
+            Three quick steps, then hand it to your kid. First, pick a PIN only you know. It keeps settings locked.
+          </p>
         </div>
         <NewPinFlow
           pickLabel="Pick a 4-digit PIN"
@@ -63,7 +67,9 @@ export function Setup({ onDone, onGuide }: { onDone: (s: Settings) => void; onGu
             setStep(3);
           }}
         />
-        <button type="button" className="btn btn-quiet" onClick={() => setStep(1)}>Back</button>
+        <button type="button" className="btn btn-quiet" onClick={() => setStep(1)}>
+          Back
+        </button>
       </main>
     );
   }
@@ -73,10 +79,15 @@ export function Setup({ onDone, onGuide }: { onDone: (s: Settings) => void; onGu
       {header}
       <div className="col gap-8">
         <h1>Pick the rooms</h1>
-        <p className="muted">Topics your kid can choose from, up to {MAX_ROOMS_ON}. A starting set is on. Rooms with only a few videos stay hidden from your kid until they fill up.</p>
+        <p className="muted">
+          Topics your kid can choose from, up to {MAX_ROOMS_ON}. A starting set is on. Rooms with only a few videos stay
+          hidden from your kid until they fill up.
+        </p>
       </div>
       <div className="section">
-        {ageBand ? <RoomPicker filters={{ ageBand, depth: 'all', games: defaultGames }} rooms={rooms} onChange={setRooms} /> : null}
+        {ageBand ? (
+          <RoomPicker filters={{ ageBand, depth: 'all', games: defaultGames }} rooms={rooms} onChange={setRooms} />
+        ) : null}
       </div>
       <button
         type="button"
@@ -95,8 +106,12 @@ export function Setup({ onDone, onGuide }: { onDone: (s: Settings) => void; onGu
       >
         Finish setup
       </button>
-      <button type="button" className="btn btn-quiet" onClick={() => setStep(2)}>Back</button>
-      <button type="button" className="btn btn-quiet small" onClick={onGuide}>Read the lockdown guide first</button>
+      <button type="button" className="btn btn-quiet" onClick={() => setStep(2)}>
+        Back
+      </button>
+      <button type="button" className="btn btn-quiet small" onClick={onGuide}>
+        Read the lockdown guide first
+      </button>
     </main>
   );
 }
@@ -104,12 +119,14 @@ export function Setup({ onDone, onGuide }: { onDone: (s: Settings) => void; onGu
 export function SetupDone({ onStart, onGuide }: { onStart: () => void; onGuide: () => void }) {
   return (
     <main className="screen narrow parent">
-      <div className="big-check" aria-hidden="true"><Icon name="check" size={36} /></div>
+      <div className="big-check" aria-hidden="true">
+        <Icon name="check" size={36} />
+      </div>
       <div className="col gap-8">
         <h1>All set</h1>
         <p className="muted">
-          Your kid gets 2 sessions a day of up to 3 videos, with a puzzle between videos and no videos from 8:30 pm to 7:00 am.
-          Change any of it from the lock button on the home screen.
+          Your kid gets 2 sessions a day of up to 3 videos, with a puzzle between videos and no videos from 8:30 pm to
+          7:00 am. Change any of it from the lock button on the home screen.
         </p>
       </div>
       <div className="section">
@@ -118,9 +135,13 @@ export function SetupDone({ onStart, onGuide }: { onStart: () => void; onGuide: 
           <li>Add this app to the home screen, so it opens full screen like an app.</li>
           <li>Close the old doors: remove YouTube and other video apps from your kid’s device.</li>
         </ol>
-        <button type="button" className="btn" onClick={onGuide}><Icon name="shield" size={18} /> Open the lockdown guide</button>
+        <button type="button" className="btn" onClick={onGuide}>
+          <Icon name="shield" size={18} /> Open the lockdown guide
+        </button>
       </div>
-      <button type="button" className="btn btn-primary btn-big" onClick={onStart}>Hand it to your kid</button>
+      <button type="button" className="btn btn-primary btn-big" onClick={onStart}>
+        Hand it to your kid
+      </button>
       <YouTubeNotice full />
     </main>
   );

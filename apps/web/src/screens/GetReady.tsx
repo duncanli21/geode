@@ -18,7 +18,12 @@ function listWords(words: string[]): string {
  * Tapping a card reads its name and ticks it off. Ticking is only a help: "I’m ready" always
  * works, whatever is ticked, and nothing is remembered.
  */
-export function GetReady({ video, room, step, onReady }: {
+export function GetReady({
+  video,
+  room,
+  step,
+  onReady,
+}: {
   video: PlayItem & { supplies: Supply[] };
   room: Room;
   /** "Video 1 of 3". */
@@ -60,11 +65,20 @@ export function GetReady({ video, room, step, onReady }: {
           const on = got.has(s);
           return (
             <li key={s}>
-              <button type="button" className={`supply-card ${on ? 'got' : ''}`} aria-pressed={on} onClick={() => tap(s)}>
+              <button
+                type="button"
+                className={`supply-card ${on ? 'got' : ''}`}
+                aria-pressed={on}
+                onClick={() => tap(s)}
+              >
                 <SupplyIcon supply={s} />
                 <span className="supply-name">{SUPPLY_ART[s].label}</span>
                 <span className="supply-tick" aria-hidden="true">
-                  {on ? <><Icon name="check" size={16} /> Got it</> : null}
+                  {on ? (
+                    <>
+                      <Icon name="check" size={16} /> Got it
+                    </>
+                  ) : null}
                 </span>
               </button>
             </li>
@@ -73,8 +87,12 @@ export function GetReady({ video, room, step, onReady }: {
       </ul>
 
       <div className="card prompt-card">
-        <span className="prompt-icon"><Icon name="hand" /></span>
-        <p className="grow" style={{ margin: 0, alignSelf: 'center' }}>Clear a space on the table.</p>
+        <span className="prompt-icon">
+          <Icon name="hand" />
+        </span>
+        <p className="grow" style={{ margin: 0, alignSelf: 'center' }}>
+          Clear a space on the table.
+        </p>
         <SpeakButton say={{ line: 'ready.tip' }} label="Read aloud: clear a space" />
       </div>
 

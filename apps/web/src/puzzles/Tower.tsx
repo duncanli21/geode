@@ -1,5 +1,14 @@
 import { useState } from 'react';
-import { isSolved, move, newTower, nextBestMove, perfectMoves, type Pegs, type PuzzleResult, type ScoresMode } from '@geode/shared';
+import {
+  isSolved,
+  move,
+  newTower,
+  nextBestMove,
+  perfectMoves,
+  type Pegs,
+  type PuzzleResult,
+  type ScoresMode,
+} from '@geode/shared';
 import { Icon } from '../components/Icon';
 import { SpeakButton } from '../components/SpeakButton';
 import type { Bests } from '../db';
@@ -7,7 +16,13 @@ import type { Bests } from '../db';
 const PEG_NAMES = ['left', 'middle', 'right'];
 
 /** Tower of Hanoi. Pure visual logic, no reading needed. */
-export function Tower({ disks, scores, players, bests, onDone }: {
+export function Tower({
+  disks,
+  scores,
+  players,
+  bests,
+  onDone,
+}: {
   disks: number;
   scores: ScoresMode;
   players: string[];
@@ -103,7 +118,9 @@ export function Tower({ disks, scores, players, bests, onDone }: {
     <section className="card tower" aria-labelledby="tower-title">
       <div className="row between center-y gap-12">
         <div className="row gap-12 center-y">
-          <span className="prompt-icon"><Icon name="tower" /></span>
+          <span className="prompt-icon">
+            <Icon name="tower" />
+          </span>
           <h2 id="tower-title">Brain break</h2>
         </div>
         <SpeakButton say={{ line: 'puzzle.how' }} label="How to play" />
@@ -113,7 +130,12 @@ export function Tower({ disks, scores, players, bests, onDone }: {
       <div className="pegs">
         {pegs.map((p, i) => {
           const top = p[p.length - 1];
-          const cls = ['peg', held === i ? 'held' : '', hint?.[0] === i ? 'hint-from' : '', hint?.[1] === i ? 'hint-to' : ''].join(' ');
+          const cls = [
+            'peg',
+            held === i ? 'held' : '',
+            hint?.[0] === i ? 'hint-from' : '',
+            hint?.[1] === i ? 'hint-to' : '',
+          ].join(' ');
           return (
             <button
               key={i}
@@ -136,13 +158,23 @@ export function Tower({ disks, scores, players, bests, onDone }: {
         })}
       </div>
 
-      <p className={`puzzle-msg ${status === 'solved' || status === 'who' ? 'win' : ''}`} aria-live="polite">{msg}</p>
+      <p className={`puzzle-msg ${status === 'solved' || status === 'who' ? 'win' : ''}`} aria-live="polite">
+        {msg}
+      </p>
 
       {scores !== 'off' ? (
         <div className="score-row" data-testid="tower-score">
-          <span>Moves <b>{moves}</b></span>
-          {!familyMode ? <span>Best <b>{myBest ?? '—'}</b></span> : null}
-          <span>Perfect <b>{perfect}</b></span>
+          <span>
+            Moves <b>{moves}</b>
+          </span>
+          {!familyMode ? (
+            <span>
+              Best <b>{myBest ?? '—'}</b>
+            </span>
+          ) : null}
+          <span>
+            Perfect <b>{perfect}</b>
+          </span>
         </div>
       ) : null}
 
@@ -151,9 +183,13 @@ export function Tower({ disks, scores, players, bests, onDone }: {
           <strong>Who solved it?</strong>
           <div className="row gap-8 wrap">
             {players.map((p) => (
-              <button key={p} type="button" className="btn" onClick={() => pickPlayer(p)}>{p}</button>
+              <button key={p} type="button" className="btn" onClick={() => pickPlayer(p)}>
+                {p}
+              </button>
             ))}
-            <button type="button" className="btn btn-quiet" onClick={() => pickPlayer('')}>Don’t save</button>
+            <button type="button" className="btn btn-quiet" onClick={() => pickPlayer('')}>
+              Don’t save
+            </button>
           </div>
         </div>
       ) : null}
@@ -162,9 +198,15 @@ export function Tower({ disks, scores, players, bests, onDone }: {
 
       {!over ? (
         <div className="row gap-8 wrap">
-          <button type="button" className="btn" onClick={showMe}><Icon name="eye" size={18} /> Show me</button>
-          <button type="button" className="btn" onClick={startOver} disabled={moves === 0}><Icon name="refresh" size={18} /> Start over</button>
-          <button type="button" className="btn btn-quiet" onClick={skip}><Icon name="skip" size={18} /> Skip</button>
+          <button type="button" className="btn" onClick={showMe}>
+            <Icon name="eye" size={18} /> Show me
+          </button>
+          <button type="button" className="btn" onClick={startOver} disabled={moves === 0}>
+            <Icon name="refresh" size={18} /> Start over
+          </button>
+          <button type="button" className="btn btn-quiet" onClick={skip}>
+            <Icon name="skip" size={18} /> Skip
+          </button>
         </div>
       ) : null}
     </section>
@@ -182,7 +224,9 @@ function FamilyBoard({ disks, players, bests }: { disks: number; players: string
       <strong>Family best, {disks} disks</strong>
       <ol style={{ margin: 0, paddingLeft: '1.3em' }}>
         {rows.map((r) => (
-          <li key={r.p}>{r.p}: {r.best} moves</li>
+          <li key={r.p}>
+            {r.p}: {r.best} moves
+          </li>
         ))}
       </ol>
     </div>

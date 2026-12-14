@@ -1,5 +1,13 @@
 import { useState } from 'react';
-import { canAddVideo, minutesOf, totalSeconds, type PartInfo, type PlayItem, type Room, type Settings } from '@geode/shared';
+import {
+  canAddVideo,
+  minutesOf,
+  totalSeconds,
+  type PartInfo,
+  type PlayItem,
+  type Room,
+  type Settings,
+} from '@geode/shared';
 import { Icon } from '../components/Icon';
 import { Still } from '../components/Still';
 import { RoomIcon } from '../components/RoomIcon';
@@ -16,8 +24,17 @@ function PartBadge({ part }: { part: PartInfo }) {
     <span className="part-tag">
       <svg width={part.count * 8} height={12} viewBox={`0 0 ${part.count * 8} 12`} aria-hidden="true" focusable="false">
         {Array.from({ length: part.count }, (_, i) => (
-          <rect key={i} x={i * 8 + 1} y={2} width={6} height={8} rx={1.5}
-            fill={i + 1 === part.number ? 'currentColor' : 'none'} stroke="currentColor" strokeWidth={1.5} />
+          <rect
+            key={i}
+            x={i * 8 + 1}
+            y={2}
+            width={6}
+            height={8}
+            rx={1.5}
+            fill={i + 1 === part.number ? 'currentColor' : 'none'}
+            stroke="currentColor"
+            strokeWidth={1.5}
+          />
         ))}
       </svg>
       Part {part.number} of {part.count}
@@ -30,7 +47,15 @@ function PartBadge({ part }: { part: PartInfo }) {
  * its own heading and list). Videos in `watched` get a "Watched" mark; in a room, the caller puts
  * them last. A long video with parts shows one card per part, each with a part badge.
  */
-export function RoomScreen({ room, videos, watched, settings, sessionLimit, onBack, onStart }: {
+export function RoomScreen({
+  room,
+  videos,
+  watched,
+  settings,
+  sessionLimit,
+  onBack,
+  onStart,
+}: {
   room: Room;
   videos: PlayItem[];
   watched: Set<string>;
@@ -57,13 +82,13 @@ export function RoomScreen({ room, videos, watched, settings, sessionLimit, onBa
       setNotice(null);
     } else if (check.reason !== 'already') {
       setNotice(check.reason);
-      if (settings.readingMode === 'read-to-me') speak({ line: check.reason === 'full' ? 'room.full' : 'room.too-long' });
+      if (settings.readingMode === 'read-to-me')
+        speak({ line: check.reason === 'full' ? 'room.full' : 'room.too-long' });
     }
   };
 
-  const trayText = picked.length === 0
-    ? `Pick up to ${limit} videos`
-    : `${picked.length} of ${limit} videos · ${total} min`;
+  const trayText =
+    picked.length === 0 ? `Pick up to ${limit} videos` : `${picked.length} of ${limit} videos · ${total} min`;
 
   return (
     <main className="screen">
@@ -75,7 +100,11 @@ export function RoomScreen({ room, videos, watched, settings, sessionLimit, onBa
           <RoomIcon room={room} size={48} iconSize={26} radius={12} />
           <KidHeading
             sayKey={`room-${room.id}`}
-            say={[{ text: room.name }, { line: 'room.pick' }, ...(sessionLimit.longWatch ? [{ line: 'room.long-watch' as const }] : [])]}
+            say={[
+              { text: room.name },
+              { line: 'room.pick' },
+              ...(sessionLimit.longWatch ? [{ line: 'room.long-watch' as const }] : []),
+            ]}
             sub={`Pick up to ${limit} videos.`}
           >
             {room.name}
@@ -101,7 +130,9 @@ export function RoomScreen({ room, videos, watched, settings, sessionLimit, onBa
                       {v.part ? <span className="muted small">{v.part.title}</span> : null}
                     </span>
                     <SpeakButton
-                      say={{ text: `${v.title}.${v.part ? ` ${v.part.title}.` : ''} ${v.summary} ${mins} minutes.${seen ? ' You watched this one.' : ''}` }}
+                      say={{
+                        text: `${v.title}.${v.part ? ` ${v.part.title}.` : ''} ${v.summary} ${mins} minutes.${seen ? ' You watched this one.' : ''}`,
+                      }}
                       label={`Read aloud: ${v.title}`}
                     />
                   </div>
@@ -109,7 +140,11 @@ export function RoomScreen({ room, videos, watched, settings, sessionLimit, onBa
                   <div className="row between center-y gap-12" style={{ marginTop: 'auto' }}>
                     <span className="row gap-8 center-y">
                       <span className="muted">{mins} min</span>
-                      {seen ? <span className="watched-tag"><Icon name="check" size={14} /> Watched</span> : null}
+                      {seen ? (
+                        <span className="watched-tag">
+                          <Icon name="check" size={14} /> Watched
+                        </span>
+                      ) : null}
                     </span>
                     <button
                       type="button"
@@ -131,7 +166,9 @@ export function RoomScreen({ room, videos, watched, settings, sessionLimit, onBa
       <div className="tray" aria-live="polite">
         <div className="col gap-8">
           <strong>Your session</strong>
-          <span className="muted" data-testid="tray">{trayText}</span>
+          <span className="muted" data-testid="tray">
+            {trayText}
+          </span>
           {sessionLimit.longWatch ? (
             <span className="long-watch-tag" data-testid="long-watch">
               <Icon name="film" size={16} /> Long watch: up to {sessionLimit.minutes} min
@@ -143,7 +180,12 @@ export function RoomScreen({ room, videos, watched, settings, sessionLimit, onBa
             </span>
           ) : null}
         </div>
-        <button type="button" className="btn btn-primary btn-big" disabled={picked.length === 0} onClick={() => onStart(picked.map((p) => p.id))}>
+        <button
+          type="button"
+          className="btn btn-primary btn-big"
+          disabled={picked.length === 0}
+          onClick={() => onStart(picked.map((p) => p.id))}
+        >
           <Icon name="play" size={20} /> Start{picked.length ? ` · ${total} min` : ''}
         </button>
       </div>

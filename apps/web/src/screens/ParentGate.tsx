@@ -6,7 +6,15 @@ import { loadPinLockout, savePinLockout } from '../db';
 const LOCKOUT_AFTER = 5;
 const LOCKOUT_SECONDS = 30;
 
-export function ParentGate({ settings, onUnlock, onCancel }: { settings: Settings; onUnlock: () => void; onCancel: () => void }) {
+export function ParentGate({
+  settings,
+  onUnlock,
+  onCancel,
+}: {
+  settings: Settings;
+  onUnlock: () => void;
+  onCancel: () => void;
+}) {
   const [error, setError] = useState<string | null>(null);
   const [fails, setFails] = useState(0);
   const [waitUntil, setWaitUntil] = useState(0);
@@ -60,7 +68,9 @@ export function ParentGate({ settings, onUnlock, onCancel }: { settings: Setting
           setError('That PIN didn’t match. Try again.');
         }}
       />
-      <button type="button" className="btn btn-big" onClick={onCancel}>Back</button>
+      <button type="button" className="btn btn-big" onClick={onCancel}>
+        Back
+      </button>
     </main>
   );
 }

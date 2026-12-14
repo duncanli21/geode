@@ -1,7 +1,7 @@
 name: Suggest a creator
 description: A YouTube channel or video that would suit kids aged 10 to 14.
-title: "Suggestion: "
-labels: ["suggestion"]
+title: 'Suggestion: '
+labels: ['suggestion']
 body:
   - type: input
     id: channel
@@ -13,6 +13,7 @@ body:
     id: room
     attributes:
       label: Which room?
+      # prettier-ignore
       options: [Engineering, Space, Animals, Outdoors, How Things Work, History, Game Design, Life Skills, Draw Along, Art, Another room]
     validations:
       required: true

@@ -36,7 +36,9 @@ for (const [file, svg, size] of [
   ['icon-maskable-512.png', maskable, 512],
 ]) {
   await page.setViewportSize({ width: size, height: size });
-  await page.setContent(`<style>html,body{margin:0;background:transparent}svg{display:block;width:${size}px;height:${size}px}</style>${svg}`);
+  await page.setContent(
+    `<style>html,body{margin:0;background:transparent}svg{display:block;width:${size}px;height:${size}px}</style>${svg}`,
+  );
   await page.locator('svg').screenshot({ path: out(file), omitBackground: true });
   console.log('wrote', file);
 }

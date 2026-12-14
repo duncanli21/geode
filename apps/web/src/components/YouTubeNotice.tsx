@@ -9,9 +9,16 @@ export function YouTubeNotice({ full = false }: { full?: boolean }) {
   }
   return (
     <p className="small muted">
-      This app uses YouTube API Services to play videos in YouTube's embedded player. It is not made or endorsed by YouTube.
-      Watching is subject to the <a href="https://www.youtube.com/t/terms" target="_blank" rel="noreferrer">YouTube Terms of Service</a> and
-      the <a href="https://policies.google.com/privacy" target="_blank" rel="noreferrer">Google Privacy Policy</a>.
+      This app uses YouTube API Services to play videos in YouTube's embedded player. It is not made or endorsed by
+      YouTube. Watching is subject to the{' '}
+      <a href="https://www.youtube.com/t/terms" target="_blank" rel="noreferrer">
+        YouTube Terms of Service
+      </a>{' '}
+      and the{' '}
+      <a href="https://policies.google.com/privacy" target="_blank" rel="noreferrer">
+        Google Privacy Policy
+      </a>
+      .
     </p>
   );
 }

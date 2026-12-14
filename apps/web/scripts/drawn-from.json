@@ -1,6 +1,6 @@
 {
   "icons": {
-    "sources": "bbe8d79f7338d4f9c20e99a817e69574fb138e222db1ab19569056393316a4e2",
+    "sources": "1444052ed1a1f075a3e6b3a4de01008e644d8155f5c41e5c00c2d45516617bbd",
     "images": {
       "apps/web/public/favicon.svg": "7aa5f1b48f107873aa94f0156fa951d89b046793d538e88d239dbeff43b9b7c4",
       "apps/web/public/icon-192.png": "2238f43d2f8adb6a80282595ee163a41f3cdadb9ef28130a1716d755d798306b",
@@ -10,7 +10,7 @@
     }
   },
   "banner": {
-    "sources": "cf5469324bb02c2b0d0863ed6f6c01f920f85ae8d8f1681b5e51dc08a199cbae",
+    "sources": "f1d8c324badfa5f585fb6c6974138183a8eb273bc6a82dc9816563206ba002b2",
     "images": {
       "docs/assets/readme-banner-dark.png": "116947c450caaf8627d53989a6c1cbf43dcd07902182fd4875008b446dc94609"
     }

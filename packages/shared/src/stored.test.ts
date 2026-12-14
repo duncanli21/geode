@@ -45,7 +45,10 @@ describe('loadState', () => {
       session: session(),
       tower: { disks: 4, solvedInARow: 1 },
       bests: { '3:': 7, '4:Sam': 20 },
-      history: [{ id: 'yt:a', at: 2 }, { id: 'yt:b', at: 1 }],
+      history: [
+        { id: 'yt:a', at: 2 },
+        { id: 'yt:b', at: 1 },
+      ],
       resume: { 'yt:a': { s: 100, at: 5 } },
     };
     const { data, rewrite } = loadState(raw, now, defaultsFor);
@@ -125,7 +128,10 @@ describe('loadSettings', () => {
 describe('loadUsage (fails closed)', () => {
   it('starts a fresh day when nothing is saved, or the saved day is another day', () => {
     expect(loadUsage(undefined, TODAY, 2)).toEqual({ usage: { day: TODAY, sessions: 0 }, repaired: false });
-    expect(loadUsage({ day: '2026-12-09', sessions: 2 }, TODAY, 2)).toEqual({ usage: { day: TODAY, sessions: 0 }, repaired: false });
+    expect(loadUsage({ day: '2026-12-09', sessions: 2 }, TODAY, 2)).toEqual({
+      usage: { day: TODAY, sessions: 0 },
+      repaired: false,
+    });
     // Another day even with a broken count: the count no longer matters.
     expect(loadUsage({ day: '2026-12-09', sessions: 'x' }, TODAY, 2).usage.sessions).toBe(0);
   });
@@ -138,7 +144,10 @@ describe('loadUsage (fails closed)', () => {
 
   it('never hands back a fresh allowance for a broken count from today: the day is used up', () => {
     for (const sessions of [undefined, null, 'one', -1, 1.5, NaN, Infinity]) {
-      expect(loadUsage({ day: TODAY, sessions }, TODAY, 3)).toEqual({ usage: { day: TODAY, sessions: 3 }, repaired: true });
+      expect(loadUsage({ day: TODAY, sessions }, TODAY, 3)).toEqual({
+        usage: { day: TODAY, sessions: 3 },
+        repaired: true,
+      });
     }
   });
 
@@ -197,7 +206,10 @@ describe('loadSession (counting fails closed)', () => {
 
   it('drops (and deletes) a session from an earlier day, or one finished and counted, as before', () => {
     expect(loadSession(session({ day: '2026-12-09' }), usage, false)).toEqual({ usage, rewrite: ['session'] });
-    expect(loadSession(session({ phase: 'done', counted: true }), usage, false)).toEqual({ usage, rewrite: ['session'] });
+    expect(loadSession(session({ phase: 'done', counted: true }), usage, false)).toEqual({
+      usage,
+      rewrite: ['session'],
+    });
   });
 
   it('counts a finished session that was never counted, together with usage', () => {
@@ -209,7 +221,10 @@ describe('loadSession (counting fails closed)', () => {
 
   it('counts a broken session that may be from today and doesn’t say it was counted, rather than losing it', () => {
     for (const saved of [{ ...session(), videoIds: null }, { day: TODAY }, { day: 'garbled' }, 'garbage', null]) {
-      expect(loadSession(saved, usage, false)).toEqual({ usage: { day: TODAY, sessions: 2 }, rewrite: ['session', 'usage'] });
+      expect(loadSession(saved, usage, false)).toEqual({
+        usage: { day: TODAY, sessions: 2 },
+        rewrite: ['session', 'usage'],
+      });
     }
   });
 

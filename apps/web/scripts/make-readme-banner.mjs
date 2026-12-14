@@ -14,7 +14,8 @@ import { brand, mark } from './mark.mjs';
 const require = createRequire(import.meta.url);
 const font = (file) =>
   readFileSync(require.resolve(`@fontsource/bricolage-grotesque/files/${file}`)).toString('base64');
-const inter = (w) => readFileSync(require.resolve(`@fontsource/inter/files/inter-latin-${w}-normal.woff2`)).toString('base64');
+const inter = (w) =>
+  readFileSync(require.resolve(`@fontsource/inter/files/inter-latin-${w}-normal.woff2`)).toString('base64');
 
 const outDir = fileURLToPath(new URL('../../../docs/assets/', import.meta.url));
 mkdirSync(outDir, { recursive: true });

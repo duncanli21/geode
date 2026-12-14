@@ -6,7 +6,8 @@ test.beforeEach(async ({ page }) => {
 });
 
 async function typePin(page: Page, pin: string) {
-  for (const d of pin) await page.getByRole('group', { name: /PIN/ }).getByRole('button', { name: d, exact: true }).click();
+  for (const d of pin)
+    await page.getByRole('group', { name: /PIN/ }).getByRole('button', { name: d, exact: true }).click();
 }
 
 async function setUp(page: Page) {

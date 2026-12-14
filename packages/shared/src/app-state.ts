@@ -120,12 +120,16 @@ export function appReducer(state: AppState, action: AppAction): AppState {
     case 'startRoomSession': {
       const { settings, usage } = state;
       // Starts only if a session is still allowed right now; otherwise back home.
-      if (!settings || availability(action.at, settings, usage.sessions) !== 'ok') return { ...state, view: { name: 'home' } };
+      if (!settings || availability(action.at, settings, usage.sessions) !== 'ok')
+        return { ...state, view: { name: 'home' } };
       // A session needs at least one video (startSession throws without one); the room never offers Start without one.
       if (action.videoIds.length === 0) return state;
       // The session's time limit is fixed here: 90 minutes for a long watch, or the parent's limit.
       const minutes = sessionMinutes(action.at, settings, usage.sessions);
-      return { ...withSession(state, startSession(action.roomId, action.videoIds, action.at, minutes)), view: { name: 'session' } };
+      return {
+        ...withSession(state, startSession(action.roomId, action.videoIds, action.at, minutes)),
+        view: { name: 'session' },
+      };
     }
 
     case 'finishSession':

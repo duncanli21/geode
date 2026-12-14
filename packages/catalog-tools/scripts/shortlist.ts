@@ -109,7 +109,8 @@ async function main() {
         maxResults: '15',
         ...(query ? { q: query } : {}),
       });
-      for (const i of found.items) if (!known.has(`yt:${i.id.videoId}`) && !ids.includes(i.id.videoId)) ids.push(i.id.videoId);
+      for (const i of found.items)
+        if (!known.has(`yt:${i.id.videoId}`) && !ids.includes(i.id.videoId)) ids.push(i.id.videoId);
     }
     if (!ids.length) continue;
     const { items } = await youtube<{ items: ApiVideoFull[] }>('videos', {
@@ -131,7 +132,8 @@ async function main() {
       if (gameRooms.has(room) && /minecraft/i.test(text)) entry.game = 'minecraft';
       // A room's first videos start its file.
       if (!rooms.rooms.some((r) => r.id === room)) throw new Error(`No room called ${room} in rooms.json`);
-      const file: VideosFile = roomFiles.get(room) ?? ({ $schema: '../schema/videos.schema.json', room, videos: [] } as VideosFile);
+      const file: VideosFile =
+        roomFiles.get(room) ?? ({ $schema: '../schema/videos.schema.json', room, videos: [] } as VideosFile);
       roomFiles.set(room, file);
       file.videos.push(entry);
       known.add(entry.id);

@@ -11,7 +11,11 @@ const AGE_BANDS: [AgeBand, string][] = [
  * - "big": one large button per age band, stacked. Tapping one picks it and moves on (first-run setup).
  * - "toggle": a row of buttons where the current band shows as pressed (parent settings).
  */
-export function AgeBandChoice({ look, value, onChoose }: {
+export function AgeBandChoice({
+  look,
+  value,
+  onChoose,
+}: {
   look: 'big' | 'toggle';
   /** The band picked now, if any. The "toggle" look shows it as pressed. */
   value?: AgeBand | null;
@@ -21,7 +25,13 @@ export function AgeBandChoice({ look, value, onChoose }: {
     return (
       <div className="col gap-12">
         {AGE_BANDS.map(([band, label]) => (
-          <button key={band} type="button" className="btn btn-big" style={{ justifyContent: 'flex-start' }} onClick={() => onChoose(band)}>
+          <button
+            key={band}
+            type="button"
+            className="btn btn-big"
+            style={{ justifyContent: 'flex-start' }}
+            onClick={() => onChoose(band)}
+          >
             {label}
           </button>
         ))}
@@ -31,7 +41,9 @@ export function AgeBandChoice({ look, value, onChoose }: {
   return (
     <div className="seg" role="group" aria-label="Age">
       {AGE_BANDS.map(([band, label]) => (
-        <button key={band} type="button" aria-pressed={value === band} onClick={() => onChoose(band)}>{label}</button>
+        <button key={band} type="button" aria-pressed={value === band} onClick={() => onChoose(band)}>
+          {label}
+        </button>
       ))}
     </div>
   );

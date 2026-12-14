@@ -9,7 +9,14 @@ import mark from '../theme/brand/mark.json';
  */
 export function Logo({ size = 56 }: { size?: number }) {
   return (
-    <svg viewBox={`0 0 ${mark.size} ${mark.size}`} width={size} height={size} aria-hidden="true" focusable="false" className="logo">
+    <svg
+      viewBox={`0 0 ${mark.size} ${mark.size}`}
+      width={size}
+      height={size}
+      aria-hidden="true"
+      focusable="false"
+      className="logo"
+    >
       {mark.full.map((s, i) => {
         const fill = s.fill === 'rim' ? 'currentColor' : s.fill;
         if (s.d) return <path key={i} d={s.d} fill={fill} />;

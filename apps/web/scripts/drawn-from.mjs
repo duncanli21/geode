@@ -65,6 +65,10 @@ export const recorded = () => (existsSync(recordFile) ? JSON.parse(readFileSync(
 // Called by a make script once it has written its images.
 export const record = (set) => {
   const all = { ...recorded(), [set]: current(set) };
-  const sorted = Object.fromEntries(Object.keys(sets).filter((s) => all[s]).map((s) => [s, all[s]]));
+  const sorted = Object.fromEntries(
+    Object.keys(sets)
+      .filter((s) => all[s])
+      .map((s) => [s, all[s]]),
+  );
   writeFileSync(recordFile, JSON.stringify(sorted, null, 2) + '\n');
 };

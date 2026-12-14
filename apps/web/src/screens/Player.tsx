@@ -37,7 +37,15 @@ const BACK_SECONDS = 10;
  * draw-along) starts with the Get ready step, and gets big Pause, Back and Slower buttons below
  * the player. Its paused time is reported with `onPausedChange`, so it doesn't use up the session.
  */
-export function PlayerScreen({ session, settings, resume, onEnded, onRemember, onForget, onPausedChange }: {
+export function PlayerScreen({
+  session,
+  settings,
+  resume,
+  onEnded,
+  onRemember,
+  onForget,
+  onPausedChange,
+}: {
   session: ActiveSession;
   settings: Settings;
   /** Where videos were stopped partway, to carry on from. */
@@ -78,7 +86,10 @@ export function PlayerScreen({ session, settings, resume, onEnded, onRemember, o
     const t = setTimeout(() => setSkipped(0), 3000);
     return () => clearTimeout(t);
   }, [skipped]);
-  const segments = useMemo(() => (settings.skipSponsors ? video?.sponsor_segments ?? [] : []), [settings.skipSponsors, video]);
+  const segments = useMemo(
+    () => (settings.skipSponsors ? (video?.sponsor_segments ?? []) : []),
+    [settings.skipSponsors, video],
+  );
   const step = `Video ${session.index + 1} of ${session.videoIds.length}`;
 
   // Leaving the app mid-video (switching apps, locking the tablet) remembers the place too.
@@ -95,7 +106,9 @@ export function PlayerScreen({ session, settings, resume, onEnded, onRemember, o
     return (
       <main className="screen narrow">
         <p className="notice">This video is no longer available.</p>
-        <button type="button" className="btn btn-primary btn-big" onClick={() => onEnded(false)}>Next</button>
+        <button type="button" className="btn btn-primary btn-big" onClick={() => onEnded(false)}>
+          Next
+        </button>
       </main>
     );
   }
@@ -166,7 +179,9 @@ export function PlayerScreen({ session, settings, resume, onEnded, onRemember, o
 
       {resumed ? (
         <div className="row gap-12 center-y wrap resume-bar" role="status">
-          <span className="row gap-8 center-y"><Icon name="play" size={16} /> Carrying on from {formatPosition(startAt)}</span>
+          <span className="row gap-8 center-y">
+            <Icon name="play" size={16} /> Carrying on from {formatPosition(startAt)}
+          </span>
           <button type="button" className="btn btn-quiet" onClick={startOver}>
             <Icon name="refresh" size={18} /> Start over
           </button>
@@ -178,13 +193,21 @@ export function PlayerScreen({ session, settings, resume, onEnded, onRemember, o
           <div className="sample-player sample-stage">
             <RoomIcon room={room} />
             <h2>Sample video</h2>
-            <p>A real video plays here once the catalog has real entries. This one is {minutesOf(video.duration_s)} minutes long.</p>
+            <p>
+              A real video plays here once the catalog has real entries. This one is {minutesOf(video.duration_s)}{' '}
+              minutes long.
+            </p>
             {video.part ? (
-              <p data-testid="sample-range">Part {video.part.number} of {video.part.count}: plays from {formatPosition(range.start)} to {formatPosition(range.end)}</p>
+              <p data-testid="sample-range">
+                Part {video.part.number} of {video.part.count}: plays from {formatPosition(range.start)} to{' '}
+                {formatPosition(range.end)}
+              </p>
             ) : null}
             <p data-testid="sample-position">At {formatPosition(sampleAt)}</p>
             {supplies ? (
-              <p data-testid="sample-state">{playing ? 'Playing' : 'Paused'} · {slow ? 'Slower' : 'Normal speed'}</p>
+              <p data-testid="sample-state">
+                {playing ? 'Playing' : 'Paused'} · {slow ? 'Slower' : 'Normal speed'}
+              </p>
             ) : null}
             <div className="row gap-12 center-y wrap" style={{ justifyContent: 'center' }}>
               <button type="button" className="btn btn-primary btn-big" onClick={ended}>
@@ -208,7 +231,9 @@ export function PlayerScreen({ session, settings, resume, onEnded, onRemember, o
           <div className="sample-player">
             <h2>{offline ? 'No internet right now' : error}</h2>
             <p>{offline ? 'Videos need the internet. Try again when you are back online.' : 'Press Next to go on.'}</p>
-            <button type="button" className="btn btn-primary btn-big" onClick={() => onEnded(false)}>Next</button>
+            <button type="button" className="btn btn-primary btn-big" onClick={() => onEnded(false)}>
+              Next
+            </button>
           </div>
         ) : (
           <YouTubePlayer
@@ -229,7 +254,13 @@ export function PlayerScreen({ session, settings, resume, onEnded, onRemember, o
       {supplies && !offline && !error ? (
         <DrawAlongControls playing={playing} slow={slow} onPlayPause={playPause} onBack={back} onSlow={slower} />
       ) : null}
-      <p className="skip-note" role="status">{skipped ? <><Icon name="skip" size={16} /> Skipped a sponsor bit</> : null}</p>
+      <p className="skip-note" role="status">
+        {skipped ? (
+          <>
+            <Icon name="skip" size={16} /> Skipped a sponsor bit
+          </>
+        ) : null}
+      </p>
       <p className="muted">{video.summary}</p>
       <div className="footer-note">
         <YouTubeNotice />

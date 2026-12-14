@@ -1,0 +1,32 @@
+# Files Prettier must not touch. Prettier also skips what .gitignore lists.
+
+# Written by pnpm.
+pnpm-lock.yaml
+
+# Build output, caches and test reports.
+node_modules/
+dist/
+dist-e2e/
+dev-dist/
+coverage/
+test-results/
+playwright-report/
+.cache/
+.claude/
+
+# Catalog data: about a thousand hand-reviewed entries, kept exactly as reviewed.
+catalog/rooms.json
+catalog/channels/
+catalog/videos/
+catalog/samples/
+
+# Written by `pnpm make-icons` and `pnpm make-banner` (see docs/brand.md).
+apps/web/scripts/drawn-from.json
+apps/web/public/
+docs/assets/
+*.png
+*.svg
+
+# Markdown is wrapped by hand for reading as plain text, and Prettier would reflow prose and
+# re-pad tables across the docs and review notes. A test fixture is Markdown too.
+*.md

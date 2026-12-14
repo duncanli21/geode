@@ -12,7 +12,14 @@
  * tablets already in use keep everything.
  */
 import type { AgeBand, Settings } from './types';
-import { countIfDone, freshUsage, restoreSession, type ActiveSession, type DailyUsage, type SessionPhase } from './session';
+import {
+  countIfDone,
+  freshUsage,
+  restoreSession,
+  type ActiveSession,
+  type DailyUsage,
+  type SessionPhase,
+} from './session';
 import { MAX_DISKS, MIN_DISKS, type TowerLevel } from './hanoi';
 import { cleanHistory, type WatchRecord } from './history';
 import { cleanResume, type ResumeMap } from './resume';
@@ -43,7 +50,15 @@ export interface StoredData {
 
 /** The storage keys, exactly as tablets already have them. Never rename one. */
 export type StoredKey = keyof StoredData;
-export const STORED_KEYS: readonly StoredKey[] = ['settings', 'usage', 'session', 'tower', 'bests', 'history', 'resume'];
+export const STORED_KEYS: readonly StoredKey[] = [
+  'settings',
+  'usage',
+  'session',
+  'tower',
+  'bests',
+  'history',
+  'resume',
+];
 
 /** A brand-new tablet: nothing set up, nothing used today. The one place these defaults live. */
 export function emptyData(today: string): StoredData {
@@ -82,7 +97,11 @@ export function loadSettings(saved: unknown, defaultsFor: SettingsDefaults): { s
  * Without settings (setup is about to run, with the parent there) it is a fresh day.
  * `repaired` is true when the record was broken, so the safe value gets saved.
  */
-export function loadUsage(saved: unknown, today: string, sessionsPerDay: number | undefined): { usage: DailyUsage; repaired: boolean } {
+export function loadUsage(
+  saved: unknown,
+  today: string,
+  sessionsPerDay: number | undefined,
+): { usage: DailyUsage; repaired: boolean } {
   if (saved === undefined) return { usage: freshUsage(today), repaired: false };
   if (isObject(saved) && isDay(saved.day)) {
     if (saved.day !== today) return { usage: freshUsage(today), repaired: false };
@@ -185,7 +204,9 @@ export function loadTower(saved: unknown): TowerLevel {
  */
 export function loadBests(saved: unknown): Bests {
   if (!isObject(saved)) return {};
-  const entries = Object.entries(saved).filter((e): e is [string, number] => typeof e[1] === 'number' && Number.isInteger(e[1]) && e[1] > 0);
+  const entries = Object.entries(saved).filter(
+    (e): e is [string, number] => typeof e[1] === 'number' && Number.isInteger(e[1]) && e[1] > 0,
+  );
   if (entries.length === Object.keys(saved).length) return saved as Bests;
   return Object.fromEntries(entries);
 }
