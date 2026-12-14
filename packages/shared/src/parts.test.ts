@@ -5,9 +5,23 @@ import { youtubeId } from './catalog';
 import type { VideoEntry } from './types';
 
 const video = (over: Partial<VideoEntry> = {}): VideoEntry => ({
-  id: 'yt:abcdefghijk', type: 'video', source: 'youtube', channel: 'yt:UC', title: 'Planet of the seas', summary: 's',
-  duration_s: 2700, rooms: ['animals'], age_fit: '10+', depth: 'curious', stimulation: 'calm', sponsor_segments: [],
-  made_for_kids: false, decision: 'approved', decided_by: ['r'], decided_at: '2026-12-11', ...over,
+  id: 'yt:abcdefghijk',
+  type: 'video',
+  source: 'youtube',
+  channel: 'yt:UC',
+  title: 'Planet of the seas',
+  summary: 's',
+  duration_s: 2700,
+  rooms: ['animals'],
+  age_fit: '10+',
+  depth: 'curious',
+  stimulation: 'calm',
+  sponsor_segments: [],
+  made_for_kids: false,
+  decision: 'approved',
+  decided_by: ['r'],
+  decided_at: '2026-12-11',
+  ...over,
 });
 const three = [
   { title: 'Open ocean', start_s: 0, end_s: 900 },
@@ -28,30 +42,80 @@ describe('checking parts', () => {
   });
 
   it('catches overlaps, gaps and parts out of order', () => {
-    expect(checkParts([{ title: 'a', start_s: 0, end_s: 1000 }, { title: 'b', start_s: 900, end_s: 2700 }], 2700).join('\n'))
-      .toMatch(/part 2 starts at 900 s, before the part before it ends/);
-    expect(checkParts([{ title: 'a', start_s: 0, end_s: 900 }, { title: 'b', start_s: 1000, end_s: 2700 }], 2700).join('\n'))
-      .toMatch(/leaving a gap/);
+    expect(
+      checkParts(
+        [
+          { title: 'a', start_s: 0, end_s: 1000 },
+          { title: 'b', start_s: 900, end_s: 2700 },
+        ],
+        2700,
+      ).join('\n'),
+    ).toMatch(/part 2 starts at 900 s, before the part before it ends/);
+    expect(
+      checkParts(
+        [
+          { title: 'a', start_s: 0, end_s: 900 },
+          { title: 'b', start_s: 1000, end_s: 2700 },
+        ],
+        2700,
+      ).join('\n'),
+    ).toMatch(/leaving a gap/);
     expect(checkParts([three[1]!, three[0]!, three[2]!], 2700).length).toBeGreaterThan(0);
   });
 
   it('needs the parts to start at 0:00 and end at the end of the video', () => {
-    expect(checkParts([{ title: 'a', start_s: 60, end_s: 900 }, { title: 'b', start_s: 900, end_s: 2700 }], 2700).join('\n'))
-      .toMatch(/part 1 starts at 60 s, leaving a gap after 0 s/);
+    expect(
+      checkParts(
+        [
+          { title: 'a', start_s: 60, end_s: 900 },
+          { title: 'b', start_s: 900, end_s: 2700 },
+        ],
+        2700,
+      ).join('\n'),
+    ).toMatch(/part 1 starts at 60 s, leaving a gap after 0 s/);
     expect(checkParts(three, 2760).join('\n')).toMatch(/must cover the whole video/);
   });
 
   it('keeps every part between 3 and 30 minutes', () => {
-    expect(checkParts([{ title: 'a', start_s: 0, end_s: 179 }, { title: 'b', start_s: 179, end_s: 1500 }], 1500).join('\n'))
-      .toMatch(/part 1 is 179 s long; parts must be at least 180 s/);
-    expect(checkParts([{ title: 'a', start_s: 0, end_s: 1801 }, { title: 'b', start_s: 1801, end_s: 2700 }], 2700).join('\n'))
-      .toMatch(/part 1 is 1801 s long; parts must be at most 1800 s/);
-    expect(checkParts([{ title: 'a', start_s: 0, end_s: 1800 }, { title: 'b', start_s: 1800, end_s: 1980 }], 1980)).toEqual([]);
+    expect(
+      checkParts(
+        [
+          { title: 'a', start_s: 0, end_s: 179 },
+          { title: 'b', start_s: 179, end_s: 1500 },
+        ],
+        1500,
+      ).join('\n'),
+    ).toMatch(/part 1 is 179 s long; parts must be at least 180 s/);
+    expect(
+      checkParts(
+        [
+          { title: 'a', start_s: 0, end_s: 1801 },
+          { title: 'b', start_s: 1801, end_s: 2700 },
+        ],
+        2700,
+      ).join('\n'),
+    ).toMatch(/part 1 is 1801 s long; parts must be at most 1800 s/);
+    expect(
+      checkParts(
+        [
+          { title: 'a', start_s: 0, end_s: 1800 },
+          { title: 'b', start_s: 1800, end_s: 1980 },
+        ],
+        1980,
+      ),
+    ).toEqual([]);
   });
 
   it('catches a part that ends before it starts', () => {
-    expect(checkParts([{ title: 'a', start_s: 0, end_s: 900 }, { title: 'b', start_s: 900, end_s: 800 }], 800).join('\n'))
-      .toMatch(/part 2 ends before it starts/);
+    expect(
+      checkParts(
+        [
+          { title: 'a', start_s: 0, end_s: 900 },
+          { title: 'b', start_s: 900, end_s: 800 },
+        ],
+        800,
+      ).join('\n'),
+    ).toMatch(/part 2 ends before it starts/);
   });
 
   it('needs at least two parts', () => {
@@ -66,7 +130,7 @@ describe('part ids', () => {
     expect(splitItemId('yt:abcdefghijk')).toEqual({ videoId: 'yt:abcdefghijk' });
   });
 
-  it('give the video\'s own YouTube id for the player and stills', () => {
+  it("give the video's own YouTube id for the player and stills", () => {
     expect(youtubeId('yt:abcdefghijk#3')).toBe('abcdefghijk');
     expect(youtubeId('yt:abcdefghijk')).toBe('abcdefghijk');
   });

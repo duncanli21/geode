@@ -5,7 +5,17 @@ import { PracticeHint } from './PracticeHint';
 import { SpeakButton } from './SpeakButton';
 
 /** A kid screen's main heading: speaker button, auto-read and practice hint in one place. */
-export function KidHeading({ children, say, sub, sayKey }: { children: ReactNode; say: Utterance | Utterance[]; sub?: ReactNode; sayKey: string }) {
+export function KidHeading({
+  children,
+  say,
+  sub,
+  sayKey,
+}: {
+  children: ReactNode;
+  say: Utterance | Utterance[];
+  sub?: ReactNode;
+  sayKey: string;
+}) {
   useAutoRead(say, sayKey);
   return (
     <div className="kid-heading">

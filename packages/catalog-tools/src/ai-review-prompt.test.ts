@@ -90,7 +90,8 @@ describe('timestamps', () => {
 
 describe('the prompt', () => {
   it('lists the allowed values from the catalog types', () => {
-    for (const v of [...AGE_FITS, ...DEPTHS, ...STIMULATIONS, ...CONCERN_TYPES]) expect(SYSTEM_PROMPT).toContain(`"${v}"`);
+    for (const v of [...AGE_FITS, ...DEPTHS, ...STIMULATIONS, ...CONCERN_TYPES])
+      expect(SYSTEM_PROMPT).toContain(`"${v}"`);
   });
 
   it('says Claude can’t watch, and treats the metadata as data', () => {
@@ -114,8 +115,15 @@ describe('the prompt', () => {
   });
 
   it('adds a creator-published transcript only when given', () => {
-    const { user } = buildPrompt({ ...input, transcript: '  Hello, today we build bridges.  ', tags: [], durationS: null });
-    expect(user).toContain('<creator_published_transcript>\nHello, today we build bridges.\n</creator_published_transcript>');
+    const { user } = buildPrompt({
+      ...input,
+      transcript: '  Hello, today we build bridges.  ',
+      tags: [],
+      durationS: null,
+    });
+    expect(user).toContain(
+      '<creator_published_transcript>\nHello, today we build bridges.\n</creator_published_transcript>',
+    );
     expect(user).toContain('<tags>(none)</tags>');
     expect(user).toContain('<length>unknown</length>');
     expect(user).toContain('still not what is shown');
@@ -139,18 +147,33 @@ describe('normaliseReview', () => {
 
   it('matches enum values regardless of case and spaces', () => {
     const r = normaliseReview(
-      { ...good, age_fit: ' 12+ ', depth: 'Deep', stimulation: 'LIVELY', concerns: [{ type: 'Language Risk', reason: 'x' }] },
+      {
+        ...good,
+        age_fit: ' 12+ ',
+        depth: 'Deep',
+        stimulation: 'LIVELY',
+        concerns: [{ type: 'Language Risk', reason: 'x' }],
+      },
       input,
     );
-    expect([r.age_fit, r.depth, r.stimulation, r.concerns[0]!.type]).toEqual(['12+', 'deep', 'lively', 'language risk']);
+    expect([r.age_fit, r.depth, r.stimulation, r.concerns[0]!.type]).toEqual([
+      '12+',
+      'deep',
+      'lively',
+      'language risk',
+    ]);
   });
 
   it('rejects values outside the allowed ones', () => {
     expect(() => normaliseReview({ ...good, stimulation: 'chaotic' }, input)).toThrow(ReviewValidationError);
     expect(() => normaliseReview({ ...good, age_fit: '8+' }, input)).toThrow(/age_fit/);
     expect(() => normaliseReview({ ...good, recommendation: 'approve' }, input)).toThrow(/recommendation/);
-    expect(() => normaliseReview({ ...good, concerns: [{ type: 'gore', reason: 'x' }] }, input)).toThrow(/concerns\.0\.type/);
-    expect(() => normaliseReview({ ...good, sponsor: { status: 'guessed', segments: [] } }, input)).toThrow(/sponsor\.status/);
+    expect(() => normaliseReview({ ...good, concerns: [{ type: 'gore', reason: 'x' }] }, input)).toThrow(
+      /concerns\.0\.type/,
+    );
+    expect(() => normaliseReview({ ...good, sponsor: { status: 'guessed', segments: [] } }, input)).toThrow(
+      /sponsor\.status/,
+    );
   });
 
   it('rejects missing fields and non-objects', () => {
@@ -173,26 +196,36 @@ describe('normaliseReview', () => {
   it('drops sponsor segments past the end of the video, or backwards', () => {
     const short = { ...input, durationS: 120 };
     expect(normaliseReview(good, short).sponsor.status).toBe('unknown');
-    const backwards = { ...good, sponsor: { status: 'timestamps_in_description', segments: [{ start_s: 95, end_s: 90 }] } };
+    const backwards = {
+      ...good,
+      sponsor: { status: 'timestamps_in_description', segments: [{ start_s: 95, end_s: 90 }] },
+    };
     expect(normaliseReview(backwards, input).sponsor.status).toBe('unknown');
   });
 
   it('never recommends a video that would never show, nor a low-confidence ok', () => {
     expect(normaliseReview({ ...good, age_fit: 'excluded' }, input).recommendation).toBe('skip');
-    expect(normaliseReview({ ...good, stimulation: 'intense', recommendation: 'check' }, input).recommendation).toBe('skip');
+    expect(normaliseReview({ ...good, stimulation: 'intense', recommendation: 'check' }, input).recommendation).toBe(
+      'skip',
+    );
     const low = normaliseReview({ ...good, confidence: 'low' }, input);
     expect(low.recommendation).toBe('check');
     expect(low.adjustments).toContain('Changed "ok" to "check" because confidence is low.');
   });
 
   it('cleans clickbait punctuation and flags long titles', () => {
-    expect(normaliseReview({ ...good, suggested_title: '"Breaking bridges!!"' }, input).suggested_title).toBe('Breaking bridges');
+    expect(normaliseReview({ ...good, suggested_title: '"Breaking bridges!!"' }, input).suggested_title).toBe(
+      'Breaking bridges',
+    );
     const long = normaliseReview({ ...good, suggested_title: 'A'.repeat(70) }, input);
     expect(long.human_must_check.at(-1)).toMatch(/70 characters/);
   });
 
   it('removes duplicate concerns', () => {
-    const r = normaliseReview({ ...good, concerns: [good.concerns[0], { type: 'sponsor', reason: ' Sponsored  by Brilliant. ' }] }, input);
+    const r = normaliseReview(
+      { ...good, concerns: [good.concerns[0], { type: 'sponsor', reason: ' Sponsored  by Brilliant. ' }] },
+      input,
+    );
     expect(r.concerns).toHaveLength(1);
   });
 });

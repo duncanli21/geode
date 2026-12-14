@@ -292,7 +292,10 @@ export function normaliseReview(raw: unknown, input: Pick<ReviewInput, 'descript
     for (const s of out.sponsor.segments) {
       const inVideo = input.durationS === null || s.end_s <= input.durationS;
       if (starts.has(s.start_s) && s.end_s > s.start_s && s.start_s >= 0 && inVideo) segments.push(s);
-      else adjustments.push(`Dropped a sponsor segment at ${formatTime(Math.max(0, s.start_s))}: the description doesn't give that time.`);
+      else
+        adjustments.push(
+          `Dropped a sponsor segment at ${formatTime(Math.max(0, s.start_s))}: the description doesn't give that time.`,
+        );
     }
   }
   const sponsor = segments.length
@@ -304,7 +307,9 @@ export function normaliseReview(raw: unknown, input: Pick<ReviewInput, 'descript
 
   let recommendation = out.recommendation;
   if (recommendation !== 'skip' && (out.age_fit === 'excluded' || out.stimulation === 'intense')) {
-    adjustments.push(`Changed "${recommendation}" to "skip": ${out.age_fit === 'excluded' ? 'age fit is excluded' : 'stimulation is intense'}, so it would never show.`);
+    adjustments.push(
+      `Changed "${recommendation}" to "skip": ${out.age_fit === 'excluded' ? 'age fit is excluded' : 'stimulation is intense'}, so it would never show.`,
+    );
     recommendation = 'skip';
   } else if (recommendation === 'ok' && out.confidence === 'low') {
     adjustments.push('Changed "ok" to "check" because confidence is low.');

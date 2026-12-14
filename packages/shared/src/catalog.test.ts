@@ -35,14 +35,29 @@ const room = (id: string, over: Partial<Room> = {}): Room => ({
 });
 
 const catalog: Catalog = {
-  rooms: [
-    room('space', { minItemsToShow: 1 }),
-    room('games', { minItemsToShow: 1, gamesRoom: true }),
-  ],
+  rooms: [room('space', { minItemsToShow: 1 }), room('games', { minItemsToShow: 1, gamesRoom: true })],
   games: [{ id: 'minecraft', name: 'Minecraft', defaultOn: true }],
   channels: [
-    { id: 'yt:c', source: 'youtube', name: 'C', rooms: ['space', 'games'], age_band: '10-11', trust_tier: 'trusted', review_notes: '', last_reviewed: '2026-12-10' },
-    { id: 'yt:gone', source: 'youtube', name: 'Gone', rooms: ['space'], age_band: '10-11', trust_tier: 'removed', review_notes: '', last_reviewed: '2026-12-10' },
+    {
+      id: 'yt:c',
+      source: 'youtube',
+      name: 'C',
+      rooms: ['space', 'games'],
+      age_band: '10-11',
+      trust_tier: 'trusted',
+      review_notes: '',
+      last_reviewed: '2026-12-10',
+    },
+    {
+      id: 'yt:gone',
+      source: 'youtube',
+      name: 'Gone',
+      rooms: ['space'],
+      age_band: '10-11',
+      trust_tier: 'removed',
+      review_notes: '',
+      last_reviewed: '2026-12-10',
+    },
   ],
   videos: [
     video({ id: 'yt:ok' }),
@@ -80,13 +95,24 @@ describe('which videos a kid can see', () => {
 });
 
 describe('which rooms a kid sees', () => {
-  const many = (roomId: string, n: number) => Array.from({ length: n }, (_, i) => video({ id: `yt:${roomId}-${i}`, rooms: [roomId] }));
+  const many = (roomId: string, n: number) =>
+    Array.from({ length: n }, (_, i) => video({ id: `yt:${roomId}-${i}`, rooms: [roomId] }));
   const c: Catalog = {
     ...catalog,
-    rooms: [room('full'), room('thin'), room('older', { ageBands: ['12-14'] }), room('off-by-default', { onByDefault: false })],
+    rooms: [
+      room('full'),
+      room('thin'),
+      room('older', { ageBands: ['12-14'] }),
+      room('off-by-default', { onByDefault: false }),
+    ],
     videos: [...many('full', 8), ...many('thin', 7), ...many('older', 8), ...many('off-by-default', 8)],
   };
-  const kid = { ageBand: '10-11' as const, depth: 'all' as const, games: [], rooms: ['full', 'thin', 'older', 'off-by-default'] };
+  const kid = {
+    ageBand: '10-11' as const,
+    depth: 'all' as const,
+    games: [],
+    rooms: ['full', 'thin', 'older', 'off-by-default'],
+  };
 
   it('hides rooms with fewer than 8 videos, and rooms meant for another age', () => {
     expect(visibleRooms(c, kid).map((r) => r.id)).toEqual(['full', 'off-by-default']);

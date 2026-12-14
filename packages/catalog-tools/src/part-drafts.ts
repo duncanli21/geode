@@ -25,7 +25,8 @@ export const EVEN_SPLIT_NOTE =
   'TODO: the part breaks were split evenly, not at natural breaks in the video. Watch it, move each break to a sensible point, give each part a calm title, then remove this note.';
 
 /** Review note left on parts drafted from chapters. */
-export const CHAPTER_SPLIT_NOTE = "Parts drafted from the creator's chapters. Check the breaks and part titles while watching.";
+export const CHAPTER_SPLIT_NOTE =
+  "Parts drafted from the creator's chapters. Check the breaks and part titles while watching.";
 
 /** "1:02:03" or "12:34" → seconds. */
 function clockToSeconds(text: string): number {
@@ -74,7 +75,9 @@ function partTitle(text: string): string {
  */
 function groupChapters(durationS: number, chapters: Chapter[]): VideoPart[] | null {
   // Every place a part could start or end: the start of the video, each chapter, and the end.
-  const cuts = [...new Set([0, ...chapters.map((c) => c.start_s).filter((s) => s > 0 && s < durationS), durationS])].sort((a, b) => a - b);
+  const cuts = [
+    ...new Set([0, ...chapters.map((c) => c.start_s).filter((s) => s > 0 && s < durationS), durationS]),
+  ].sort((a, b) => a - b);
   const last = cuts.length - 1;
   for (let count = Math.max(2, Math.ceil(durationS / AIM_MAX_S)); count <= Math.floor(durationS / AIM_MIN_S); count++) {
     const aim = durationS / count;

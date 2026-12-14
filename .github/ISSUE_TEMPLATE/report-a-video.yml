@@ -1,7 +1,7 @@
 name: Report a video
 description: A video in Geode isn't right for kids.
-title: "Video report: "
-labels: ["video report"]
+title: 'Video report: '
+labels: ['video report']
 body:
   - type: markdown
     attributes:

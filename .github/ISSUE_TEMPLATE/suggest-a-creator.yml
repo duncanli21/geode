@@ -1,7 +1,7 @@
 name: Suggest a creator
 description: A YouTube channel or video that would suit kids aged 10 to 14.
-title: "Suggestion: "
-labels: ["suggestion"]
+title: 'Suggestion: '
+labels: ['suggestion']
 body:
   - type: input
     id: channel

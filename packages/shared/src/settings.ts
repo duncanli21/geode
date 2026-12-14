@@ -36,7 +36,10 @@ const ART = 'art-and-drawing';
  * the rooms that joined the starting set in version 6. From before version 7, Draw Along takes
  * Art's place if Art is on, or else turns on like any new room.
  */
-export function upgradeSettings<T extends Partial<Settings>>(saved: T, defaults: Omit<Settings, 'pinHash' | 'pinSalt' | 'ageBand'>): T & typeof defaults {
+export function upgradeSettings<T extends Partial<Settings>>(
+  saved: T,
+  defaults: Omit<Settings, 'pinHash' | 'pinSalt' | 'ageBand'>,
+): T & typeof defaults {
   // Fix anything broken first, so a bad saved value can never crash the app.
   const merged = sanitizeSettings(saved, defaults) as T & typeof defaults;
   const from = typeof saved.settingsVersion === 'number' ? saved.settingsVersion : 1;
@@ -104,7 +107,10 @@ function isObject(value: unknown): value is Record<string, unknown> {
  * numbers are kept inside LIMITS, and an unknown option, a broken time or a missing list
  * goes back to its default. The PIN is kept as it was. Valid choices are never changed.
  */
-export function sanitizeSettings(saved: unknown, defaults: Omit<Settings, 'pinHash' | 'pinSalt' | 'ageBand'>): Partial<Settings> & typeof defaults {
+export function sanitizeSettings(
+  saved: unknown,
+  defaults: Omit<Settings, 'pinHash' | 'pinSalt' | 'ageBand'>,
+): Partial<Settings> & typeof defaults {
   const s = isObject(saved) ? saved : {};
   const quiet = isObject(s.quietHours) ? s.quietHours : {};
   const puzzles = isObject(s.puzzles) ? s.puzzles : {};
@@ -120,8 +126,18 @@ export function sanitizeSettings(saved: unknown, defaults: Omit<Settings, 'pinHa
     kidPicksColours: bool(s.kidPicksColours, defaults.kidPicksColours),
     captions: bool(s.captions, defaults.captions),
     depth: oneOf(s.depth, DEPTHS, defaults.depth),
-    sessionsPerDay: clampNumber(s.sessionsPerDay, LIMITS.sessionsPerDay.min, LIMITS.sessionsPerDay.max, defaults.sessionsPerDay),
-    videosPerSession: clampNumber(s.videosPerSession, LIMITS.videosPerSession.min, LIMITS.videosPerSession.max, defaults.videosPerSession),
+    sessionsPerDay: clampNumber(
+      s.sessionsPerDay,
+      LIMITS.sessionsPerDay.min,
+      LIMITS.sessionsPerDay.max,
+      defaults.sessionsPerDay,
+    ),
+    videosPerSession: clampNumber(
+      s.videosPerSession,
+      LIMITS.videosPerSession.min,
+      LIMITS.videosPerSession.max,
+      defaults.videosPerSession,
+    ),
     maxSessionMinutes: oneOf(s.maxSessionMinutes, LIMITS.maxSessionMinutes, defaults.maxSessionMinutes),
     longWatch: oneOf(s.longWatch, LONG_WATCH, defaults.longWatch),
     quietHours: {

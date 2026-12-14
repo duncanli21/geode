@@ -14,8 +14,12 @@ export function wasFollowAlong(videoIds: string[], index: number): boolean {
 export function ShowDrawing() {
   return (
     <div className="card prompt-card" data-testid="show-drawing">
-      <span className="prompt-icon"><Icon name="picture" /></span>
-      <p className="grow" style={{ margin: 0, alignSelf: 'center' }}>Show your drawing to someone at home.</p>
+      <span className="prompt-icon">
+        <Icon name="picture" />
+      </span>
+      <p className="grow" style={{ margin: 0, alignSelf: 'center' }}>
+        Show your drawing to someone at home.
+      </p>
       <SpeakButton say={{ line: 'after.show-drawing' }} label="Read aloud: show your drawing" />
     </div>
   );

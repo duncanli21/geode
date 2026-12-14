@@ -17,7 +17,9 @@ export class ErrorBoundary extends Component<{ children: ReactNode }, { broken: 
       <main className="screen narrow">
         <h1>Something went wrong.</h1>
         <p>Ask a parent to reload Geode.</p>
-        <button type="button" className="btn btn-big" onClick={() => window.location.reload()}>Reload</button>
+        <button type="button" className="btn btn-big" onClick={() => window.location.reload()}>
+          Reload
+        </button>
       </main>
     );
   }

@@ -38,7 +38,10 @@ export function visibleRooms(catalog: Catalog, settings: KidFilters): Room[] {
 
 /** The starting set of rooms for an age band. */
 export function defaultRoomsFor(catalog: Pick<Catalog, 'rooms'>, ageBand: AgeBand): string[] {
-  return catalog.rooms.filter((r) => r.onByDefault && roomSuits(r, ageBand)).map((r) => r.id).slice(0, MAX_ROOMS_ON);
+  return catalog.rooms
+    .filter((r) => r.onByDefault && roomSuits(r, ageBand))
+    .map((r) => r.id)
+    .slice(0, MAX_ROOMS_ON);
 }
 
 /**

@@ -1,5 +1,14 @@
 import { describe, expect, it } from 'vitest';
-import { cleanResume, forgetPosition, RESUME_LIMIT, RESUME_MARGIN_S, rememberPosition, resumePosition, worthResuming, type ResumeMap } from './resume';
+import {
+  cleanResume,
+  forgetPosition,
+  RESUME_LIMIT,
+  RESUME_MARGIN_S,
+  rememberPosition,
+  resumePosition,
+  worthResuming,
+  type ResumeMap,
+} from './resume';
 
 const now = new Date(5000);
 
@@ -68,7 +77,14 @@ describe('cleaning saved positions', () => {
   it('drops anything broken', () => {
     expect(cleanResume(undefined)).toEqual({});
     expect(cleanResume([1, 2])).toEqual({});
-    expect(cleanResume({ a: { s: 100, at: 1 }, b: { s: 'x', at: 1 }, c: null, d: { s: -5, at: 1 }, e: { s: 50, at: 2, extra: true } }))
-      .toEqual({ a: { s: 100, at: 1 }, e: { s: 50, at: 2 } });
+    expect(
+      cleanResume({
+        a: { s: 100, at: 1 },
+        b: { s: 'x', at: 1 },
+        c: null,
+        d: { s: -5, at: 1 },
+        e: { s: 50, at: 2, extra: true },
+      }),
+    ).toEqual({ a: { s: 100, at: 1 }, e: { s: 50, at: 2 } });
   });
 });

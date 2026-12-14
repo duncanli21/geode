@@ -26,8 +26,13 @@ export function recordWatch(history: WatchRecord[], id: string, now: Date): Watc
 export function cleanHistory(saved: unknown): WatchRecord[] {
   if (!Array.isArray(saved)) return [];
   return saved
-    .filter((r): r is WatchRecord =>
-      typeof r === 'object' && r !== null && typeof (r as WatchRecord).id === 'string' && Number.isFinite((r as WatchRecord).at))
+    .filter(
+      (r): r is WatchRecord =>
+        typeof r === 'object' &&
+        r !== null &&
+        typeof (r as WatchRecord).id === 'string' &&
+        Number.isFinite((r as WatchRecord).at),
+    )
     .map(({ id, at }) => ({ id, at }))
     .sort((a, b) => b.at - a.at)
     .slice(0, HISTORY_LIMIT);

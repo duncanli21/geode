@@ -13,7 +13,19 @@ import { loadYouTubeApi, YT_STATE, type YTPlayer } from '../youtube';
  * `onPlayer` hands over the player once it is ready, for our own buttons below it (see
  * DrawAlongControls), and `onPlaying` reports when it starts or stops playing.
  */
-export function YouTubePlayer({ videoId, start, end, captions, skipSegments, onEnded, onError, onSkip, onProgress, onPlayer, onPlaying }: {
+export function YouTubePlayer({
+  videoId,
+  start,
+  end,
+  captions,
+  skipSegments,
+  onEnded,
+  onError,
+  onSkip,
+  onProgress,
+  onPlayer,
+  onPlaying,
+}: {
   videoId: string;
   /** Where to start, in seconds. */
   start?: number;

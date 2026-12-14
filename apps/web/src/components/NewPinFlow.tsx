@@ -8,7 +8,12 @@ import { PinPad } from './PinPad';
  * When they match, it hands back only a salted hash of the PIN, never the PIN itself.
  * Used by first-run setup and by "Change PIN" in parent settings.
  */
-export function NewPinFlow({ pickLabel, confirmLabel, mismatchError, onDone }: {
+export function NewPinFlow({
+  pickLabel,
+  confirmLabel,
+  mismatchError,
+  onDone,
+}: {
   /** Shown above the pad the first time, e.g. "Pick a 4-digit PIN". */
   pickLabel: string;
   /** Shown above the pad the second time, e.g. "Type the same PIN again". */

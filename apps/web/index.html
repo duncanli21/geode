@@ -14,7 +14,8 @@
       try {
         var t = JSON.parse(localStorage.getItem('geode-theme') || 'null');
         if (t && (t.mode === 'light' || t.mode === 'dark')) document.documentElement.setAttribute('data-theme', t.mode);
-        if (t && typeof t.palette === 'string' && /^[a-z]+$/.test(t.palette)) document.documentElement.setAttribute('data-palette', t.palette);
+        if (t && typeof t.palette === 'string' && /^[a-z]+$/.test(t.palette))
+          document.documentElement.setAttribute('data-palette', t.palette);
       } catch (e) {}
     </script>
     <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -23,7 +24,10 @@
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
-    <meta name="description" content="A calm video app for kids aged 10 to 14. Videos from channels people chose, and every session ends." />
+    <meta
+      name="description"
+      content="A calm video app for kids aged 10 to 14. Videos from channels people chose, and every session ends."
+    />
     <title>Geode</title>
   </head>
   <body>

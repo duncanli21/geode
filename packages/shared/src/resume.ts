@@ -40,7 +40,14 @@ export function forgetPosition(map: ResumeMap, id: string): ResumeMap {
  * The kid stopped an item at `positionS`. Remembers it if it is worth resuming, and otherwise
  * forgets any older position for the item, so a video stopped near its end starts from the top.
  */
-export function rememberPosition(map: ResumeMap, id: string, positionS: number, start: number, end: number, now: Date): ResumeMap {
+export function rememberPosition(
+  map: ResumeMap,
+  id: string,
+  positionS: number,
+  start: number,
+  end: number,
+  now: Date,
+): ResumeMap {
   if (!worthResuming(positionS, start, end)) return forgetPosition(map, id);
   const next: ResumeMap = { ...forgetPosition(map, id), [id]: { s: Math.floor(positionS), at: now.getTime() } };
   // Keep only the newest positions.

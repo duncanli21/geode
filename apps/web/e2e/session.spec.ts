@@ -32,7 +32,8 @@ function savedSessionsToday(page: Page): Promise<number> {
 }
 
 async function typePin(page: Page, pin: string) {
-  for (const d of pin) await page.getByRole('group', { name: /PIN/ }).getByRole('button', { name: d, exact: true }).click();
+  for (const d of pin)
+    await page.getByRole('group', { name: /PIN/ }).getByRole('button', { name: d, exact: true }).click();
 }
 
 async function solveTowerWithShowMe(page: Page) {
@@ -152,7 +153,7 @@ test('closing the app on the done screen still counts the session once', async (
   await expect(page.getByText('1 session left today', { exact: true })).toBeVisible();
 });
 
-test('setup starts with 12 rooms on and won\'t let a parent pick a thirteenth', async ({ page }) => {
+test("setup starts with 12 rooms on and won't let a parent pick a thirteenth", async ({ page }) => {
   await page.goto('/');
   await typePin(page, '1357');
   await expect(page.getByText('Type the same PIN again')).toBeVisible();
@@ -170,7 +171,9 @@ test('setup starts with 12 rooms on and won\'t let a parent pick a thirteenth', 
   await expect(music).toBeEnabled();
 });
 
-test('watched videos move to the end of the room, show on the Watched shelf, and parents can clear them', async ({ page }) => {
+test('watched videos move to the end of the room, show on the Watched shelf, and parents can clear them', async ({
+  page,
+}) => {
   await setUp(page, '2580');
   // Nothing watched yet: no Watched shelf.
   await expect(page.getByRole('button', { name: /^Watched/ })).toHaveCount(0);
@@ -243,7 +246,7 @@ function savedSession(page: Page): Promise<unknown> {
   );
 }
 
-test('a session in progress and the day\'s count survive a reload', async ({ page }) => {
+test("a session in progress and the day's count survive a reload", async ({ page }) => {
   await setUp(page, '1470');
   await page.getByRole('button', { name: /^Space/ }).click();
   await page.getByRole('button', { name: 'Add: What is inside the Sun' }).click();

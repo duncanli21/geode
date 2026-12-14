@@ -24,7 +24,11 @@ const cell = (s: string) => s.replace(/\|/g, '\\|').replace(/\s+/g, ' ').trim();
 const linkText = (s: string) => cell(s).replace(/[[\]]/g, '');
 /** The same, outside a table. */
 const plain = (s: string) => s.replace(/\s+/g, ' ').replace(/[[\]]/g, '').trim();
-const anchor = (id: string) => `video-${id.replace(/^yt:/, '').toLowerCase().replace(/[^a-z0-9-]/g, '-')}`;
+const anchor = (id: string) =>
+  `video-${id
+    .replace(/^yt:/, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9-]/g, '-')}`;
 
 function facts(r: ReviewResult): string {
   const bits: string[] = [];
@@ -36,7 +40,11 @@ function facts(r: ReviewResult): string {
 function note(r: ReviewResult): string {
   if (!r.review) return `No AI draft: ${r.error ?? 'unknown error'}`;
   const concerns = r.review.concerns.map((c) => `${c.type}: ${c.reason}`);
-  const text = concerns.length ? concerns.join('; ') : r.review.recommendation === 'ok' ? '' : r.review.recommendation_reason;
+  const text = concerns.length
+    ? concerns.join('; ')
+    : r.review.recommendation === 'ok'
+      ? ''
+      : r.review.recommendation_reason;
   return `${text}${text ? ' ' : ''}(confidence ${r.review.confidence})`.trim();
 }
 
@@ -102,7 +110,9 @@ function details(r: ReviewResult): string[] {
     `- Video: [${plain(input.youtubeTitle)}](${watchUrl(input.id)}) (\`${input.id}\`), ${plain(input.channelName)}, room ${input.room.id}`,
   ];
   if (review) {
-    out.push(`- Read: title, description, tags${input.transcript !== undefined ? ', creator-published transcript' : ''}. Didn’t watch it.`);
+    out.push(
+      `- Read: title, description, tags${input.transcript !== undefined ? ', creator-published transcript' : ''}. Didn’t watch it.`,
+    );
   } else {
     out.push(`- **No AI draft:** ${r.error ?? 'unknown error'}. Review it by hand.`);
     return out;
@@ -121,10 +131,16 @@ function details(r: ReviewResult): string[] {
     review.sponsor.status === 'unknown'
       ? '- Sponsor segments: unknown (the description gives no times).'
       : `- Sponsor segments (from the description’s timestamps): ${review.sponsor.segments
-          .map((s) => `${formatTime(s.start_s)}–${formatTime(s.end_s)} (\`{ "start_s": ${s.start_s}, "end_s": ${s.end_s} }\`)`)
+          .map(
+            (s) =>
+              `${formatTime(s.start_s)}–${formatTime(s.end_s)} (\`{ "start_s": ${s.start_s}, "end_s": ${s.end_s} }\`)`,
+          )
           .join(', ')}`,
   );
-  const checks = ['Watch it all: swearing and on-screen content can’t be seen from metadata.', ...review.human_must_check];
+  const checks = [
+    'Watch it all: swearing and on-screen content can’t be seen from metadata.',
+    ...review.human_must_check,
+  ];
   out.push(`- A person must still check:\n${checks.map((c) => `  - ${c}`).join('\n')}`);
   if (review.adjustments.length) {
     out.push(`- The tool changed Claude’s answer:\n${review.adjustments.map((a) => `  - ${a}`).join('\n')}`);

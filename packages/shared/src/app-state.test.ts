@@ -25,7 +25,12 @@ function loaded(extra: Partial<StoredData> = {}): AppState {
   return appReducer(initialAppState(TODAY), { type: 'loaded', data: { ...emptyData(TODAY), settings, ...extra } });
 }
 const run = (state: AppState, ...actions: AppAction[]) => actions.reduce(appReducer, state);
-const start = (h = 10, ids = ['yt:a', 'yt:b']): AppAction => ({ type: 'startRoomSession', roomId: 'space', videoIds: ids, at: at(h) });
+const start = (h = 10, ids = ['yt:a', 'yt:b']): AppAction => ({
+  type: 'startRoomSession',
+  roomId: 'space',
+  videoIds: ids,
+  at: at(h),
+});
 
 describe('initialAppState and loaded', () => {
   it('starts loading, as a brand-new tablet', () => {
@@ -41,7 +46,12 @@ describe('initialAppState and loaded', () => {
   });
 
   it('takes the loaded data as it is', () => {
-    const data = { ...emptyData(TODAY), settings, usage: { day: TODAY, sessions: 1 }, tower: { disks: 4, solvedInARow: 1 } };
+    const data = {
+      ...emptyData(TODAY),
+      settings,
+      usage: { day: TODAY, sessions: 1 },
+      tower: { disks: 4, solvedInARow: 1 },
+    };
     const s = appReducer(initialAppState(TODAY), { type: 'loaded', data });
     expect(s.usage).toBe(data.usage);
     expect(s.tower).toBe(data.tower);
@@ -65,7 +75,11 @@ describe('navigate', () => {
 
 describe('starting a session', () => {
   it('starts with the parent’s limit and shows it, without counting it yet', () => {
-    const s = run(loaded({ usage: { day: TODAY, sessions: 1 } }), { type: 'navigate', view: { name: 'room', roomId: 'space' } }, start());
+    const s = run(
+      loaded({ usage: { day: TODAY, sessions: 1 } }),
+      { type: 'navigate', view: { name: 'room', roomId: 'space' } },
+      start(),
+    );
     expect(s.view).toEqual({ name: 'session' });
     expect(s.session).toEqual(startSession('space', ['yt:a', 'yt:b'], at(10), 45));
     expect(s.usage).toEqual({ day: TODAY, sessions: 1 });
@@ -117,7 +131,10 @@ describe('ending a session', () => {
     expect(paused.usage.sessions).toBe(0);
     expect(storedChanges(s0, paused)).toEqual({ session: paused.session });
 
-    const next = appReducer(paused, { type: 'applySession', session: watchNext(paused.session!, at(10, 21), settings) });
+    const next = appReducer(paused, {
+      type: 'applySession',
+      session: watchNext(paused.session!, at(10, 21), settings),
+    });
     const done = appReducer(next, { type: 'applySession', session: finishVideo(next.session!, at(10, 40)) });
     expect(done.session).toMatchObject({ phase: 'done', counted: true });
     expect(done.usage).toEqual({ day: TODAY, sessions: 1 });
@@ -203,7 +220,11 @@ describe('settings and the PIN', () => {
   });
 
   it('a lower limit applies to the next start straight away', () => {
-    const s = run(loaded({ usage: { day: TODAY, sessions: 1 } }), { type: 'updateSettings', settings: { ...settings, sessionsPerDay: 1 } }, start());
+    const s = run(
+      loaded({ usage: { day: TODAY, sessions: 1 } }),
+      { type: 'updateSettings', settings: { ...settings, sessionsPerDay: 1 } },
+      start(),
+    );
     expect(s.session).toBeUndefined();
   });
 
@@ -221,7 +242,10 @@ describe('puzzles', () => {
     const s = run(loaded({ ...extra, settings: { ...settings, ...more } }), start());
     return appReducer(s, { type: 'applySession', session: finishVideo(s.session!, at(10, 20)) });
   };
-  const solved = (moves: number, disks = 3, player = ''): AppAction => ({ type: 'puzzleDone', result: { outcome: 'solved', disks, moves, player } });
+  const solved = (moves: number, disks = 3, player = ''): AppAction => ({
+    type: 'puzzleDone',
+    result: { outcome: 'solved', disks, moves, player },
+  });
 
   it('a solve moves the level along, keeps a new best, and uses up this pause’s puzzle', () => {
     const s0 = paused();
@@ -242,7 +266,10 @@ describe('puzzles', () => {
     const s = appReducer(s0, solved(15, 4));
     expect(s.bests).toBe(s0.bests);
     expect(s.tower).toEqual({ disks: 5, solvedInARow: 0 });
-    const skipped = appReducer(s, { type: 'puzzleDone', result: { outcome: 'skipped', disks: 5, moves: 3, player: '' } });
+    const skipped = appReducer(s, {
+      type: 'puzzleDone',
+      result: { outcome: 'skipped', disks: 5, moves: 3, player: '' },
+    });
     expect(skipped.tower).toEqual({ disks: 4, solvedInARow: 0 });
   });
 
@@ -256,8 +283,15 @@ describe('puzzles', () => {
 describe('history and saved positions', () => {
   it('records a watch, newest first, and saves only the history', () => {
     const s0 = loaded();
-    const s = run(s0, { type: 'recordWatched', videoId: 'yt:a', at: at(10) }, { type: 'recordWatched', videoId: 'yt:b', at: at(11) });
-    expect(s.history).toEqual([{ id: 'yt:b', at: at(11).getTime() }, { id: 'yt:a', at: at(10).getTime() }]);
+    const s = run(
+      s0,
+      { type: 'recordWatched', videoId: 'yt:a', at: at(10) },
+      { type: 'recordWatched', videoId: 'yt:b', at: at(11) },
+    );
+    expect(s.history).toEqual([
+      { id: 'yt:b', at: at(11).getTime() },
+      { id: 'yt:a', at: at(10).getTime() },
+    ]);
     expect(storedChanges(s0, s)).toEqual({ history: s.history });
   });
 

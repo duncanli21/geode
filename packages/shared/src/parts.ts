@@ -72,18 +72,24 @@ export function checkParts(parts: VideoPart[], durationS: number): string[] {
   parts.forEach((p, i) => {
     const at = `part ${i + 1}`;
     if (p.start_s !== expected) {
-      problems.push(p.start_s < expected
-        ? `${at} starts at ${p.start_s} s, before the part before it ends (${expected} s)`
-        : `${at} starts at ${p.start_s} s, leaving a gap after ${expected} s`);
+      problems.push(
+        p.start_s < expected
+          ? `${at} starts at ${p.start_s} s, before the part before it ends (${expected} s)`
+          : `${at} starts at ${p.start_s} s, leaving a gap after ${expected} s`,
+      );
     }
     const length = p.end_s - p.start_s;
     if (length <= 0) problems.push(`${at} ends before it starts`);
-    else if (length < PART_MIN_S) problems.push(`${at} is ${length} s long; parts must be at least ${PART_MIN_S} s (3 minutes)`);
-    else if (length > PART_MAX_S) problems.push(`${at} is ${length} s long; parts must be at most ${PART_MAX_S} s (30 minutes)`);
+    else if (length < PART_MIN_S)
+      problems.push(`${at} is ${length} s long; parts must be at least ${PART_MIN_S} s (3 minutes)`);
+    else if (length > PART_MAX_S)
+      problems.push(`${at} is ${length} s long; parts must be at most ${PART_MAX_S} s (30 minutes)`);
     expected = p.end_s;
   });
   if (parts.length && expected !== durationS) {
-    problems.push(`the last part ends at ${expected} s but the video is ${durationS} s long; parts must cover the whole video`);
+    problems.push(
+      `the last part ends at ${expected} s but the video is ${durationS} s long; parts must cover the whole video`,
+    );
   }
   return problems;
 }

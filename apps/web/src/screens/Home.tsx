@@ -9,7 +9,16 @@ import { SpeakButton } from '../components/SpeakButton';
 import { YouTubeNotice } from '../components/YouTubeNotice';
 import { WATCHED_SHELF } from '../watched';
 
-export function Home({ settings, availability, sessionsLeft, hasWatched, onOpenRoom, onOpenWatched, onParent, onPickPalette }: {
+export function Home({
+  settings,
+  availability,
+  sessionsLeft,
+  hasWatched,
+  onOpenRoom,
+  onOpenWatched,
+  onParent,
+  onPickPalette,
+}: {
   settings: Settings;
   /** Whether the Watched shelf has anything on it. */
   hasWatched: boolean;
@@ -26,7 +35,9 @@ export function Home({ settings, availability, sessionsLeft, hasWatched, onOpenR
       <Icon name="palette" size={20} />
     </button>
   ) : null;
-  const picker = picking ? <ColoursPicker current={settings.palette} onPick={onPickPalette} onClose={() => setPicking(false)} /> : null;
+  const picker = picking ? (
+    <ColoursPicker current={settings.palette} onPick={onPickPalette} onClose={() => setPicking(false)} />
+  ) : null;
   const parentButton = (
     <button type="button" className="btn icon-btn" aria-label="Parent settings" onClick={onParent}>
       <Icon name="lock" size={20} />
@@ -39,7 +50,10 @@ export function Home({ settings, availability, sessionsLeft, hasWatched, onOpenR
       <main className="screen narrow">
         <div className="row between">
           <span />
-          <div className="row gap-12">{coloursButton}{parentButton}</div>
+          <div className="row gap-12">
+            {coloursButton}
+            {parentButton}
+          </div>
         </div>
         {picker}
         <div className="col gap-24 center-y" style={{ textAlign: 'center', marginTop: '8vh' }}>
@@ -48,8 +62,16 @@ export function Home({ settings, availability, sessionsLeft, hasWatched, onOpenR
           </div>
           <KidHeading
             sayKey={availability}
-            say={quiet ? { line: 'quiet.title', text: `Videos come back at ${formatClock(settings.quietHours.end)}.` } : { line: 'out.title' }}
-            sub={quiet ? `Videos come back at ${formatClock(settings.quietHours.end)}.` : 'Go build, draw, read or play outside.'}
+            say={
+              quiet
+                ? { line: 'quiet.title', text: `Videos come back at ${formatClock(settings.quietHours.end)}.` }
+                : { line: 'out.title' }
+            }
+            sub={
+              quiet
+                ? `Videos come back at ${formatClock(settings.quietHours.end)}.`
+                : 'Go build, draw, read or play outside.'
+            }
           >
             {quiet ? 'Quiet time' : 'No more videos today'}
           </KidHeading>
@@ -95,7 +117,10 @@ export function Home({ settings, availability, sessionsLeft, hasWatched, onOpenR
                 <span className="room-name">{WATCHED_SHELF.name}</span>
                 <span className="room-blurb">{WATCHED_SHELF.blurb}</span>
               </button>
-              <SpeakButton say={{ text: `${WATCHED_SHELF.name}. ${WATCHED_SHELF.blurb}` }} label={`Read aloud: ${WATCHED_SHELF.name}`} />
+              <SpeakButton
+                say={{ text: `${WATCHED_SHELF.name}. ${WATCHED_SHELF.blurb}` }}
+                label={`Read aloud: ${WATCHED_SHELF.name}`}
+              />
             </li>
           ) : null}
         </ul>

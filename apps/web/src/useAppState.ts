@@ -24,7 +24,8 @@ import { applyTheme } from './theme/theme';
 export type { View };
 
 /** Settings defaults for an age band, from this app's catalog. */
-const settingsDefaults = (ageBand: AgeBand) => defaultSettings(defaultRoomsFor(catalog, ageBand), defaultGames, allRoomIds);
+const settingsDefaults = (ageBand: AgeBand) =>
+  defaultSettings(defaultRoomsFor(catalog, ageBand), defaultGames, allRoomIds);
 
 /** Re-render on a timer so quiet hours and the session clock stay current. */
 function useNow(ms = 20_000) {
@@ -79,14 +80,16 @@ export function useAppState() {
   useEffect(() => {
     let open = true;
     // If this browser blocks storage (some private modes), run from memory instead of getting stuck.
-    void loadRaw().catch(() => ({})).then((raw) => {
-      // React may open the app twice while developing; only the last one counts.
-      if (!open) return;
-      const { data, rewrite } = loadState(raw, new Date(), settingsDefaults);
-      // Save what loading changed (upgraded settings, an ended or counted session), together.
-      if (rewrite.length) void saveData(Object.fromEntries(rewrite.map((k) => [k, data[k]])));
-      dispatch({ type: 'loaded', data });
-    });
+    void loadRaw()
+      .catch(() => ({}))
+      .then((raw) => {
+        // React may open the app twice while developing; only the last one counts.
+        if (!open) return;
+        const { data, rewrite } = loadState(raw, new Date(), settingsDefaults);
+        // Save what loading changed (upgraded settings, an ended or counted session), together.
+        if (rewrite.length) void saveData(Object.fromEntries(rewrite.map((k) => [k, data[k]])));
+        dispatch({ type: 'loaded', data });
+      });
     return () => {
       open = false;
     };
@@ -116,7 +119,10 @@ export function useAppState() {
   const updateSettings = useCallback((next: Settings) => dispatch({ type: 'updateSettings', settings: next }), []);
 
   /** Every session change goes through here, so a finished session is always counted exactly once. */
-  const applySession = useCallback((next: ActiveSession | undefined) => dispatch({ type: 'applySession', session: next }), []);
+  const applySession = useCallback(
+    (next: ActiveSession | undefined) => dispatch({ type: 'applySession', session: next }),
+    [],
+  );
 
   return {
     now,
@@ -134,7 +140,8 @@ export function useAppState() {
     /** A parent gives one session back for today. */
     giveBack: () => dispatch({ type: 'giveBack' }),
     /** The kid picked videos in a room. Starts only if a session is still allowed right now. */
-    startRoomSession: (roomId: string, videoIds: string[]) => go({ type: 'startRoomSession', roomId, videoIds, at: new Date() }),
+    startRoomSession: (roomId: string, videoIds: string[]) =>
+      go({ type: 'startRoomSession', roomId, videoIds, at: new Date() }),
     /** The kid tapped Done on the last screen: clear the session and go home. */
     finishSession: () => go({ type: 'finishSession' }),
     /** A puzzle on the pause screen ended: adjust the level, keep any new best, use up this pause's puzzle. */

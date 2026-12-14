@@ -305,7 +305,10 @@ describe('counting a finished session exactly once', () => {
     expect(usage.sessions).toBe(1);
   });
   it('counts against the usage day it is given', () => {
-    expect(countIfDone(endSession(playing), { day: '2026-12-11', sessions: 0 }).usage).toEqual({ day: '2026-12-11', sessions: 1 });
+    expect(countIfDone(endSession(playing), { day: '2026-12-11', sessions: 0 }).usage).toEqual({
+      day: '2026-12-11',
+      sessions: 1,
+    });
   });
 });
 
@@ -321,7 +324,10 @@ describe('a parent giving a session back', () => {
 });
 
 describe('sponsor skipping', () => {
-  const segs = [{ start_s: 95, end_s: 160 }, { start_s: 600, end_s: 630 }];
+  const segs = [
+    { start_s: 95, end_s: 160 },
+    { start_s: 600, end_s: 630 },
+  ];
   it('jumps to the end of the segment it is inside', () => {
     expect(sponsorSkipTarget(95, segs)).toBe(160);
     expect(sponsorSkipTarget(120.4, segs)).toBe(160);
@@ -391,7 +397,7 @@ describe('a long watch', () => {
     expect(continueBlock(s, at(20, 31), settings)).toBe('quiet');
   });
 
-  it('leaves sessions saved before long watches on the parent\'s limit', () => {
+  it("leaves sessions saved before long watches on the parent's limit", () => {
     const s = finishVideo(startSession('space', ['a', 'b'], at(10)));
     expect(s.maxMinutes).toBeUndefined();
     expect(continueBlock(s, at(10, 45), settings)).toBe('time-up');
@@ -438,7 +444,7 @@ describe('pausing a follow-along video', () => {
     expect(continueBlock(finishVideo(s, at(13)), at(13), settings)).toBe('time-up');
   });
 
-  it('only counts pauses while a video is playing, and a second pause doesn\'t restart the first', () => {
+  it("only counts pauses while a video is playing, and a second pause doesn't restart the first", () => {
     const between = finishVideo(startSession('draw-along', ['a', 'b'], at(10)));
     expect(videoPaused(between, at(10, 5))).toBe(between);
     const s = videoPaused(startSession('draw-along', ['a', 'b'], at(10)), at(10, 5));
@@ -446,7 +452,7 @@ describe('pausing a follow-along video', () => {
     expect(videoResumed(startSession('draw-along', ['a'], at(10)), at(10, 5)).videoPausedMs).toBeUndefined();
   });
 
-  it('leaves other sessions\' clocks alone', () => {
+  it("leaves other sessions' clocks alone", () => {
     const s = startSession('space', ['a', 'b'], at(10));
     expect(pausedMinutes(s, at(10, 30))).toBe(0);
     expect(minutesElapsed(s, at(10, 30))).toBe(30);

@@ -14,13 +14,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { formatPosition, localDay, type Channel, type RoomsFile, type VideosFile } from '@geode/shared';
-import {
-  channelFileName,
-  checkVideo,
-  draftChannel,
-  draftEntry,
-  parseYouTubeLink,
-} from '../src/youtube-check';
+import { channelFileName, checkVideo, draftChannel, draftEntry, parseYouTubeLink } from '../src/youtube-check';
 import type { ApiVideo } from '../src/youtube-api';
 
 const API = 'https://youtube.googleapis.com/youtube/v3';
@@ -73,7 +67,9 @@ async function main() {
 
   const videoFiles = fs.readdirSync(path.join(catalog, 'videos')).filter((f) => f.endsWith('.json'));
   for (const f of videoFiles) {
-    const existing = readJson<VideosFile>(path.join(catalog, 'videos', f)).videos.find((v) => v.id === `yt:${parsed.id}`);
+    const existing = readJson<VideosFile>(path.join(catalog, 'videos', f)).videos.find(
+      (v) => v.id === `yt:${parsed.id}`,
+    );
     if (existing) fail(`That video is already in the catalog, in videos/${f} (decision: ${existing.decision}).`);
   }
 
@@ -97,7 +93,8 @@ async function main() {
   // A video over 30 minutes is longer than the shortest session, so it gets parts drafted.
   if (entry.parts) {
     console.log(`\nIt is over 30 minutes, so it is split into ${entry.parts.length} parts:`);
-    for (const p of entry.parts) console.log(`  ${formatPosition(p.start_s)} to ${formatPosition(p.end_s)}  ${p.title}`);
+    for (const p of entry.parts)
+      console.log(`  ${formatPosition(p.start_s)} to ${formatPosition(p.end_s)}  ${p.title}`);
     console.log(`! ${entry.review_notes}`);
   }
 
@@ -115,7 +112,8 @@ async function main() {
     if (!id) fail('YouTube did not say which channel the video is from.');
     const name = video.snippet?.channelTitle ?? id;
     let file = channelFileName(name, id);
-    if (fs.existsSync(path.join(channelsDir, file))) file = `${file.replace(/\.json$/, '')}-${id.slice(-6).toLowerCase()}.json`;
+    if (fs.existsSync(path.join(channelsDir, file)))
+      file = `${file.replace(/\.json$/, '')}-${id.slice(-6).toLowerCase()}.json`;
     newChannel = { file, data: draftChannel(id, name, room, today) };
   }
 
@@ -129,7 +127,11 @@ async function main() {
   const roomData = readJson<VideosFile>(roomFile);
   roomData.videos.push(entry);
   writeJson(roomFile, roomData);
-  if (newChannel) writeJson(path.join(channelsDir, newChannel.file), { $schema: '../schema/channel.schema.json', ...newChannel.data });
+  if (newChannel)
+    writeJson(path.join(channelsDir, newChannel.file), {
+      $schema: '../schema/channel.schema.json',
+      ...newChannel.data,
+    });
 
   console.log(`\n✓ Added as pending to videos/${room}.json`);
   if (newChannel) console.log(`✓ New channel on probation: channels/${newChannel.file}`);

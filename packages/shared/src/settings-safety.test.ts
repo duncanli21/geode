@@ -9,7 +9,14 @@ const at = (h: number, m = 0) => new Date(2026, 11, 10, h, m);
 
 describe('repairing saved settings', () => {
   it('leaves good settings exactly as they were', () => {
-    const good = { ...d, pinHash: 'h', pinSalt: 's', ageBand: '12-14' as const, palette: 'ocean' as const, sessionsPerDay: 4 };
+    const good = {
+      ...d,
+      pinHash: 'h',
+      pinSalt: 's',
+      ageBand: '12-14' as const,
+      palette: 'ocean' as const,
+      sessionsPerDay: 4,
+    };
     expect(sanitizeSettings(good, d)).toEqual(good);
   });
 
@@ -19,23 +26,56 @@ describe('repairing saved settings', () => {
   });
 
   it('keeps numbers inside the limits', () => {
-    expect(sanitizeSettings({ sessionsPerDay: 99, videosPerSession: 0 }, d)).toMatchObject({ sessionsPerDay: 5, videosPerSession: 2 });
-    expect(sanitizeSettings({ sessionsPerDay: -3, videosPerSession: 3.6 }, d)).toMatchObject({ sessionsPerDay: 1, videosPerSession: 4 });
-    expect(sanitizeSettings({ sessionsPerDay: 'lots', videosPerSession: NaN }, d)).toMatchObject({ sessionsPerDay: 2, videosPerSession: 3 });
+    expect(sanitizeSettings({ sessionsPerDay: 99, videosPerSession: 0 }, d)).toMatchObject({
+      sessionsPerDay: 5,
+      videosPerSession: 2,
+    });
+    expect(sanitizeSettings({ sessionsPerDay: -3, videosPerSession: 3.6 }, d)).toMatchObject({
+      sessionsPerDay: 1,
+      videosPerSession: 4,
+    });
+    expect(sanitizeSettings({ sessionsPerDay: 'lots', videosPerSession: NaN }, d)).toMatchObject({
+      sessionsPerDay: 2,
+      videosPerSession: 3,
+    });
     expect(sanitizeSettings({ maxSessionMinutes: 500 }, d).maxSessionMinutes).toBe(45);
   });
 
   it('puts unknown choices back to their defaults', () => {
     const fixed = sanitizeSettings(
-      { palette: 'neon', theme: 'blue', readingMode: 42, depth: null, scores: 'all', practiceHintSeconds: 5, largeText: 'yes', ageBand: '3-5' },
+      {
+        palette: 'neon',
+        theme: 'blue',
+        readingMode: 42,
+        depth: null,
+        scores: 'all',
+        practiceHintSeconds: 5,
+        largeText: 'yes',
+        ageBand: '3-5',
+      },
       d,
     );
-    expect(fixed).toMatchObject({ palette: 'geode', theme: 'system', readingMode: 'help-when-tapped', depth: 'all', scores: 'personal-bests', practiceHintSeconds: 30, largeText: false, ageBand: '10-11' });
+    expect(fixed).toMatchObject({
+      palette: 'geode',
+      theme: 'system',
+      readingMode: 'help-when-tapped',
+      depth: 'all',
+      scores: 'personal-bests',
+      practiceHintSeconds: 30,
+      largeText: false,
+      ageBand: '10-11',
+    });
   });
 
   it('repairs broken quiet hours and lists', () => {
     const fixed = sanitizeSettings(
-      { quietHours: { enabled: 'no', start: '25:00', end: 'later' }, rooms: 'space', games: [1, 'minecraft'], familyPlayers: ['a', 'b', 'c', 'd', 'e', 'f', 'g'], puzzles: 'on' },
+      {
+        quietHours: { enabled: 'no', start: '25:00', end: 'later' },
+        rooms: 'space',
+        games: [1, 'minecraft'],
+        familyPlayers: ['a', 'b', 'c', 'd', 'e', 'f', 'g'],
+        puzzles: 'on',
+      },
       d,
     );
     expect(fixed.quietHours).toEqual(d.quietHours);
@@ -51,7 +91,13 @@ describe('repairing saved settings', () => {
   });
 
   it('upgrading broken settings gives usable settings instead of crashing', () => {
-    const broken = { ...d, knownRooms: 7, rooms: null, quietHours: { enabled: true, start: '8pm', end: '07:00' }, settingsVersion: 'x' };
+    const broken = {
+      ...d,
+      knownRooms: 7,
+      rooms: null,
+      quietHours: { enabled: true, start: '8pm', end: '07:00' },
+      settingsVersion: 'x',
+    };
     const up = upgradeSettings(broken as unknown as Partial<Settings>, d);
     expect(up.settingsVersion).toBe(SETTINGS_VERSION);
     expect(up.quietHours.start).toBe('20:30');

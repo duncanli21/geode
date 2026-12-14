@@ -46,7 +46,6 @@ const CALM_DARK: Vars = {
   ...disks(['#2f6f6a', '#3f8a83', '#56a69d', '#7cc2b9', '#a9e1d9']),
 };
 
-
 // prettier-ignore
 export const PALETTES: Palette[] = [
   // Geode, the default: the brand colours from docs/brand.md. Stone and amethyst in light,
@@ -151,9 +150,21 @@ export function allPalettesCss(): string {
     const isDefault = p === DEFAULT_PALETTE_ENTRY;
     const named = `[data-palette='${p.id}']`;
     light.push(rule(isDefault ? [':root', `:root${named}`] : [`:root${named}`], p.light));
-    dark.push(rule(isDefault ? [":root[data-theme='dark']", `:root[data-theme='dark']${named}`] : [`:root[data-theme='dark']${named}`], p.dark));
+    dark.push(
+      rule(
+        isDefault
+          ? [":root[data-theme='dark']", `:root[data-theme='dark']${named}`]
+          : [`:root[data-theme='dark']${named}`],
+        p.dark,
+      ),
+    );
     deviceDark.push(
-      rule(isDefault ? [":root:not([data-theme='light'])", `:root:not([data-theme='light'])${named}`] : [`:root:not([data-theme='light'])${named}`], p.dark),
+      rule(
+        isDefault
+          ? [":root:not([data-theme='light'])", `:root:not([data-theme='light'])${named}`]
+          : [`:root:not([data-theme='light'])${named}`],
+        p.dark,
+      ),
     );
   }
   return [...light, ...dark, `@media (prefers-color-scheme: dark){${deviceDark.join('')}}`].join('\n');
