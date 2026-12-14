@@ -49,6 +49,10 @@ Before opening a pull request, run `pnpm check` and `pnpm e2e`. CI runs both.
 
 - Keep commits small, with a clear message about what changed and why.
 - Shared logic (sessions, puzzles, catalog rules) goes in `packages/shared` with unit tests.
+- A catalog field or enum value is described twice: in the JSON Schema in `catalog/schema/` (with a
+  description for people adding videos) and in `packages/shared/src/types.ts`. Change both, and add
+  the field or value to the tables in `packages/shared/src/catalog-schema.test.ts`. That test and the
+  type check fail if the two sides disagree.
 - Write any words kids see plainly and calmly, and give fixed lines an id in
   `apps/web/src/speech/lines.ts` so they can be read aloud.
 - New colour themes go in `apps/web/src/theme/palettes.ts` and must pass the accessibility tests in light
