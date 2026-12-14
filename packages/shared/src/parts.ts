@@ -12,7 +12,7 @@ export const PART_MIN_S = 180;
 /**
  * The longest part allowed: the shortest session a parent can choose (30 minutes, the first of
  * LIMITS.maxSessionMinutes), so every part always fits. Written out here rather than read from
- * LIMITS so this file doesn't need defaults.ts; a test checks the two agree.
+ * LIMITS so this file doesn't need settings.ts; a test checks the two agree.
  */
 export const PART_MAX_S = 30 * 60;
 

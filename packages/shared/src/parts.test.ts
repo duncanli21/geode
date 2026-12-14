@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { checkParts, PART_MAX_S, PART_MIN_S, partItemId, playItems, playRange, splitItemId } from './parts';
-import { LIMITS } from './defaults';
+import { LIMITS } from './settings';
 import { youtubeId } from './catalog';
 import type { VideoEntry } from './types';
 
