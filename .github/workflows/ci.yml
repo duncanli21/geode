@@ -21,6 +21,8 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - name: Validate catalog
         run: pnpm validate-catalog
+      - name: App icons and README banner match the mark and colours
+        run: pnpm check-icons
       - name: Lint and typecheck
         run: pnpm lint
       - name: Unit tests

@@ -8,6 +8,7 @@ import { mkdirSync, readFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
 import { chromium } from '@playwright/test';
+import { record } from './drawn-from.mjs';
 import { brand, mark } from './mark.mjs';
 
 const require = createRequire(import.meta.url);
@@ -45,3 +46,4 @@ for (const [name, t] of Object.entries(themes)) {
   console.log(`wrote docs/assets/readme-banner-${name}.png`);
 }
 await browser.close();
+record('banner'); // for pnpm check-icons

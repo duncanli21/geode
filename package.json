@@ -19,7 +19,8 @@
     "ai-review": "tsx packages/shared/scripts/ai-review.ts",
     "make-icons": "node apps/web/scripts/make-icons.mjs",
     "make-banner": "node apps/web/scripts/make-readme-banner.mjs",
-    "check": "pnpm validate-catalog && pnpm lint && pnpm test && pnpm build"
+    "check-icons": "node apps/web/scripts/check-icons.mjs",
+    "check": "pnpm validate-catalog && pnpm check-icons && pnpm lint && pnpm test && pnpm build"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.0",

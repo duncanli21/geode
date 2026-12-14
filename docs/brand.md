@@ -21,18 +21,27 @@ A cracked-open stone (a geode) with a crystal inside that is also a play button,
   same everywhere, including the GitHub phone app. It has only the wordmark and the tagline, large
   and centred, so both can be read on a phone.
 
-To redraw the icons or the banner, edit the script and run it from the repo root:
+The icons and the banner are drawn by these scripts and committed; never edit them by hand.
+Redraw them whenever you change the mark (`mark.json`), the brand colours (`colors.json`),
+`mark.mjs` or either script. Run from the repo root:
 
 ```
-pnpm make-icons
-pnpm make-banner
+pnpm make-icons    # the five app icons
+pnpm make-banner   # the README banner
 ```
+
+Each script also updates `apps/web/scripts/drawn-from.json`, a record of what the images were
+drawn from (hashes of the mark, the colours and the script) and of the images it wrote. Commit it
+with the images. `pnpm check-icons`, part of `pnpm check` and CI, compares that record with the
+files as they are now and fails, saying which command to run, if a source changed without the
+images being redrawn or an image was changed by hand. It needs no browser, because a screenshot
+taken by a different browser build or machine can differ by a few pixels.
 
 ## Colours
 
 These are written down once, in `apps/web/src/brand/colors.json`. The icon and banner scripts,
 the app's install settings (`apps/web/vite.config.ts`) and the logo's rim in the app all read
-that file, so change a colour there and run the two commands above.
+that file, so change a colour there and run the two commands above (`pnpm check` fails until you do).
 
 | Name | Hex | Use |
 |---|---|---|

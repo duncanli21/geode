@@ -4,6 +4,7 @@
 import { writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { chromium } from '@playwright/test';
+import { record } from './drawn-from.mjs';
 import { brand, mark, smallMark } from './mark.mjs';
 
 const out = (f) => fileURLToPath(new URL(`../public/${f}`, import.meta.url));
@@ -40,3 +41,4 @@ for (const [file, svg, size] of [
   console.log('wrote', file);
 }
 await browser.close();
+record('icons'); // for pnpm check-icons

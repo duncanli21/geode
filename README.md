@@ -72,7 +72,7 @@ pnpm dev                # app at http://localhost:5173, also reachable from a ta
 Other commands:
 
 ```sh
-pnpm check              # catalog check, lint and typecheck, unit tests and build
+pnpm check              # catalog check, icon check, lint and typecheck, unit tests and build
 pnpm validate-catalog   # check every catalog file
 YOUTUBE_API_KEY=... pnpm add-video <link> --room space     # add a video as pending
 YOUTUBE_API_KEY=... pnpm shortlist                         # find more videos from catalog channels, as pending
