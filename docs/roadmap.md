@@ -97,6 +97,9 @@ needed, big buttons under the player, and paused time not counting toward the se
 - Recorded voice lines, to replace the device's built-in speech. First decide who records them.
 
 ### Review pipeline
+- **Build the daily ingest and AI pre-screen** (Milestone 3). It isn't built yet. For now, videos
+  are added one at a time with `pnpm add-video` ([how](adding-a-video.md)). Its checks live in
+  `packages/shared/src/youtube-check.ts`, so the pipeline can reuse them.
 - Run the [transcript review](transcript-review.md) on every new video before approval, and keep
   refining its rubric. Next: a bigger second-look sample of the videos it keeps, and consistent
   calls on similar videos (such as the two tiger-cub videos).

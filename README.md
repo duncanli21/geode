@@ -93,7 +93,6 @@ The first time you run `pnpm e2e` you may need `pnpm --filter web exec playwrigh
 | `catalog/videos/` | One file per room that has videos, listing them, approved and pending |
 | `catalog/samples/` | Placeholder videos for the tests and offline previews; never shown on real tablets |
 | `catalog/schema/` | JSON Schemas for the files above |
-| `pipeline/` | Ingest and review scripts (Milestone 3, not built yet) |
 | `docs/` | Guides for contributors and the [decisions log](docs/decisions.md) |
 
 ## Deploying
