@@ -2,15 +2,10 @@ import Dexie, { type Table } from 'dexie';
 import {
   cleanPinLockout,
   STORED_KEYS,
-  type ActiveSession,
   type Bests,
   type DailyUsage,
   type PinLockout,
-  type ResumeMap,
-  type Settings,
   type StoredData,
-  type TowerLevel,
-  type WatchRecord,
 } from '@geode/shared';
 
 /** Everything lives in this browser's IndexedDB. Nothing is sent anywhere. */
@@ -59,8 +54,9 @@ export async function loadRaw(): Promise<Record<string, unknown>> {
 }
 
 /**
- * Saves the given keys all together, all or nothing. A key given as undefined (only the session
- * can be) is deleted.
+ * Saves the given keys all together, all or nothing, so closing the app mid-save can never
+ * leave a finished session uncounted (or counted twice), or history cleared without its saved
+ * positions. A key given as undefined (only the session can be) is deleted.
  */
 export async function saveData(changes: Partial<StoredData>) {
   const keys = Object.keys(changes) as (keyof StoredData)[];
@@ -78,26 +74,6 @@ export async function saveData(changes: Partial<StoredData>) {
   }
 }
 
-export const saveSettings = (s: Settings) => put('settings', s);
-export const saveUsage = (u: Usage) => put('usage', u);
-export const saveTower = (t: TowerLevel) => put('tower', t);
-export const saveBests = (b: Bests) => put('bests', b);
-/** What the kid watched, newest first. Saved on this device only. */
-export const saveHistory = (h: WatchRecord[]) => put('history', h);
-/** Where the kid stopped videos partway. Saved on this device only. */
-export const saveResume = (r: ResumeMap) => put('resume', r);
-
-/** A parent's "Clear history": forgets what was watched and where videos were stopped, together. */
-export async function clearWatchData() {
-  try {
-    await db.transaction('rw', db.kv, async () => {
-      await db.kv.put({ key: 'history', value: [] });
-      await db.kv.put({ key: 'resume', value: {} });
-    });
-  } catch {
-    // Storage unavailable; the app keeps working for this visit.
-  }
-}
 /**
  * Wrong PIN tries, kept in storage so leaving the PIN screen or reloading the app doesn't
  * reset the wait. See cleanPinLockout in @geode/shared.
@@ -111,27 +87,6 @@ export async function loadPinLockout(): Promise<PinLockout> {
   }
 }
 export const savePinLockout = (l: PinLockout) => put('pinLockout', l);
-
-export async function saveSession(s: ActiveSession | undefined) {
-  if (s) await put('session', s);
-  else await db.kv.delete('session').catch(() => undefined);
-}
-
-/**
- * Saves a session change and the daily count together, all or nothing, so closing the app
- * mid-save can never leave a finished session uncounted (or counted twice).
- */
-export async function saveSessionAndUsage(s: ActiveSession | undefined, u: Usage) {
-  try {
-    await db.transaction('rw', db.kv, async () => {
-      if (s) await db.kv.put({ key: 'session', value: s });
-      else await db.kv.delete('session');
-      await db.kv.put({ key: 'usage', value: u });
-    });
-  } catch {
-    // Storage unavailable; the app keeps working for this visit.
-  }
-}
 
 /** Ask the browser not to clear our data when space runs low (matters most on iPad). */
 export async function askToPersist() {

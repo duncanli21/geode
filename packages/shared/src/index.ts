@@ -12,3 +12,4 @@ export * from './history';
 export * from './parts';
 export * from './resume';
 export * from './stored';
+export * from './app-state';
