@@ -1,0 +1,17 @@
+# Store text files with LF line endings and check them out as LF everywhere,
+# whatever each contributor's own git settings say.
+* text=auto eol=lf
+
+# Binary files: never convert line endings and never try to diff as text.
+# PNG icons and banners are in the repo now; voice recordings (apps/web/public/voice/)
+# and web fonts may be added later. SVG stays text so changes show in diffs.
+*.png binary
+*.mp3 binary
+*.woff binary
+*.woff2 binary
+
+# The lockfile is written by pnpm, so GitHub collapses it in pull requests.
+# Its diff stays visible locally for anyone who wants to check dependency changes.
+pnpm-lock.yaml linguist-generated=true
+
+# catalog/ is hand-reviewed data and is deliberately not marked generated or vendored.
