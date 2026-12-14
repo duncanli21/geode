@@ -233,7 +233,7 @@
             "enum": [
               "2026-12-transcript"
             ],
-            "description": "2026-12-transcript: the transcript review of December 2026 (docs/review/2026-12-transcript-review.md). Claude Sonnet 5.5 read the full captions (or, where there were none, a speech-to-text transcript made on the owner's computer) and YouTube's storyboard frames, against the rubric in docs/transcript-review.md; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched the video. This replaces the sentence that used to be in its review_notes: \"Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it.\""
+            "description": "2026-12-transcript: the transcript review of December 2026 (docs/review/2026-12-transcript-review.md). Claude Sonnet 5.5 read the full captions (or, where there were none, a speech-to-text transcript made on the owner's computer) and YouTube's storyboard frames, against the rubric in docs/transcript-review.md; Claude Opus 5.5 checked every removal, every video marked unsure or for a person, and 8% of the rest. Nobody has watched the video. This replaces the sentence that used to be in its review_notes: \"Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it.\""
           }
         },
         "review_notes": {

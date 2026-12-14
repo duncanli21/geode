@@ -22,8 +22,8 @@ new video is approved. Watching them is still the next step, and
 | [Draw Along and Art](review/2026-12-draw-along.md) | 31 | Step-by-step drawing lessons from 7 channels, and art lessons from TED-Ed and Smithsonian. Claude checked each with the YouTube API, read its description and top comments, and listed its supplies. | The owner approved the 31 draw-alongs together, without watching. The 15 Art videos are waiting. |
 | [New rooms](review/2026-12-new-rooms.md) | 95 | 23 newly researched channels, checked against their real YouTube accounts. Their most-watched 4 to 20 minute videos that passed the automatic checks. Claude drafted titles, summaries and ratings from the title and the start of the description, and marked each ok or skip. | The owner approved the 95 marked ok together, without watching. The 19 skips stay pending. |
 
-Each video from the deep pull and the new-rooms batch keeps a `review_notes` line in the catalog saying it came from an
-AI first pass and hasn't been watched.
+In the catalog, each video that went through the December transcript review lists it in its
+`reviews` field, and its `review_notes` say what that review found. None has been watched.
 
 ## Taken out after a second look
 
