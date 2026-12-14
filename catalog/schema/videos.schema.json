@@ -224,6 +224,18 @@
           ],
           "description": "How hard it is to follow along, shown calmly before the video."
         },
+        "reviews": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "description": "Optional. The catalog-wide reviews this video went through, by id. A review is a check, not a decision: who decided is still decided_by. Recorded here once instead of as a sentence in every video's review_notes. Never sent to tablets. See docs/transcript-review.md.",
+          "items": {
+            "enum": [
+              "2026-12-transcript"
+            ],
+            "description": "2026-12-transcript: the transcript review of December 2026 (docs/review/2026-12-transcript-review.md). Claude Sonnet 5.5 read the full captions (or, where there were none, a speech-to-text transcript made on the owner's computer) and YouTube's storyboard frames, against the rubric in docs/transcript-review.md; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched the video. This replaces the sentence that used to be in its review_notes: \"Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it.\""
+          }
+        },
         "review_notes": {
           "type": "string",
           "description": "Notes for reviewers. Never sent to tablets. An approved video's notes can't say TODO."

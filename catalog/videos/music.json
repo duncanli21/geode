@@ -25,7 +25,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate animated explainer suitable for ages 10 and up."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate animated explainer suitable for ages 10 and up."
     },
     {
       "id": "yt:ZN41d7Txcq0",
@@ -50,7 +53,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear intro to reading sheet music suitable for 10 to 14."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, clear intro to reading sheet music suitable for 10 to 14."
     },
     {
       "id": "yt:zOtQQRf0Fzc",
@@ -84,7 +90,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good calm explainer on violins; cut the two Cometeer coffee ad reads."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good calm explainer on violins; cut the two Cometeer coffee ad reads."
     },
     {
       "id": "yt:wM7XerPy2kY",
@@ -109,7 +118,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Wholesome live space-to-Earth music event with a song and kid questions; fine for ages 10 to 14."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Wholesome live space-to-Earth music event with a song and kid questions; fine for ages 10 to 14."
     }
   ]
 }

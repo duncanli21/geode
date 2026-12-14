@@ -115,7 +115,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate close-up look at caterpillar growth and metamorphosis."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate close-up look at caterpillar growth and metamorphosis."
     },
     {
       "id": "yt:sAKkjD3nEv0",
@@ -144,7 +147,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good bee explainer, but the last 17 seconds are a Patreon plug that should be trimmed."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good bee explainer, but the last 17 seconds are a Patreon plug that should be trimmed."
     },
     {
       "id": "yt:uKP3lc9SOaA",
@@ -167,7 +173,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Repeated innuendo ('abdomen of steel'/'abs of steel' echoing 'balls of steel', 'enthusiastic party poppers', 'ahem, body count') matches the owner's bar exactly, plus a ~60 s Opera ad, so remove is right. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Repeated innuendo ('abdomen of steel'/'abs of steel' echoing 'balls of steel', 'enthusiastic party poppers', 'ahem, body count') matches the owner's bar exactly, plus a ~60 s Opera ad, so remove is right."
     },
     {
       "id": "yt:3n1DC_Q-2Ng",
@@ -196,7 +205,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, educational dragon-biology video; cut the final channel promo and note one brief mild 'butt' mention."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, educational dragon-biology video; cut the final channel promo and note one brief mild 'butt' mention."
     },
     {
       "id": "yt:o7d6cZsLo6c",
@@ -225,7 +237,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A good explainer, but it ends with a roughly 85-second mobile game ad that should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A good explainer, but it ends with a roughly 85-second mobile game ad that should be cut."
     },
     {
       "id": "yt:E5J_ARKyftA",
@@ -271,7 +286,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, gentle look at warthogs and mongooses helping each other."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, gentle look at warthogs and mongooses helping each other."
     },
     {
       "id": "yt:lkGnnc8Ezlk",
@@ -338,7 +356,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Pervasive poop and fart jokes plus jokes about relatives running off with women clearly break the crude-humour bar. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Pervasive poop and fart jokes plus jokes about relatives running off with women clearly break the crude-humour bar."
     },
     {
       "id": "yt:w2zH2pOWZaE",
@@ -397,7 +418,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Fine content for 10 and up, but it has a Nebula/Curiosity Stream ad at the end and a brief subscribe ask to cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Fine content for 10 and up, but it has a Nebula/Curiosity Stream ad at the end and a brief subscribe ask to cut."
     },
     {
       "id": "yt:ImYu9dJM4kQ",
@@ -430,7 +454,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Mostly fine animal facts in gamer jargon, but it has two Skillshare reads and brief attack footage a person should look at."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Mostly fine animal facts in gamer jargon, but it has two Skillshare reads and brief attack footage a person should look at."
     },
     {
       "id": "yt:uiHlmppdbbg",
@@ -463,7 +490,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good animal-science video in a game framing; only the sponsor read needs cutting."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good animal-science video in a game framing; only the sponsor read needs cutting."
     },
     {
       "id": "yt:v3qqO8yQswg",
@@ -487,7 +517,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm tour of an underwater research habitat, suitable for 10 and up."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm tour of an underwater research habitat, suitable for 10 and up."
     },
     {
       "id": "yt:vrkkQO9zVfA",
@@ -511,7 +544,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm-ish, informative shark dive that busts myths, with only a brief historical mention of attacks and no gore."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm-ish, informative shark dive that busts myths, with only a brief historical mention of attacks and no gore."
     },
     {
       "id": "yt:8eTtciy0fok",
@@ -535,7 +571,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, factual look at sea snakes; the diver handles one briefly but no gore or distress is shown."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, factual look at sea snakes; the diver handles one briefly but no gore or distress is shown."
     },
     {
       "id": "yt:LUFKzP8ql_A",
@@ -560,7 +599,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, informative look at how a dead whale feeds a deep-sea ecosystem for decades, with no gory footage."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, informative look at how a dead whale feeds a deep-sea ecosystem for decades, with no gory footage."
     },
     {
       "id": "yt:_UbDeqPdUek",
@@ -585,7 +627,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, friendly meeting of tiger cubs and an adult with no harm shown."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, friendly meeting of tiger cubs and an adult with no harm shown."
     },
     {
       "id": "yt:SR6X-j55eEA",
@@ -608,7 +653,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: A newborn tiger cub that is not breathing for about two minutes is played as suspense, with anxious keepers and the sac shown on camera; this matches the young-animal-in-distress rule, so remove. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: A newborn tiger cub that is not breathing for about two minutes is played as suspense, with anxious keepers and the sac shown on camera; this matches the young-animal-in-distress rule, so remove."
     },
     {
       "id": "yt:XNTMfax5Q5w",
@@ -697,7 +745,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Voiced first-person cub story with little real teaching and a cub falling into a hippo pool crying 'Somebody help me. Please.' (4:00) matches the owner's young-animal-in-distress and too-young bars. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Voiced first-person cub story with little real teaching and a cub falling into a hippo pool crying 'Somebody help me. Please.' (4:00) matches the owner's young-animal-in-distress and too-young bars."
     },
     {
       "id": "yt:mdCa20EKTcY",
@@ -722,7 +773,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Clear, factual whale overview with a conservation note; nothing objectionable."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Clear, factual whale overview with a conservation note; nothing objectionable."
     },
     {
       "id": "yt:Kren4c_a3gc",
@@ -747,7 +801,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A friendly, accurate gorilla fact video with brief mentions of fighting and hunting and no gore."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A friendly, accurate gorilla fact video with brief mentions of fighting and hunting and no gore."
     },
     {
       "id": "yt:QGlAtxe3GAA",
@@ -772,7 +829,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A gentle, accurate penguin facts video with only one very brief mild poo mention and calm handling of predators and climate change."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A gentle, accurate penguin facts video with only one very brief mild poo mention and calm handling of predators and climate change."
     },
     {
       "id": "yt:kfSXaQbM65U",
@@ -819,7 +879,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm BBC nature clip; one brief line about danger to a shell-less crab, no gore."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm BBC nature clip; one brief line about danger to a shell-less crab, no gore."
     },
     {
       "id": "yt:lwLnObYwfCA",
@@ -844,7 +907,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A gentle BBC Earth clip of a young leopard figuring out how to catch a catfish, with no gore."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A gentle BBC Earth clip of a young leopard figuring out how to catch a catfish, with no gore."
     },
     {
       "id": "yt:1-q_8TKNG9w",
@@ -869,7 +935,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm predator-prey nature clip with no gore and a teamwork ending, fine for 10 and up."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm predator-prey nature clip with no gore and a teamwork ending, fine for 10 and up."
     },
     {
       "id": "yt:f1dnocPQXDQ",
@@ -894,7 +963,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm BBC Earth clip showing hermit crabs queuing to trade shells; nothing upsetting."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm BBC Earth clip showing hermit crabs queuing to trade shells; nothing upsetting."
     },
     {
       "id": "yt:abRPaXgJGQg",
@@ -919,7 +991,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, playful look at octopus problem-solving with only a calm predation scene."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, playful look at octopus problem-solving with only a calm predation scene."
     },
     {
       "id": "yt:d_FEaFgJyfA",
@@ -944,7 +1019,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, short, accurate look at why owls fly quietly."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, short, accurate look at why owls fly quietly."
     },
     {
       "id": "yt:eAPqQFWEoKg",
@@ -969,7 +1047,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm nature clip about how beavers prepare for winter, with nothing upsetting."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm nature clip about how beavers prepare for winter, with nothing upsetting."
     },
     {
       "id": "yt:q3uXXh1sHcI",
@@ -994,7 +1075,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, gentle penguin chick story with no peril or gore shown."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, gentle penguin chick story with no peril or gore shown."
     },
     {
       "id": "yt:CAQuoH_fOWM",
@@ -1019,7 +1103,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, short nature clip about mudskippers living on mudflats, with nothing worrying in it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, short nature clip about mudskippers living on mudflats, with nothing worrying in it."
     },
     {
       "id": "yt:fcRRJHVtGPw",
@@ -1049,7 +1136,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, gentle look at hand-raising tiger cubs; only the closing self-promotion segment should be trimmed."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, gentle look at hand-raising tiger cubs; only the closing self-promotion segment should be trimmed."
     },
     {
       "id": "yt:RPekEt1Kjg8",
@@ -1074,7 +1164,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm clip of keepers helping tiger cubs swim for the first time, with a few facts about how tigers swim."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm clip of keepers helping tiger cubs swim for the first time, with a few facts about how tigers swim."
     },
     {
       "id": "yt:IpT1u2lFkXs",
@@ -1099,7 +1192,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, factual look at elephant seals and their size with nothing unsuitable for 10 to 14."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, factual look at elephant seals and their size with nothing unsuitable for 10 to 14."
     },
     {
       "id": "yt:W3sxJNt8CYw",
@@ -1124,7 +1220,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm nature clip about beetle chemical defences with no gore."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm nature clip about beetle chemical defences with no gore."
     },
     {
       "id": "yt:TSSPDwAQLXs",
@@ -1147,7 +1246,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Frames 05-06 show repeated close-ups of bloody torn salmon in bears' mouths, matching the gruesome nature bar. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Frames 05-06 show repeated close-ups of bloody torn salmon in bears' mouths, matching the gruesome nature bar."
     },
     {
       "id": "yt:IvkfpgjBt5k",
@@ -1170,7 +1272,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Whole clip is penguin chicks stalked and one grabbed by a giant petrel (0:46), a young animal in danger shown as drama per the owner bar. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Whole clip is penguin chicks stalked and one grabbed by a giant petrel (0:46), a young animal in danger shown as drama per the owner bar."
     },
     {
       "id": "yt:DOuRH-8OoXo",
@@ -1195,7 +1300,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm wildlife footage of tiger cubs growing up; the squabbling is mild and no hunt or injury is shown."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm wildlife footage of tiger cubs growing up; the squabbling is mild and no hunt or injury is shown."
     },
     {
       "id": "yt:dNpkGQLNgYQ",
@@ -1220,7 +1328,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm short nature clip; the carcass scene is brief with no gore shown."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm short nature clip; the carcass scene is brief with no gore shown."
     },
     {
       "id": "yt:P_hBp1sEwfs",
@@ -1245,7 +1356,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm nature clip of a snail predator and hermit crabs swapping shells, with no gore."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm nature clip of a snail predator and hermit crabs swapping shells, with no gore."
     },
     {
       "id": "yt:S9atRW1DgbQ",
@@ -1270,7 +1384,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate desert-survival clip with nothing to worry about."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate desert-survival clip with nothing to worry about."
     },
     {
       "id": "yt:Q8iDcLTD9wQ",
@@ -1300,7 +1417,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, well-filmed whale feeding clip; only the closing BBC Earth promo should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, well-filmed whale feeding clip; only the closing BBC Earth promo should be cut."
     },
     {
       "id": "yt:AZ2ZPmEfjvU",
@@ -1325,7 +1445,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Gentle, accurate puppy and dog-senses clip; title should be broadened."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Gentle, accurate puppy and dog-senses clip; title should be broadened."
     },
     {
       "id": "yt:1XkPeN3AWIE",
@@ -1350,7 +1473,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm nature clip of a bird's courtship display with no gore or crude jokes."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm nature clip of a bird's courtship display with no gore or crude jokes."
     },
     {
       "id": "yt:kXmqwRj0o4E",
@@ -1375,7 +1501,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Gentle footage of a mother tiger retrieving her cubs; danger is only mentioned, never shown."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Gentle footage of a mother tiger retrieving her cubs; danger is only mentioned, never shown."
     },
     {
       "id": "yt:iyNA62FrKCE",
@@ -1400,7 +1529,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, informative BBC beaver documentary with no content concerns."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, informative BBC beaver documentary with no content concerns."
     },
     {
       "id": "yt:N8JD_P2J24g",
@@ -1430,7 +1562,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, gentle look at polar bear cubs leaving their den; only the final channel promo card should be trimmed."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, gentle look at polar bear cubs leaving their den; only the final channel promo card should be trimmed."
     },
     {
       "id": "yt:tEYCjJqr21A",
@@ -1455,7 +1590,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, short animal-behaviour clip with no peril or gore."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, short animal-behaviour clip with no peril or gore."
     },
     {
       "id": "yt:ynrp7W2trzs",
@@ -1480,7 +1618,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, short nature clip about hippo behaviour with nothing unsuitable."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, short nature clip about hippo behaviour with nothing unsuitable."
     },
     {
       "id": "yt:WLhaPQvCExs",
@@ -1505,7 +1646,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A gentle, playful look at dolphin curiosity with nothing concerning."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A gentle, playful look at dolphin curiosity with nothing concerning."
     },
     {
       "id": "yt:oaJIkGhAf7U",
@@ -1530,7 +1674,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, well-made look at deep-sea life with nothing graphic; the horror flag was only dark footage and toothy fish."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, well-made look at deep-sea life with nothing graphic; the horror flag was only dark footage and toothy fish."
     },
     {
       "id": "yt:0e4qRdlfJcs",
@@ -1555,7 +1702,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm BBC nature piece on crab moulting with a brief, non-graphic stingray hunt."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm BBC nature piece on crab moulting with a brief, non-graphic stingray hunt."
     },
     {
       "id": "yt:o767PuYbEXg",
@@ -1580,7 +1730,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm whale courtship footage with plain-biology narration and no graphic content."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm whale courtship footage with plain-biology narration and no graphic content."
     },
     {
       "id": "yt:EUN9gTfofsM",
@@ -1605,7 +1758,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, factual look at snake strike speed using a fake leg, with no injury shown."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, factual look at snake strike speed using a fake leg, with no injury shown."
     },
     {
       "id": "yt:jTpg0pODGk8",
@@ -1630,7 +1786,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, short look at dolphins using the shallows to hunt, with no gore."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, short look at dolphins using the shallows to hunt, with no gore."
     },
     {
       "id": "yt:ODyB9i6bGwQ",
@@ -1655,7 +1814,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, friendly visit with mountain gorillas that ends on conservation; one brief mild mating line."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, friendly visit with mountain gorillas that ends on conservation; one brief mild mating line."
     },
     {
       "id": "yt:qeUM1WDoOGY",
@@ -1680,7 +1842,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, clear look at why cats meow at people."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, clear look at why cats meow at people."
     },
     {
       "id": "yt:O4U82acBdC8",
@@ -1705,7 +1870,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A gentle clip of tiger cubs at home and a conservation fundraiser; harmless but light on learning."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A gentle clip of tiger cubs at home and a conservation fundraiser; harmless but light on learning."
     },
     {
       "id": "yt:EQ_4dicv7aQ",
@@ -1730,7 +1898,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, playful footage of tiger cubs with a little teeth and diet information."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, playful footage of tiger cubs with a little teeth and diet information."
     },
     {
       "id": "yt:mdqBbvYX3MU",
@@ -1755,7 +1926,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm BBC clip with a clear point about whiskers; the hunting shown is pet cats playing with a toy."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm BBC clip with a clear point about whiskers; the hunting shown is pet cats playing with a toy."
     },
     {
       "id": "yt:mnZ9wF-Bv1w",
@@ -1780,7 +1954,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A gentle BBC clip about octopus intelligence and play with nothing upsetting."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A gentle BBC clip about octopus intelligence and play with nothing upsetting."
     },
     {
       "id": "yt:s9KvEg102Tc",
@@ -1805,7 +1982,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm BBC Earth clips about animal partnerships with no gore or distress."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm BBC Earth clips about animal partnerships with no gore or distress."
     },
     {
       "id": "yt:fZn2Y9E6TtI",
@@ -1830,7 +2010,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A short nature clip of monkeys taking fruit from squirrels, but the narration is too sparse to confirm how rough it gets."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A short nature clip of monkeys taking fruit from squirrels, but the narration is too sparse to confirm how rough it gets."
     },
     {
       "id": "yt:ubNm5M2-LAc",
@@ -1853,7 +2036,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Sheets 06 and 08 show a long close-up of a live earthworm being engulfed and swallowed, framed as 'revolting table manners': the owner's 'animals eaten alive' close-up rule, not calm hunting. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Sheets 06 and 08 show a long close-up of a live earthworm being engulfed and swallowed, framed as 'revolting table manners': the owner's 'animals eaten alive' close-up rule, not calm hunting."
     },
     {
       "id": "yt:GjPIvvxIQME",
@@ -1878,7 +2064,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A gentle, calm nature clip about how pikas store food for winter."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A gentle, calm nature clip about how pikas store food for winter."
     },
     {
       "id": "yt:cbSu2PXOTOc",
@@ -1903,7 +2092,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear animal-intelligence experiment with nothing unsuitable."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, clear animal-intelligence experiment with nothing unsuitable."
     },
     {
       "id": "yt:iTmHtxJpEWE",
@@ -1928,7 +2120,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm nature clip about courtship display with no gore or innuendo."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm nature clip about courtship display with no gore or innuendo."
     },
     {
       "id": "yt:_H9TyXiXM2k",
@@ -1953,7 +2148,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A gentle nature clip about bowerbird courtship told as plain biology with a light tone."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A gentle nature clip about bowerbird courtship told as plain biology with a light tone."
     },
     {
       "id": "yt:ZMuMIcQx9Qc",
@@ -1978,7 +2176,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A gentle BBC Earth clip of wolf pups seen up close, with no danger or distress."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A gentle BBC Earth clip of wolf pups seen up close, with no danger or distress."
     },
     {
       "id": "yt:0T5aGLybXEs",
@@ -2003,7 +2204,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm dolphin clip with a gentle note about puffer toxin; no gore or distress seen."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm dolphin clip with a gentle note about puffer toxin; no gore or distress seen."
     },
     {
       "id": "yt:R-0oo5lmvyk",
@@ -2028,7 +2232,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm nature film about bears fishing; the cubs retreat up a tree from a larger bear with no violence shown."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm nature film about bears fishing; the cubs retreat up a tree from a larger bear with no violence shown."
     },
     {
       "id": "yt:M41UO47DnuQ",
@@ -2053,7 +2260,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A short, calm wildlife clip about leopards learning to catch fish, with nothing graphic."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A short, calm wildlife clip about leopards learning to catch fish, with nothing graphic."
     },
     {
       "id": "yt:SdpGAdB_zpc",
@@ -2078,7 +2288,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calmly narrated ant colony footage with no gore or lingering suffering."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calmly narrated ant colony footage with no gore or lingering suffering."
     },
     {
       "id": "yt:ZiPoqQn63L0",
@@ -2103,7 +2316,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, gentle nature clip about flying squirrels learning to glide."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, gentle nature clip about flying squirrels learning to glide."
     },
     {
       "id": "yt:_9EzJtx4cyw",
@@ -2128,7 +2344,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Young eggs and tadpoles under attack from wasps, played as a peril drama, matches the owner's bar on young animals in danger."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Young eggs and tadpoles under attack from wasps, played as a peril drama, matches the owner's bar on young animals in danger."
     },
     {
       "id": "yt:EWr8fzUz-Yw",
@@ -2153,7 +2372,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, suitable nature clip; only the stimulation rating should change from lively to calm."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, suitable nature clip; only the stimulation rating should change from lively to calm."
     },
     {
       "id": "yt:A1WBilMrDIU",
@@ -2178,7 +2400,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, factual look at a sunfish and its cleaner fish with nothing unsuitable."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, factual look at a sunfish and its cleaner fish with nothing unsuitable."
     },
     {
       "id": "yt:AtXDcw34lqI",
@@ -2203,7 +2428,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm nature footage with no gore seen, but the transcript is thin and the robber crab predation segment cannot be fully judged."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm nature footage with no gore seen, but the transcript is thin and the robber crab predation segment cannot be fully judged."
     },
     {
       "id": "yt:Nw2I6G7STGI",
@@ -2228,7 +2456,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A short, calm nature clip of a lizard defending her eggs; the flagged peril is brief and not graphic."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A short, calm nature clip of a lizard defending her eggs; the flagged peril is brief and not graphic."
     },
     {
       "id": "yt:2IPCymrG9hA",
@@ -2253,7 +2484,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm look at macaque social behaviour; one brief, gentle moment with a small dead animal."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm look at macaque social behaviour; one brief, gentle moment with a small dead animal."
     },
     {
       "id": "yt:0FiVTpGLtXc",
@@ -2278,7 +2512,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm clip on cat body language with nothing inappropriate, though the ending is a bit loose."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm clip on cat body language with nothing inappropriate, though the ending is a bit loose."
     },
     {
       "id": "yt:MfstYSUscBc",
@@ -2303,7 +2540,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm BBC Earth clip on emperor penguin parenting with no graphic content."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm BBC Earth clip on emperor penguin parenting with no graphic content."
     },
     {
       "id": "yt:ahHhF9a-swA",
@@ -2328,7 +2568,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A short, calm nature clip of a tiny frog stalking termites while staying clear of a snake and scorpion; no attack or injury is shown."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A short, calm nature clip of a tiny frog stalking termites while staying clear of a snake and scorpion; no attack or injury is shown."
     },
     {
       "id": "yt:rn6R4ncd2OU",
@@ -2353,7 +2596,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm BBC Earth story about clownfish teamwork; nothing inappropriate."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm BBC Earth story about clownfish teamwork; nothing inappropriate."
     },
     {
       "id": "yt:pMjnntkSByg",
@@ -2378,7 +2624,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm reef documentary clip about a fish that keeps urchins and starfish in check."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm reef documentary clip about a fish that keeps urchins and starfish in check."
     },
     {
       "id": "yt:fFWTXU2jE14",
@@ -2403,7 +2652,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm monkey tool-use clip; the catalog title is wrong (palm nuts, not pine nuts)."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm monkey tool-use clip; the catalog title is wrong (palm nuts, not pine nuts)."
     },
     {
       "id": "yt:5Aficf_A6aY",
@@ -2428,7 +2680,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Courtship told as a 'first date' with a choosy female matches the owner's dating bar, and the second half is about mating, not winter survival."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Courtship told as a 'first date' with a choosy female matches the owner's dating bar, and the second half is about mating, not winter survival."
     },
     {
       "id": "yt:l9GMrP-2-Wc",
@@ -2453,7 +2708,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm winter nature clip showing how bison and a fox reach food under deep snow."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm winter nature clip showing how bison and a fox reach food under deep snow."
     },
     {
       "id": "yt:mb1bbIyF9OU",
@@ -2478,7 +2736,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm conservation story about cassowaries, the seeds they spread and the threat from feral pigs."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm conservation story about cassowaries, the seeds they spread and the threat from feral pigs."
     },
     {
       "id": "yt:PctZo-Y19Fw",
@@ -2503,7 +2764,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, gentle clip of a talking budgie with a little real science about parrot mimicry."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, gentle clip of a talking budgie with a little real science about parrot mimicry."
     },
     {
       "id": "yt:-kjcorlHzPM",
@@ -2528,7 +2792,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, gentle animal behaviour clip; metadata should mention the soap-using section."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, gentle animal behaviour clip; metadata should mention the soap-using section."
     },
     {
       "id": "yt:2OitEHoPpTE",
@@ -2553,7 +2820,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm BBC nature footage of pangolins and aardvarks finding termites, with a gentle note about drought."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm BBC nature footage of pangolins and aardvarks finding termites, with a gentle note about drought."
     },
     {
       "id": "yt:Q2ua2luJW00",
@@ -2578,7 +2848,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Gentle, calm wildlife clip with no violence or distress."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Gentle, calm wildlife clip with no violence or distress."
     },
     {
       "id": "yt:bjRpNYq8Ts0",
@@ -2601,7 +2874,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: A duckling swept away in rapids while its parents search frantically (14:00-17:00, confirmed in the sheets) is the owner's own young-animal-in-danger example, so remove. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: A duckling swept away in rapids while its parents search frantically (14:00-17:00, confirmed in the sheets) is the owner's own young-animal-in-danger example, so remove."
     },
     {
       "id": "yt:oXIZS7Cna9Q",
@@ -2626,7 +2902,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, warm look at keepers hand-raising tiger cubs with no gore or drama."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, warm look at keepers hand-raising tiger cubs with no gore or drama."
     },
     {
       "id": "yt:R2LYMInJdE8",
@@ -2651,7 +2930,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A gentle, calm look at how a hen and her chicks communicate around hatching, with nothing unsuitable."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A gentle, calm look at how a hen and her chicks communicate around hatching, with nothing unsuitable."
     },
     {
       "id": "yt:Cp1sSt_G4uo",
@@ -2674,7 +2956,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: CBeebies-style cub-voice story ('best mama in the whole wide world', 'Are we there yet?') with almost no facts is made for preschoolers; the frames show no peril. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: CBeebies-style cub-voice story ('best mama in the whole wide world', 'Are we there yet?') with almost no facts is made for preschoolers; the frames show no peril."
     },
     {
       "id": "yt:eklKUHyI9gI",
@@ -2697,7 +2982,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Long BBC compilation with extended young-animal-in-peril drama (lost chicks, 'desperation can turn to violence' kidnapping at 4:30, 'it will perish' at 5:30, abandoned eggs and 'will he be too late?' at 10:00-12:00); the frames show lone chicks in snow, so this matches the owner's cub-in-danger rule. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Long BBC compilation with extended young-animal-in-peril drama (lost chicks, 'desperation can turn to violence' kidnapping at 4:30, 'it will perish' at 5:30, abandoned eggs and 'will he be too late?' at 10:00-12:00); the frames show lone chicks in snow, so this matches the owner's cub-in-danger rule."
     },
     {
       "id": "yt:bIPd3AV6LRg",
@@ -2720,7 +3008,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Gentle but made for preschoolers: a toddler-voiced cub counts his family 'to practice my numbers', giggles at tickles and asks for piggybacks, with almost no lion facts; frames are calm. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Gentle but made for preschoolers: a toddler-voiced cub counts his family 'to practice my numbers', giggles at tickles and asks for piggybacks, with almost no lion facts; frames are calm."
     },
     {
       "id": "yt:rigg7De5378",
@@ -2743,7 +3034,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: A calf in a crocodile attack plus joking narration over a death roll that rips off flesh matches the owner bar on young animals in danger and animals eaten, so this should be removed, not kept. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: A calf in a crocodile attack plus joking narration over a death roll that rips off flesh matches the owner bar on young animals in danger and animals eaten, so this should be removed, not kept."
     },
     {
       "id": "yt:wpuFEMUscAk",
@@ -2768,7 +3062,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A short, calm nature clip of dolphins handling a pufferfish, with no gore and one brief mention of a narcotic effect."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A short, calm nature clip of dolphins handling a pufferfish, with no gore and one brief mention of a narcotic effect."
     },
     {
       "id": "yt:v5Tm0zOpNfw",
@@ -2791,7 +3088,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: 'All this from their butts' (0:30) plus mating-as-dating innuendo 'If it's a thumbs up, he just got lucky' (4:00) match the owner's crude-humour and romance-joke bar; frames show only brief, gore-free predator shots. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: 'All this from their butts' (0:30) plus mating-as-dating innuendo 'If it's a thumbs up, he just got lucky' (4:00) match the owner's crude-humour and romance-joke bar; frames show only brief, gore-free predator shots."
     },
     {
       "id": "yt:MWY6Dy3eoho",
@@ -2816,7 +3116,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm gorilla-family story, but it includes a line about the silverback flaunting his right to mate, which a person should judge against the owner's bar."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm gorilla-family story, but it includes a line about the silverback flaunting his right to mate, which a person should judge against the owner's bar."
     },
     {
       "id": "yt:FvGssqDe3JQ",
@@ -2841,7 +3144,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A gentle, calm story of a lion cub wandering near buffalo and returning safely to his mother, with no violence or distress."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A gentle, calm story of a lion cub wandering near buffalo and returning safely to his mother, with no violence or distress."
     },
     {
       "id": "yt:AnnrfbYAwBE",
@@ -2864,7 +3170,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Cub stuck and crying for its mother as the plot matches the young-animal-in-distress rule, plus young-child story tone. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Cub stuck and crying for its mother as the plot matches the young-animal-in-distress rule, plus young-child story tone."
     },
     {
       "id": "yt:c7HnDjy5ZPc",
@@ -2887,7 +3196,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: BBC Earth Kids cub-voiced pretend play ('Peek-a-boo!', 'wheelie plant', 'Na, na, na') is made for preschoolers and teaches almost nothing; the sheets show only playful chasing. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: BBC Earth Kids cub-voiced pretend play ('Peek-a-boo!', 'wheelie plant', 'Na, na, na') is made for preschoolers and teaches almost nothing; the sheets show only playful chasing."
     },
     {
       "id": "yt:eA_YLpYiPhY",
@@ -2912,7 +3224,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A gentle behind-the-scenes look at curious wildlife meeting a film crew."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A gentle behind-the-scenes look at curious wildlife meeting a film crew."
     },
     {
       "id": "yt:03fZNzSBG-4",
@@ -2937,7 +3252,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, short documentary clip of a tiger birth; the newborn's brief breathing trouble resolves quickly and nothing graphic is shown."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, short documentary clip of a tiger birth; the newborn's brief breathing trouble resolves quickly and nothing graphic is shown."
     },
     {
       "id": "yt:Zgc5MuKO1ys",
@@ -2960,7 +3278,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Voiced-cub hide-and-seek story with counting is preschool style per owner bar. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Voiced-cub hide-and-seek story with counting is preschool style per owner bar."
     },
     {
       "id": "yt:dk6HlrK1Vgg",
@@ -2985,7 +3306,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm look at tiger cubs learning to swim with trained keepers, with no gore or distress."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm look at tiger cubs learning to swim with trained keepers, with no gore or distress."
     },
     {
       "id": "yt:-SInGoFL_yc",
@@ -3008,7 +3332,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: BBC Earth Kids storybook narrated by a cub with baby words ('willyphant', 'I love you, Mama') is preschool-style and fits the owner's bar for removal; Sonnet's call and frame read (no peril or gore) are right. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: BBC Earth Kids storybook narrated by a cub with baby words ('willyphant', 'I love you, Mama') is preschool-style and fits the owner's bar for removal; Sonnet's call and frame read (no peril or gore) are right."
     },
     {
       "id": "yt:GoX6K0L-9ug",
@@ -3033,7 +3360,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm BBC Earth Kids clip of tiger cubs trying meat, with no gore, swearing or distress."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm BBC Earth Kids clip of tiger cubs trying meat, with no gore, swearing or distress."
     },
     {
       "id": "yt:h_QGIgkARfQ",
@@ -3058,7 +3388,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm look at moving giraffes by truck and ferry, with nothing unsuitable."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm look at moving giraffes by truck and ferry, with nothing unsuitable."
     },
     {
       "id": "yt:X4_22NN9sX8",
@@ -3083,7 +3416,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A friendly, accurate comparison of Minecraft animals with real ones with nothing unsuitable."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A friendly, accurate comparison of Minecraft animals with real ones with nothing unsuitable."
     },
     {
       "id": "yt:Zwi0N_VmXBs",
@@ -3108,7 +3444,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, gentle look at tiger cubs and conservation with nothing unsuitable."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, gentle look at tiger cubs and conservation with nothing unsuitable."
     },
     {
       "id": "yt:pmPxaAnXmH4",
@@ -3131,7 +3470,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: BBC Earth Kids episode with baby-voiced cubs ('Yippee! Today we're learning to climb', 'Mama, watch me') and almost no real information is pitched well below 10 to 14, so remove is right. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: BBC Earth Kids episode with baby-voiced cubs ('Yippee! Today we're learning to climb', 'Mama, watch me') and almost no real information is pitched well below 10 to 14, so remove is right."
     },
     {
       "id": "yt:aEjWSgEhzGw",
@@ -3156,7 +3498,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm nature clip with only brief mention of fight marks."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm nature clip with only brief mention of fight marks."
     },
     {
       "id": "yt:jgTiiRBLcAo",
@@ -3179,7 +3524,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: The vivid 'gaping hole in its ribcage... gurgling and wheezing' wound, with the wolf shown, plus a muskox 'slowly brought down' over many hours, match the owner's wound and drawn-out-suffering bar, even though the hunt footage is distant and bloodless. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: The vivid 'gaping hole in its ribcage... gurgling and wheezing' wound, with the wolf shown, plus a muskox 'slowly brought down' over many hours, match the owner's wound and drawn-out-suffering bar, even though the hunt footage is distant and bloodless."
     },
     {
       "id": "yt:ER59mBAkltU",
@@ -3202,7 +3550,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Context-free fragment of a cub-care show mostly about paw-print fundraising; weak substance justifies removal. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Context-free fragment of a cub-care show mostly about paw-print fundraising; weak substance justifies removal."
     },
     {
       "id": "yt:QIGHh9uzhMA",
@@ -3227,7 +3578,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate short explainer on mudskipper adaptations with nothing objectionable."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, accurate short explainer on mudskipper adaptations with nothing objectionable."
     },
     {
       "id": "yt:wpespV-8g8I",
@@ -3252,7 +3606,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, friendly BBC wildlife clip with no content concerns for ages 10 to 14."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, friendly BBC wildlife clip with no content concerns for ages 10 to 14."
     },
     {
       "id": "yt:WIIudCXS_aI",
@@ -3277,7 +3634,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Harmless animal facts, but the narration is chirpy and the pace lively, so stimulation should be 'lively'."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Harmless animal facts, but the narration is chirpy and the pace lively, so stimulation should be 'lively'."
     },
     {
       "id": "yt:RF1jPKQ3hFk",
@@ -3302,7 +3662,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm BBC tiger overview with brief mention of man-eating and poaching, nothing graphic."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm BBC tiger overview with brief mention of man-eating and poaching, nothing graphic."
     },
     {
       "id": "yt:sfo4NO5aqHQ",
@@ -3327,7 +3690,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, harmless puppy footage with a little breed information."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, harmless puppy footage with a little breed information."
     },
     {
       "id": "yt:p4NFktDA0Jo",
@@ -3352,7 +3718,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Gentle, informative farm animal segments with no gore, swearing or distress."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Gentle, informative farm animal segments with no gore, swearing or distress."
     },
     {
       "id": "yt:7P0NdHXEXKo",
@@ -3377,7 +3746,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm BBC Earth Kids clip about polar bear adaptations with only a brief, non-graphic mention of eating seal."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm BBC Earth Kids clip about polar bear adaptations with only a brief, non-graphic mention of eating seal."
     },
     {
       "id": "yt:PtsN61OR2pA",
@@ -3402,7 +3774,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate BBC Earth Kids explainer on animal vision with a simple hands-on activity."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate BBC Earth Kids explainer on animal vision with a simple hands-on activity."
     },
     {
       "id": "yt:U_WH4E_b4GU",
@@ -3427,7 +3802,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Frames look gentle and suitable, but there is no transcript so the narration could not be checked."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Frames look gentle and suitable, but there is no transcript so the narration could not be checked."
     },
     {
       "id": "yt:V6474g6E834",
@@ -3450,7 +3828,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: The 'will these two virgins even know what to do' joke is mating innuendo under the owner's bar, so remove stands. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: The 'will these two virgins even know what to do' joke is mating innuendo under the owner's bar, so remove stands."
     },
     {
       "id": "yt:-L21RLbe27Y",
@@ -3473,7 +3854,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Remove is right: the whole video is built on fart jokes (presenters keeping a fart tally on a 'Fart Chart', 'this end... this end', 'their bum'), which the owner's bar excludes despite some real methane science. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Remove is right: the whole video is built on fart jokes (presenters keeping a fart tally on a 'Fart Chart', 'this end... this end', 'their bum'), which the owner's bar excludes despite some real methane science."
     },
     {
       "id": "yt:2i4ruVTyMU4",
@@ -3498,7 +3882,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate short explainer on snow leopard adaptations with nothing objectionable."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, accurate short explainer on snow leopard adaptations with nothing objectionable."
     },
     {
       "id": "yt:QCM9QIb4OY8",
@@ -3523,7 +3910,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A gentle puppy clip with nothing unsuitable; lightweight but acceptable."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A gentle puppy clip with nothing unsuitable; lightweight but acceptable."
     },
     {
       "id": "yt:NvbSbIsvGk8",
@@ -3548,7 +3938,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, charming look at a talking pet budgie with a little real bird science."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, charming look at a talking pet budgie with a little real bird science."
     },
     {
       "id": "yt:c1yz7wVjIwA",
@@ -3573,7 +3966,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm otter-spotting trip with one mildly gross droppings moment used for tracking."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm otter-spotting trip with one mildly gross droppings moment used for tracking."
     },
     {
       "id": "yt:no5OFRonn_o",
@@ -3598,7 +3994,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, factual tour of cute zoo animals with nothing unsuitable for 10 to 14."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, factual tour of cute zoo animals with nothing unsuitable for 10 to 14."
     },
     {
       "id": "yt:aw1IM_n9cTQ",
@@ -3623,7 +4022,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm nature clip about kangaroos and fertiliser, suitable for 10 and up."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm nature clip about kangaroos and fertiliser, suitable for 10 and up."
     },
     {
       "id": "yt:fAmMrS6oPI8",
@@ -3648,7 +4050,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate UK wildlife film with no concerning content."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate UK wildlife film with no concerning content."
     },
     {
       "id": "yt:Z98NJCn2FlQ",
@@ -3673,7 +4078,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm zoo and wildlife video with nothing concerning."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm zoo and wildlife video with nothing concerning."
     },
     {
       "id": "yt:Z2JjIZqBV6A",
@@ -3698,7 +4106,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Gentle farm animal facts and a friendship story, nothing of concern."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Gentle farm animal facts and a friendship story, nothing of concern."
     },
     {
       "id": "yt:WwaMeIlJi50",
@@ -3723,7 +4134,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm short nature clip; one chick misses a meal but nothing graphic or in peril."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm short nature clip; one chick misses a meal but nothing graphic or in peril."
     },
     {
       "id": "yt:NXd6M6Ww_LM",
@@ -3748,7 +4162,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm-to-lively wildlife trip with a gentle conservation story; only brief excited exclamations."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm-to-lively wildlife trip with a gentle conservation story; only brief excited exclamations."
     },
     {
       "id": "yt:3scgDv4FlPI",
@@ -3773,7 +4190,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, gentle look at how piglets use their snouts and memory to find food."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, gentle look at how piglets use their snouts and memory to find food."
     },
     {
       "id": "yt:xai3bVkFxdM",
@@ -3798,7 +4218,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, factual look at a pygmy hippo calf and conservation, with one brief poo remark."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, factual look at a pygmy hippo calf and conservation, with one brief poo remark."
     },
     {
       "id": "yt:XqdZR54r7cY",
@@ -3823,7 +4246,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm BBC Earth zoo feature with real animal facts and conservation context, suitable for 10 and up."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm BBC Earth zoo feature with real animal facts and conservation context, suitable for 10 and up."
     },
     {
       "id": "yt:JUUE4vqadiQ",
@@ -3846,7 +4272,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: The latrine biology is real, but the whole short clip is played as toilet-humour puns ('Toilet training. Otter style.', 'almighty stink'), it has little substance and it ends on a teaser. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: The latrine biology is real, but the whole short clip is played as toilet-humour puns ('Toilet training. Otter style.', 'almighty stink'), it has little substance and it ends on a teaser."
     },
     {
       "id": "yt:lpm7q0aLGyQ",
@@ -3871,7 +4300,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate wildlife clip with friendly wolves; the flagged stunt and blood are not real."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate wildlife clip with friendly wolves; the flagged stunt and blood are not real."
     },
     {
       "id": "yt:LR7dhPouvdg",
@@ -3896,7 +4328,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A gentle hedgehog feature with a caring rescue; no concerning content."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A gentle hedgehog feature with a caring rescue; no concerning content."
     },
     {
       "id": "yt:iwSfc-6dCR8",
@@ -3919,7 +4354,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Days-old calf exhausted and at risk of dying in mud for about 90 seconds is young-animal distress as drama. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Days-old calf exhausted and at risk of dying in mud for about 90 seconds is young-animal distress as drama."
     },
     {
       "id": "yt:jpvv3N0ymss",
@@ -3942,7 +4380,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Otherwise gentle hare and otter film, but the presenter's 'I am bloody freezing' (6:30) is swearing, and the owner's bar removes any swearing. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Otherwise gentle hare and otter film, but the presenter's 'I am bloody freezing' (6:30) is swearing, and the owner's bar removes any swearing."
     },
     {
       "id": "yt:IKyxJUx3oKs",
@@ -3967,7 +4408,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, upbeat conservation clip about releasing giraffes into a safer home, suitable for a 10-year-old."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, upbeat conservation clip about releasing giraffes into a safer home, suitable for a 10-year-old."
     },
     {
       "id": "yt:tP95ghNomCs",
@@ -3992,7 +4436,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, friendly wildlife segment with nothing unsuitable and some real squirrel facts."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, friendly wildlife segment with nothing unsuitable and some real squirrel facts."
     },
     {
       "id": "yt:6-6Vb7HOebw",
@@ -4017,7 +4464,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm BBC Earth footage of plankton, manta rays and whale sharks."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm BBC Earth footage of plankton, manta rays and whale sharks."
     },
     {
       "id": "yt:DEdJIfydNEU",
@@ -4042,7 +4492,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm BBC Earth Kids wildlife outing with a brief, bloodless note on stag fights."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm BBC Earth Kids wildlife outing with a brief, bloodless note on stag fights."
     },
     {
       "id": "yt:58172NT1URE",
@@ -4067,7 +4520,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, factual turtle conservation video with one brief, mild slang pun."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, factual turtle conservation video with one brief, mild slang pun."
     },
     {
       "id": "yt:cMh4uCcvK7Q",
@@ -4092,7 +4548,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A short, playful intro to Indian elephants with a mild poop joke; fine for 10+ but it is lively rather than calm."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A short, playful intro to Indian elephants with a mild poop joke; fine for 10+ but it is lively rather than calm."
     },
     {
       "id": "yt:XjRa4qH7kBA",
@@ -4117,7 +4576,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, friendly look at cow senses with nothing unsuitable."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, friendly look at cow senses with nothing unsuitable."
     },
     {
       "id": "yt:r9ti4UF5t7k",
@@ -4142,7 +4604,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, caring look at seal rehabilitation; only a very brief mild remark about a pup's illness."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, caring look at seal rehabilitation; only a very brief mild remark about a pup's illness."
     },
     {
       "id": "yt:6b_AAZZYGEg",
@@ -4167,7 +4632,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, informative look at bison rewilding in the UK with only a brief, mild dung-sampling moment."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, informative look at bison rewilding in the UK with only a brief, mild dung-sampling moment."
     },
     {
       "id": "yt:UVDWMisax28",
@@ -4192,7 +4660,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, factual BBC zoo piece about unusual small animals with nothing objectionable."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, factual BBC zoo piece about unusual small animals with nothing objectionable."
     },
     {
       "id": "yt:oQPj6S1V51U",
@@ -4217,7 +4688,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear science explainer on why animals glow, suitable for 10 and up."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, clear science explainer on why animals glow, suitable for 10 and up."
     },
     {
       "id": "yt:yag3aDM4Jdc",
@@ -4242,7 +4716,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm hamster footage with simple facts, nothing concerning."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm hamster footage with simple facts, nothing concerning."
     },
     {
       "id": "yt:8aVox3jgRxo",
@@ -4267,7 +4744,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm science clip on meerkat alarm calls using model predators, with nothing upsetting."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm science clip on meerkat alarm calls using model predators, with nothing upsetting."
     },
     {
       "id": "yt:mTMvlziz-ys",
@@ -4292,7 +4772,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm nature clip about winter survival adaptations with no gore, peril or crude content."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm nature clip about winter survival adaptations with no gore, peril or crude content."
     },
     {
       "id": "yt:VmioYqZYBaI",
@@ -4317,7 +4800,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Fine content for 10 to 14, but the presenter style is lively rather than calm, so stimulation should be raised."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Fine content for 10 to 14, but the presenter style is lively rather than calm, so stimulation should be raised."
     },
     {
       "id": "yt:itzQdTKak4w",
@@ -4342,7 +4828,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate nature explainer; 'blood' is only blood vessels in the nose."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate nature explainer; 'blood' is only blood vessels in the nose."
     },
     {
       "id": "yt:NBI54CERi5c",
@@ -4367,7 +4856,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A lively short fact video on beetles; one passing mention of betting is brief and mild."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A lively short fact video on beetles; one passing mention of betting is brief and mild."
     },
     {
       "id": "yt:eOLONq_taMg",
@@ -4392,7 +4884,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, factual look at a baby orangutan and why the species is endangered, with nothing unsuitable."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, factual look at a baby orangutan and why the species is endangered, with nothing unsuitable."
     },
     {
       "id": "yt:sI8NsYIyQ2A",
@@ -4417,7 +4912,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A gentle animated explainer of why cats behave as they do; only the summary needs fixing."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A gentle animated explainer of why cats behave as they do; only the summary needs fixing."
     },
     {
       "id": "yt:Pu_ijC8HFRU",
@@ -4442,7 +4940,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm cartoon lesson on how jellyfish sting, with practical first aid and no gore."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm cartoon lesson on how jellyfish sting, with practical first aid and no gore."
     },
     {
       "id": "yt:Jsj-hDW9bS8",
@@ -4472,7 +4973,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good animated history of cats; cut the short end self-promo segment."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good animated history of cats; cut the short end self-promo segment."
     },
     {
       "id": "yt:lSXNqsOoURg",
@@ -4497,7 +5001,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm animated look at elephant intelligence; poaching is mentioned briefly and gently."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm animated look at elephant intelligence; poaching is mentioned briefly and gently."
     },
     {
       "id": "yt:7m8QlSPP7t0",
@@ -4522,7 +5029,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate animated science explainer fit for 10 to 14."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate animated science explainer fit for 10 to 14."
     },
     {
       "id": "yt:nDt0HKSdRRw",
@@ -4552,7 +5062,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-researched look at how dogs were domesticated; only the short Patreon plug at the end needs marking."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, well-researched look at how dogs were domesticated; only the short Patreon plug at the end needs marking."
     },
     {
       "id": "yt:-XuPtW8lBCM",
@@ -4582,7 +5095,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, solid evolution explainer; the closing Patreon plug should be trimmed and its depth is higher than the catalog says."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, solid evolution explainer; the closing Patreon plug should be trimmed and its depth is higher than the catalog says."
     },
     {
       "id": "yt:JyqY64ovjfY",
@@ -4607,7 +5123,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate bird science suited to a 10-year-old."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate bird science suited to a 10-year-old."
     },
     {
       "id": "yt:tjDmH8zhp6o",
@@ -4632,7 +5151,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm and informative close-up look at how daddy longlegs shed legs to escape, with no gore or distress."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm and informative close-up look at how daddy longlegs shed legs to escape, with no gore or distress."
     },
     {
       "id": "yt:oPbH1YhsdP8",
@@ -4662,7 +5184,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, close-up look at how a mason bee builds her nest; only the end Patreon and survey plug should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, close-up look at how a mason bee builds her nest; only the end Patreon and survey plug should be cut."
     },
     {
       "id": "yt:Z3BHrzDHoYo",
@@ -4687,7 +5212,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm macro look at caddisfly cases; only a short subscribe line at the end."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm macro look at caddisfly cases; only a short subscribe line at the end."
     },
     {
       "id": "yt:ak2xqH5h0YY",
@@ -4717,7 +5245,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear nature short about how sea urchins grow up; only the channel's end-card plug should be trimmed."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, clear nature short about how sea urchins grow up; only the channel's end-card plug should be trimmed."
     },
     {
       "id": "yt:jBPFCvEhv9Y",
@@ -4742,7 +5273,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear explainer on how flies fly and land, with close-up slow-motion footage."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, clear explainer on how flies fly and land, with close-up slow-motion footage."
     },
     {
       "id": "yt:S6a3Q5DzeBM",
@@ -4767,7 +5301,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm pest-biology piece; larvae shown close up are insects in a plant, not gore."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm pest-biology piece; larvae shown close up are insects in a plant, not gore."
     },
     {
       "id": "yt:rsUNxvXofgo",
@@ -4797,7 +5334,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good calm bee explainer, but the last 40 seconds are a Patreon and survey plug to cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good calm bee explainer, but the last 40 seconds are a Patreon and survey plug to cut."
     },
     {
       "id": "yt:QjPInsEYDLs",
@@ -4827,7 +5367,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate insect camouflage video; trim the Patreon plug at the end and note the brief 'poop' mention."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate insect camouflage video; trim the Patreon plug at the end and note the brief 'poop' mention."
     },
     {
       "id": "yt:USxQgEp1GN8",
@@ -4852,7 +5395,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate look at how toads catch prey; the toad eating a cricket and caterpillar is shown without gore."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate look at how toads catch prey; the toad eating a cricket and caterpillar is shown without gore."
     },
     {
       "id": "yt:ZO4IAZycUik",
@@ -4886,7 +5432,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate rattle explainer; cut the opening Patreon ask and closing show plug."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate rattle explainer; cut the opening Patreon ask and closing show plug."
     },
     {
       "id": "yt:sj8pFX9SOXE",
@@ -4911,7 +5460,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A short, accurate explainer on pill bugs with only a brief end plug."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A short, accurate explainer on pill bugs with only a brief end plug."
     },
     {
       "id": "yt:0wtLrlIKvJE",
@@ -4936,7 +5488,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate science explainer about squid camouflage with nothing unsuitable."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate science explainer about squid camouflage with nothing unsuitable."
     },
     {
       "id": "yt:3lkdidU79TY",
@@ -4961,7 +5516,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-explained look at why jumping beans move, with nothing unsuitable."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, well-explained look at why jumping beans move, with nothing unsuitable."
     },
     {
       "id": "yt:4fjzjphH6CM",
@@ -4991,7 +5549,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm and clear look at the rice weevil life cycle that is fine for 10 and up; only the short Patreon plug at the end needs cutting."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm and clear look at the rice weevil life cycle that is fine for 10 and up; only the short Patreon plug at the end needs cutting."
     },
     {
       "id": "yt:YTYFdpNpkMY",
@@ -5016,7 +5577,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A gentle conservation story about zoo-raised turtles with only a brief subscribe ask at the end."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A gentle conservation story about zoo-raised turtles with only a brief subscribe ask at the end."
     },
     {
       "id": "yt:rVYlWiFKXEg",
@@ -5046,7 +5610,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-explained insect film; only the short end promo should be trimmed."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, well-explained insect film; only the short end promo should be trimmed."
     },
     {
       "id": "yt:Rid_YW3P8CA",
@@ -5071,7 +5638,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, close-up look at honeypot ant biology with only brief, bloodless mentions of predation."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, close-up look at honeypot ant biology with only brief, bloodless mentions of predation."
     },
     {
       "id": "yt:ZphlCdI2yqA",
@@ -5105,7 +5675,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Informative porcupine video; trim the Patreon and show plugs at the start and end."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Informative porcupine video; trim the Patreon and show plugs at the start and end."
     },
     {
       "id": "yt:JuGfWVBjOxU",
@@ -5128,7 +5701,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: \"They get busy\" (1:50) is the exact mating joke the owner bar lists, so remove it even though the rest is a strong, calm explainer. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: \"They get busy\" (1:50) is the exact mating joke the owner bar lists, so remove it even though the rest is a strong, calm explainer."
     },
     {
       "id": "yt:T2xnXaX7r3g",
@@ -5158,7 +5734,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, informative creature feature; only the brief outro teaser could be trimmed."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, informative creature feature; only the brief outro teaser could be trimmed."
     },
     {
       "id": "yt:mHbwC-AIyTE",
@@ -5181,7 +5760,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: The mating jokes \"hook up and things escalate\" and \"straight out of the Kama Sutra\" (2:29) are innuendo, which is a clear match for the owner bar. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: The mating jokes \"hook up and things escalate\" and \"straight out of the Kama Sutra\" (2:29) are innuendo, which is a clear match for the owner bar."
     },
     {
       "id": "yt:l_JP3RbJ8zk",
@@ -5211,7 +5793,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Gentle insect explainer; closing promo should be trimmed, and a late close-up of young insects on a larger insect was not clear."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Gentle insect explainer; closing promo should be trimmed, and a late close-up of young insects on a larger insect was not clear."
     },
     {
       "id": "yt:dxZdBPDNiF4",
@@ -5241,7 +5826,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate sand dollar explainer; only the 17-second Patreon plug at the end should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate sand dollar explainer; only the 17-second Patreon plug at the end should be cut."
     },
     {
       "id": "yt:lDfcEj4GhVQ",
@@ -5266,7 +5854,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good short nature video with two brief, mild bottom jokes that the owner's bar may count as crude humour."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good short nature video with two brief, mild bottom jokes that the owner's bar may count as crude humour."
     },
     {
       "id": "yt:m12xsf5g3Bo",
@@ -5300,7 +5891,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Clear, calm regeneration explainer; a one-word poop aside is mild, and the sponsor and Patreon plugs should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Clear, calm regeneration explainer; a one-word poop aside is mild, and the sponsor and Patreon plugs should be cut."
     },
     {
       "id": "yt:UfMCZYkG5Xo",
@@ -5330,7 +5924,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm close-up look at how digger bees build and stock their nests, with a short end plug that can be trimmed."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm close-up look at how digger bees build and stock their nests, with a short end plug that can be trimmed."
     },
     {
       "id": "yt:rafdHxBwIbQ",
@@ -5355,7 +5952,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A short calm nature explainer on lizard strategies; only a mild 'meatheads' quip and a brief subscribe ask."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A short calm nature explainer on lizard strategies; only a mild 'meatheads' quip and a brief subscribe ask."
     },
     {
       "id": "yt:s5ocDRUFUIE",
@@ -5378,7 +5978,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Long close-up of a beetle clamping onto and sawing the head off a living millipede, followed by the headless body and severed head, matches the owner's gruesome-close-up bar. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Long close-up of a beetle clamping onto and sawing the head off a living millipede, followed by the headless body and severed head, matches the owner's gruesome-close-up bar."
     },
     {
       "id": "yt:o1xRlkNwQy8",
@@ -5403,7 +6006,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, gentle explainer on newborn kittens with only a brief Patreon plug at the end."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, gentle explainer on newborn kittens with only a brief Patreon plug at the end."
     },
     {
       "id": "yt:ZUjQtJGaSpk",
@@ -5433,7 +6039,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good squirrel study; cut the last 15 seconds which have a sex mention and a subscribe ask."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good squirrel study; cut the last 15 seconds which have a sex mention and a subscribe ask."
     },
     {
       "id": "yt:4vWtkzwFnS0",
@@ -5458,7 +6067,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate Deep Look explainer on how mussels anchor themselves, with only a brief subscribe line at the end."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, accurate Deep Look explainer on how mussels anchor themselves, with only a brief subscribe line at the end."
     },
     {
       "id": "yt:OwQcv7TyX04",
@@ -5483,7 +6095,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, clean camouflage explainer for 10+ with only a brief subscribe line at the end."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, clean camouflage explainer for 10+ with only a brief subscribe line at the end."
     },
     {
       "id": "yt:ITVfXHrfudw",
@@ -5513,7 +6128,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm close-up look at how the hydra regenerates; only the short end promo for another channel needs trimming."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm close-up look at how the hydra regenerates; only the short end promo for another channel needs trimming."
     },
     {
       "id": "yt:SZrTndD1H10",
@@ -5538,7 +6156,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate close-up of how bumblebees pollinate; the one mention of plants having sex is plain biology."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, accurate close-up of how bumblebees pollinate; the one mention of plants having sex is plain biology."
     },
     {
       "id": "yt:LYxTyMF9k_4",
@@ -5568,7 +6189,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate nature explainer with no concerning content; only a short end teaser for other episodes."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, accurate nature explainer with no concerning content; only a short end teaser for other episodes."
     },
     {
       "id": "yt:XXMxihOh8ps",
@@ -5598,7 +6222,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A short, calm look at how octopus suckers work; trim the end plug."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A short, calm look at how octopus suckers work; trim the end plug."
     },
     {
       "id": "yt:P5Y-bCfKUrU",
@@ -5623,7 +6250,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-made look at insect camouflage with only a short end promo."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, well-made look at insect camouflage with only a short end promo."
     },
     {
       "id": "yt:rpwkgMX4IlQ",
@@ -5653,7 +6283,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-made spider documentary; a short insect-feeding passage and the end promo should be confirmed against the owner's bar."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, well-made spider documentary; a short insect-feeding passage and the end promo should be confirmed against the owner's bar."
     },
     {
       "id": "yt:dt6zCJ2VHok",
@@ -5683,7 +6316,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A clear science explainer on why locusts swarm; the closing promo for another channel should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A clear science explainer on why locusts swarm; the closing promo for another channel should be cut."
     },
     {
       "id": "yt:M_XicEEBvGU",
@@ -5713,7 +6349,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A good insect-biology video with a mild poop joke and a PBS survey plug at the end that should be trimmed."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A good insect-biology video with a mild poop joke and a PBS survey plug at the end that should be trimmed."
     },
     {
       "id": "yt:-hyKWwiefF8",
@@ -5743,7 +6382,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate nature explainer; only a brief Patreon plug at the end should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate nature explainer; only a brief Patreon plug at the end should be cut."
     },
     {
       "id": "yt:-6oKJ5FGk24",
@@ -5768,7 +6410,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear look at how leafcutter ants farm fungus, with only one passing factual poop mention."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, clear look at how leafcutter ants farm fungus, with only one passing factual poop mention."
     },
     {
       "id": "yt:tBEf7wqbroM",
@@ -5793,7 +6438,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, informative film about axolotls and their conservation; only a short end promo for another show."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, informative film about axolotls and their conservation; only a short end promo for another show."
     },
     {
       "id": "yt:zz8P8ig459g",
@@ -5823,7 +6471,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, interesting nature film, with one brief close-up of a beach hopper eating another and an end promo to cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, interesting nature film, with one brief close-up of a beach hopper eating another and an end promo to cut."
     },
     {
       "id": "yt:y2BYatmFJaI",
@@ -5853,7 +6504,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate life-cycle explainer; only the closing Patreon plug at about 4:13 to 4:34 should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, accurate life-cycle explainer; only the closing Patreon plug at about 4:13 to 4:34 should be cut."
     },
     {
       "id": "yt:Kp9W-_W8rCM",
@@ -5878,7 +6532,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate short science explainer on chameleon colour with nothing objectionable."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, accurate short science explainer on chameleon colour with nothing objectionable."
     },
     {
       "id": "yt:XvPaiDX_3JM",
@@ -5912,7 +6569,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, good nature video with two short CuriosityStream sponsor segments to cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, good nature video with two short CuriosityStream sponsor segments to cut."
     },
     {
       "id": "yt:9rxf_2EgwfE",
@@ -5942,7 +6602,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good calm starfish explainer; only the closing series promo should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good calm starfish explainer; only the closing series promo should be cut."
     },
     {
       "id": "yt:fv16qtBBdJI",
@@ -5965,7 +6628,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Lovely, clean macro footage, but 'get down to business' at 0:40 is the same mating innuendo as 'getting busy', which the rubric lists as a match, so remove holds; the case is close and the wasp segment is not graphic. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Lovely, clean macro footage, but 'get down to business' at 0:40 is the same mating innuendo as 'getting busy', which the rubric lists as a match, so remove holds; the case is close and the wasp segment is not graphic."
     },
     {
       "id": "yt:mHvCQSGanJg",
@@ -5990,7 +6656,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate explainer on slug slime with nothing concerning."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate explainer on slug slime with nothing concerning."
     },
     {
       "id": "yt:WPT4IRrcBiw",
@@ -6028,7 +6697,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A well-made, calm Deep Look bee compilation that is fine for 10+, but three self-promo plugs (like and subscribe, newsletter, Patreon and merch) should be cut or noted."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A well-made, calm Deep Look bee compilation that is fine for 10+, but three self-promo plugs (like and subscribe, newsletter, Patreon and merch) should be cut or noted."
     },
     {
       "id": "yt:-IXVcyCZVBg",
@@ -6053,7 +6725,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, factual look at a conservation experiment with only brief, non-graphic shots of sick and dead frogs."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, factual look at a conservation experiment with only brief, non-graphic shots of sick and dead frogs."
     },
     {
       "id": "yt:eurCBOJMrsE",
@@ -6083,7 +6758,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, clear nature explainer suited to the age group; only a short end plug for another show."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, clear nature explainer suited to the age group; only a short end plug for another show."
     },
     {
       "id": "yt:T-RtG5Z-9jQ",
@@ -6113,7 +6791,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A clear, calm insect video; only the closing subscribe plug should be trimmed."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A clear, calm insect video; only the closing subscribe plug should be trimmed."
     },
     {
       "id": "yt:id1XEi7Jk7Y",
@@ -6138,7 +6819,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Clear, calm biology of hagfish slime; the single 'from hell' phrase and brief scavenging footage are mild."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Clear, calm biology of hagfish slime; the single 'from hell' phrase and brief scavenging footage are mild."
     },
     {
       "id": "yt:Gf4k0VgCQjg",
@@ -6168,7 +6852,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate dog-nose explainer; only the final 30-second Patreon plug should be trimmed."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate dog-nose explainer; only the final 30-second Patreon plug should be trimmed."
     },
     {
       "id": "yt:KefMerovEjY",
@@ -6193,7 +6880,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, informative look at ancient household insects with only a short subscribe plug at the end."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, informative look at ancient household insects with only a short subscribe plug at the end."
     },
     {
       "id": "yt:Nxs0Q7ktaKU",
@@ -6218,7 +6908,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, beautifully filmed look at how walking sticks hide, escape and reproduce."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, beautifully filmed look at how walking sticks hide, escape and reproduce."
     },
     {
       "id": "yt:QtbjUB4AnLI",
@@ -6243,7 +6936,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm nature explainer; the larvae and eggs shown are ordinary macro shots with no gore."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm nature explainer; the larvae and eggs shown are ordinary macro shots with no gore."
     },
     {
       "id": "yt:yF61-E-Jq20",
@@ -6266,7 +6962,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: About ten seconds of close-up wasps stripping a raw, flesh-exposed mouse carcass 'down to the bone' (2:11) matches the owner's gruesome-nature-close-up bar; the jokes Sonnet cited are not matches. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: About ten seconds of close-up wasps stripping a raw, flesh-exposed mouse carcass 'down to the bone' (2:11) matches the owner's gruesome-nature-close-up bar; the jokes Sonnet cited are not matches."
     },
     {
       "id": "yt:l2py029bwhA",
@@ -6291,7 +6990,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate look at bat hunting; the one anatomical word is brief and factual."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, accurate look at bat hunting; the one anatomical word is brief and factual."
     },
     {
       "id": "yt:T88hBWlxuMQ",
@@ -6321,7 +7023,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, interesting insect biology video; trim the closing show promo."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, interesting insect biology video; trim the closing show promo."
     },
     {
       "id": "yt:Tc49xi1ZjTc",
@@ -6344,7 +7049,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Strong Deep Look science and the cut-worm frames are clean, but the 0:52-1:14 'they don't have a butt... poop goes out through their mouth, so you wouldn't want to kiss one' joke is the toilet humour the owner removes, so remove is right. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Strong Deep Look science and the cut-worm frames are clean, but the 0:52-1:14 'they don't have a butt... poop goes out through their mouth, so you wouldn't want to kiss one' joke is the toilet humour the owner removes, so remove is right."
     },
     {
       "id": "yt:Sln3LiPvuVA",
@@ -6374,7 +7082,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, gentle bee documentary; only the closing Patreon plug needs trimming."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, gentle bee documentary; only the closing Patreon plug needs trimming."
     },
     {
       "id": "yt:Zxqg_um1TXI",
@@ -6399,7 +7110,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A short, calm science explainer about how sea otter fur traps air to keep them warm."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A short, calm science explainer about how sea otter fur traps air to keep them warm."
     },
     {
       "id": "yt:Q-8GXk9r0ik",
@@ -6424,7 +7138,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate and well-made feather explainer with nothing concerning."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate and well-made feather explainer with nothing concerning."
     },
     {
       "id": "yt:zCsbTcmtsoA",
@@ -6449,7 +7166,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate tide-pool explainer with nothing objectionable."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate tide-pool explainer with nothing objectionable."
     },
     {
       "id": "yt:SSTfw1wuP9s",
@@ -6479,7 +7199,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A gentle nature video; only a brief prey-eating moment and an end Patreon plug to trim."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A gentle nature video; only a brief prey-eating moment and an end Patreon plug to trim."
     },
     {
       "id": "yt:XjOfbEWVBpE",
@@ -6504,7 +7227,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate bee close-up film; frame flags for animal peril and body horror were false alarms."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate bee close-up film; frame flags for animal peril and body horror were false alarms."
     },
     {
       "id": "yt:H94mzOt6nKc",
@@ -6529,7 +7255,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Interesting insect biology; one passing 'hold my beer' joke is brief and mild."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Interesting insect biology; one passing 'hold my beer' joke is brief and mild."
     },
     {
       "id": "yt:iYM9oXftLIQ",
@@ -6563,7 +7292,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate elephant science for this age; only the Curiosity Stream sponsor segments need cutting."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate elephant science for this age; only the Curiosity Stream sponsor segments need cutting."
     },
     {
       "id": "yt:YNcs7W3Q-k4",
@@ -6593,7 +7325,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-filmed look at how an unusual snail feeds; only a short end plug for another episode needs trimming."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, well-filmed look at how an unusual snail feeds; only a short end plug for another episode needs trimming."
     },
     {
       "id": "yt:IGtbHRPcSe8",
@@ -6618,7 +7353,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, factual invasive-species explainer with only a brief end promo."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, factual invasive-species explainer with only a brief end promo."
     },
     {
       "id": "yt:kjvhVVu5uqE",
@@ -6643,7 +7381,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm nature explainer about sea slugs and seagrass ecology with only a short playlist plug at the end."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm nature explainer about sea slugs and seagrass ecology with only a short playlist plug at the end."
     },
     {
       "id": "yt:ilpmpCEDK8A",
@@ -6668,7 +7409,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, informative look at eggs and live birth; a brief period joke and a mating-teaser promo are minor."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, informative look at eggs and live birth; a brief period joke and a mating-teaser promo are minor."
     },
     {
       "id": "yt:s6jDsPXmo2I",
@@ -6693,7 +7437,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm science explainer on snake smell with no graphic content."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm science explainer on snake smell with no graphic content."
     },
     {
       "id": "yt:MuKs9o1s8h8",
@@ -6718,7 +7465,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A short, clear, gentle introduction to food chains with cartoon visuals and nothing upsetting."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A short, clear, gentle introduction to food chains with cartoon visuals and nothing upsetting."
     },
     {
       "id": "yt:Vtb3I8Vzlfg",
@@ -6743,7 +7493,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Clear, calm kids' science explainer on food webs with one brief cartoon-poop gag."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Clear, calm kids' science explainer on food webs with one brief cartoon-poop gag."
     },
     {
       "id": "yt:p15IrEuhYmo",
@@ -6768,7 +7521,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, cartoon-led science explainer on habitats and food webs with nothing unsuitable; slightly young in tone but fine for 10+."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, cartoon-led science explainer on habitats and food webs with nothing unsuitable; slightly young in tone but fine for 10+."
     },
     {
       "id": "yt:xDSFlRunlrU",
@@ -6793,7 +7549,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate introduction to adaptation with cartoon visuals and no concerning content."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, accurate introduction to adaptation with cartoon visuals and no concerning content."
     },
     {
       "id": "yt:uB61rfeeAsM",
@@ -6818,7 +7577,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, simple Crash Course Kids explainer on decomposers and food chains."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, simple Crash Course Kids explainer on decomposers and food chains."
     },
     {
       "id": "yt:AHCOzc143Ec",
@@ -6843,7 +7605,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A short, clear, kid-friendly lesson on what animals eat."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A short, clear, kid-friendly lesson on what animals eat."
     },
     {
       "id": "yt:SkAhB-8CtZg",
@@ -6868,7 +7633,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Simple, calm adaptation lesson with nothing unsuitable."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Simple, calm adaptation lesson with nothing unsuitable."
     },
     {
       "id": "yt:1fkGqO0Xk94",
@@ -6893,7 +7661,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Gentle, accurate lesson on animals changing habitats; only two passing bathroom/poo mentions."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Gentle, accurate lesson on animals changing habitats; only two passing bathroom/poo mentions."
     },
     {
       "id": "yt:MMwpkO9hPbQ",
@@ -6918,7 +7689,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good deep-sea science with a few brief mild jokes (mating, celebrity chest hair) and a short Patreon outro; a person may confirm the jokes are acceptable."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good deep-sea science with a few brief mild jokes (mating, celebrity chest hair) and a short Patreon outro; a person may confirm the jokes are acceptable."
     },
     {
       "id": "yt:e_TjrqWTV5s",
@@ -6941,7 +7715,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: 'before getting it on with their partners' (10:49) is mating slang of the same kind as the owner's 'getting busy' example, so remove is correct per the bar despite otherwise strong content. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: 'before getting it on with their partners' (10:49) is mating slang of the same kind as the owner's 'getting busy' example, so remove is correct per the bar despite otherwise strong content."
     },
     {
       "id": "yt:9SLYdENgsog",
@@ -6971,7 +7748,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good calm cell-biology video; only change is to mark the closing channel plug."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good calm cell-biology video; only change is to mark the closing channel plug."
     },
     {
       "id": "yt:AKB1dyXsTGM",
@@ -7001,7 +7781,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Substantive and calm science; trim the end self-promo; mentions of road-killed birds, poaching and a Breaking Bad joke are brief and mild."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Substantive and calm science; trim the end self-promo; mentions of road-killed birds, poaching and a Breaking Bad joke are brief and mild."
     },
     {
       "id": "yt:50feMMYsFWY",
@@ -7024,7 +7807,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: The 'come back to my burrow and make a little something-something' mating innuendo plus butt/pee jokes match the owner's bar. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: The 'come back to my burrow and make a little something-something' mating innuendo plus butt/pee jokes match the owner's bar."
     },
     {
       "id": "yt:81edC7KdOCc",
@@ -7049,7 +7835,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A friendly, clear explainer on an invasive insect that suits 10 to 14."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A friendly, clear explainer on an invasive insect that suits 10 to 14."
     },
     {
       "id": "yt:nuw6YBn6pnk",
@@ -7072,7 +7861,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: \"looking for some sexy time\" (1:13) and \"everybody knows what's up\" (1:34) are mating innuendo jokes, an explicit owner-bar match. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: \"looking for some sexy time\" (1:13) and \"everybody knows what's up\" (1:34) are mating innuendo jokes, an explicit owner-bar match."
     },
     {
       "id": "yt:jb5Q-wQh4GI",
@@ -7097,7 +7889,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm SciShow explainer on the smallest insects with no concerning content."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm SciShow explainer on the smallest insects with no concerning content."
     },
     {
       "id": "yt:Nh4a137OU_Y",
@@ -7127,7 +7922,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Gentle animal-science video; trim the merch and Patreon pitch at the end."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Gentle animal-science video; trim the merch and Patreon pitch at the end."
     },
     {
       "id": "yt:7KowU4tPi7Q",
@@ -7150,7 +7948,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: The spoken 'Crap! I'm dying!' (0:46) is swearing under the owner's no-swearing bar, so remove is right, but Sonnet's age_fit and audience fields are inconsistent and some secondary flags overreach. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: The spoken 'Crap! I'm dying!' (0:46) is swearing under the owner's no-swearing bar, so remove is right, but Sonnet's age_fit and audience fields are inconsistent and some secondary flags overreach."
     },
     {
       "id": "yt:3ywZuLTw7Rc",
@@ -7180,7 +7981,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-explained look at common animal myths; only a short channel plug at the end needs trimming."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, well-explained look at common animal myths; only a short channel plug at the end needs trimming."
     },
     {
       "id": "yt:rlwHd7u9Q0U",
@@ -7210,7 +8014,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, informative animal video; only the Patreon outro should be marked as a cuttable segment."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, informative animal video; only the Patreon outro should be marked as a cuttable segment."
     },
     {
       "id": "yt:3NHJjEFk32c",
@@ -7233,7 +8040,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Strong science, but the 4:26 'get a room' innuendo is a sexual joke of the kind the owner removes (like 'balls of steel'), on top of a pain-and-torture listicle framing, so remove is a fair call. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Strong science, but the 4:26 'get a room' innuendo is a sexual joke of the kind the owner removes (like 'balls of steel'), on top of a pain-and-torture listicle framing, so remove is a fair call."
     },
     {
       "id": "yt:y-0mT4oQH3o",
@@ -7256,7 +8066,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Solid de-extinction science, but pregnancy/seduction jokes ('only 7 lady goats got knocked up' 3:05, 'put on a little Barry White' 4:30) are innuendo about mating, which the owner's bar removes. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Solid de-extinction science, but pregnancy/seduction jokes ('only 7 lady goats got knocked up' 3:05, 'put on a little Barry White' 4:30) are innuendo about mating, which the owner's bar removes."
     },
     {
       "id": "yt:TTtsHKKb-CI",
@@ -7281,7 +8094,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A gentle, playful orangutan clip with one brief mention that the baby was orphaned."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A gentle, playful orangutan clip with one brief mention that the baby was orphaned."
     },
     {
       "id": "yt:IHl7N-Gj9QU",
@@ -7306,7 +8122,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A gentle clip of wood ducklings hatching and leaping from their nest into the water."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A gentle clip of wood ducklings hatching and leaping from their nest into the water."
     },
     {
       "id": "yt:dOSbiVHUHF0",
@@ -7329,7 +8148,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: A 28-minute clickbait countdown compilation that keeps showing young orphaned orangutans in distress as drama: three-year-old Beni beaten 'squeaking in pain' (15:14), Luthy bullied to eerie music (16:53-17:12), youngsters 'squeaking in fear' at a snake, plus a toilet joke; together these hit the owner's bar. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: A 28-minute clickbait countdown compilation that keeps showing young orphaned orangutans in distress as drama: three-year-old Beni beaten 'squeaking in pain' (15:14), Luthy bullied to eerie music (16:53-17:12), youngsters 'squeaking in fear' at a snake, plus a toilet joke; together these hit the owner's bar."
     },
     {
       "id": "yt:An-z8Q3gMzo",
@@ -7354,7 +8176,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm animal clip; the dingo encounter is harmless and the echidna survives fire safely."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm animal clip; the dingo encounter is harmless and the echidna survives fire safely."
     },
     {
       "id": "yt:VR4f5oNHnwQ",
@@ -7379,7 +8204,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Gentle, playful look at orphaned orangutans learning skills; the staged rubber-snake scare is brief, framed as safety training and harmless."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Gentle, playful look at orphaned orangutans learning skills; the staged rubber-snake scare is brief, framed as safety training and harmless."
     },
     {
       "id": "yt:D7y-OgOXlPc",
@@ -7402,7 +8230,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: The sheets show a long sequence of the lioness pinning a struggling waterbuck after a disturbing-scenes warning card: this is drawn-out suffering, not calm hunting, so remove. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: The sheets show a long sequence of the lioness pinning a struggling waterbuck after a disturbing-scenes warning card: this is drawn-out suffering, not calm hunting, so remove."
     },
     {
       "id": "yt:vfIuZXkC5bU",
@@ -7427,7 +8258,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Gentle story of an orphan orangutan at a rescue school; calm, no harm shown."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Gentle story of an orphan orangutan at a rescue school; calm, no harm shown."
     },
     {
       "id": "yt:YWKfraX1qlM",
@@ -7452,7 +8286,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, short look at orphaned orangutans learning to crack coconuts, with only a mild squabble over food."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, short look at orphaned orangutans learning to crack coconuts, with only a mild squabble over food."
     },
     {
       "id": "yt:Ii36adRLK7g",
@@ -7477,7 +8314,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Gentle, harmless animal clip; slight on substance but suitable."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Gentle, harmless animal clip; slight on substance but suitable."
     },
     {
       "id": "yt:RCqQYpM1hCA",
@@ -7502,7 +8342,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm short clip of a fox hunting in snow with no gore or distress."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm short clip of a fox hunting in snow with no gore or distress."
     },
     {
       "id": "yt:q_Bx0ujY7b0",
@@ -7525,7 +8368,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: 4:14-6:37 tells a 4-year-old and 8-year-old orangutan story as dating soap ('new female companion', possessive ex, 'kiss', 'fooling around', 'male coercion'), which is romance framing, not plain biology, so remove is right. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: 4:14-6:37 tells a 4-year-old and 8-year-old orangutan story as dating soap ('new female companion', possessive ex, 'kiss', 'fooling around', 'male coercion'), which is romance framing, not plain biology, so remove is right."
     },
     {
       "id": "yt:pLPeehsXAr4",
@@ -7550,7 +8396,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Ends on a toilet joke ('a much awaited pee'), which the owner's bar treats as a removal even when mild."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Ends on a toilet joke ('a much awaited pee'), which the owner's bar treats as a removal even when mild."
     }
   ]
 }

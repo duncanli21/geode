@@ -25,7 +25,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear logic puzzle in cartoon form; the 'eaten by aliens' premise is mild."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, clear logic puzzle in cartoon form; the 'eaten by aliens' premise is mild."
     },
     {
       "id": "yt:7SWvDHvWXok",
@@ -50,7 +53,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, curiosity-driven talk on the multiverse and alien life with nothing inappropriate."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, curiosity-driven talk on the multiverse and alien life with nothing inappropriate."
     },
     {
       "id": "yt:Uj3_KqkI9Zo",
@@ -75,7 +81,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A good animated math puzzle, but harder than the catalog depth suggests; depth should be raised."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A good animated math puzzle, but harder than the catalog depth suggests; depth should be raised."
     },
     {
       "id": "yt:98TQv5IAtY8",
@@ -100,7 +109,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-explained logic puzzle in cartoon style with only a mild fictional threat."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, well-explained logic puzzle in cartoon style with only a mild fictional threat."
     },
     {
       "id": "yt:ZKh6z0X6KRw",
@@ -125,7 +137,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm TED-Ed logic puzzle with a clear explanation; the pandemic framing is light and fictional."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm TED-Ed logic puzzle with a clear explanation; the pandemic framing is light and fictional."
     },
     {
       "id": "yt:mmkCS5eA4f8",
@@ -155,7 +170,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good kid-safe probability riddle; the final minute, marked as a sponsor, should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good kid-safe probability riddle; the final minute, marked as a sponsor, should be cut."
     },
     {
       "id": "yt:LKvjIsyYng8",
@@ -180,7 +198,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clever logic puzzle with a clear walkthrough and nothing objectionable."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, clever logic puzzle with a clear walkthrough and nothing objectionable."
     },
     {
       "id": "yt:1rDVz_Fb6HQ",
@@ -205,7 +226,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, well-explained logic puzzle; cigar brands appear only as neutral clue details."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, well-explained logic puzzle; cigar brands appear only as neutral clue details."
     },
     {
       "id": "yt:Mc6VA7Q1vXQ",
@@ -230,7 +254,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm animated logic puzzle with only cartoon pirate play-acting and no real violence."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm animated logic puzzle with only cartoon pirate play-acting and no real violence."
     },
     {
       "id": "yt:vIdStMTgNl0",
@@ -255,7 +282,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A well-explained, light logic puzzle that fits the Mysteries and Puzzles room."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A well-explained, light logic puzzle that fits the Mysteries and Puzzles room."
     },
     {
       "id": "yt:nSbvlktToSY",
@@ -280,7 +310,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-explained logic puzzle with no concerning content."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, well-explained logic puzzle with no concerning content."
     },
     {
       "id": "yt:7yDmGnA8Hw0",
@@ -305,7 +338,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A well-explained logic puzzle with a lightly spooky cartoon zombie theme and no gore."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A well-explained logic puzzle with a lightly spooky cartoon zombie theme and no gore."
     },
     {
       "id": "yt:NKmGVE85GUU",
@@ -330,7 +366,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-explained maths puzzle that is suitable for 10 to 14."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, well-explained maths puzzle that is suitable for 10 to 14."
     },
     {
       "id": "yt:c18GjbnZXMw",
@@ -355,7 +394,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-explained math riddle suitable for 10 to 14, with only a light joke about nasty relatives."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, well-explained math riddle suitable for 10 to 14, with only a light joke about nasty relatives."
     },
     {
       "id": "yt:8NS4CbBJQ84",
@@ -380,7 +422,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-explained history mystery that suits 10 to 14."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, well-explained history mystery that suits 10 to 14."
     },
     {
       "id": "yt:4peuImhJj44",
@@ -405,7 +450,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Playful geometry riddle with a cartoon blob and nothing concerning."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Playful geometry riddle with a cartoon blob and nothing concerning."
     },
     {
       "id": "yt:tE2dZLDJSjA",
@@ -430,7 +478,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-explained logic puzzle that fits the room."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, well-explained logic puzzle that fits the room."
     },
     {
       "id": "yt:NGtt7GJ1uiM",
@@ -460,7 +511,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good puzzle; just trim the short end-card self-promotion."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good puzzle; just trim the short end-card self-promotion."
     },
     {
       "id": "yt:ADR7dUoVh_c",
@@ -485,7 +539,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm animated logic puzzle; the animal-danger framing is cartoonish and mild."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm animated logic puzzle; the animal-danger framing is cartoonish and mild."
     },
     {
       "id": "yt:dzrwnwOx0fw",
@@ -510,7 +567,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-explained logic puzzle with a clear solution and no concerning content."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, well-explained logic puzzle with a clear solution and no concerning content."
     },
     {
       "id": "yt:6sBB-gRhfjE",
@@ -540,7 +600,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A good logic puzzle with a clear solution; the last 19 seconds flagged as a sponsor should be checked and cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A good logic puzzle with a clear solution; the last 19 seconds flagged as a sponsor should be checked and cut."
     },
     {
       "id": "yt:lLOALyWls2k",
@@ -565,7 +628,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A cartoon logic puzzle with a clear worked solution, fine for 10 and up."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A cartoon logic puzzle with a clear worked solution, fine for 10 and up."
     },
     {
       "id": "yt:Nx3Uu1hfl6Q",
@@ -595,7 +661,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good science video but about movement, not problem solving, and ends with a channel plug."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good science video but about movement, not problem solving, and ends with a channel plug."
     },
     {
       "id": "yt:7omxmCDpW7U",
@@ -620,7 +689,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Friendly metric-measurement lesson framed as a small mystery, fine for 10 and up."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Friendly metric-measurement lesson framed as a small mystery, fine for 10 and up."
     },
     {
       "id": "yt:XjR2B3YJH9U",
@@ -645,7 +717,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, friendly reading-skills lesson built on a classic children's book."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, friendly reading-skills lesson built on a classic children's book."
     },
     {
       "id": "yt:R-ES5NN5aMQ",
@@ -679,7 +754,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good mystery science for 10 to 14; cut the Skillshare sponsor segments and fix the title count."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good mystery science for 10 to 14; cut the Skillshare sponsor segments and fix the title count."
     },
     {
       "id": "yt:wTlw7fNcO-0",
@@ -702,7 +780,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Incestuous bunnies and taking turns quips are mating innuendo jokes, a clear owner-bar match. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Incestuous bunnies and taking turns quips are mating innuendo jokes, a clear owner-bar match."
     },
     {
       "id": "yt:FXe5a-CuiyQ",
@@ -727,7 +808,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Accurate, engaging overview of unsolved science puzzles with nothing inappropriate."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Accurate, engaging overview of unsolved science puzzles with nothing inappropriate."
     },
     {
       "id": "yt:zMInC0Dk9l0",
@@ -757,7 +841,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Safe and informative pi explainer; only the short subscribe plug at the end should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Safe and informative pi explainer; only the short subscribe plug at the end should be cut."
     },
     {
       "id": "yt:2wimiRUHMI4",
@@ -782,7 +869,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm NASA explainer that debunks a myth; no concerns."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm NASA explainer that debunks a myth; no concerns."
     },
     {
       "id": "yt:xbZ4MlTw2JA",
@@ -807,7 +897,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Short, calm NASA explainer on a proposed two-moons theory, clearly labelled as unproven."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Short, calm NASA explainer on a proposed two-moons theory, clearly labelled as unproven."
     },
     {
       "id": "yt:dvHQ1vV21i0",
@@ -832,7 +925,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate NASA explainer on supermoons and moon myths with nothing unsuitable."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate NASA explainer on supermoons and moon myths with nothing unsuitable."
     }
   ]
 }

@@ -23,7 +23,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: The 3:48 'Damn you, liar.' is a clear spoken swear, so removal under the owner's any-swearing bar is right, and it also ends on an unresolved 'help me figure out what the heck just happened' cliffhanger. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: The 3:48 'Damn you, liar.' is a clear spoken swear, so removal under the owner's any-swearing bar is right, and it also ends on an unresolved 'help me figure out what the heck just happened' cliffhanger."
     },
     {
       "id": "yt:F_bZV7hdHMQ",
@@ -47,7 +50,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Engaging magnet demos, but the title promises a built maglev and the video ends as a setup for a later part."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Engaging magnet demos, but the title promises a built maglev and the video ends as a setup for a later part."
     },
     {
       "id": "yt:Syv7aVEdZZ0",
@@ -70,7 +76,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: A GeoGuessr banter bonus clip with 'Damn it' at 1:13, wrongly cataloged as a maglev engineering challenge and with little teaching, so remove. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: A GeoGuessr banter bonus clip with 'Damn it' at 1:13, wrongly cataloged as a maglev engineering challenge and with little teaching, so remove."
     },
     {
       "id": "yt:ZQy89tZ-mRU",
@@ -94,7 +103,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A friendly bunker tour with light engineering content; brief mentions of flamethrowers and fireworks, fine for 12+."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A friendly bunker tour with light engineering content; brief mentions of flamethrowers and fireworks, fine for 12+."
     },
     {
       "id": "yt:AshvBTw5Z84",
@@ -118,7 +130,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Fun giant-suit build, but it is mostly a showcase with flame and swinging-person stunts and an on-screen eBay promotion, so it needs a human look."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Fun giant-suit build, but it is mostly a showcase with flame and swinging-person stunts and an on-screen eBay promotion, so it needs a human look."
     },
     {
       "id": "yt:KO25JYAaJC0",
@@ -155,7 +170,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Fun bunker tour but with apocalypse and fighting-off-attackers jokes, replica weapons, and a short sponsor and subscribe plug to trim."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Fun bunker tour but with apocalypse and fighting-off-attackers jokes, replica weapons, and a short sponsor and subscribe plug to trim."
     },
     {
       "id": "yt:mm1NfUUCJgc",
@@ -184,7 +202,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Harmless build video, but its last 90 seconds are a Patreon plug that should be cut and the captions are thin."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Harmless build video, but its last 90 seconds are a Patreon plug that should be cut and the captions are thin."
     },
     {
       "id": "yt:RnNdyCbwzn0",
@@ -213,7 +234,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Harmless puzzle-machine game, but the last minute is a Patreon plug that should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Harmless puzzle-machine game, but the last minute is a Patreon plug that should be cut."
     },
     {
       "id": "yt:nORRgU8sGdE",
@@ -237,7 +261,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, wordless chain-reaction machine; the only note is a glass of wine at the dinner table in the intro and outro."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, wordless chain-reaction machine; the only note is a glass of wine at the dinner table in the intro and outro."
     },
     {
       "id": "yt:aZ4MKhqvz2w",
@@ -283,7 +310,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Transcript is almost all music so the build cannot be judged from words; sheets look harmless but a person should confirm."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Transcript is almost all music so the build cannot be judged from words; sheets look harmless but a person should confirm."
     },
     {
       "id": "yt:zjqWvpdNbms",
@@ -307,7 +337,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. The transcript is only music, so a person should confirm the build; the frames show ordinary woodworking."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "The transcript is only music, so a person should confirm the build; the frames show ordinary woodworking."
     },
     {
       "id": "yt:DPZzrlFCD_I",
@@ -331,7 +364,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Fun, harmless engineering stunt, but it has a brief gross snot joke, a mild 'freaking' and an Office gag, so a person should decide."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Fun, harmless engineering stunt, but it has a brief gross snot joke, a mild 'freaking' and an Office gag, so a person should decide."
     },
     {
       "id": "yt:My4RA5I0FKs",
@@ -360,7 +396,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good engineering demo with a short SponsorBlock self-promo to cut; nothing unsuitable otherwise."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good engineering demo with a short SponsorBlock self-promo to cut; nothing unsuitable otherwise."
     },
     {
       "id": "yt:P4gNS0Iiu0Q",
@@ -383,7 +422,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Cut-off swear at 0:19 and repeated fart-spray gag (7:42-8:01) meet the owner bar on swearing and crude jokes, plus long CrunchLabs plugs. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Cut-off swear at 0:19 and repeated fart-spray gag (7:42-8:01) meet the owner bar on swearing and crude jokes, plus long CrunchLabs plugs."
     },
     {
       "id": "yt:bY1E2IkvQ3k",
@@ -416,7 +458,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Strong dam and groundwater explainer for older kids, but it has a sponsor ad to cut and is dense for 10-year-olds."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Strong dam and groundwater explainer for older kids, but it has a sponsor ad to cut and is dense for 10-year-olds."
     },
     {
       "id": "yt:e-DVIQPqS8E",
@@ -449,7 +494,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good calm explainer, but it carries two Blue Apron sponsor reads that should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good calm explainer, but it carries two Blue Apron sponsor reads that should be cut."
     },
     {
       "id": "yt:HRx_dZawN44",
@@ -482,7 +530,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Strong calm engineering explainer; the final 2 minutes are a Nebula streaming ad that should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Strong calm engineering explainer; the final 2 minutes are a Nebula streaming ad that should be cut."
     },
     {
       "id": "yt:wk6Qr6OO5Xo",
@@ -533,7 +584,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Strong, calm engineering explainer, but dense and carries a one-minute sponsor read that should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Strong, calm engineering explainer, but dense and carries a one-minute sponsor read that should be cut."
     },
     {
       "id": "yt:saCdvAp5cow",
@@ -578,7 +632,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Uncensored 'fucking' (1:42, 3:35) and 'motherfuckers' (4:24), 'GODDAMN GRAVITY' title card, 'queef' and 'asstronaut' merch plug: clear removal. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Uncensored 'fucking' (1:42, 3:35) and 'motherfuckers' (4:24), 'GODDAMN GRAVITY' title card, 'queef' and 'asstronaut' merch plug: clear removal."
     },
     {
       "id": "yt:2VVRUckX5UU",
@@ -623,7 +680,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Four [ __ ] swears (2:53, 3:10, 10:25, 11:19) match the owner's no-swearing bar; the sponsor and Patreon plugs are secondary. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Four [ __ ] swears (2:53, 3:10, 10:25, 11:19) match the owner's no-swearing bar; the sponsor and Patreon plugs are secondary."
     },
     {
       "id": "yt:myO8fxhDRW0",
@@ -652,7 +712,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Strong engineering build; the Keeps hair-loss ad at the end should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Strong engineering build; the Keeps hair-loss ad at the end should be cut."
     },
     {
       "id": "yt:_7vPNcnYWQ4",
@@ -681,7 +744,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good engineering video, but it has a two-minute sponsor read and an end plug that should be cut, and the content is fairly deep."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good engineering video, but it has a two-minute sponsor read and an end plug that should be cut, and the content is fairly deep."
     },
     {
       "id": "yt:1MkrNVic7pw",
@@ -714,7 +780,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Strong engineering content with a two-minute Formlabs job ad to cut, a mild 'hell' and 'crappy', and a stunt of shooting arrows near a person."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Strong engineering content with a two-minute Formlabs job ad to cut, a mild 'hell' and 'crappy', and a stunt of shooting arrows near a person."
     },
     {
       "id": "yt:77omYd0JOeA",
@@ -748,7 +817,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A clear explainer of Venice's engineering; the sponsor ad and closing giveaway should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A clear explainer of Venice's engineering; the sponsor ad and closing giveaway should be cut."
     },
     {
       "id": "yt:dDsmbwOrHJs",
@@ -773,7 +845,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, clear explainer on swarm robots with nothing inappropriate."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, clear explainer on swarm robots with nothing inappropriate."
     },
     {
       "id": "yt:owHF9iLyxic",
@@ -798,7 +873,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A clear, friendly introduction to engineering that suits 10-year-olds."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A clear, friendly introduction to engineering that suits 10-year-olds."
     },
     {
       "id": "yt:fxJWin195kU",
@@ -823,7 +901,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A clear, safe intro to the engineering process; only the depth rating needs lowering."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A clear, safe intro to the engineering process; only the depth rating needs lowering."
     },
     {
       "id": "yt:OyTEfLaRn98",
@@ -848,7 +929,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate lesson on defining an engineering problem, suitable for 10+."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate lesson on defining an engineering problem, suitable for 10+."
     },
     {
       "id": "yt:DkJLbCCI6Zs",
@@ -873,7 +957,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. The host's running burping jokes are crude humour, which the owner's bar treats as grounds for removal."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "The host's running burping jokes are crude humour, which the owner's bar treats as grounds for removal."
     },
     {
       "id": "yt:gnnUid8Hof0",
@@ -898,7 +985,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, safe city-planning intro that fits Engineering, though its tone is on the young side for 10 to 14."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, safe city-planning intro that fits Engineering, though its tone is on the young side for 10 to 14."
     },
     {
       "id": "yt:XyFUqFQfl30",
@@ -923,7 +1013,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Friendly, clear engineering explainer that fits the room."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Friendly, clear engineering explainer that fits the room."
     },
     {
       "id": "yt:TcUX6eNT2j4",
@@ -948,7 +1041,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A safe, calm short explainer of failure points; simple for the age group but worthwhile."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A safe, calm short explainer of failure points; simple for the age group but worthwhile."
     },
     {
       "id": "yt:BXFU86GNmrg",
@@ -973,7 +1069,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Clear, calm science-method lesson suited to 10 to 14."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Clear, calm science-method lesson suited to 10 to 14."
     },
     {
       "id": "yt:WGESd7O4_Uk",
@@ -998,7 +1097,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Friendly, calm intro to the engineering process that fits the room and age."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Friendly, calm intro to the engineering process that fits the room and age."
     },
     {
       "id": "yt:3X9lnUAjlGM",
@@ -1023,7 +1125,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Safe and calm, but a short, young-toned episode that leans on an earlier one."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Safe and calm, but a short, young-toned episode that leans on an earlier one."
     },
     {
       "id": "yt:s__sgOHWNIA",
@@ -1046,7 +1151,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: A Crash Course Kids season-finale recap that only lists topics from past episodes, mostly life and earth science, so it teaches little on its own and barely fits Engineering. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: A Crash Course Kids season-finale recap that only lists topics from past episodes, mostly life and earth science, so it teaches little on its own and barely fits Engineering."
     },
     {
       "id": "yt:eB7GTjAFaE4",
@@ -1071,7 +1179,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear engineering-method explainer with nothing inappropriate."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, clear engineering-method explainer with nothing inappropriate."
     },
     {
       "id": "yt:2GaKPMlkdO4",
@@ -1096,7 +1207,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Friendly engineering lesson with no concerns."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Friendly engineering lesson with no concerns."
     },
     {
       "id": "yt:0OtbV8-Mdr4",
@@ -1121,7 +1235,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear engineering lesson suitable for 10-year-olds with nothing objectionable."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, clear engineering lesson suitable for 10-year-olds with nothing objectionable."
     },
     {
       "id": "yt:8Uznr8uiVh0",
@@ -1146,7 +1263,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Clear, calm science episode on fair testing and variables."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Clear, calm science episode on fair testing and variables."
     },
     {
       "id": "yt:zz6v6OfoQvs",
@@ -1176,7 +1296,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate explainer on the deepest borehole, suitable for 10 to 14, but the 3:26 to 3:52 outro self-promotion should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, accurate explainer on the deepest borehole, suitable for 10 to 14, but the 3:26 to 3:52 outro self-promotion should be cut."
     },
     {
       "id": "yt:az6oYcd-SfU",
@@ -1206,7 +1329,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, clear materials-science explainer suitable for 10+; only needs the short Patreon end plug marked and depth raised to curious."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, clear materials-science explainer suitable for 10+; only needs the short Patreon end plug marked and depth raised to curious."
     },
     {
       "id": "yt:OoetqEJafy0",
@@ -1231,7 +1357,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Clear, kid-suitable explainer on supersonic flight with a short end Patreon plug."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Clear, kid-suitable explainer on supersonic flight with a short end Patreon plug."
     },
     {
       "id": "yt:llbIzbOStt4",
@@ -1256,7 +1385,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A friendly astronaut tour of the Crew Dragon capsule with nothing inappropriate."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A friendly astronaut tour of the Crew Dragon capsule with nothing inappropriate."
     },
     {
       "id": "yt:m1wwzwvfsC0",
@@ -1279,7 +1411,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Remove is right, but because it is rambling astronaut-training footage with frank anatomical and waste-handling detail aimed at adult crew, not because it is a joke video. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Remove is right, but because it is rambling astronaut-training footage with frank anatomical and waste-handling detail aimed at adult crew, not because it is a joke video."
     },
     {
       "id": "yt:Gc_XtRnVLQ8",
@@ -1304,7 +1439,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, informative NASA look at how the Artemis I rocket was assembled."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, informative NASA look at how the Artemis I rocket was assembled."
     },
     {
       "id": "yt:rlG7W0gkjjE",
@@ -1329,7 +1467,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, factual NASA history of how the space shuttle was designed, tested and launched."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, factual NASA history of how the space shuttle was designed, tested and launched."
     },
     {
       "id": "yt:25Jhy_0fowo",
@@ -1354,7 +1495,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, informative NASA tour of how the Orion spacecraft was built and tested."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, informative NASA tour of how the Orion spacecraft was built and tested."
     }
   ]
 }

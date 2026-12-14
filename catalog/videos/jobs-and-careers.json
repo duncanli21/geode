@@ -25,7 +25,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A friendly NASA Q&A about what it takes to apply to be an astronaut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A friendly NASA Q&A about what it takes to apply to be an astronaut."
     },
     {
       "id": "yt:q5T9iYjt6Lk",
@@ -50,7 +53,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, positive look at astronaut training and careers."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, positive look at astronaut training and careers."
     },
     {
       "id": "yt:f-h_PHYgZ_M",
@@ -75,7 +81,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, inspiring astronaut profile with one brief, gentle mention of his wife's death."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, inspiring astronaut profile with one brief, gentle mention of his wife's death."
     },
     {
       "id": "yt:PDVkBV-dnkU",
@@ -100,7 +109,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear profile of a NASA engineer's job and path, suitable for 10 to 14."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, clear profile of a NASA engineer's job and path, suitable for 10 to 14."
     }
   ]
 }

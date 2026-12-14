@@ -23,7 +23,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Strong design essay but swearing (crap x2, son of a mother) plus DOOM/Devil May Cry gore clips break the owner bar. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Strong design essay but swearing (crap x2, son of a mother) plus DOOM/Devil May Cry gore clips break the owner bar."
     },
     {
       "id": "yt:8geGHbWIMXA",
@@ -70,7 +73,10 @@
       ],
       "decided_at": "2026-12-11",
       "game": "minecraft",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, substantial explainer on randomness in game design; the only blemish is a brief censored swear in an on-screen forum screenshot."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, substantial explainer on randomness in game design; the only blemish is a brief censored swear in an on-screen forum screenshot."
     },
     {
       "id": "yt:BlkmrwqttJs",
@@ -94,7 +100,10 @@
       ],
       "decided_at": "2026-12-14",
       "game": "minecraft",
-      "review_notes": "Rejected by the transcript review: Grian's list of in-game pranks (trapping a friend in an obsidian spawn box, swapping their pet, 'deny it') is harmless but off-topic for Game Design and mostly goofing, so removal is right. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Grian's list of in-game pranks (trapping a friend in an obsidian spawn box, swapping their pet, 'deny it') is harmless but off-topic for Game Design and mostly goofing, so removal is right."
     },
     {
       "id": "yt:L-QDus6rq6Y",
@@ -118,7 +127,10 @@
       ],
       "decided_at": "2026-12-14",
       "game": "minecraft",
-      "review_notes": "Rejected by the transcript review: A rapid list of 101 Minecraft decorating tricks with a subscribe plea at the end; it says nothing about how games are made, so it does not fit Game Design and is weak for the session, and removal is right. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: A rapid list of 101 Minecraft decorating tricks with a subscribe plea at the end; it says nothing about how games are made, so it does not fit Game Design and is weak for the session, and removal is right."
     },
     {
       "id": "yt:HUzggMjVze8",
@@ -143,7 +155,10 @@
       ],
       "decided_at": "2026-12-11",
       "game": "minecraft",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A friendly Minecraft building-design tutorial with no content concerns."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A friendly Minecraft building-design tutorial with no content concerns."
     },
     {
       "id": "yt:_d3jk-xD7eI",
@@ -168,7 +183,10 @@
       ],
       "decided_at": "2026-12-11",
       "game": "minecraft",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A light, funny Minecraft redstone build with only cartoon trap deaths and a brief subscribe ask."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A light, funny Minecraft redstone build with only cartoon trap deaths and a brief subscribe ask."
     },
     {
       "id": "yt:8H3NuWeHAXY",
@@ -192,7 +210,10 @@
       ],
       "decided_at": "2026-12-14",
       "game": "minecraft",
-      "review_notes": "Rejected by the transcript review: Blooper list off-topic for Game Design, with 'moron' and rants insulting commenters; remove is correct. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Blooper list off-topic for Game Design, with 'moron' and rants insulting commenters; remove is correct."
     },
     {
       "id": "yt:0uawGEzuA1E",
@@ -217,7 +238,10 @@
       ],
       "decided_at": "2026-12-11",
       "game": "minecraft",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A clean, lively Minecraft experiment video with no concerning content beyond a short end plug."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A clean, lively Minecraft experiment video with no concerning content beyond a short end plug."
     },
     {
       "id": "yt:I0-izyq6q5s",
@@ -241,7 +265,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, clear computing lesson for curious older kids, with no concerns beyond its technical depth."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, clear computing lesson for curious older kids, with no concerns beyond its technical depth."
     },
     {
       "id": "yt:QZwneRb-zqA",
@@ -265,7 +292,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. An excellent, calm computing explainer for older kids, but it belongs in a computing room, not game design."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "An excellent, calm computing explainer for older kids, but it belongs in a computing room, not game design."
     },
     {
       "id": "yt:PGk0rnyTa1U",
@@ -289,7 +319,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, substantive game-dev diary that suits curious older kids who already code."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, substantive game-dev diary that suits curious older kids who already code."
     },
     {
       "id": "yt:7M-DnOIeasA",
@@ -336,7 +369,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, focused explanation of a game-design technique with clear on-screen examples."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, focused explanation of a game-design technique with clear on-screen examples."
     },
     {
       "id": "yt:Rjdmi7628GM",
@@ -361,7 +397,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear lesson on frame rate by a game designer; Japanese audio with English subtitles."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, clear lesson on frame rate by a game designer; Japanese audio with English subtitles."
     },
     {
       "id": "yt:PBRt2D2YN44",
@@ -386,7 +425,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, substantive designer talk fit for Game Design; spoken in Japanese with English subtitles."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, substantive designer talk fit for Game Design; spoken in Japanese with English subtitles."
     },
     {
       "id": "yt:M1c5TcdITVs",
@@ -416,7 +458,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Strong Scratch tutorial with a short like, subscribe and membership plug at the end that could be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Strong Scratch tutorial with a short like, subscribe and membership plug at the end that could be cut."
     },
     {
       "id": "yt:GJd32WCt7Qg",
@@ -441,7 +486,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A friendly, clean build-along about making a game within tight limits, with only a short subscribe ask at the end."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A friendly, clean build-along about making a game within tight limits, with only a short subscribe ask at the end."
     },
     {
       "id": "yt:sqsNb0s7Oq4",
@@ -471,7 +519,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A useful Scratch coding tutorial for a space shooter; trim the subscribe and membership plug at the end."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A useful Scratch coding tutorial for a space shooter; trim the subscribe and membership plug at the end."
     },
     {
       "id": "yt:KWZldY-Xtpw",
@@ -496,7 +547,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Clear, friendly Scratch tutorial with only a brief like and subscribe request."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Clear, friendly Scratch tutorial with only a brief like and subscribe request."
     },
     {
       "id": "yt:k1hFnjUFSsY",
@@ -526,7 +580,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good game-design analysis with mild fantasy game clips; the Opera GX sponsor read should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good game-design analysis with mild fantasy game clips; the Opera GX sponsor read should be cut."
     },
     {
       "id": "yt:ZwGeYw6hslk",
@@ -578,7 +635,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good game design video, but it has a 90-second skincare sponsor read that should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good game design video, but it has a 90-second skincare sponsor read that should be cut."
     },
     {
       "id": "yt:ktogjiX3eI4",
@@ -608,7 +668,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, useful game-design talk, but it contains a one-minute Milanote sponsor read that should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, useful game-design talk, but it contains a one-minute Milanote sponsor read that should be cut."
     },
     {
       "id": "yt:9HVSgmD72Mo",
@@ -633,7 +696,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, friendly look at the real animals behind Mario characters with only one brief, mild toilet-style joke."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, friendly look at the real animals behind Mario characters with only one brief, mild toilet-style joke."
     },
     {
       "id": "yt:UTnRjFs_-Jk",
@@ -658,7 +724,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Safe, light and accurate, but it is about wildlife rather than game design, so a person should confirm the room."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Safe, light and accurate, but it is about wildlife rather than game design, so a person should confirm the room."
     },
     {
       "id": "yt:8Qhol9AN13M",
@@ -681,7 +750,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: The played-up 'most aggressive, wait for it, pooper' hippo gag matches the owner's toilet-humour bar, and the video is animal trivia that doesn't fit the Game Design room. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: The played-up 'most aggressive, wait for it, pooper' hippo gag matches the owner's toilet-humour bar, and the video is animal trivia that doesn't fit the Game Design room."
     },
     {
       "id": "yt:n8xKxQOuWFQ",
@@ -706,7 +778,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm and clean, but it is mainly animal facts rather than game design, so it may belong in Animals."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm and clean, but it is mainly animal facts rather than game design, so it may belong in Animals."
     },
     {
       "id": "yt:4TYLXqrdUMw",
@@ -731,7 +806,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Friendly, clear explanation of testing one variable at a time through a game."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Friendly, clear explanation of testing one variable at a time through a game."
     },
     {
       "id": "yt:MHS-htjGgSY",
@@ -761,7 +839,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A safe, clear game theory explainer, but it is only loosely about game design, has a Patreon plug to cut, and is somewhat abstract for 10-year-olds."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A safe, clear game theory explainer, but it is only loosely about game design, has a Patreon plug to cut, and is somewhat abstract for 10-year-olds."
     }
   ]
 }

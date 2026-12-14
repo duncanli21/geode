@@ -25,7 +25,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate animated explainer on how speaking several languages affects the brain, with nothing unsuitable."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, accurate animated explainer on how speaking several languages affects the brain, with nothing unsuitable."
     },
     {
       "id": "yt:wkPR4Rcf4ww",
@@ -48,7 +51,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Remove is right: abstract literature-seminar analysis (vernacular, tragicomic, Arendt's 'tyranny without a tyrant') with a bleak tone and an animated starving hunger artist, in the wrong room. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Remove is right: abstract literature-seminar analysis (vernacular, tragicomic, Arendt's 'tyranny without a tyrant') with a bleak tone and an animated starving hunger artist, in the wrong room."
     },
     {
       "id": "yt:m6dCxo7t_aE",
@@ -73,7 +79,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, respectful overview of five world religions illustrated with historical art, best for 12 and up because of its dense language."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, respectful overview of five world religions illustrated with historical art, best for 12 and up because of its dense language."
     },
     {
       "id": "yt:LaLvVc1sS20",
@@ -98,7 +107,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm animated history of tea; the opium trade is mentioned only briefly and factually."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm animated history of tea; the opium trade is mentioned only briefly and factually."
     },
     {
       "id": "yt:23oHqNEqRyo",
@@ -123,7 +135,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm animated history of the Great Wall; the forced labour and deaths are mentioned briefly and without graphic detail."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm animated history of the Great Wall; the forced labour and deaths are mentioned briefly and without graphic detail."
     },
     {
       "id": "yt:6a6kbU88wu0",
@@ -148,7 +163,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm TED-Ed overview of dystopian fiction with stylised, non-graphic animation; best for 12 and up."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm TED-Ed overview of dystopian fiction with stylised, non-graphic animation; best for 12 and up."
     },
     {
       "id": "yt:YEaSxhcns7Y",
@@ -173,7 +191,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate language-history lesson that is deeper than the catalog's 'curious' depth; no content concerns."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, accurate language-history lesson that is deeper than the catalog's 'curious' depth; no content concerns."
     },
     {
       "id": "yt:Zv0myuOFIeY",
@@ -203,7 +224,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A solid, calm archaeology explainer with a mid-video sponsor read to cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A solid, calm archaeology explainer with a mid-video sponsor read to cut."
     },
     {
       "id": "yt:8rQAXaaU1v8",
@@ -228,7 +252,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, informative look at traditional desert irrigation and the people who maintain it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, informative look at traditional desert irrigation and the people who maintain it."
     },
     {
       "id": "yt:MwFXb_iCdm8",
@@ -253,7 +280,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm aerial tour with simple history of a famous estate and nearby national forest."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm aerial tour with simple history of a famous estate and nearby national forest."
     },
     {
       "id": "yt:klu7TNy-7qw",
@@ -278,7 +308,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "A person should watch this: Calm, safe lesson on poetry terms aimed at the young end of the age range, and a literature lesson doesn't belong in World and Cultures, so a person should decide whether to move it or drop it, as Sonnet said. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A person should watch this: Calm, safe lesson on poetry terms aimed at the young end of the age range, and a literature lesson doesn't belong in World and Cultures, so a person should decide whether to move it or drop it, as Sonnet said."
     }
   ]
 }

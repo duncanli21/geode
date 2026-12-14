@@ -25,7 +25,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm history of chocolate; brief aphrodisiac and child-labour mentions are told in a measured way."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm history of chocolate; brief aphrodisiac and child-labour mentions are told in a measured way."
     },
     {
       "id": "yt:s6TXDFp1EcM",
@@ -55,7 +58,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good calm explainer; only a passing 'farting' mention and a short end self-promo to trim."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good calm explainer; only a passing 'farting' mention and a short end self-promo to trim."
     },
     {
       "id": "yt:sH4bi60alZU",
@@ -80,7 +86,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate science explainer on GMO crops with nothing inappropriate; suits 12+ for its density."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, accurate science explainer on GMO crops with nothing inappropriate; suits 12+ for its density."
     },
     {
       "id": "yt:3kr7C2L6AUA",
@@ -114,7 +123,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good explainer, but Brilliant sponsor segments at the start and end should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good explainer, but Brilliant sponsor segments at the start and end should be cut."
     },
     {
       "id": "yt:jpcBgYYFS8o",
@@ -144,7 +156,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good myth-busting explainer; trim the Patreon plug at the end and note the mild poop talk."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good myth-busting explainer; trim the Patreon plug at the end and note the mild poop talk."
     },
     {
       "id": "yt:dS5TmfOwBnw",
@@ -169,7 +184,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Informative, but its rude jokes ('snack hole', 'face holes', 'spazzy') fall under the owner's no-crude-jokes bar."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Informative, but its rude jokes ('snack hole', 'face holes', 'spazzy') fall under the owner's no-crude-jokes bar."
     },
     {
       "id": "yt:GXRouroc_ZY",
@@ -199,7 +217,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A good baking science explainer, but the last 40 seconds are a merch plug and an unrelated teaser to trim."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A good baking science explainer, but the last 40 seconds are a merch plug and an unrelated teaser to trim."
     }
   ]
 }

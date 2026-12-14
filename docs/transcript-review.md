@@ -47,6 +47,24 @@ For each video:
 - **Never part of the app.** The app itself never downloads or stores video; it plays videos only
   in YouTube's own player.
 
+## How a video records it
+
+Each video that went through a review lists it in its `reviews` field, for example
+`"reviews": ["2026-12-transcript"]` for the December 2026 run. What that run did is written once,
+in the catalog's schema (`catalog/schema/videos.schema.json`): what it read, which models did it,
+that a second model checked every removal and a sample of the rest, and that nobody watched the
+video. Before this field, the same sentence saying all that was in every reviewed video's
+`review_notes`. Now `review_notes` holds only what the review said about that one video.
+Like `review_notes`, `reviews` is never sent to tablets.
+
+A review is a check, not a decision. `decided_by` still says who approved or rejected a video;
+for the 84 videos the December run rejected, that is `transcript-review`.
+
+A future run gets its own id, such as `2027-03-transcript`, even if it works the same way. Add the
+id to the list in the schema, with a description of what the run read, which models did it and
+whether anyone watched the videos, and add it to `reviews` on every video it checked. Don't write
+that description into each video's `review_notes`.
+
 YouTube's official API doesn't give captions or preview pictures for other people's videos, so
 fetching them for this check goes beyond what that API allows. The owner chose to do it anyway,
 because what is said and shown in a video is the only way to judge it short of watching. It is
