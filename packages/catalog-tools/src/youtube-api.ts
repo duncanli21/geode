@@ -3,11 +3,31 @@
  * The key goes in the X-Goog-Api-Key header, so it never shows up in a URL or a log line.
  * `fetch` can be swapped out, so tests never touch the network.
  */
-import type { ApiVideo } from './youtube-check';
-
 export const YOUTUBE_API = 'https://youtube.googleapis.com/youtube/v3';
 
 type Fetch = typeof fetch;
+
+/** The parts of a videos.list item the tool asks for. */
+export interface ApiVideo {
+  id: string;
+  snippet?: {
+    title?: string;
+    channelId?: string;
+    channelTitle?: string;
+    liveBroadcastContent?: string;
+    /** Read for the creator's chapter list, when the video needs parts. */
+    description?: string;
+  };
+  contentDetails?: {
+    duration?: string;
+    contentRating?: { ytRating?: string };
+    regionRestriction?: { allowed?: string[]; blocked?: string[] };
+  };
+  status?: { privacyStatus?: string; embeddable?: boolean; madeForKids?: boolean };
+  liveStreamingDetails?: object;
+  /** Asked for by the shortlist tool, to put the most-watched videos first. */
+  statistics?: { viewCount?: string };
+}
 
 export async function youtubeGet<T>(
   endpoint: string,
