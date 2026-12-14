@@ -9,8 +9,11 @@
  *   pnpm ai-review --room space                      # one room
  *   pnpm ai-review --video yt:VIDEO_ID               # one video (repeatable)
  *   pnpm ai-review --transcript yt:VIDEO_ID=t.txt    # a creator-published transcript (repeatable)
- *   pnpm ai-review --out docs/review/my-review.md    # default: docs/review/ai-review-<date>.md
+ *   pnpm ai-review --out docs/review/my-review.md    # default: .cache/ai-review/ai-review-<date>.md
  *   pnpm ai-review --dry-run                         # print what would be sent; don't call Claude
+ *
+ * The default location is ignored by git, so a draft is never committed by accident. Write or
+ * move a report worth keeping to docs/review/ on purpose.
  *
  * Needs YOUTUBE_API_KEY and (except for --dry-run) ANTHROPIC_API_KEY in the environment. Keys
  * are only read from the environment and never written anywhere.
@@ -190,7 +193,7 @@ async function main() {
   }
 
   const today = localDay(new Date());
-  const outFile = path.resolve(opts.out ?? path.join(root, 'docs/review', `ai-review-${today}.md`));
+  const outFile = path.resolve(opts.out ?? path.join(root, '.cache/ai-review', `ai-review-${today}.md`));
   const reportMeta = {
     date: today,
     model: AI_REVIEW_MODEL,
