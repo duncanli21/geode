@@ -208,3 +208,81 @@ test('watched videos move to the end of the room, show on the Watched shelf, and
   await page.getByRole('button', { name: 'Lock and hand back' }).click();
   await expect(page.getByRole('button', { name: /^Watched/ })).toHaveCount(0);
 });
+
+/** Writes one value straight into the device's storage, as a crash or an old version might have left it. */
+function store(page: Page, key: string, value: unknown): Promise<void> {
+  return page.evaluate(
+    ([k, v]) =>
+      new Promise<void>((resolve, reject) => {
+        const open = indexedDB.open('kids-video');
+        open.onsuccess = () => {
+          const tx = open.result.transaction('kv', 'readwrite');
+          tx.objectStore('kv').put({ key: k, value: v });
+          tx.oncomplete = () => resolve();
+          tx.onerror = () => reject(tx.error);
+        };
+        open.onerror = () => reject(open.error);
+      }),
+    [key, value] as const,
+  );
+}
+
+/** Reads the saved session straight from the device's storage. */
+function savedSession(page: Page): Promise<unknown> {
+  return page.evaluate(
+    () =>
+      new Promise<unknown>((resolve) => {
+        const open = indexedDB.open('kids-video');
+        open.onsuccess = () => {
+          const get = open.result.transaction('kv').objectStore('kv').get('session');
+          get.onsuccess = () => resolve(get.result?.value);
+          get.onerror = () => resolve(null);
+        };
+        open.onerror = () => resolve(null);
+      }),
+  );
+}
+
+test('a session in progress and the day\'s count survive a reload', async ({ page }) => {
+  await setUp(page, '1470');
+  await page.getByRole('button', { name: /^Space/ }).click();
+  await page.getByRole('button', { name: 'Add: What is inside the Sun' }).click();
+  await page.getByRole('button', { name: 'Add: A day on every planet' }).click();
+  await page.getByRole('button', { name: /^Start/ }).click();
+  await page.getByRole('button', { name: 'Finish sample' }).click();
+  await expect(page.getByText('That was video 1 of 2.')).toBeVisible();
+  await solveTowerWithShowMe(page);
+
+  // Once the save has landed, closing the app mid-session comes back to the same pause, with
+  // this pause's puzzle used up.
+  await expect.poll(() => savedSession(page)).toMatchObject({ index: 0, phase: 'paused', puzzleUsedThisPause: true });
+  await page.reload();
+  await expect(page.getByText('That was video 1 of 2.')).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Show me' })).toHaveCount(0);
+  await page.getByRole('button', { name: 'Watch next' }).click();
+  await expect(page.getByText('Video 2 of 2')).toBeVisible();
+  await expect.poll(() => savedSession(page)).toMatchObject({ index: 1, phase: 'playing' });
+  await page.reload();
+  await expect(page.getByText('Video 2 of 2')).toBeVisible();
+  await page.getByRole('button', { name: 'Finish sample' }).click();
+  await expect(page.getByTestId('sessions-left')).toHaveText('1 session left today.');
+  await page.getByRole('button', { name: 'Done' }).click();
+  await expect.poll(() => savedSession(page)).toBeUndefined();
+  await page.reload();
+  await expect(page.getByText('1 session left today', { exact: true })).toBeVisible();
+  expect(await savedSessionsToday(page)).toBe(1);
+});
+
+test('a broken count for today never hands back a fresh day, and a parent can give sessions back', async ({ page }) => {
+  await setUp(page, '3690');
+  await expect(page.getByText('2 sessions left today')).toBeVisible();
+  await store(page, 'usage', { day: '2026-12-10', sessions: 'garbled' });
+  await page.reload();
+  await expect(page.getByRole('heading', { name: 'No more videos today' })).toBeVisible();
+
+  await page.getByRole('button', { name: 'Parent settings' }).click();
+  await typePin(page, '3690');
+  await page.getByRole('button', { name: /Give one back/ }).click();
+  await page.getByRole('button', { name: 'Lock and hand back' }).click();
+  await expect(page.getByText('1 session left today', { exact: true })).toBeVisible();
+});
