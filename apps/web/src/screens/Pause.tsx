@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { continueBlock, type ActiveSession, type PuzzleResult, type Settings, type TowerLevel } from '@geode/shared';
 import { videoById } from '../catalog';
 import { Icon } from '../components/Icon';
-import { KidHeading, SpeakButton } from '../reading';
+import { KidHeading, SpeakButton } from '../speech/reading';
 import { Tower } from '../puzzles/Tower';
 import { ShowDrawing, wasFollowAlong } from '../components/ShowDrawing';
 import type { Bests } from '../db';

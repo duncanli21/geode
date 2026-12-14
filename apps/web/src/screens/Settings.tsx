@@ -1,7 +1,7 @@
 import { useState, type ReactNode } from 'react';
 import { LIMITS, type ReadingMode, type Settings, type WatchRecord } from '@geode/shared';
 import { catalog, roomById, videoById } from '../catalog';
-import { PALETTES } from '../palettes';
+import { PALETTES } from '../theme/palettes';
 import { RoomPicker } from '../components/RoomPicker';
 import { Icon } from '../components/Icon';
 import { NewPinFlow } from '../components/NewPinFlow';

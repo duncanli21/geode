@@ -3,8 +3,8 @@ import { canAddVideo, minutesOf, totalSeconds, type PartInfo, type PlayItem, typ
 import { Icon } from '../components/Icon';
 import { Still } from '../components/Still';
 import { RoomIcon } from '../components/RoomIcon';
-import { KidHeading, SpeakButton } from '../reading';
-import { speak } from '../speech';
+import { KidHeading, SpeakButton } from '../speech/reading';
+import { speak } from '../speech/speech';
 
 /**
  * Which part of a long video a card is: a row of small bars with this part's bar filled in, and

@@ -1,5 +1,5 @@
 import { Icon } from './Icon';
-import { SpeakButton } from '../reading';
+import { SpeakButton } from '../speech/reading';
 
 /**
  * Big buttons below the player for following along: pause to finish a step, go back 10 seconds,

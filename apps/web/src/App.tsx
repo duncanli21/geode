@@ -18,7 +18,7 @@ import {
 import { catalog, roomById, videoById } from './catalog';
 import { WATCHED_SHELF } from './watched';
 import { askToPersist } from './db';
-import { ReadingProvider } from './reading';
+import { ReadingProvider } from './speech/reading';
 import { useAppState } from './useAppState';
 import { Setup, SetupDone } from './screens/Setup';
 import { Home } from './screens/Home';

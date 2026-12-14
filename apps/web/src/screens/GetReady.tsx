@@ -3,8 +3,8 @@ import type { PlayItem, Room, Supply } from '@geode/shared';
 import { Icon } from '../components/Icon';
 import { RoomIcon } from '../components/RoomIcon';
 import { DifficultyTag, DIFFICULTY_WORDS, SUPPLY_ART, SupplyIcon } from '../components/Supplies';
-import { KidHeading, SpeakButton, useReading } from '../reading';
-import { speak } from '../speech';
+import { KidHeading, SpeakButton, useReading } from '../speech/reading';
+import { speak } from '../speech/speech';
 
 /** "pencil, eraser and paper". */
 function listWords(words: string[]): string {

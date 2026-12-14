@@ -6,8 +6,8 @@ import { VitePWA } from 'vite-plugin-pwa';
 // Not '@geode/shared': Vite bundles this file but leaves package imports for Node to load, and
 // Node can't follow the package's extensionless .ts imports, so the file is imported by path.
 import { APP_NAME } from '../../packages/shared/src/defaults';
-import { allPalettesCss, DEFAULT_PALETTE_ENTRY } from './src/palettes';
-import brand from './src/brand/colors.json';
+import { allPalettesCss, DEFAULT_PALETTE_ENTRY } from './src/theme/palettes';
+import brand from './src/theme/brand/colors.json';
 
 const catalogDir = fileURLToPath(new URL('../../catalog/', import.meta.url));
 
@@ -58,7 +58,7 @@ function approvedCatalog(useSamples: boolean): Plugin {
 }
 
 /**
- * Puts the colours of every theme (from src/palettes.ts) into index.html, in place of the
+ * Puts the colours of every theme (from src/theme/palettes.ts) into index.html, in place of the
  * <!-- geode:palettes --> line, together with the theme-color tags phones use for the bar
  * around the page. Being in the page itself, the colours are there before anything is drawn.
  */

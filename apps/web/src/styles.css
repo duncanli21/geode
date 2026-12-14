@@ -2,9 +2,9 @@
    which sets data-theme on <html>. Every colour on screen comes from these tokens.
 
    The theme colours (--bg, --card, --ink, --accent and the rest) are NOT here: they are written
-   once in src/palettes.ts, and the build puts them into index.html as rules for
+   once in src/theme/palettes.ts, and the build puts them into index.html as rules for
    [data-palette='...'], with Geode (the default) also on plain :root. The logo rim (--logo-rim)
-   comes from src/brand/colors.json the same way. Below are only the colours that every theme
+   comes from src/theme/brand/colors.json the same way. Below are only the colours that every theme
    shares. */
 :root {
   --warn-soft: #fbf1e4;
