@@ -7,16 +7,21 @@
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "When it rained for two million years",
-      "summary": "How the hot, dry world of the supercontinent Pangea suddenly turned wet 234 million years ago.",
+      "title": "The Carnian Pluvial Episode: two million years of rain",
+      "summary": "How volcanic eruptions turned dry Triassic Pangea wet for about two million years, and how the change in plants may have helped dinosaurs take over.",
       "duration_s": 484,
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
       "age_fit": "10+",
-      "depth": "curious",
+      "depth": "deep",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 450,
+          "end_s": 474
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
@@ -25,15 +30,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A clear, calm explainer on an ancient rainy period that helped dinosaurs spread, with a short poster plug at the end to cut."
     },
     {
       "id": "yt:CYPJzQppANo",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "How cats came to live with people",
-      "summary": "What a 9,500-year-old burial and other finds tell us about when cats and people teamed up.",
+      "title": "How wild cats became our house cats",
+      "summary": "Starts from a 9,500-year-old cat burial on Cyprus to explain where house cats came from, the three pathways to domestication, and how cats spread with people.",
       "duration_s": 492,
       "rooms": [
         "dinosaurs-and-deep-time"
@@ -41,7 +46,12 @@
       "age_fit": "10+",
       "depth": "curious",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 459,
+          "end_s": 484
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
@@ -50,15 +60,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-researched history of how cats came to live with people; trim the Patreon plug at the end."
     },
     {
       "id": "yt:wvfR3XLXPvw",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "Why animals keep evolving into crabs",
-      "summary": "Why unrelated animals have ended up with a crab-like body again and again.",
+      "title": "Why unrelated animals keep evolving into crabs",
+      "summary": "Explains carcinization, how several groups of crustaceans independently evolved a crab shape, and why that shape may be so useful.",
       "duration_s": 448,
       "rooms": [
         "dinosaurs-and-deep-time"
@@ -66,7 +76,12 @@
       "age_fit": "10+",
       "depth": "curious",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 399,
+          "end_s": 439
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
@@ -75,7 +90,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good, calm science explainer; the Patreon plug at the end (6:39 to 7:19) should be trimmed."
     },
     {
       "id": "yt:vb11oOHYNXM",
@@ -83,7 +98,7 @@
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
       "title": "Why most people are right-handed",
-      "summary": "How far back in our family tree the preference for the right hand may go.",
+      "summary": "Looks at evidence from Neanderthal teeth, cave hand paintings and brain lateralization for how old right-handedness is, and why some people are left-handed.",
       "duration_s": 600,
       "rooms": [
         "dinosaurs-and-deep-time"
@@ -91,7 +106,16 @@
       "age_fit": "10+",
       "depth": "curious",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 0,
+          "end_s": 3
+        },
+        {
+          "start_s": 510,
+          "end_s": 591
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
@@ -100,15 +124,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A solid evolution explainer for this age, but it carries a sponsor read at the start and a long one at the end that should be trimmed."
     },
     {
       "id": "yt:v3ZJdgXV4fk",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCOh5Ht3eB4914hMUfJkKa9g",
-      "title": "When fungus grew as tall as trees",
-      "summary": "The giant fungus of the Devonian period, over 350 million years ago, and the strange world it grew in.",
+      "title": "Prototaxites, the giant fungus of the Devonian",
+      "summary": "How scientists worked out that Prototaxites, a trunk-like organism up to 9 metres tall about 400 million years ago, was a giant fungus, and why it grew so tall.",
       "duration_s": 531,
       "rooms": [
         "dinosaurs-and-deep-time"
@@ -116,7 +140,12 @@
       "age_fit": "10+",
       "depth": "curious",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 509,
+          "end_s": 521
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
@@ -125,15 +154,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, informative look at an ancient giant fungus; trim the short Patreon plug at the end."
     },
     {
       "id": "yt:Ywzqs5qbgWE",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCOh5Ht3eB4914hMUfJkKa9g",
-      "title": "How squid evolved",
-      "summary": "How squid, octopus and cuttlefish came from simple molluscs and lived through several mass extinctions.",
+      "title": "How squid and other cephalopods evolved",
+      "summary": "Traces cephalopods from shelled molluscs through the nautiloids to squid, octopus and cuttlefish, covering blue blood, buoyancy and how they survived mass extinctions.",
       "duration_s": 632,
       "rooms": [
         "dinosaurs-and-deep-time"
@@ -141,7 +170,12 @@
       "age_fit": "10+",
       "depth": "deep",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 611,
+          "end_s": 631
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
@@ -150,16 +184,170 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate evolution explainer; only the end Patreon plug should be trimmed."
     },
     {
       "id": "yt:IzzrddQm_OM",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCOh5Ht3eB4914hMUfJkKa9g",
-      "title": "How bears evolved",
-      "summary": "How bears grew from small meat-eaters into animals that live from the Arctic to the rainforest.",
+      "title": "How bears evolved from small meat-eaters",
+      "summary": "Traces bears from tiny early relatives through short-faced giants to modern species, and how their diets and body sizes changed.",
       "duration_s": 617,
+      "rooms": [
+        "dinosaurs-and-deep-time"
+      ],
+      "age_fit": "10+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "sponsor_segments": [
+        {
+          "start_s": 594,
+          "end_s": 617
+        }
+      ],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "add-video-tool",
+        "ai-first-pass",
+        "owner"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate bear evolution lesson; only a brief end patron plug to trim."
+    },
+    {
+      "id": "yt:ldLBoErAhz4",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
+      "title": "The warming that grew Arctic rainforests",
+      "summary": "Describes the Paleocene-Eocene Thermal Maximum, its likely causes, effects on forests, primates and ocean life, and how it compares with today's warming.",
+      "duration_s": 654,
+      "rooms": [
+        "dinosaurs-and-deep-time"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [
+        {
+          "start_s": 2,
+          "end_s": 7
+        },
+        {
+          "start_s": 586,
+          "end_s": 617
+        }
+      ],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "add-video-tool",
+        "ai-first-pass",
+        "owner"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Strong, calm deep-time climate episode; just trim the CuriosityStream sponsor spots."
+    },
+    {
+      "id": "yt:rWp5ZpJAIAE",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
+      "title": "A short history of geologic time",
+      "summary": "Explains how geologists read rock layers and walks through the eons and eras of the geologic time scale, including the major extinctions.",
+      "duration_s": 728,
+      "rooms": [
+        "dinosaurs-and-deep-time"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [
+        {
+          "start_s": 708,
+          "end_s": 714
+        }
+      ],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "add-video-tool",
+        "ai-first-pass",
+        "owner"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good calm overview of geologic time; trim the closing channel promo."
+    },
+    {
+      "id": "yt:JDnQmBFxIfE",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
+      "title": "How dinosaur art changed over 350 years",
+      "summary": "Traces how pictures of dinosaurs changed from the first fossil drawing in 1677 through giant lizards, swamp dwellers and the Dinosaur Renaissance to today's feathered reconstructions.",
+      "duration_s": 740,
+      "rooms": [
+        "dinosaurs-and-deep-time"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [
+        {
+          "start_s": 705,
+          "end_s": 740
+        }
+      ],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "add-video-tool",
+        "ai-first-pass",
+        "owner"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A thoughtful history of how scientists and artists have pictured dinosaurs; one brief joke about an old fossil name and an end plug."
+    },
+    {
+      "id": "yt:ZW7p1Qb-1F4",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCOh5Ht3eB4914hMUfJkKa9g",
+      "title": "How spiders evolved from sea creatures",
+      "summary": "Traces spiders and other arachnids back to early marine arthropods, sea scorpions and the first land animals, and explains how spiders differ from insects.",
+      "duration_s": 517,
+      "rooms": [
+        "dinosaurs-and-deep-time"
+      ],
+      "age_fit": "10+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [
+        {
+          "start_s": 497,
+          "end_s": 507
+        }
+      ],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "add-video-tool",
+        "ai-first-pass",
+        "owner"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, substantive deep-time video; only a short patron thank-you to cut and mild 'creepy' spider framing."
+    },
+    {
+      "id": "yt:hO5N70tUfvM",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCOh5Ht3eB4914hMUfJkKa9g",
+      "title": "Synapsids: the mammal relatives before the dinosaurs",
+      "summary": "Traces synapsids from Dimetrodon through gorgonopsids, dicynodonts and cynodonts, covering jaw-to-ear bone evolution, early fur and the end-Permian mass extinction.",
+      "duration_s": 426,
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -175,132 +363,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
-    },
-    {
-      "id": "yt:ldLBoErAhz4",
-      "type": "video",
-      "source": "youtube",
-      "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "The last time the world warmed",
-      "summary": "A look at a time long ago when the world warmed so much that rainforest grew in the Arctic.",
-      "duration_s": 654,
-      "rooms": [
-        "dinosaurs-and-deep-time"
-      ],
-      "age_fit": "10+",
-      "depth": "curious",
-      "stimulation": "calm",
-      "sponsor_segments": [],
-      "made_for_kids": false,
-      "decision": "approved",
-      "decided_by": [
-        "add-video-tool",
-        "ai-first-pass",
-        "owner"
-      ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
-    },
-    {
-      "id": "yt:rWp5ZpJAIAE",
-      "type": "video",
-      "source": "youtube",
-      "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "A short history of geologic time",
-      "summary": "How geologists read layers of rock to divide the story of life on Earth into chapters.",
-      "duration_s": 728,
-      "rooms": [
-        "dinosaurs-and-deep-time"
-      ],
-      "age_fit": "10+",
-      "depth": "curious",
-      "stimulation": "calm",
-      "sponsor_segments": [],
-      "made_for_kids": false,
-      "decision": "approved",
-      "decided_by": [
-        "add-video-tool",
-        "ai-first-pass",
-        "owner"
-      ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
-    },
-    {
-      "id": "yt:JDnQmBFxIfE",
-      "type": "video",
-      "source": "youtube",
-      "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "How pictures of dinosaurs have changed",
-      "summary": "How 350 years of dinosaur art shows what scientists have learned about dinosaurs.",
-      "duration_s": 740,
-      "rooms": [
-        "dinosaurs-and-deep-time"
-      ],
-      "age_fit": "10+",
-      "depth": "curious",
-      "stimulation": "calm",
-      "sponsor_segments": [],
-      "made_for_kids": false,
-      "decision": "approved",
-      "decided_by": [
-        "add-video-tool",
-        "ai-first-pass",
-        "owner"
-      ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
-    },
-    {
-      "id": "yt:ZW7p1Qb-1F4",
-      "type": "video",
-      "source": "youtube",
-      "channel": "yt:UCOh5Ht3eB4914hMUfJkKa9g",
-      "title": "How spiders evolved",
-      "summary": "How spiders came to be so different from insects and other arthropods.",
-      "duration_s": 517,
-      "rooms": [
-        "dinosaurs-and-deep-time"
-      ],
-      "age_fit": "10+",
-      "depth": "curious",
-      "stimulation": "calm",
-      "sponsor_segments": [],
-      "made_for_kids": false,
-      "decision": "approved",
-      "decided_by": [
-        "add-video-tool",
-        "ai-first-pass",
-        "owner"
-      ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
-    },
-    {
-      "id": "yt:hO5N70tUfvM",
-      "type": "video",
-      "source": "youtube",
-      "channel": "yt:UCOh5Ht3eB4914hMUfJkKa9g",
-      "title": "The mammal relatives before the dinosaurs",
-      "summary": "Meet dimetrodon and other animals that lived before the dinosaurs and had features mammals still have.",
-      "duration_s": 426,
-      "rooms": [
-        "dinosaurs-and-deep-time"
-      ],
-      "age_fit": "10+",
-      "depth": "curious",
-      "stimulation": "calm",
-      "sponsor_segments": [],
-      "made_for_kids": false,
-      "decision": "approved",
-      "decided_by": [
-        "add-video-tool",
-        "ai-first-pass",
-        "owner"
-      ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, detailed look at the mammal ancestors that ruled before the dinosaurs; better rated as deep."
     },
     {
       "id": "yt:whtxvHYmbXE",
@@ -308,7 +371,7 @@
       "source": "youtube",
       "channel": "yt:UCOh5Ht3eB4914hMUfJkKa9g",
       "title": "How turtles evolved",
-      "summary": "Why turtle fossils have puzzled scientists, and what is known so far about where turtles came from.",
+      "summary": "Explains what fossils like Eorhynchochelys and Eunotosaurus show about turtle origins, how the shell may have started from burrowing ribs, and which questions remain open.",
       "duration_s": 590,
       "rooms": [
         "dinosaurs-and-deep-time"
@@ -316,7 +379,12 @@
       "age_fit": "10+",
       "depth": "curious",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 569,
+          "end_s": 590
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
@@ -325,7 +393,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate-sounding fossil explainer; only the closing Patreon plug should be trimmed."
     },
     {
       "id": "yt:ZzXGSFVbVvU",
@@ -365,27 +433,25 @@
       "duration_s": 238,
       "made_for_kids": false,
       "sponsor_segments": [],
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
-        "deep-pull",
-        "ai-first-pass",
-        "owner"
+        "transcript-review"
       ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "decided_at": "2026-12-14",
+      "review_notes": "Rejected by the transcript review: Sheets confirm a dramatised CGI Skorpiovenator roaring at a nest and carrying a hatchling in its jaws; this matches the young-animal-in-danger rule despite the calm growth facts that follow, so remove. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:cubdagTiRHE",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCwmZiChSryoWQCZMIQezgTg",
-      "title": "The story of Big Al the dinosaur",
-      "summary": "Scientists examine Big Al, a nearly complete Allosaurus skeleton from 145 million years ago.",
+      "title": "Allosaurus eggs and embryos found in Portugal",
+      "summary": "Shows how fossil eggs and embryo bones from Portugal reveal how a carnivorous dinosaur like Allosaurus started life, and compares its nesting with crocodiles.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
       "age_fit": "10+",
-      "depth": "deep",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 224,
       "made_for_kids": false,
@@ -397,15 +463,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, suitable dinosaur clip, but the title does not match it and depth is lighter than listed."
     },
     {
       "id": "yt:bP3JkC0FyMI",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCwmZiChSryoWQCZMIQezgTg",
-      "title": "Flying reptiles over the Cretaceous coast",
-      "summary": "Flying reptiles such as Tapejara master the air over prehistoric coastlines.",
+      "title": "Giant pterosaurs on a Cretaceous coastline",
+      "summary": "Ornithocheirus and crested Tapejara gather on Cretaceous sea cliffs, where male Tapejara display their crests to attract mates before the giant sets off on a long migration.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -422,15 +488,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm documentary clip about flying reptiles and their courtship displays, with nothing unsuitable."
     },
     {
       "id": "yt:P5B_GyTnQVQ",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCwmZiChSryoWQCZMIQezgTg",
-      "title": "The giant sea monster of the dinosaur age",
-      "summary": "Fossil hunters and David Attenborough look at a giant sea reptile from 150 million years ago.",
+      "title": "Digging up a giant pliosaur skull",
+      "summary": "David Attenborough describes the pliosaur, a huge Jurassic sea reptile, as fossil hunters dig a skull from a cliff in Dorset.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -447,15 +513,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, short look at a giant Jurassic sea reptile and the dig to recover its skull."
     },
     {
       "id": "yt:EdA8SA2CQOk",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCO_DaPp4ifhMAmiyybSLx9w",
-      "title": "How big was Brachiosaurus",
-      "summary": "Brachiosaurus is shown as one of the largest animals ever to walk on Earth, feeding on tree tops.",
+      "title": "Giant sauropods: Brachiosaurus and a Diplodocus herd",
+      "summary": "A narrated CGI clip on giant sauropods: Brachiosaurus feeding on treetops, young Diplodocus joining a herd, and males displaying and fighting over mates.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -472,20 +538,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm BBC dinosaur clip that suits 10 and up, but the title should change because most of it is about Diplodocus, not Brachiosaurus."
     },
     {
       "id": "yt:RIdSCTbNS2s",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCO_DaPp4ifhMAmiyybSLx9w",
-      "title": "The biggest dinosaurs",
-      "summary": "Sauropod dinosaurs are shown as the biggest land animals, feeding on huge amounts of plants.",
+      "title": "Giant sauropods and life in the Jurassic forest",
+      "summary": "Baby sauropods hide in the forest to survive, then Diplodocus herds roam fern prairies while insects and a small pterosaur live on and around them.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 314,
       "made_for_kids": true,
@@ -497,15 +563,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm documentary excerpt on sauropod growth and herd life; the one predator mention is brief and nothing is shown."
     },
     {
       "id": "yt:bbP5NVsITXw",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCO_DaPp4ifhMAmiyybSLx9w",
-      "title": "The rise of the dinosaurs",
-      "summary": "The first dinosaurs emerge in the Triassic period, over 200 million years ago, alongside ancient herbivores.",
+      "title": "Triassic animals before the dinosaurs took over",
+      "summary": "Narrated look at Triassic animals: herds of Placerias, the hunting Coelophysis and a hairy burrowing cynodont, a mammal relative.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -522,15 +588,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, short Triassic animal clip with no gore or distress; fine for 10 and up."
     },
     {
       "id": "yt:GzievBrEtQM",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCO_DaPp4ifhMAmiyybSLx9w",
-      "title": "Giant marine reptiles of the ocean",
-      "summary": "Giant marine reptiles that lived in the seas during the age of dinosaurs are introduced.",
+      "title": "Marine reptiles of the Jurassic seas",
+      "summary": "A narrated nature-style look at plesiosaurs, ichthyosaurs and ammonites living in a shallow ancient sea, including mothers gathering to give birth.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -547,15 +613,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, bloodless dinosaur-era sea reptile footage; peril flag was not borne out in the frames."
     },
     {
       "id": "yt:vmwxbF836fE",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCO_DaPp4ifhMAmiyybSLx9w",
-      "title": "The largest flying reptile",
-      "summary": "Ornithocheirus is shown as one of the largest flying reptiles of its era.",
+      "title": "Ornithocheirus and the pterosaurs of the Cretaceous",
+      "summary": "A calm look at Cretaceous pterosaurs, led by the 12-metre-wingspan Ornithocheirus, and how Tapejara males display on cliff ledges in mating season.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -572,15 +638,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate nature documentary clip about pterosaurs with nothing unsuitable."
     },
     {
       "id": "yt:BR7jPwwLzPw",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCO_DaPp4ifhMAmiyybSLx9w",
-      "title": "How dinosaurs shaped the landscape",
-      "summary": "Herds of sauropods are shown clearing trees and shaping the land they live on.",
+      "title": "How sauropods shaped the ancient landscape",
+      "summary": "A narrated look at young and adult Diplodocus: how herds flatten trees to keep forests open, and how stones and a long gut help them digest ferns.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -597,7 +663,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, harmless dinosaur clip about how sauropods shape forests and digest food."
     },
     {
       "id": "yt:qY45ATnG8vg",
@@ -615,28 +681,26 @@
       "duration_s": 343,
       "made_for_kids": true,
       "sponsor_segments": [],
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
-        "deep-pull",
-        "ai-first-pass",
-        "owner"
+        "transcript-review"
       ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "decided_at": "2026-12-14",
+      "review_notes": "Rejected by the transcript review: Gag-heavy cartoon pageant with an insult and a butt joke and little teaching; under the owner's bar it is a remove, not a human check. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:QUixxO5yxp4",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCO_DaPp4ifhMAmiyybSLx9w",
-      "title": "Which dinosaur had the quickest moves",
-      "summary": "A Triceratops judges dinosaurs to find the fastest one.",
+      "title": "Which dinosaur was the fastest?",
+      "summary": "A cartoon Triceratops hosts a race between Albertosaurus, Ornithomimus, a pterosaur and Apatosaurus, comparing their speeds with living animals.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
       "age_fit": "10+",
       "depth": "intro",
-      "stimulation": "calm",
+      "stimulation": "lively",
       "duration_s": 275,
       "made_for_kids": true,
       "sponsor_segments": [],
@@ -647,7 +711,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Harmless cartoon dinosaur race with some real facts, but it is jokey and lively, so stimulation should be raised."
     },
     {
       "id": "yt:bh0SAXwHajY",
@@ -665,14 +729,12 @@
       "duration_s": 341,
       "made_for_kids": true,
       "sponsor_segments": [],
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
-        "deep-pull",
-        "ai-first-pass",
-        "owner"
+        "transcript-review"
       ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "decided_at": "2026-12-14",
+      "review_notes": "Rejected by the transcript review: Remove holds: a wrestling-style dino fight with a fart/bum toilet joke (1:30-2:00) and a light insult, carrying only a handful of facts. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:-2PSwzLuwb0",
@@ -690,14 +752,12 @@
       "duration_s": 902,
       "made_for_kids": true,
       "sponsor_segments": [],
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
-        "deep-pull",
-        "ai-first-pass",
-        "owner"
+        "transcript-review"
       ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "decided_at": "2026-12-14",
+      "review_notes": "Rejected by the transcript review: Fart, bum and butt gags plus repeated insults between characters match the owner's crude-humour bar; cartoon fighting itself is bloodless. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:Nxz6jRcRr0o",
@@ -705,7 +765,7 @@
       "source": "youtube",
       "channel": "yt:UCO_DaPp4ifhMAmiyybSLx9w",
       "title": "How dinosaurs might have sounded",
-      "summary": "A look at how scientists work out what dinosaur sounds were like.",
+      "summary": "Presenters explain that birds are living dinosaurs, so dinosaur calls were probably low closed-mouth booms, and demonstrate pitch with whirling tubes.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -722,7 +782,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm BBC explainer with a good fit for the room; one passing mild poop joke."
     },
     {
       "id": "yt:3UqTN9Pw5NA",
@@ -740,14 +800,12 @@
       "duration_s": 2288,
       "made_for_kids": true,
       "sponsor_segments": [],
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
-        "deep-pull",
-        "ai-first-pass",
-        "owner"
+        "transcript-review"
       ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "decided_at": "2026-12-14",
+      "review_notes": "Rejected by the transcript review: 38-minute kill-focused compilation (massacre, cannibalism, hatchlings preyed on, nesting parents buried alive) with a misleading catalog title; remove is correct. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:BTPcq2HczVY",
@@ -755,12 +813,12 @@
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
       "title": "Why Megalodon went extinct",
-      "summary": "Looks at the evidence for why the giant shark Megalodon disappeared about 2.6 million years ago.",
+      "summary": "Explains how Megalodon grew so large and why climate change, falling whale numbers and competition from great whites likely ended it 2.6 million years ago.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
       "age_fit": "10+",
-      "depth": "deep",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 673,
       "made_for_kids": false,
@@ -772,15 +830,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-explained look at why the giant shark Megalodon died out, with only a short end plug."
     },
     {
       "id": "yt:QTK_bC00ilg",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "The invisible line between two worlds",
-      "summary": "Explains the Wallace Line, a boundary between Asian and Australian wildlife shaped by ancient geology.",
+      "title": "The Wallace Line between Asian and Australian wildlife",
+      "summary": "Explains how plate tectonics and old sea levels created the Wallace Line, a sharp boundary between Asian and Australian animals in Indonesia.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -789,7 +847,12 @@
       "stimulation": "calm",
       "duration_s": 565,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 473,
+          "end_s": 540
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -797,15 +860,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Strong, calm explainer; cut the final ~1:07 poster/Patreon outro and trailing outtakes."
     },
     {
       "id": "yt:1qW256pUdYg",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "What happened to the giant ape?",
-      "summary": "Explores how Gigantopithecus, a huge extinct ape, lived and why it disappeared.",
+      "title": "Gigantopithecus: the giant ape and why it vanished",
+      "summary": "Describes how fossil teeth and jaws reveal the diet, habitat and likely extinction of Gigantopithecus, a huge Ice Age ape related to orangutans.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -822,7 +885,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear fossil explainer with nothing concerning; a brief subscribe prompt at the end is minor."
     },
     {
       "id": "yt:jdYwMLSNHnU",
@@ -830,16 +893,21 @@
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
       "title": "When we met other human species",
-      "summary": "Surveys the fossil evidence for the other human species that lived alongside our ancestors.",
+      "summary": "Explains how fossils and DNA show modern humans met and interbred with Neanderthals and Denisovans, what genes we inherited, and why they died out.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
       "age_fit": "10+",
-      "depth": "deep",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 809,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 767,
+          "end_s": 790
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -847,7 +915,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Strong, calm hominin science; trim the Patreon outro and note a couple of winking phrases about interbreeding."
     },
     {
       "id": "yt:X31g5TB-MRo",
@@ -855,7 +923,7 @@
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
       "title": "Where did viruses come from?",
-      "summary": "Looks at what fossils and genes suggest about the origins of viruses.",
+      "summary": "Explains how viral DNA left in host genomes acts as molecular fossils and compares three ideas about where viruses originated.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -864,7 +932,16 @@
       "stimulation": "calm",
       "duration_s": 494,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 2,
+          "end_s": 7
+        },
+        {
+          "start_s": 457,
+          "end_s": 480
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -872,15 +949,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A strong science explainer; cut the short CuriosityStream sponsor segments at the start and end."
     },
     {
       "id": "yt:HooZ84rpovQ",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "When the Mediterranean dried up",
-      "summary": "Describes a period when the Mediterranean Sea nearly dried out millions of years ago.",
+      "title": "When the Mediterranean Sea nearly dried up",
+      "summary": "Explains how the Mediterranean nearly evaporated about 6 million years ago, how scientists worked it out, and how it shaped island animals like giant rabbits.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -889,7 +966,12 @@
       "stimulation": "calm",
       "duration_s": 716,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 655,
+          "end_s": 700
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -897,15 +979,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate deep-time story; only the final app and Patreon plug should be cut."
     },
     {
       "id": "yt:SDk1Ft50bsI",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "The rise and fall of Paraceratherium",
-      "summary": "Follows Paraceratherium, a huge hornless rhino relative, from its origins to its extinction.",
+      "title": "Paraceratherium, the giant hornless rhino",
+      "summary": "How Paraceratherium, a giant long-necked rhino relative, grew to near the size limit for land mammals and why it died out as climate and elephant relatives changed its habitat.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -914,7 +996,12 @@
       "stimulation": "calm",
       "duration_s": 516,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 464,
+          "end_s": 516
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -922,15 +1009,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, informative look at the biggest land mammal ever; only the end channel plugs need trimming."
     },
     {
       "id": "yt:yR8cR75iKGU",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "From the age of dinosaurs to humans",
-      "summary": "Walks through geologic time from the end of the dinosaurs to the rise of our own species.",
+      "title": "The Cenozoic Era: from dinosaurs to humans",
+      "summary": "A tour of the Cenozoic Era: mammals and birds diversifying, warming and cooling, grasslands, and the rise of primates, apes and early humans.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -939,7 +1026,12 @@
       "stimulation": "calm",
       "duration_s": 781,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 762,
+          "end_s": 775
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -947,7 +1039,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A strong, calm Cenozoic overview; only the end poster and subscribe plug should be cut."
     },
     {
       "id": "yt:S4vxoP-IF2M",
@@ -955,7 +1047,7 @@
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
       "title": "How the squid lost its shell",
-      "summary": "Traces how the ancestors of squid and octopuses changed from shelled animals into soft-bodied ones.",
+      "summary": "Traces cephalopod evolution from shelled Cambrian ancestors through nautiloids and ammonites to modern squid and octopuses with no outer shell.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -964,7 +1056,12 @@
       "stimulation": "calm",
       "duration_s": 512,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 485,
+          "end_s": 512
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -972,15 +1069,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate evolution video; only the closing subscribe and channel plug should be marked."
     },
     {
       "id": "yt:sZhxCUay5ks",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "The bone-crushing dogs of the past",
-      "summary": "Tells the story of a large group of dog-like predators that crushed bones in North America.",
+      "title": "Epicyon and the bone-crushing dogs of North America",
+      "summary": "How the bone-crushing dogs rose to be North America's largest canids, how they cracked bones for marrow, and how competition from cats and modern canines ended them.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -989,7 +1086,16 @@
       "stimulation": "calm",
       "duration_s": 577,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 2,
+          "end_s": 6
+        },
+        {
+          "start_s": 510,
+          "end_s": 577
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -997,24 +1103,37 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-made fossil history of giant prehistoric dogs; only the sponsor reads need trimming."
     },
     {
       "id": "yt:moxu_uTemNg",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "Why Triassic animals were so strange",
-      "summary": "Surveys the unusual animals of the Triassic period, after the mass extinction at its start.",
+      "title": "Why Triassic animals looked like later species",
+      "summary": "Explains how drepanosaurs, phytosaurs and other Triassic reptiles resembled later animals, through adaptive radiation after the Great Dying and convergent evolution.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
       "age_fit": "10+",
-      "depth": "deep",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 610,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 3,
+          "end_s": 7
+        },
+        {
+          "start_s": 552,
+          "end_s": 576
+        },
+        {
+          "start_s": 589,
+          "end_s": 603
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1022,24 +1141,29 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate deep-time explainer; only the sponsor read and end promo need cutting."
     },
     {
       "id": "yt:_ANNQKKwWGk",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "The humans that lived before us",
-      "summary": "Surveys the many fossil human species that came before modern people.",
+      "title": "Who counts as human? Homo habilis and early Homo",
+      "summary": "Looks at how scientists have tried to define the genus Homo, using Homo habilis, Australopithecus sediba, Homo rudolfensis and Homo erectus.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
-      "age_fit": "10+",
+      "age_fit": "12+",
       "depth": "deep",
       "stimulation": "calm",
       "duration_s": 742,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 713,
+          "end_s": 737
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1047,7 +1171,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate PBS Eons lesson but dense for 10-year-olds (12+ fit), with a short Patreon plug at the end to cut."
     },
     {
       "id": "yt:T-hDNbM-WLk",
@@ -1055,7 +1179,7 @@
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
       "title": "How a hot planet grew the biggest snake",
-      "summary": "Describes Titanoboa, a giant snake that lived in a hot, humid Colombia about 59 million years ago.",
+      "summary": "Explains how fossils from Colombia show Titanoboa grew to about 13 metres because the warm climate sped up its cold-blooded metabolism.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -1064,7 +1188,12 @@
       "stimulation": "calm",
       "duration_s": 485,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 455,
+          "end_s": 484
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1072,24 +1201,29 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-explained look at the giant fossil snake Titanoboa with nothing unsuitable; only a short Patreon plug at the end."
     },
     {
       "id": "yt:E76vqlhmBlc",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "How humans lost their fur",
-      "summary": "Looks at why humans have little body hair and what that change may have involved.",
+      "title": "Why humans lost their body fur",
+      "summary": "Explains how running, persistence hunting and sweating may have driven humans to lose thick fur, using fossils, skin-colour genes and sweat-gland counts.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
       "age_fit": "10+",
-      "depth": "deep",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 741,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 678,
+          "end_s": 740
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1097,15 +1231,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, solid evolution explainer; trim the Patreon outro."
     },
     {
       "id": "yt:eCW0zyDGuXc",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "When we first talked",
-      "summary": "Looks at how and when human language may have evolved.",
+      "title": "When humans first began to talk",
+      "summary": "Uses fossil throat and ear bones to ask when early humans, including Neandertals, could make and hear speech sounds.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -1114,7 +1248,12 @@
       "stimulation": "calm",
       "duration_s": 720,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 665,
+          "end_s": 707
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1122,7 +1261,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-explained look at the evolution of speech; the closing Patreon plug should be cut."
     },
     {
       "id": "yt:ZQP-7BPvvq0",
@@ -1130,7 +1269,7 @@
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
       "title": "When the Sahara was green",
-      "summary": "Describes periods when the Sahara was wetter and covered in grasslands and lakes.",
+      "summary": "Explains how rock art, sea sediment and archaeology show the Sahara was wet and grassy until about 5,500 years ago, and why orbital changes caused it.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -1139,7 +1278,12 @@
       "stimulation": "calm",
       "duration_s": 515,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 462,
+          "end_s": 515
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1147,7 +1291,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-made look at the green Sahara; only the last 50 seconds of promos should be trimmed."
     },
     {
       "id": "yt:cC4WiBCoVeo",
@@ -1155,7 +1299,7 @@
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
       "title": "When Antarctica was green",
-      "summary": "Describes how Antarctica had forests and a warmer climate millions of years ago.",
+      "summary": "Explains how Antarctica was warm and forested in the Eocene, which animals lived there, and how ocean currents and cooling turned it into an icy continent.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -1164,7 +1308,12 @@
       "stimulation": "calm",
       "duration_s": 734,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 647,
+          "end_s": 728
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1172,7 +1321,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good deep-time video, but the last 80 seconds are survey, show and Patreon plugs that should be cut or marked."
     },
     {
       "id": "yt:5nCPbPPrQxQ",
@@ -1197,7 +1346,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "A person should watch this: Strong PBS Eons science; the one 'hell of a weird frog' (0:00) and a recurring painted frog-swallowing-baby-dinosaur illustration (no gore) are genuine owner-bar judgment calls, so needs-human is right. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:pt9tBtQoAHo",
@@ -1205,7 +1354,7 @@
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
       "title": "How sloths went from sea to trees",
-      "summary": "Traces how sloths moved from a range of habitats, including the sea, into the trees.",
+      "summary": "Follows sloth evolution from sea-foraging, burrowing and cliff-climbing ancestors to the two tree-hanging species alive today, and why the others died out.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -1214,7 +1363,12 @@
       "stimulation": "calm",
       "duration_s": 741,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 707,
+          "end_s": 741
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1222,15 +1376,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate sloth evolution video; only the closing Patreon plug should be marked."
     },
     {
       "id": "yt:772GiBXnWoQ",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "How the T. rex lost its arms",
-      "summary": "Explains why Tyrannosaurus rex had such small arms and what they may have been used for.",
+      "title": "Why T. rex had such tiny arms",
+      "summary": "Traces how tyrannosaur arms shrank over 90 million years as heads grew, and weighs theories for what T. rex used its small arms for.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -1239,7 +1393,16 @@
       "stimulation": "calm",
       "duration_s": 461,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 412,
+          "end_s": 427
+        },
+        {
+          "start_s": 439,
+          "end_s": 461
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1247,15 +1410,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good T. rex explainer, but it has a long Patreon plug at the end to trim and one mild 'in the act' wink."
     },
     {
       "id": "yt:LhyQ5z5f-m8",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "The extinction that never happened",
-      "summary": "Explores living things once thought to be extinct that were later found alive.",
+      "title": "The Cambrian extinction that never happened",
+      "summary": "Explains Lazarus taxa, species thought extinct from gaps in the fossil record that later turned up alive or in younger rocks, such as Cambrian animals, coelacanths and Metasequoia.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -1264,7 +1427,16 @@
       "stimulation": "calm",
       "duration_s": 511,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 2,
+          "end_s": 6
+        },
+        {
+          "start_s": 458,
+          "end_s": 485
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1272,15 +1444,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good explainer on the fossil record; the Squarespace ad reads should be cut."
     },
     {
       "id": "yt:vMehbbPpIL4",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "When India was an island",
-      "summary": "Explains how India drifted away from Africa and later collided with Asia.",
+      "title": "How India traveled from Gondwana to Asia",
+      "summary": "Explains how India broke from Gondwana, crossed the sea, shaped mammal and whale evolution, and collided with Asia.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -1289,7 +1461,16 @@
       "stimulation": "calm",
       "duration_s": 758,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 0,
+          "end_s": 5
+        },
+        {
+          "start_s": 646,
+          "end_s": 732
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1297,15 +1478,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, strong deep-time episode; trim the intro teaser and the long end promotions."
     },
     {
       "id": "yt:Aji2VnQFUCs",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "The trouble with trilobites",
-      "summary": "Explores what makes trilobites such well-known fossils and what puzzles scientists about them.",
+      "title": "The rise and extinction of the trilobites",
+      "summary": "Traces trilobites from the Cambrian through several mass extinctions and explains how long they survived.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -1322,7 +1503,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, well-explained history of trilobites and mass extinctions."
     },
     {
       "id": "yt:ZoHO3fAj_78",
@@ -1330,7 +1511,7 @@
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
       "title": "The age of reptiles in three acts",
-      "summary": "Traces how reptiles changed from small animals into the dominant land animals of the Mesozoic.",
+      "summary": "Walks through the Triassic, Jurassic and Cretaceous periods, covering the rise of dinosaurs, pterosaurs and marine reptiles, and the extinction that ended their reign.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -1339,7 +1520,12 @@
       "stimulation": "calm",
       "duration_s": 667,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 656,
+          "end_s": 662
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1347,24 +1533,29 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate Mesozoic overview that is fine for 10 to 14; only the end plug for another channel should be trimmed."
     },
     {
       "id": "yt:a-UZXBF63z4",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "The dinosaur that was buried at sea",
-      "summary": "Describes a nodosaur fossil found in marine rock and what it shows about its preservation.",
+      "title": "How a nodosaur fossil ended up buried at sea",
+      "summary": "Explains how the Borealopelta nodosaur was preserved on the seafloor through bloat-and-float, and what its skin, colour and stomach contents reveal.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
       "age_fit": "10+",
-      "depth": "deep",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 765,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 731,
+          "end_s": 747
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1372,24 +1563,33 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate fossil explainer suitable for 10 to 14; only the closing Patreon and subscribe plug (12:11 to 12:36) should be trimmed."
     },
     {
       "id": "yt:_OSRKtT_9vw",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "When whales walked",
-      "summary": "Traces how whales evolved from land-dwelling mammals.",
+      "title": "How whales evolved from walking land mammals",
+      "summary": "Follows whale evolution from small hoofed land mammals like Indohyus through Ambulocetus, the walking, swimming whale, using fossils and DNA evidence.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 377,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 2,
+          "end_s": 6
+        },
+        {
+          "start_s": 288,
+          "end_s": 349
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1397,7 +1597,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A solid whale evolution explainer, but it has a sponsor ad that should be cut."
     },
     {
       "id": "yt:-wQLKMUWANg",
@@ -1405,7 +1605,7 @@
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
       "title": "The age of giant insects",
-      "summary": "Describes the giant insects of ancient forests and why they grew so large.",
+      "summary": "Explains how high Carboniferous oxygen let Meganeura and Arthropleura grow huge, and why they shrank as oxygen fell.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -1414,7 +1614,16 @@
       "stimulation": "calm",
       "duration_s": 414,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 2,
+          "end_s": 6
+        },
+        {
+          "start_s": 330,
+          "end_s": 399
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1422,15 +1631,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Solid calm explainer on giant prehistoric insects; sponsor segments should be cut."
     },
     {
       "id": "yt:ENK245mtPTo",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "How did dinosaurs get so big?",
-      "summary": "Explores the reasons some dinosaurs grew to enormous sizes.",
+      "title": "Why dinosaurs grew so big",
+      "summary": "Explains how egg-laying and air-sac skeletons let sauropods outgrow land mammals, and why the reasons for their size are still debated.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -1447,15 +1656,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate explainer on why dinosaurs got so large, with only a brief subscribe ask at the end."
     },
     {
       "id": "yt:DI6SemRT2iY",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "The world before plate tectonics",
-      "summary": "Describes how Earth looked before the continents moved into their present positions.",
+      "title": "Earth before plate tectonics and the Boring Billion",
+      "summary": "Explains how Earth looked about two billion years ago, with a hot mantle, a supercontinent and sulfur-rich oceans, and how modern plate tectonics began.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -1464,7 +1673,12 @@
       "stimulation": "calm",
       "duration_s": 630,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 550,
+          "end_s": 621
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1472,15 +1686,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate deep-time explainer with nothing unsuitable; just trim the promo in the last minute."
     },
     {
       "id": "yt:STn0CxdMIKk",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "The story of Spinosaurus",
-      "summary": "Explores what Spinosaurus was like and how its fossils changed scientists' ideas about it.",
+      "title": "How Spinosaurus went from bone scraps to swimming dinosaur",
+      "summary": "Follows Spinosaurus from Stromer's 1915 fragments, lost in a 1944 bombing, to the 2008 Moroccan finds suggesting it was a semi-aquatic fish-eating dinosaur.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -1489,7 +1703,12 @@
       "stimulation": "calm",
       "duration_s": 498,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 448,
+          "end_s": 493
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1497,15 +1716,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A clear, calm story of how scientists worked out what Spinosaurus was; trim the poster and subscribe plug at the end."
     },
     {
       "id": "yt:Pz1fccY3S84",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "A 500-million-year-old hexagon mystery",
-      "summary": "Explores Paleodictyon, a hexagonal fossil pattern whose origin is still unknown.",
+      "title": "The mystery of the hexagon fossil Paleodictyon",
+      "summary": "PBS Eons looks at Paleodictyon, a hexagonal fossil also found alive on the deep seafloor, and the glass sponge and xenophyophore ideas about what made it.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -1514,7 +1733,12 @@
       "stimulation": "calm",
       "duration_s": 649,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 570,
+          "end_s": 648
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1522,15 +1746,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Interesting fossil mystery, but it repeats poop jokes several times and ends with a long Patreon and podcast pitch."
     },
     {
       "id": "yt:5Ier8c9WFzE",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "When dinosaurs lived in the Arctic",
-      "summary": "Describes the cold Arctic environment where dinosaurs lived during the Cretaceous.",
+      "title": "How dinosaurs survived the Cretaceous Arctic",
+      "summary": "Describes the dark, cool Cretaceous Arctic and how Edmontosaurus, Troodon and Nanuqsaurus coped, using bone and tooth evidence.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -1539,7 +1763,12 @@
       "stimulation": "calm",
       "duration_s": 598,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 545,
+          "end_s": 598
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1547,15 +1776,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm dinosaur explainer; only the closing social and Patreon plug should be cut."
     },
     {
       "id": "yt:Mto0ih2pvC8",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "How the Himalayas changed the world",
-      "summary": "Explains how the rise of the Himalayas affected climate and life far beyond the mountains.",
+      "title": "How the Himalayas changed climate and life worldwide",
+      "summary": "Traces how the rising Himalayas reshaped monsoons, habitats and global cooling, and how that affected plants and animals across the world.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -1564,7 +1793,12 @@
       "stimulation": "calm",
       "duration_s": 691,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 592,
+          "end_s": 691
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1572,7 +1806,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Strong, calm deep-time explainer; only the last 100 seconds of promo should be cut."
     },
     {
       "id": "yt:aGJ7tg0ifmo",
@@ -1580,7 +1814,7 @@
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
       "title": "How plants became carnivores",
-      "summary": "Explores how some plants evolved to catch and digest animals.",
+      "summary": "Covers the fossil evidence, definition, trap types and convergent evolution of carnivorous plants, and why they live in nutrient-poor soils.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -1589,7 +1823,12 @@
       "stimulation": "calm",
       "duration_s": 673,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 580,
+          "end_s": 655
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1597,49 +1836,33 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, substantive evolution video; trim the roughly 1.5-minute promo/Patreon outro."
     },
     {
       "id": "yt:rK2nvNxAuk4",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "When giant predators roamed Africa",
-      "summary": "Describes large predators from the Ice Age in Africa and how they hunted and fed.",
-      "rooms": [
-        "dinosaurs-and-deep-time"
-      ],
-      "age_fit": "10+",
-      "depth": "deep",
-      "stimulation": "lively",
-      "duration_s": 624,
-      "made_for_kids": false,
-      "sponsor_segments": [],
-      "decision": "approved",
-      "decided_by": [
-        "deep-pull",
-        "ai-first-pass",
-        "owner"
-      ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
-    },
-    {
-      "id": "yt:6R_NAV8Ieuo",
-      "type": "video",
-      "source": "youtube",
-      "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "When a billion years disappeared",
-      "summary": "Explains the Great Unconformity, a gap in the rock record that spans about a billion years.",
+      "title": "Simbakubwa, a giant ancient predator from Africa",
+      "summary": "How a fossil jaw in a Kenyan museum revealed Simbakubwa, a giant hyaenodont, how it hunted, and why its group died out as Africa's climate and wildlife changed.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
       "age_fit": "10+",
       "depth": "deep",
       "stimulation": "calm",
-      "duration_s": 691,
+      "duration_s": 624,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 0,
+          "end_s": 4
+        },
+        {
+          "start_s": 555,
+          "end_s": 624
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1647,15 +1870,45 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, detailed fossil story with no gore; only the metadata needs fixing and the end sponsor read should be cut."
+    },
+    {
+      "id": "yt:6R_NAV8Ieuo",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
+      "title": "The Great Unconformity and the missing billion years",
+      "summary": "Explains the Great Unconformity in the Grand Canyon and competing hypotheses linking it to Rodinia, Snowball Earth and the rise of complex life.",
+      "rooms": [
+        "dinosaurs-and-deep-time"
+      ],
+      "age_fit": "12+",
+      "depth": "deep",
+      "stimulation": "calm",
+      "duration_s": 691,
+      "made_for_kids": false,
+      "sponsor_segments": [
+        {
+          "start_s": 655,
+          "end_s": 683
+        }
+      ],
+      "decision": "approved",
+      "decided_by": [
+        "deep-pull",
+        "ai-first-pass",
+        "owner"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Safe and accurate, but very dense; rate 12+ and cut the end Patreon plug."
     },
     {
       "id": "yt:KtsOhmBb92E",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "The mystery of the biggest bears",
-      "summary": "Explores the short-faced bears of the Ice Age and how they adapted over time.",
+      "title": "Short-faced bears: the biggest bears ever",
+      "summary": "Traces the Ice Age short-faced bears of North and South America, how their size and diet changed, and why they died out.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -1664,7 +1917,16 @@
       "stimulation": "calm",
       "duration_s": 676,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 0,
+          "end_s": 17
+        },
+        {
+          "start_s": 648,
+          "end_s": 668
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1672,7 +1934,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, solid Ice Age bear science; the opening merch plug and closing Patreon plug should be cut or marked."
     },
     {
       "id": "yt:fLjXIFvafSE",
@@ -1680,7 +1942,7 @@
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
       "title": "How the turtle got its shell",
-      "summary": "Explores where turtles came from and how their shells developed.",
+      "summary": "Traces fossil discoveries and the debate over turtle ancestry, from Proganochelys to Eunotosaurus, and how wide ribs became a shell.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -1689,7 +1951,12 @@
       "stimulation": "calm",
       "duration_s": 552,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 510,
+          "end_s": 552
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1697,7 +1964,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good calm fossil explainer; only the closing promo for another show should be cut."
     },
     {
       "id": "yt:KfYn9KVya-Q",
@@ -1705,7 +1972,7 @@
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
       "title": "The story of the supercontinents",
-      "summary": "Traces how continents have joined and split apart over Earth's history.",
+      "summary": "Explains plate tectonics, seafloor spreading and subduction, then walks through supercontinents from Kenorland to Pangaea and what future ones might look like.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -1722,7 +1989,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, clear Earth-history explainer with only a brief end plug."
     },
     {
       "id": "yt:plYuvU2VZkE",
@@ -1730,7 +1997,7 @@
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
       "title": "The creatures that puzzled Darwin",
-      "summary": "Looks at barnacles and the evolutionary puzzle they posed for early naturalists.",
+      "summary": "Traces how Linnaeus, Cuvier, Thompson and Darwin tried to classify barnacles, and how Darwin's eight years studying them shaped his ideas on variation and natural selection.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -1739,7 +2006,16 @@
       "stimulation": "calm",
       "duration_s": 690,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 0,
+          "end_s": 12
+        },
+        {
+          "start_s": 622,
+          "end_s": 631
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1747,15 +2023,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, well-told science history; trim the calendar plug at the start and the Patreon outro."
     },
     {
       "id": "yt:gIvrGtgVtr8",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "The great snake debate",
-      "summary": "Explores the early evolution of snakes, including Najash, an ancient snake with legs.",
+      "title": "Where snakes came from: the great debate",
+      "summary": "Covers Najash, a snake with legs, and the debate over whether snakes evolved from burrowing land lizards or swimming ones related to mosasaurs.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -1772,15 +2048,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-explained look at snake evolution that suits 10 to 14."
     },
     {
       "id": "yt:ITEMAKa4-lc",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "How the first baleen whales fed",
-      "summary": "Explores Mystacodon, an early baleen whale, and how whales changed the way they fed.",
+      "title": "How the first baleen whales fed without baleen",
+      "summary": "Examines fossil evidence that early baleen whales like Mystacodon had teeth and suction fed, and how ocean changes may have led to baleen and giant size.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -1789,7 +2065,12 @@
       "stimulation": "calm",
       "duration_s": 656,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 580,
+          "end_s": 612
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1797,15 +2078,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, detailed whale evolution video; only the closing Patreon plug and outtake should be cut."
     },
     {
       "id": "yt:vCad77_c-LU",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "The island of the last mammoths",
-      "summary": "Explains why the last mammoths died out on Wrangel Island and what their genetics show.",
+      "title": "Why the last mammoths died out on Wrangel Island",
+      "summary": "Explains how a small isolated mammoth population on Wrangel Island suffered a mutational meltdown, and what that shows about conserving small populations today.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -1814,7 +2095,12 @@
       "stimulation": "calm",
       "duration_s": 526,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 484,
+          "end_s": 499
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1822,15 +2108,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good calm extinction explainer fine for 10+, with a short Patreon plug at the end to cut."
     },
     {
       "id": "yt:gMdv3JlPizw",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "How Earth's earliest animals changed the world",
-      "summary": "Describes early sponges and how they helped shape Earth's environment.",
+      "title": "How sponges helped Earth survive Snowball Earth",
+      "summary": "Covers sponges, how they survived the global freezes of Snowball Earth, and evidence they helped raise ocean oxygen for later animal life.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -1839,7 +2125,12 @@
       "stimulation": "calm",
       "duration_s": 639,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 603,
+          "end_s": 635
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1847,15 +2138,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-explained deep-time video on sponges; only the closing Patreon plug should be trimmed."
     },
     {
       "id": "yt:xvAvN5xn5oY",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "When sharks swam across the Great Plains",
-      "summary": "Describes ancient seas that once covered central North America and the sharks that lived in them.",
+      "title": "The Western Interior Seaway and its predators",
+      "summary": "Describes how a shallow sea split North America in the Cretaceous and how sharks and marine reptiles shared it through niche partitioning.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -1864,7 +2155,12 @@
       "stimulation": "calm",
       "duration_s": 761,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 704,
+          "end_s": 760
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1872,15 +2168,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, well-made deep-time explainer; the animal-peril flags were illustrations only. End plug should be cut."
     },
     {
       "id": "yt:HxA38gH8Gj4",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "Why birds are unusual dinosaurs",
-      "summary": "Explores new fossil finds that show how early bird relatives had unusual wings and features.",
+      "title": "Why bird wings are the strangest of dinosaur wings",
+      "summary": "PBS Eons explains Yi qi and its relatives, dinosaurs with bat-like membrane wings, and argues feathered bird wings are the unusual ones.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -1889,7 +2185,20 @@
       "stimulation": "calm",
       "duration_s": 655,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 0,
+          "end_s": 3
+        },
+        {
+          "start_s": 507,
+          "end_s": 569
+        },
+        {
+          "start_s": 580,
+          "end_s": 589
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1897,15 +2206,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good calm paleontology video; cut the FOREO ad and Patreon plug."
     },
     {
       "id": "yt:kZoTvXvV02A",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "How horses spread across the world",
-      "summary": "Traces how horse ancestors spread across North America and beyond, more than once.",
+      "title": "How horses evolved and spread across the world",
+      "summary": "Traces horse evolution from small Eohippus to modern Equus, how they spread from North America, died out there, and were reintroduced by Spanish settlers.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -1914,7 +2223,12 @@
       "stimulation": "calm",
       "duration_s": 601,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 544,
+          "end_s": 601
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1922,15 +2236,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-explained horse evolution video with a short end plug for a survey and Patreon that should be trimmed."
     },
     {
       "id": "yt:2y_wA6GTp2Q",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "The giant dinosaur missing a body",
-      "summary": "Describes a giant dinosaur known mainly from its long forelimb bones.",
+      "title": "Deinocheirus: the giant dinosaur known by its arms",
+      "summary": "Traces how scientists pieced together the strange ostrich-mimic dinosaur Deinocheirus from its huge arms, poached fossils and later finds in Mongolia.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -1939,7 +2253,12 @@
       "stimulation": "calm",
       "duration_s": 754,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 723,
+          "end_s": 737
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1947,15 +2266,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A good, calm paleontology story; only the closing Patreon plug should be cut."
     },
     {
       "id": "yt:pk213XSSktQ",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "What was the ancestor of everything?",
-      "summary": "Explores the origins of life on Earth with help from two other science channels.",
+      "title": "LUCA, the last universal common ancestor of life",
+      "summary": "Traces life back to LUCA, covering Woese's progenotes, minimal-genome studies and the idea that LUCA lived near hydrothermal vents.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -1964,7 +2283,20 @@
       "stimulation": "calm",
       "duration_s": 704,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 51,
+          "end_s": 61
+        },
+        {
+          "start_s": 288,
+          "end_s": 298
+        },
+        {
+          "start_s": 666,
+          "end_s": 692
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1972,7 +2304,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm and substantive but dense, with a few channel cross-promos and a subscribe ask that should be cut."
     },
     {
       "id": "yt:4ONwQV26L-k",
@@ -1980,16 +2312,21 @@
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
       "title": "How volcanoes froze the Earth",
-      "summary": "Explains two episodes when ice covered much of Earth and what may have ended them.",
+      "summary": "Explains the two Snowball Earth glaciations, the evidence for them, how volcanoes and the carbon cycle may have caused and ended them, and how early animals survived.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
       "age_fit": "10+",
       "depth": "deep",
-      "stimulation": "lively",
+      "stimulation": "calm",
       "duration_s": 659,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 621,
+          "end_s": 642
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1997,15 +2334,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate earth-history explainer; just trim the brief Patreon plug at the end."
     },
     {
       "id": "yt:gWP_tFJmC40",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "The giant bird lost in time",
-      "summary": "Looks at a very large extinct flying bird and what its fossils reveal.",
+      "title": "The California condor, a bird lost in time",
+      "summary": "Explains how the California condor and other Pleistocene leftovers, such as wild squash and pronghorn, are adapted to a vanished ice age ecosystem, and how condors were saved.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -2014,7 +2351,12 @@
       "stimulation": "calm",
       "duration_s": 535,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 506,
+          "end_s": 522
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2022,15 +2364,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate science explainer fit for 10+, but the catalog summary is wrong and a short Patreon plug at the end should be cut."
     },
     {
       "id": "yt:QGR5yOrChMA",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "When birds had teeth",
-      "summary": "Explores early birds and their toothed relatives in the fossil record.",
+      "title": "How early birds lost their teeth",
+      "summary": "Traces fossil birds from Archaeopteryx to modern lineages, why teeth were lost, and how the asteroid impact shaped which birds survived.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -2039,7 +2381,12 @@
       "stimulation": "calm",
       "duration_s": 742,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 692,
+          "end_s": 715
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2047,15 +2394,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A strong, calm paleontology episode; only the ReInventors promo near the end should be cut."
     },
     {
       "id": "yt:G0oKBPZODhM",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "How plankton helped create a sea giant",
-      "summary": "Describes Aegirocassis, a large ancient sea animal that fed on plankton.",
+      "title": "How a plankton boom made a giant ancient sea creature",
+      "summary": "How Aegirocassis, a two-metre radiodont from 480 million years ago, grew huge by filtering plankton after a climate-driven plankton boom.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -2064,7 +2411,16 @@
       "stimulation": "calm",
       "duration_s": 606,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 526,
+          "end_s": 568
+        },
+        {
+          "start_s": 584,
+          "end_s": 606
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2072,7 +2428,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-researched fossil story; cut the end-of-video channel and Patreon plugs."
     },
     {
       "id": "yt:E1h4kgt2520",
@@ -2080,7 +2436,7 @@
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
       "title": "When fish first breathed air",
-      "summary": "Explores how some fish began breathing air and moving onto land.",
+      "summary": "Explains how lobe-finned fish like Tiktaalik evolved primitive lungs, using fossil skull holes and low Devonian oxygen as clues.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -2089,7 +2445,12 @@
       "stimulation": "calm",
       "duration_s": 548,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 517,
+          "end_s": 547
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2097,15 +2458,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good calm fossil explainer; only the closing Patreon plug should be trimmed."
     },
     {
       "id": "yt:gUdtcx-6OBE",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "The history of climate cycles and the woolly rhino",
-      "summary": "Explains how Earth's climate has cycled over time and how woolly rhinos adapted to it.",
+      "title": "Climate cycles and the woolly rhino",
+      "summary": "Explains how changes in Earth's tilt, wobble and orbit, plus sea ice, drove the Ice Ages that shaped the range of the woolly rhino before it went extinct.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -2114,7 +2475,16 @@
       "stimulation": "calm",
       "duration_s": 876,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 0,
+          "end_s": 6
+        },
+        {
+          "start_s": 793,
+          "end_s": 865
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2122,15 +2492,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate and well explained, but it has sponsor and promo segments at the start and end that should be cut."
     },
     {
       "id": "yt:M6_7Q7uUhmU",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "Why we have only ten toes",
-      "summary": "Traces how early tetrapods developed fingers and toes from fish fins.",
+      "title": "Why tetrapods ended up with five fingers and toes",
+      "summary": "Looks at early tetrapods such as Acanthostega and Ichthyostega, their extra digits, fossil trackways, and why five became the standard number.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -2139,7 +2509,12 @@
       "stimulation": "calm",
       "duration_s": 609,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 552,
+          "end_s": 571
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2147,15 +2522,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate deep-time science; only the Patreon end plug should be cut."
     },
     {
       "id": "yt:T2kURaqzCdA",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "The oddest pair in the fossil record",
-      "summary": "Describes an unusual pairing of fossil animals and what it reveals about ancient life.",
+      "title": "Two Triassic animals fossilised together in a burrow",
+      "summary": "How scans of a 250-million-year-old burrow showed a sleeping Thrinaxodon and an injured young amphibian sheltering together, and how scientists tested five ideas to explain it.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -2164,7 +2539,16 @@
       "stimulation": "calm",
       "duration_s": 572,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 0,
+          "end_s": 13
+        },
+        {
+          "start_s": 534,
+          "end_s": 572
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2172,15 +2556,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm fossil detective story about two animals found together in a burrow; the flood death is told briefly and gently."
     },
     {
       "id": "yt:-8W26SiCylI",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "The Triassic reptile with two faces",
-      "summary": "Explores how paleontologists work out what an ancient reptile's face looked like.",
+      "title": "Atopodentatus, the Triassic reptile with a hammerhead",
+      "summary": "Paleontologists reinterpret the odd skull of Atopodentatus and conclude it was an early herbivorous marine reptile in a recovered post-extinction ecosystem.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -2189,7 +2573,12 @@
       "stimulation": "calm",
       "duration_s": 663,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 603,
+          "end_s": 651
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2197,15 +2586,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-made fossil explainer suitable for 10 to 14; only the closing Patreon outro (10:03 to 10:51) should be trimmed."
     },
     {
       "id": "yt:S5GHg27wYLI",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "The strange case of the buzzsaw jaws",
-      "summary": "Explores a fossil fish with a spiral of teeth and the puzzle of how it fed.",
+      "title": "Helicoprion and the mystery of its spiral teeth",
+      "summary": "Explains how paleontologists worked out where the spiral tooth whorl of the extinct fish Helicoprion belonged, using fossils and a CT scan.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -2222,15 +2611,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate fossil mystery; only a brief subscribe request at the end."
     },
     {
       "id": "yt:scAp-fncp64",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "The biggest thing that ever flew",
-      "summary": "Describes Quetzalcoatlus, a giant flying reptile, and how it flew.",
+      "title": "Quetzalcoatlus, the biggest animal that ever flew",
+      "summary": "Explains how the giraffe-sized pterosaur Quetzalcoatlus was found, how big it was, and how it may have launched itself into the air and flown.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -2239,7 +2628,16 @@
       "stimulation": "calm",
       "duration_s": 315,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 2,
+          "end_s": 6
+        },
+        {
+          "start_s": 253,
+          "end_s": 288
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2247,15 +2645,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate pterosaur explainer, fine for 10+, but the Curiosity Stream sponsor reads should be cut."
     },
     {
       "id": "yt:tdfFoSC8_7k",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "What is the devil's corkscrew?",
-      "summary": "Explores the coiled fossils from Nebraska and what they may have been.",
+      "title": "The mystery of the devil's corkscrew fossils",
+      "summary": "Explains how giant spiral sandstone fossils in Nebraska were identified as burrows dug by extinct beavers, and why the spiral shape may have helped.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -2272,15 +2670,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-explained fossil mystery with nothing unsuitable; only a brief end plug."
     },
     {
       "id": "yt:rGthtRZl8B0",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "When giant amphibians reigned",
-      "summary": "Describes temnospondyls, a large group of ancient amphibians.",
+      "title": "The rise and fall of the giant amphibians",
+      "summary": "Traces temnospondyls, a diverse group of ancient amphibians, from their Carboniferous origins to the last Koolasuchus, and how amniote eggs and climate change displaced them.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -2289,7 +2687,16 @@
       "stimulation": "calm",
       "duration_s": 653,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 3,
+          "end_s": 7
+        },
+        {
+          "start_s": 595,
+          "end_s": 635
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2297,15 +2704,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm fossil documentary suitable for 10 to 14; cut the sponsor intro and outro plugs."
     },
     {
       "id": "yt:oPJnqWke5n8",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "The origins of the big cats",
-      "summary": "Traces how today's big cat species evolved over the last few million years.",
+      "title": "Where the big cats came from",
+      "summary": "Explains why the ancestry of lions, tigers and leopards is a fossil ghost lineage, and how a Himalayan fossil and DNA point to an Asian origin about 10.7 million years ago.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -2314,7 +2721,16 @@
       "stimulation": "calm",
       "duration_s": 512,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 0,
+          "end_s": 3
+        },
+        {
+          "start_s": 439,
+          "end_s": 490
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2322,15 +2738,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good calm paleontology video for 10+, but it needs the two ExpressVPN ad segments cut."
     },
     {
       "id": "yt:5pVTZH1LyTw",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "When fish wore armor",
-      "summary": "Describes the armored fish of the Devonian and how their armor developed.",
+      "title": "Why Devonian fish wore armor",
+      "summary": "Describes armored jawless fish and placoderms of the Silurian and Devonian, and the idea that bony armor stored calcium and phosphorus as well as giving protection.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -2339,7 +2755,12 @@
       "stimulation": "calm",
       "duration_s": 619,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 573,
+          "end_s": 614
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2347,15 +2768,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, solid fossil-fish explainer; just the final plug at the end should be cut."
     },
     {
       "id": "yt:lJNoAE0UHzY",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "When camels lived in North America",
-      "summary": "Explores how camels evolved in North America and later spread elsewhere.",
+      "title": "How camels began in North America",
+      "summary": "Traces camel evolution from tiny rainforest Protylopus through Miocene giants to the spread across Asia, South America and Australia, and why they vanished from North America.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -2364,7 +2785,12 @@
       "stimulation": "calm",
       "duration_s": 612,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 587,
+          "end_s": 612
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2372,15 +2798,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate fossil story; just a short Patreon plug at the end to trim."
     },
     {
       "id": "yt:YWZgfPGtQEs",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "How ancient floods reshaped North America",
-      "summary": "Describes Lake Agassiz and the floods that shaped the landscape after the last Ice Age.",
+      "title": "The Missoula floods that carved the Scablands",
+      "summary": "Tells how geologists Bretz and Pardee worked out that repeated Ice Age floods from Glacial Lake Missoula shaped the Pacific Northwest, with a short SciShow segment on Lake Agassiz.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -2389,7 +2815,20 @@
       "stimulation": "calm",
       "duration_s": 626,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 0,
+          "end_s": 4
+        },
+        {
+          "start_s": 505,
+          "end_s": 512
+        },
+        {
+          "start_s": 571,
+          "end_s": 626
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2397,15 +2836,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good, calm geology story, but the metadata describes the wrong lake and a sponsor read and Patreon plug should be cut."
     },
     {
       "id": "yt:1sQXTXbuLYo",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "When giant scorpions lived in the seas",
-      "summary": "Describes sea scorpions, which lived in ancient seas for about 200 million years.",
+      "title": "The rise and fall of the giant sea scorpions",
+      "summary": "Traces how sea scorpions (eurypterids) evolved, grew into the largest arthropods ever, moved into fresh water and died out by the end of the Permian.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -2414,7 +2853,16 @@
       "stimulation": "calm",
       "duration_s": 701,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 0,
+          "end_s": 3
+        },
+        {
+          "start_s": 633,
+          "end_s": 671
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2422,7 +2870,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good, calm fossil explainer; cut the Audible sponsor reads and brief Patreon plug."
     },
     {
       "id": "yt:zWeYCULC0UQ",
@@ -2430,7 +2878,7 @@
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
       "title": "When bats took flight",
-      "summary": "Traces the fossil record of early bats and how flight developed.",
+      "summary": "Examines the fossil record of early bats, three hypotheses about whether flight or echolocation came first, and DNA evidence placing bats near whales rather than primates.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -2439,7 +2887,12 @@
       "stimulation": "calm",
       "duration_s": 697,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 671,
+          "end_s": 692
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2447,15 +2900,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, substantive bat-evolution video; only the closing Patreon plug should be marked."
     },
     {
       "id": "yt:Do-ihwWeS3Y",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "Were these monsters inspired by fossils?",
-      "summary": "Explores how ancient fossils may have inspired myths about monsters such as the cyclops.",
+      "title": "How fossils may have inspired dragons, griffins and cyclopes",
+      "summary": "How a woolly rhino skull became a dragon statue, and whether dinosaur bones, Protoceratops skeletons and dwarf elephant skulls inspired myths of dragons, griffins and cyclopes.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -2464,7 +2917,16 @@
       "stimulation": "calm",
       "duration_s": 791,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 737,
+          "end_s": 745
+        },
+        {
+          "start_s": 752,
+          "end_s": 791
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2472,15 +2934,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A thoughtful, calm look at how fossils may have shaped monster myths; only the promo and Patreon pitch at the end need cutting."
     },
     {
       "id": "yt:34BhCFmE12c",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "The island of huge hamsters and giant owls",
-      "summary": "Describes unusual animals that lived on islands and how they adapted.",
+      "title": "The Miocene island of giant hamsters and owls",
+      "summary": "Explains how isolated Mediterranean islands millions of years ago produced giant owls, hamsters and birds, using Foster's Rule and fossils from Gargano.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -2489,7 +2951,12 @@
       "stimulation": "calm",
       "duration_s": 765,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 699,
+          "end_s": 762
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2497,7 +2964,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm and educational; only the closing show promo and Patreon plug should be cut."
     },
     {
       "id": "yt:dyiZaHIRM6w",
@@ -2505,16 +2972,25 @@
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
       "title": "How evolution works and how we know it",
-      "summary": "Explains how evolution works and how scientists came to understand it.",
+      "summary": "Explains evolution through the work of Darwin, Wallace, Mendel, Morgan and others, covering natural selection, mutation, genetic drift and gene flow, filmed at the Smithsonian's Deep Time Hall.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
       "age_fit": "10+",
-      "depth": "deep",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 730,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 0,
+          "end_s": 30
+        },
+        {
+          "start_s": 672,
+          "end_s": 711
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2522,24 +2998,33 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good evolution explainer, but the Smithsonian livestream and TV-special promos at the start and end should be cut."
     },
     {
       "id": "yt:HMArjGQwLvY",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "When penguins moved from sky to sea",
-      "summary": "Traces how penguin ancestors lost the ability to fly and took to the water.",
+      "title": "How penguins moved from sky to sea",
+      "summary": "Explains how penguins evolved from flying birds, why they gave up flight, and how giant penguins lived and died out over tens of millions of years.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
       "age_fit": "10+",
-      "depth": "deep",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 699,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 0,
+          "end_s": 4
+        },
+        {
+          "start_s": 620,
+          "end_s": 672
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2547,15 +3032,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, strong penguin evolution episode; the sponsor read and end plugs should be cut."
     },
     {
       "id": "yt:8ZEYcbhcLsw",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "When giant deer roamed Eurasia",
-      "summary": "Describes Megaloceros, one of the largest deer ever to live.",
+      "title": "The Irish elk and why it disappeared",
+      "summary": "Describes Megaloceros, the giant Irish elk: its antlers, how people used them, and the theories for why it went extinct about 7,600 years ago.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -2564,7 +3049,12 @@
       "stimulation": "calm",
       "duration_s": 426,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 384,
+          "end_s": 415
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2572,15 +3062,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, solid look at the extinct Irish elk; only a short Patreon plug at the end to trim."
     },
     {
       "id": "yt:SR3OOP9mImI",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "Dimetrodon: an unlikely ancestor",
-      "summary": "Explains how Dimetrodon, a sail-backed reptile, is related to mammals.",
+      "title": "Dimetrodon and how it links to mammals",
+      "summary": "Explains that Dimetrodon was a stem-mammal rather than a reptile, covering its varied teeth, its walking posture, theories about its sail, and the Great Dying.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -2589,7 +3079,16 @@
       "stimulation": "calm",
       "duration_s": 409,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 2,
+          "end_s": 6
+        },
+        {
+          "start_s": 324,
+          "end_s": 373
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2597,15 +3096,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good calm explainer on Dimetrodon and early mammal relatives, but it has a sponsor read that should be cut."
     },
     {
       "id": "yt:vgqs_9BBX10",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "When crocodiles thrived in the seas",
-      "summary": "Describes sea-going crocodile relatives that lived alongside the dinosaurs.",
+      "title": "Sea-going crocodile relatives of the dinosaur age",
+      "summary": "Explains how metriorhynchids, crocodile relatives of the Jurassic, adapted to ocean life through their body shape, buoyancy, salt glands and inner ears, and why they died out.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -2614,7 +3113,12 @@
       "stimulation": "calm",
       "duration_s": 607,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 539,
+          "end_s": 583
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2622,7 +3126,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-illustrated prehistoric reptile explainer; cut the show promo and Patreon plug at the end."
     },
     {
       "id": "yt:xbmLqrnxH2w",
@@ -2630,7 +3134,7 @@
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
       "title": "The forgotten story of the beardogs",
-      "summary": "Describes beardogs, a family of dog-like predators that mixed bear and dog traits.",
+      "summary": "Traces the rise and extinction of beardogs, ancient bear-like dog relatives, and how they outcompeted hyaenodonts before being replaced by modern carnivorans.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -2639,7 +3143,12 @@
       "stimulation": "calm",
       "duration_s": 598,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 571,
+          "end_s": 598
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2647,15 +3156,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, informative prehistoric-predator episode; only a brief Patreon plug at the end to cut."
     },
     {
       "id": "yt:LZiHLKAymdM",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "Did Raptorex really exist?",
-      "summary": "Explores whether the small tyrannosaur Raptorex was a real species.",
+      "title": "Raptorex and the puzzle of dating a fossil",
+      "summary": "Uses the disputed dinosaur fossil LH PV18 to explain carbon dating, radiometric dating, lithostratigraphy and biostratigraphy, and why scientists disagree on whether Raptorex is real.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -2664,7 +3173,16 @@
       "stimulation": "calm",
       "duration_s": 812,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 2,
+          "end_s": 8
+        },
+        {
+          "start_s": 747,
+          "end_s": 812
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2672,15 +3190,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A strong, calm science video about how fossils are dated, with sponsor and channel plugs to trim."
     },
     {
       "id": "yt:3bFtotU0of4",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "When we first walked",
-      "summary": "Describes fossil footprints that show how early human relatives walked upright.",
+      "title": "When our ancestors first walked upright",
+      "summary": "Covers the Laetoli footprints and fossil candidates for the first upright walker, from Sahelanthropus to Australopithecus, and why walking on two legs may have evolved.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -2689,7 +3207,16 @@
       "stimulation": "calm",
       "duration_s": 736,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 2,
+          "end_s": 8
+        },
+        {
+          "start_s": 657,
+          "end_s": 723
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2697,15 +3224,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Strong calm human-evolution explainer; the CuriosityStream sponsor read and Patreon/merch plug should be cut."
     },
     {
       "id": "yt:NzOPAoRWOLg",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "When the Atlantic opened a supercontinent",
-      "summary": "Explains how the Atlantic Ocean began to open up and split a supercontinent.",
+      "title": "How the Atlantic opened and split Pangea",
+      "summary": "Explains how a huge volcanic eruption split Pangea and opened the Atlantic, how it triggered the end-Triassic extinction, and how oceans open and close.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -2714,7 +3241,12 @@
       "stimulation": "calm",
       "duration_s": 733,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 610,
+          "end_s": 665
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2722,15 +3254,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good calm deep-time explainer; the Study Hall ad and Patreon plug at the end should be cut."
     },
     {
       "id": "yt:w6YX8AWXrCA",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "When the synapsids struck back",
-      "summary": "Describes synapsids, the early group of land animals related to mammals, and their rise.",
+      "title": "How early mammal relatives survived the Great Dying",
+      "summary": "Traces synapsids from the first amniotes through pelycosaurs and therapsids to the small cynodonts that survived the end-Permian extinction and led to mammals.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -2739,7 +3271,16 @@
       "stimulation": "calm",
       "duration_s": 655,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 0,
+          "end_s": 4
+        },
+        {
+          "start_s": 608,
+          "end_s": 655
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2747,15 +3288,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A good calm deep-time explainer, but it has a short sponsor read and Patreon plug to cut."
     },
     {
       "id": "yt:PGBf4Q2XWZo",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "Identifying one of Earth's earliest animals",
-      "summary": "Describes how scientists identified an animal from the Ediacaran period.",
+      "title": "How fossilized fat revealed Dickinsonia was an animal",
+      "summary": "A paleontologist's steroid-molecule analysis of Dickinsonia fossils shows the Ediacaran organism was an animal, and what that says about early life.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -2764,7 +3305,12 @@
       "stimulation": "calm",
       "duration_s": 679,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 640,
+          "end_s": 679
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2772,20 +3318,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, solid fossil-science video with only a short end-of-video Patreon plug to trim."
     },
     {
       "id": "yt:hbjIhPHRZgc",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "The story of the saber-toothed cats",
-      "summary": "Describes Smilodon, a large Ice Age cat with long canine teeth.",
+      "title": "How sabertooth cats evolved and hunted",
+      "summary": "Explains what a sabertooth is, how several unrelated groups evolved long canines, how Smilodon likely hunted and why the sabercats died out.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "curious",
       "stimulation": "lively",
       "duration_s": 352,
       "made_for_kids": false,
@@ -2797,24 +3343,29 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-explained look at sabertooth evolution; kill details are brief and shown only as illustrations."
     },
     {
       "id": "yt:_nJdWqtMljs",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "Can we get DNA from fossils?",
-      "summary": "Explores whether ancient DNA can be recovered from fossils, including insects in amber.",
+      "title": "Can DNA survive in fossils?",
+      "summary": "Explains how ancient DNA decays, why early amber insect DNA claims were contamination, and what DNA scientists can really recover from fossils.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
       "age_fit": "10+",
-      "depth": "deep",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 708,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 681,
+          "end_s": 708
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2822,15 +3373,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate fossil DNA explainer; only a brief Patreon plug at the end should be trimmed."
     },
     {
       "id": "yt:h777yfE39O8",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "The Neandertals that taught us about humanity",
-      "summary": "Explores what Neanderthal fossils have taught scientists about our own species.",
+      "title": "What Neandertal injuries taught us about humanity",
+      "summary": "Shows how healed injuries on Neandertal skeletons from Shanidar and La Chapelle suggest group care and challenge the caveman image.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -2839,7 +3390,12 @@
       "stimulation": "calm",
       "duration_s": 585,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 542,
+          "end_s": 574
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2847,7 +3403,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, thoughtful fossil story, fine for 10+; only the closing merch and Patreon plug (9:02 to 9:34) should be cut."
     },
     {
       "id": "yt:PUDvZYXxMuQ",
@@ -2855,7 +3411,7 @@
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
       "title": "When Earth had supermountains",
-      "summary": "Describes ancient supermountain ranges and how they formed and eroded.",
+      "summary": "Describes two ancient supermountain ranges, how zircon grains revealed them, and how their erosion may have fuelled early complex life.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -2864,7 +3420,12 @@
       "stimulation": "calm",
       "duration_s": 651,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 564,
+          "end_s": 626
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2872,7 +3433,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, substantive deep-time video; only the end promo segment needs cutting."
     },
     {
       "id": "yt:sWGYZDiHoXY",
@@ -2880,7 +3441,7 @@
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
       "title": "What happened to the other early mammals?",
-      "summary": "Explores mammal relatives from the Mesozoic and what became of them.",
+      "summary": "Explains how mammal relatives such as Castorocauda diversified in the Jurassic, then declined as flowering plants spread, while our ancestors survived.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -2889,7 +3450,12 @@
       "stimulation": "calm",
       "duration_s": 841,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 737,
+          "end_s": 807
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2897,15 +3463,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A strong, calm deep-time explainer for curious kids; only the end calendar and Patreon plug needs trimming."
     },
     {
       "id": "yt:eQPAH9KuxhY",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "The reign of the ancient giant ants",
-      "summary": "Describes giant ants from ancient times and their six-legged body plan.",
+      "title": "Hell ants: strange Cretaceous ants with vertical jaws",
+      "summary": "Examines extinct hell ants preserved in amber, their upward-moving jaws and horns, signs of castes and teamwork, and why they may have died out.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -2914,7 +3480,12 @@
       "stimulation": "calm",
       "duration_s": 663,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 612,
+          "end_s": 638
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2922,15 +3493,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good calm paleontology episode; fix the misleading 'giant ants' title and trim the closing Patreon plug."
     },
     {
       "id": "yt:pwW40Dj5Sro",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "The missing link that wasn't",
-      "summary": "Explains why the idea of a single missing link in evolution is misleading.",
+      "title": "The Piltdown hoax and the myth of the missing link",
+      "summary": "Uses the Piltdown Man hoax to explain how ideas about human evolution moved from a linear march to branching trees and a braided stream.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -2939,7 +3510,12 @@
       "stimulation": "calm",
       "duration_s": 617,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 586,
+          "end_s": 617
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2947,15 +3523,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, well-made evolution explainer; only the closing Patreon plug needs trimming."
     },
     {
       "id": "yt:knh8skpSQLs",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "How a sinkhole revealed a lost world",
-      "summary": "Describes fossils found in a sinkhole and what they show about ancient connections between continents.",
+      "title": "How a Tennessee sinkhole preserved a lost ancient world",
+      "summary": "Describes the Gray Fossil Site in Tennessee, its animals including a relative of the red panda, and how a sinkhole in limestone preserved them for five million years.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -2964,7 +3540,12 @@
       "stimulation": "calm",
       "duration_s": 651,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 570,
+          "end_s": 621
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2972,15 +3553,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm fossil explainer; only the outro Patreon plug should be cut."
     },
     {
       "id": "yt:aOeFRg_1_Yg",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "The facts about dinosaurs and feathers",
-      "summary": "Explains how feathered dinosaurs were discovered and what they tell us about birds.",
+      "title": "How dinosaurs got their feathers",
+      "summary": "Traces the discovery of feathered dinosaurs from Archaeopteryx to Sinosauropteryx and explains how feathers evolved and what they were used for.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -2989,7 +3570,12 @@
       "stimulation": "calm",
       "duration_s": 601,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 559,
+          "end_s": 593
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -2997,20 +3583,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate PBS Eons explainer on feathered dinosaurs; the fossil images are not gory and the end promo is brief."
     },
     {
       "id": "yt:IIA-k_bBcL0",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "When Earth was purple",
-      "summary": "Describes how early Earth may have looked and why its color was different.",
+      "title": "The Purple Earth hypothesis",
+      "summary": "Explains the idea that early Earth's first photosynthesizers used a purple pigment instead of green chlorophyll, and what that means for finding life on other planets.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 337,
       "made_for_kids": false,
@@ -3022,7 +3608,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-explained science idea that is honest about being speculation."
     },
     {
       "id": "yt:-Wfu0GR-mE8",
@@ -3030,7 +3616,7 @@
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
       "title": "A timeline of life on Earth",
-      "summary": "An overview of how life on Earth developed across billions of years.",
+      "summary": "A compilation tracing life from the Archean eon through the Paleozoic, Mesozoic and Cenozoic eras up to early humans, with mass extinctions along the way.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -3039,7 +3625,12 @@
       "stimulation": "calm",
       "duration_s": 2165,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 2135,
+          "end_s": 2158
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -3047,7 +3638,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A strong, calm deep-time compilation; trim the closing channel plug."
     },
     {
       "id": "yt:ly8K257P2BI",
@@ -3055,7 +3646,7 @@
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
       "title": "Famous animals that are not dinosaurs",
-      "summary": "Five prehistoric animals that are often mistaken for dinosaurs.",
+      "summary": "Explains how to tell true dinosaurs from Dimetrodon, pterosaurs, plesiosaurs, ichthyosaurs and mosasaurs using skull holes and leg posture.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -3064,7 +3655,12 @@
       "stimulation": "lively",
       "duration_s": 619,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 567,
+          "end_s": 619
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -3072,24 +3668,29 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Accurate, lively dinosaur explainer; cut the closing Subbable and channel plug."
     },
     {
       "id": "yt:1iNcRJGzzxs",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
-      "title": "How the dinosaurs went extinct",
-      "summary": "Scientists explain how an asteroid and volcanic activity contributed to the dinosaurs' extinction.",
+      "title": "Asteroid, volcanoes and the end of the dinosaurs",
+      "summary": "Covers the evidence for the Chicxulub asteroid impact (iridium, shocked quartz, the crater) and how Deccan Traps volcanism and falling sea levels may also have driven the K-Pg extinction.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
       "age_fit": "10+",
       "depth": "curious",
-      "stimulation": "calm",
+      "stimulation": "lively",
       "duration_s": 645,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 614,
+          "end_s": 645
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -3097,15 +3698,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A clear science explainer on why the dinosaurs died out; just trim the short end plug and mark it as lively."
     },
     {
       "id": "yt:QHe1wmEaYWo",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
-      "title": "Why mammals never got as big as dinosaurs",
-      "summary": "Reasons modern land mammals are much smaller than the dinosaurs.",
+      "title": "Why land mammals never grew as big as dinosaurs",
+      "summary": "SciShow gives four possible reasons land mammals stay smaller than sauropods: live birth, climate, skeletons and overheating.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -3122,20 +3723,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear short explainer on why land mammals are smaller than dinosaurs, with nothing unsuitable."
     },
     {
       "id": "yt:xpo8SdY1JSw",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
-      "title": "Why the evolution picture is misleading",
-      "summary": "Why the familiar ladder-style picture of evolution misrepresents how it works.",
+      "title": "Why the 'March of Progress' evolution picture misleads",
+      "summary": "Explains how the famous ape-to-human lineup originated and why it is wrong: it shows only males, includes non-ancestors, and treats evolution as a line.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 231,
       "made_for_kids": false,
@@ -3147,7 +3748,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A short, calm and accurate explainer on why the ladder picture of evolution is wrong, with a brief subscribe plug."
     },
     {
       "id": "yt:ROwKq3kxPEA",
@@ -3165,22 +3766,20 @@
       "duration_s": 752,
       "made_for_kids": false,
       "sponsor_segments": [],
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
-        "deep-pull",
-        "ai-first-pass",
-        "owner"
+        "transcript-review"
       ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "decided_at": "2026-12-14",
+      "review_notes": "Rejected by the transcript review: Good SciShow content, but the 10:19 'get it on with each other' and 10:37 'great night within a cave' sex innuendo plus 'beat the crap out of each other' clearly hit the owner's bar; the frames show only fossils and the host. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:TxmkZBYDPOQ",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
-      "title": "The 10 oldest fossils",
-      "summary": "Ten of the oldest fossils ever found.",
+      "title": "The first fossils of ten kinds of life",
+      "summary": "A presenter counts down the oldest known fossils of life, vertebrates, plants, fish, insects, reptiles, mammals and birds, and explains why finding a 'first' is hard.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -3189,7 +3788,12 @@
       "stimulation": "calm",
       "duration_s": 613,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 587,
+          "end_s": 592
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -3197,15 +3801,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate SciShow countdown of the oldest fossils that suits the room and age."
     },
     {
       "id": "yt:dC_2WXyORGA",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
-      "title": "Has global warming happened before",
-      "summary": "Earth's past climate changes and what they show.",
+      "title": "Earth's climate through deep time",
+      "summary": "Host walks through Earth's past climate swings, from molten beginnings and snowball Earth to ice ages, and compares them with the fast warming seen today.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -3214,7 +3818,12 @@
       "stimulation": "calm",
       "duration_s": 680,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 656,
+          "end_s": 668
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -3222,15 +3831,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, well-explained look at Earth's past climates; only a short end-of-video subscribe plug to trim."
     },
     {
       "id": "yt:iZkVBCgmZ_E",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCWqPRUsJlZaDp-PVbqEch9g",
-      "title": "The largest flying bird of all time",
-      "summary": "Pelagornis sandersi and how it stayed airborne.",
+      "title": "Pelagornis, the largest flying bird ever found",
+      "summary": "A paleontologist examines fossil bones of Pelagornis sandersi and explains how its light bones and ocean soaring let such a huge bird stay airborne.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -3247,15 +3856,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate fossil story about a giant prehistoric seabird with nothing objectionable."
     },
     {
       "id": "yt:0vLSNk5nZQY",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCWqPRUsJlZaDp-PVbqEch9g",
-      "title": "A new human species found in a cave",
-      "summary": "Fossils from a South African cave belong to a newly named early human species.",
+      "title": "Homo naledi, a new human species from a cave",
+      "summary": "Fossils of 15 individuals found in South Africa's Rising Star cave are named Homo naledi, one of several human-like species alive 300,000 years ago.",
       "rooms": [
         "dinosaurs-and-deep-time"
       ],
@@ -3272,7 +3881,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm Smithsonian clip about the discovery of Homo naledi fossils; the ending is a teaser but it stands alone."
     }
   ]
 }

@@ -8,12 +8,12 @@
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
       "title": "The benefits of a bilingual brain",
-      "summary": "Explains how knowing more than one language affects the brain.",
+      "summary": "Explains types of bilingualism and how knowing two or more languages changes brain structure and activity and may delay dementia.",
       "rooms": [
         "world-and-cultures"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 304,
       "made_for_kids": false,
@@ -25,7 +25,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate animated explainer on how speaking several languages affects the brain, with nothing unsuitable."
     },
     {
       "id": "yt:wkPR4Rcf4ww",
@@ -43,22 +43,20 @@
       "duration_s": 304,
       "made_for_kids": false,
       "sponsor_segments": [],
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
-        "deep-pull",
-        "ai-first-pass",
-        "owner"
+        "transcript-review"
       ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "decided_at": "2026-12-14",
+      "review_notes": "Rejected by the transcript review: Remove is right: abstract literature-seminar analysis (vernacular, tragicomic, Arendt's 'tyranny without a tyrant') with a bleak tone and an animated starving hunger artist, in the wrong room. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:m6dCxo7t_aE",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "The five major world religions",
-      "summary": "Introduces Hinduism, Judaism, Buddhism, Christianity and Islam.",
+      "title": "An introduction to five major world religions",
+      "summary": "Explains the origins, key figures, core beliefs and practices of Hinduism, Judaism, Buddhism, Christianity and Islam, and what religions have in common.",
       "rooms": [
         "world-and-cultures"
       ],
@@ -75,7 +73,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, respectful overview of five world religions illustrated with historical art, best for 12 and up because of its dense language."
     },
     {
       "id": "yt:LaLvVc1sS20",
@@ -83,7 +81,7 @@
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
       "title": "The history of tea",
-      "summary": "Traces where tea came from and how it spread across the world.",
+      "summary": "Follows tea from ancient China through Japan, Europe and India, including the clipper ships and how trade disputes led to the Opium War.",
       "rooms": [
         "world-and-cultures"
       ],
@@ -100,20 +98,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm animated history of tea; the opium trade is mentioned only briefly and factually."
     },
     {
       "id": "yt:23oHqNEqRyo",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "What makes the Great Wall of China so extraordinary",
-      "summary": "Explains the history and structure of the Great Wall of China.",
+      "title": "The history of the Great Wall of China",
+      "summary": "Traces how the Great Wall was built and rebuilt across Chinese dynasties, who built it, how it worked as a defence, and how it is used and protected today.",
       "rooms": [
         "world-and-cultures"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 270,
       "made_for_kids": false,
@@ -125,15 +123,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm animated history of the Great Wall; the forced labour and deaths are mentioned briefly and without graphic detail."
     },
     {
       "id": "yt:6a6kbU88wu0",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "How to recognise a dystopia",
-      "summary": "Explains how dystopian stories work as warnings.",
+      "title": "How dystopian stories warn us about utopias",
+      "summary": "Traces dystopian fiction from Utopia and Gulliver's Travels through Brave New World, 1984 and modern works, explaining them as cautionary tales about trying to build a perfect society.",
       "rooms": [
         "world-and-cultures"
       ],
@@ -150,20 +148,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm TED-Ed overview of dystopian fiction with stylised, non-graphic animation; best for 12 and up."
     },
     {
       "id": "yt:YEaSxhcns7Y",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "Where did English come from?",
-      "summary": "Traces the origins and spread of the English language.",
+      "title": "Where English came from: tracing its roots",
+      "summary": "Traces English back through Old English, Norse and French influence to Proto-Germanic and Proto-Indo-European using regular sound changes.",
       "rooms": [
         "world-and-cultures"
       ],
       "age_fit": "10+",
-      "depth": "curious",
+      "depth": "deep",
       "stimulation": "calm",
       "duration_s": 294,
       "made_for_kids": false,
@@ -175,15 +173,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate language-history lesson that is deeper than the catalog's 'curious' depth; no content concerns."
     },
     {
       "id": "yt:Zv0myuOFIeY",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
-      "title": "How baboons helped find a lost land",
-      "summary": "How baboon behavior helped researchers locate the ancient land of Punt.",
+      "title": "How baboon mummies helped locate the land of Punt",
+      "summary": "Explains how strontium isotope and DNA studies of mummified baboons suggest the ancient Egyptian trading land of Punt may be linked to Adulis in Eritrea.",
       "rooms": [
         "world-and-cultures"
       ],
@@ -192,7 +190,12 @@
       "stimulation": "calm",
       "duration_s": 725,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 286,
+          "end_s": 340
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -200,15 +203,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A solid, calm archaeology explainer with a mid-video sponsor read to cut."
     },
     {
       "id": "yt:8rQAXaaU1v8",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCWqPRUsJlZaDp-PVbqEch9g",
-      "title": "An ancient water system in China",
-      "summary": "The karez is a traditional underground system for bringing water to desert towns.",
+      "title": "The karez, an ancient underground water system in China",
+      "summary": "Describes how vertical wells and underground canals carry mountain water to the Turpan desert, how workers maintain them, and how the water irrigates grapes for raisins.",
       "rooms": [
         "world-and-cultures"
       ],
@@ -225,15 +228,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, informative look at traditional desert irrigation and the people who maintain it."
     },
     {
       "id": "yt:MwFXb_iCdm8",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCWqPRUsJlZaDp-PVbqEch9g",
-      "title": "The Biltmore Estate from above",
-      "summary": "An aerial look at the Biltmore Estate in North Carolina.",
+      "title": "The Biltmore Estate and its forests",
+      "summary": "Aerial views of North Carolina's Biltmore Estate, how Vanderbilt built it and how its land became Pisgah National Forest.",
       "rooms": [
         "world-and-cultures"
       ],
@@ -250,7 +253,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm aerial tour with simple history of a famous estate and nearby national forest."
     },
     {
       "id": "yt:klu7TNy-7qw",
@@ -275,7 +278,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "A person should watch this: Calm, safe lesson on poetry terms aimed at the young end of the age range, and a literature lesson doesn't belong in World and Cultures, so a person should decide whether to move it or drop it, as Sonnet said. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     }
   ]
 }

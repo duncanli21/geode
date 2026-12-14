@@ -7,14 +7,14 @@
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCAL3JXZSzSm8AlZyD3nQdBA",
-      "title": "Building a hut with a tiled roof",
-      "summary": "One person builds a hut with a fired clay tile roof using only handmade tools.",
+      "title": "Building a hut with a fired clay tile roof",
+      "summary": "A silent build shows a hut framed with stone tools and roofed with clay tiles fired in a handmade kiln, with on-screen captions.",
       "duration_s": 849,
       "rooms": [
         "outdoors"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "curious",
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
@@ -23,7 +23,8 @@
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, silent bushcraft build with captioned steps and nothing objectionable."
     },
     {
       "id": "yt:ZEl-Y1NvBVI",
@@ -31,7 +32,7 @@
       "source": "youtube",
       "channel": "yt:UCAL3JXZSzSm8AlZyD3nQdBA",
       "title": "Making a pump drill by hand",
-      "summary": "A spinning cord drill is upgraded to a pump drill, made from wood and stone.",
+      "summary": "A wordless build in which a stone-weighted cord drill is made, then upgraded to a pump drill using wood, bark cord, fired clay discs and a stone bit.",
       "duration_s": 504,
       "rooms": [
         "outdoors"
@@ -46,15 +47,16 @@
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, wordless primitive-skills build with no concerns."
     },
     {
       "id": "yt:SLoukoBs8TE",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCAL3JXZSzSm8AlZyD3nQdBA",
-      "title": "Making a bow and arrow by hand",
-      "summary": "A bow and arrows made from wood and stone, then tested on a target.",
+      "title": "Making a bow and arrows from scratch",
+      "summary": "A wordless build of a wooden bow, bark-fibre string and feathered arrows, ending with shots at a log target.",
       "duration_s": 354,
       "rooms": [
         "outdoors"
@@ -69,7 +71,8 @@
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, wordless primitive-skills build of a bow and arrows with a log target and no hunting mentioned."
     },
     {
       "id": "yt:138djJZRkdY",
@@ -178,12 +181,12 @@
       "stimulation": "lively",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
-        "duncanli21",
-        "claude-draft"
+        "transcript-review"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-14",
+      "review_notes": "Rejected by the transcript review: Removal is right: a rambling family vlog with little teaching, plus a 10:04-10:21 close-up of gill lice 'wiggling', a fish being killed ('Bonk it?') and filleting on the beach, which match the owner's gruesome-close-up bar. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:tHLsiHvOPto",
@@ -201,12 +204,12 @@
       "stimulation": "lively",
       "sponsor_segments": [],
       "made_for_kids": true,
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
-        "duncanli21",
-        "claude-draft"
+        "transcript-review"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-14",
+      "review_notes": "Rejected by the transcript review: A rambling family vlog of a cabin sleepover and sledding with mostly chatter, unclear audio and no outdoor skills taught, plus a vomit joke and a like-and-subscribe ending; too weak for the Outdoors room. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:WmYCUljsrDg",
@@ -214,7 +217,7 @@
       "source": "youtube",
       "channel": "yt:UCIMXKin1fXXCeq2UJePJEog",
       "title": "One person builds a log cabin",
-      "summary": "A no-talking time-lapse of one man building a log cabin, from the first tree to the floor.",
+      "summary": "A wordless time-lapse of one man building a small log cabin in the woods, from felling trees and stacking logs to roofing, chinking and finishing the interior.",
       "duration_s": 299,
       "rooms": [
         "outdoors"
@@ -229,7 +232,8 @@
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, silent time-lapse of building a log cabin that fits the Outdoors room and shows nothing unsuitable."
     },
     {
       "id": "yt:wtw9fjrgtDM",
@@ -237,7 +241,7 @@
       "source": "youtube",
       "channel": "yt:UCIMXKin1fXXCeq2UJePJEog",
       "title": "Building a log sauna by hand",
-      "summary": "A no-talking time-lapse of a small log sauna built from scratch in the forest.",
+      "summary": "A wordless time-lapse of a man building a small log sauna in the forest, from felling logs to roofing, with a dog nearby.",
       "duration_s": 280,
       "rooms": [
         "outdoors"
@@ -252,7 +256,8 @@
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, wordless time-lapse of building a log sauna with nothing unsuitable on screen."
     },
     {
       "id": "yt:Qb7dPpDDgq8",
@@ -281,8 +286,8 @@
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCmor-2SRB1E9dHMbcr397_Q",
-      "title": "How an igloo keeps you warm",
-      "summary": "Why packed snow walls trap body heat and block wind inside an igloo.",
+      "title": "How snow keeps an igloo warm",
+      "summary": "Explains heat, conduction and convection, why trapped air makes snow a good insulator, and shows a quinzee measured about 25 degrees warmer inside than outside.",
       "duration_s": 307,
       "rooms": [
         "outdoors"
@@ -297,15 +302,16 @@
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear explanation of why snow shelters keep people warm, with nothing unsuitable."
     },
     {
       "id": "yt:-Ogv5_xT6S4",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCmor-2SRB1E9dHMbcr397_Q",
-      "title": "Why more layers can make you colder",
-      "summary": "How sweat soaks clothes in winter, and how to layer to stay dry and warm.",
+      "title": "How to layer clothes for winter hiking",
+      "summary": "A winter hiker explains shells, mid-layers, insulating layers and base layers, why sweat makes you cold, and why to start a hike slightly cold.",
       "duration_s": 490,
       "rooms": [
         "outdoors"
@@ -313,14 +319,24 @@
       "age_fit": "10+",
       "depth": "curious",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 161,
+          "end_s": 212
+        },
+        {
+          "start_s": 477,
+          "end_s": 487
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Sensible, calm winter-clothing advice that suits the Outdoors room; the Moosejaw ads with prices and discount codes should be cut."
     },
     {
       "id": "yt:aPxddfPf5UQ",
@@ -349,8 +365,8 @@
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCWcHR3r4UTdEhKn9BUX72Gw",
-      "title": "Building a log cabin in Alaska",
-      "summary": "Progress on an off-grid Alaska cabin built with logs stood upright, stockade style.",
+      "title": "Peeling logs and raising an Alaska cabin",
+      "summary": "A timelapse-style montage of an off-grid Alaska log cabin going up, from peeling logs to walls, roof and metal roofing, set to music with a short spoken intro.",
       "duration_s": 476,
       "rooms": [
         "outdoors"
@@ -365,15 +381,16 @@
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, safe cabin-building montage, but the transcript is mostly song lyrics so a person may want a quick look."
     },
     {
       "id": "yt:9LMO8T0MeRY",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCWcHR3r4UTdEhKn9BUX72Gw",
-      "title": "Putting in an outdoor shower",
-      "summary": "Building a simple shower at an off-grid cabin with no running water.",
+      "title": "Installing an off-grid outdoor shower",
+      "summary": "A woman sets up a secondhand wooden outdoor shower at her off-grid property with a transfer pump, hoses and a battery, then tests it with a heated-water shower.",
       "duration_s": 433,
       "rooms": [
         "outdoors"
@@ -388,15 +405,16 @@
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, practical off-grid shower build with nothing unsuitable for ages 10 to 14."
     },
     {
       "id": "yt:wdMmaWIC1tU",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCWcHR3r4UTdEhKn9BUX72Gw",
-      "title": "Putting in a water well by hand",
-      "summary": "A hand-pump well driven into sandy ground with a sledgehammer at an off-grid cabin.",
+      "title": "Driving a hand-pump water well at a cabin",
+      "summary": "A woman drives a pipe with a sledgehammer into sandy ground near her off-grid cabin, hits water at five feet, fits a hand pump and tastes the result.",
       "duration_s": 1057,
       "rooms": [
         "outdoors"
@@ -411,15 +429,16 @@
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A friendly, practical well-driving build with a few mild exclamations and some rambling."
     },
     {
       "id": "yt:6A5HY7hDeQA",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCpnuadQ_w3r6f4Q_NRlqd-w",
-      "title": "A 60-mile hike alone in Iceland",
-      "summary": "A quiet, mostly wordless film of four days hiking through Iceland's far north.",
+      "title": "A four-day solo hike in northern Iceland",
+      "summary": "A mostly wordless film of a solo backpacking trip in Iceland's far north, with camping, river crossings and coastal cliffs.",
       "duration_s": 805,
       "rooms": [
         "outdoors"
@@ -427,14 +446,20 @@
       "age_fit": "10+",
       "depth": "intro",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 773,
+          "end_s": 804
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm scenic hiking film with nothing concerning on screen, but it ends with a Squarespace ad read to cut."
     },
     {
       "id": "yt:iMvgjOhdAl8",
@@ -457,15 +482,16 @@
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "A person should watch this: Only about 8 stray lines over 15 minutes and no storyboard, so the content can't be judged and a person must watch it. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:LbTJan-zHjw",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCpnuadQ_w3r6f4Q_NRlqd-w",
-      "title": "Hiking alone in Kyrgyzstan",
-      "summary": "A quiet film of a mountain traverse in Kyrgyzstan, with yurts and river crossings.",
+      "title": "Hiking 50 miles alone across Kyrgyzstan",
+      "summary": "A solo hiker's four-day journal of a mountain traverse in Kyrgyzstan, with yurt camps, storms, passes, river crossings and a few days of travel around it.",
       "duration_s": 1047,
       "rooms": [
         "outdoors"
@@ -473,22 +499,40 @@
       "age_fit": "10+",
       "depth": "intro",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 67,
+          "end_s": 79
+        },
+        {
+          "start_s": 142,
+          "end_s": 148
+        },
+        {
+          "start_s": 954,
+          "end_s": 983
+        },
+        {
+          "start_s": 991,
+          "end_s": 1002
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, scenic solo hiking journal that is fine for 10 to 14, but it has several self-promo and app plugs to cut and one brief toilet mention."
     },
     {
       "id": "yt:SM-Ilh2lHZk",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCwmZiChSryoWQCZMIQezgTg",
-      "title": "Giant water lilies clear their rivals",
-      "summary": "Giant water lilies use their buds to push rivals away from the water surface.",
+      "title": "Giant water lilies crowd out their rivals",
+      "summary": "Time-lapse footage shows a giant water lily leaf expanding across the surface and shading out competing plants beneath it.",
       "rooms": [
         "outdoors"
       ],
@@ -505,7 +549,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Harmless, calm plant footage, but with little narration and a loose fit with the Outdoors room."
     },
     {
       "id": "yt:T7oExc711xE",
@@ -548,22 +592,20 @@
       "duration_s": 2253,
       "made_for_kids": false,
       "sponsor_segments": [],
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
-        "deep-pull",
-        "ai-first-pass",
-        "owner"
+        "transcript-review"
       ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "decided_at": "2026-12-14",
+      "review_notes": "Rejected by the transcript review: Remove is right: a long close-up feeding sequence on a bloody elk carcass, a mating innuendo joke at 31:55 ('other important bits of anatomy'), and a 37-minute wildlife film that doesn't fit the Outdoors camping/skills room. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:6VGTUz9LSy0",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCwmZiChSryoWQCZMIQezgTg",
-      "title": "Photographing wildlife in Yellowstone",
-      "summary": "A photographer shoots ravens, coyotes and bison in Yellowstone.",
+      "title": "A wildlife photographer's day in Yellowstone",
+      "summary": "A photographer shoots elk, bison, a coyote and a raven in snowy Yellowstone, explains her camera settings and edits a raven photo.",
       "rooms": [
         "outdoors"
       ],
@@ -580,15 +622,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, practical look at wildlife photography in Yellowstone with nothing unsuitable."
     },
     {
       "id": "yt:zJlXLKimYCU",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCO_DaPp4ifhMAmiyybSLx9w",
-      "title": "How to navigate using nature",
-      "summary": "Dung beetles, stars, shadows and moss are shown as ways to find direction.",
+      "title": "Finding direction using nature",
+      "summary": "Shows how to find north, south, east and west using shadow sticks, the North Star, tree shape and moss, after noting how dung beetles and pigeons navigate.",
       "rooms": [
         "outdoors"
       ],
@@ -605,7 +647,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Useful navigation skills told calmly; one brief mild mention of beetles rolling poo."
     },
     {
       "id": "yt:dATZsuPdOnM",
@@ -613,16 +655,25 @@
       "source": "youtube",
       "channel": "yt:UC-3SbfTPJsL8fJAPKiVqBLg",
       "title": "Why tumbleweeds tumble",
-      "summary": "Tumbleweeds break off and roll to spread their seeds.",
+      "summary": "Close-up footage shows how tumbleweeds dry out, break free and roll, scattering their seeds, and where Russian thistle came from.",
       "rooms": [
         "outdoors"
       ],
       "age_fit": "10+",
-      "depth": "curious",
+      "depth": "intro",
       "stimulation": "calm",
       "duration_s": 238,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 0,
+          "end_s": 5
+        },
+        {
+          "start_s": 187,
+          "end_s": 217
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -630,15 +681,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good short plant explainer, but it has a CuriosityStream sponsor read that should be cut."
     },
     {
       "id": "yt:fguo3HvWjb0",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UC-3SbfTPJsL8fJAPKiVqBLg",
-      "title": "Ants guard an Inga tree",
-      "summary": "An Inga tree pays ants with nectar for guarding its leaves.",
+      "title": "Ants, caterpillars and the young Inga tree",
+      "summary": "Ants guard a young Inga tree for nectar, but some caterpillars bribe the ants with their own sugary drops and eat the leaves.",
       "rooms": [
         "outdoors"
       ],
@@ -647,7 +698,12 @@
       "stimulation": "calm",
       "duration_s": 206,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 172,
+          "end_s": 206
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -655,15 +711,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-made look at ants, a tree and cheating caterpillars; only the closing channel promo should be cut."
     },
     {
       "id": "yt:_7SIHtWu2hw",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UC-3SbfTPJsL8fJAPKiVqBLg",
-      "title": "Dandelions and catsears",
-      "summary": "A look at how dandelions and their look-alike catsears differ.",
+      "title": "Dandelions and catsears: look-alike flowers compared",
+      "summary": "Shows how to tell dandelions from catsears and how their flowers, pollination, cloning and parachute seeds work.",
       "rooms": [
         "outdoors"
       ],
@@ -672,7 +728,12 @@
       "stimulation": "calm",
       "duration_s": 290,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 267,
+          "end_s": 290
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -680,7 +741,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-made plant biology video, but it ends with a short PBS survey plug that should be cut."
     },
     {
       "id": "yt:waMtqP1U6-8",
@@ -698,14 +759,12 @@
       "duration_s": 225,
       "made_for_kids": false,
       "sponsor_segments": [],
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
-        "deep-pull",
-        "ai-first-pass",
-        "owner"
+        "transcript-review"
       ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "decided_at": "2026-12-14",
+      "review_notes": "Rejected by the transcript review: The 'doing it' (0:37) and 'getting busy' (2:44) jokes are brief but deliberate sex innuendo, the kind of mild joke the owner has removed before, and the video is in the wrong room as well, so remove holds even though some of Sonnet's smaller flags are overdone. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:FN6QX43QB4g",
@@ -713,7 +772,7 @@
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
       "title": "Landforms around us",
-      "summary": "Introduces mountains, plateaus, volcanoes and other landforms and how they differ.",
+      "summary": "Explains mountains, plateaus, volcanoes, deserts, islands and deltas and how weathering, erosion and magma shape them.",
       "rooms": [
         "outdoors"
       ],
@@ -730,7 +789,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate animated introduction to landforms with nothing objectionable."
     },
     {
       "id": "yt:VMxjzWHbyFM",
@@ -738,12 +797,12 @@
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
       "title": "Earth's geosphere and biosphere",
-      "summary": "Introduces the geosphere and biosphere as two of Earth's four spheres.",
+      "summary": "Explains two of Earth's four spheres, the rocky geosphere and the living biosphere, with a sorting example of a forest meadow.",
       "rooms": [
         "outdoors"
       ],
       "age_fit": "10+",
-      "depth": "curious",
+      "depth": "intro",
       "stimulation": "calm",
       "duration_s": 241,
       "made_for_kids": true,
@@ -755,15 +814,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A clear, calm science explainer on the geosphere and biosphere that suits a 10-year-old."
     },
     {
       "id": "yt:QVZExLO0MWA",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
-      "title": "Severe weather",
-      "summary": "Explains what makes weather severe, including storms, lightning and tornadoes.",
+      "title": "What makes weather severe",
+      "summary": "Defines severe weather, describes tornadoes, blizzards, hurricanes, floods and droughts, and how they affect living things and land.",
       "rooms": [
         "outdoors"
       ],
@@ -780,7 +839,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm Crash Course Kids explainer on severe weather, nothing concerning."
     },
     {
       "id": "yt:UXh_7wbnS3A",
@@ -788,12 +847,12 @@
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
       "title": "Earth's hydrosphere and atmosphere",
-      "summary": "Describes the hydrosphere and atmosphere and what each contains.",
+      "summary": "Explains the hydrosphere and the atmosphere, the layers of the atmosphere, and how a beach shows which parts of the environment belong to each.",
       "rooms": [
         "outdoors"
       ],
       "age_fit": "10+",
-      "depth": "curious",
+      "depth": "intro",
       "stimulation": "calm",
       "duration_s": 211,
       "made_for_kids": true,
@@ -805,7 +864,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate, short Earth-science explainer with nothing objectionable, though simple in tone."
     },
     {
       "id": "yt:oaQCiwzjnCM",
@@ -813,7 +872,7 @@
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
       "title": "Freshwater and saltwater",
-      "summary": "Compares freshwater and saltwater and why little of Earth's water is usable.",
+      "summary": "Compares freshwater and saltwater, shows that about 97% of Earth's water is salty and little of the rest is easy to reach.",
       "rooms": [
         "outdoors"
       ],
@@ -830,7 +889,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm science episode on Earth's water supply."
     },
     {
       "id": "yt:SzcGTd8qWTg",
@@ -838,7 +897,7 @@
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
       "title": "How climate change affects ecosystems",
-      "summary": "Describes how climate change affects environments and ecosystems.",
+      "summary": "Explains weather versus climate and how a hotter, drier desert climate would disrupt a cactus food chain.",
       "rooms": [
         "outdoors"
       ],
@@ -855,21 +914,21 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate science explainer on climate change and ecosystems at an upper-elementary level."
     },
     {
       "id": "yt:RD-2dvaG4UY",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
-      "title": "Why weather forecasts can be wrong",
-      "summary": "Explains how wind, jet streams and air movement make weather hard to predict.",
+      "title": "Why the weather is so hard to predict",
+      "summary": "Explains how jet streams, ocean currents like the Gulf Stream and weather fronts shape the British Isles' climate and make forecasts tricky.",
       "rooms": [
         "outdoors"
       ],
       "age_fit": "10+",
       "depth": "curious",
-      "stimulation": "calm",
+      "stimulation": "lively",
       "duration_s": 310,
       "made_for_kids": true,
       "sponsor_segments": [],
@@ -880,7 +939,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A friendly, clear science explainer about why weather is hard to forecast."
     },
     {
       "id": "yt:_fcXL61NZS0",
@@ -888,7 +947,7 @@
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
       "title": "Air currents and wind",
-      "summary": "Explains air currents as wind caused by differences in air pressure.",
+      "summary": "Explains how uneven heating of Earth creates pressure zones, global air cells, jet streams and ocean currents.",
       "rooms": [
         "outdoors"
       ],
@@ -905,15 +964,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate explainer about wind and currents at upper-elementary level."
     },
     {
       "id": "yt:eCSIrlk0GTs",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
-      "title": "Do plants need dirt?",
-      "summary": "Explains how plants get energy and how it moves through them.",
+      "title": "Plant organs and growing plants without dirt",
+      "summary": "Explains what plants need to survive, how leaves, stems and roots help, and how hydroponics grows plants without soil.",
       "rooms": [
         "outdoors"
       ],
@@ -930,20 +989,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate plant science explainer suited to 10-year-olds."
     },
     {
       "id": "yt:7vTfyAMu6G4",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
-      "title": "How land absorbs the Sun's energy",
-      "summary": "Explains that land and water absorb solar energy differently.",
+      "title": "Why land absorbs more of the Sun's energy than water",
+      "summary": "Shows that darker land absorbs more solar energy than lighter water, which reflects more, using a beach example.",
       "rooms": [
         "outdoors"
       ],
       "age_fit": "10+",
-      "depth": "curious",
+      "depth": "intro",
       "stimulation": "calm",
       "duration_s": 213,
       "made_for_kids": true,
@@ -955,7 +1014,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, clear science explainer suitable for age 10, but it sits in the Outdoors room where it does not fit well."
     },
     {
       "id": "yt:P-G0YkfgdbA",
@@ -963,12 +1022,12 @@
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
       "title": "What makes the wind",
-      "summary": "Explains wind as the result of high and low pressure areas across the hydrosphere and geosphere.",
+      "summary": "Explains wind as air moving from high to low pressure, using sea and land breezes at a beach, and mentions tornado and Neptune wind speeds.",
       "rooms": [
         "outdoors"
       ],
       "age_fit": "10+",
-      "depth": "curious",
+      "depth": "intro",
       "stimulation": "calm",
       "duration_s": 217,
       "made_for_kids": true,
@@ -980,20 +1039,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A simple, calm explainer on how pressure differences create wind."
     },
     {
       "id": "yt:YkrAIz_Ha6E",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
-      "title": "How Earth's spheres interact",
-      "summary": "Explains how Earth's four spheres interact with each other.",
+      "title": "How the hydrosphere and geosphere interact",
+      "summary": "Defines the geosphere and hydrosphere and uses a simple model of land, river, lake and rain to show how they work together.",
       "rooms": [
         "outdoors"
       ],
       "age_fit": "10+",
-      "depth": "curious",
+      "depth": "intro",
       "stimulation": "calm",
       "duration_s": 223,
       "made_for_kids": true,
@@ -1005,20 +1064,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Gentle, accurate Earth science lesson; only the room fit is loose."
     },
     {
       "id": "yt:jNOc7mHr5gI",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
-      "title": "Problems with freshwater",
-      "summary": "Describes what happens to an ecosystem when its freshwater supply changes.",
+      "title": "Why fresh water levels change, and the Colorado River",
+      "summary": "Reviews how little of Earth's water is fresh and shows how falling Colorado River levels affect people and animals such as the vaquita.",
       "rooms": [
         "outdoors"
       ],
       "age_fit": "10+",
-      "depth": "curious",
+      "depth": "intro",
       "stimulation": "calm",
       "duration_s": 300,
       "made_for_kids": true,
@@ -1030,15 +1089,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate Crash Course Kids explainer on fresh water with no concerns."
     },
     {
       "id": "yt:CyE4_D6Fb_w",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
-      "title": "How humans change environments",
-      "summary": "Describes how humans and other animals change their environments.",
+      "title": "How humans change their environments",
+      "summary": "Shows how everyday life depends on human changes to land and water, and how New York City replaced Manhattan's forests and wetlands, noting all living things alter their environments.",
       "rooms": [
         "outdoors"
       ],
@@ -1055,7 +1114,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm environmental explainer with nothing objectionable."
     },
     {
       "id": "yt:9i7w7eJh3kQ",
@@ -1063,12 +1122,12 @@
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
       "title": "How landforms change over time",
-      "summary": "Explains how landforms change slowly or quickly over time.",
+      "summary": "Explains how plate movement, erosion, weathering and sudden events like Mount St. Helens and the Old Man of the Mountain's collapse change landforms.",
       "rooms": [
         "outdoors"
       ],
       "age_fit": "10+",
-      "depth": "curious",
+      "depth": "intro",
       "stimulation": "calm",
       "duration_s": 227,
       "made_for_kids": true,
@@ -1080,15 +1139,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear earth-science explainer with nothing objectionable."
     },
     {
       "id": "yt:FNOqZVv-qso",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
-      "title": "Getting plants that grow elsewhere",
-      "summary": "Explains how climate affects which plants can grow in which places.",
+      "title": "How people get resources their climate lacks",
+      "summary": "Using pineapples and Las Vegas's water from Lake Mead, the video explains how people adapt or transform their environment to get resources that are not available locally.",
       "rooms": [
         "outdoors"
       ],
@@ -1105,20 +1164,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Harmless Crash Course Kids explainer, but the title is misleading and it fits the Outdoors room poorly."
     },
     {
       "id": "yt:gReciwVEAxI",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
-      "title": "The ocean's layers and habitats",
-      "summary": "Describes the layers of the ocean and the habitats in each one.",
+      "title": "The ocean's layers and the life in each",
+      "summary": "Takes a dive through the sunlight, twilight, midnight and deep zones and the trenches, and how light, pressure and temperature shape the animals in each.",
       "rooms": [
         "outdoors"
       ],
       "age_fit": "10+",
-      "depth": "curious",
+      "depth": "intro",
       "stimulation": "calm",
       "duration_s": 282,
       "made_for_kids": true,
@@ -1130,15 +1189,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm and accurate tour of ocean zones with nothing objectionable."
     },
     {
       "id": "yt:UYROQW9IDIg",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
-      "title": "Fixing water shortages",
-      "summary": "Describes ways people can address water shortages.",
+      "title": "How people fix water shortages",
+      "summary": "Compares Roman aqueducts, Israeli desalination and astronaut water recycling, then asks which could help California's drought.",
       "rooms": [
         "outdoors"
       ],
@@ -1155,15 +1214,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A good water-engineering explainer with a mild 'pee' remark, but it is filed in Outdoors."
     },
     {
       "id": "yt:N9DhJB25Efc",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
-      "title": "Fixing freshwater problems",
-      "summary": "Gives examples of how communities have repaired their freshwater sources.",
+      "title": "How people are repairing freshwater systems",
+      "summary": "Explains over-use, pollution and dams as threats to fresh water, then shows the Elwha River recovering after dam removal and simple ways to help.",
       "rooms": [
         "outdoors"
       ],
@@ -1180,15 +1239,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, hopeful explainer on freshwater conservation with nothing concerning."
     },
     {
       "id": "yt:_isa0jLjghQ",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
-      "title": "Why some plants need sunlight",
-      "summary": "Explains that plants need the right amount of sunlight for the right time.",
+      "title": "Why there are no pineapples at the poles",
+      "summary": "Explains how Earth's tilt gives the equator direct sunlight and the poles indirect sunlight, and why that decides where plants grow.",
       "rooms": [
         "outdoors"
       ],
@@ -1205,7 +1264,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate Crash Course Kids explainer; fits Outdoors loosely as plants and climate."
     },
     {
       "id": "yt:dYyB6uCpXXM",
@@ -1213,7 +1272,7 @@
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
       "title": "Mountain habitats and geosphere change",
-      "summary": "Follows habitats up Mount Kilimanjaro and how the geosphere changes them.",
+      "summary": "Follows the habitat zones up Mount Kilimanjaro and explains how landforms and volcanoes shape living things.",
       "rooms": [
         "outdoors"
       ],
@@ -1230,21 +1289,21 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate earth science explainer with nothing concerning."
     },
     {
       "id": "yt:La0m_ocR7cQ",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
-      "title": "Investigating how plants respond",
-      "summary": "Shows how investigation and experiments reveal what plants need.",
+      "title": "How scientists investigate plants",
+      "summary": "Explains how scientists use investigations to learn about plants, with the Venus flytrap and Darwin's light experiment as examples.",
       "rooms": [
         "outdoors"
       ],
       "age_fit": "10+",
-      "depth": "curious",
-      "stimulation": "calm",
+      "depth": "intro",
+      "stimulation": "lively",
       "duration_s": 273,
       "made_for_kids": true,
       "sponsor_segments": [],
@@ -1255,7 +1314,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Safe, friendly science explainer about how scientists study plants."
     },
     {
       "id": "yt:2F5zkuXJNn8",
@@ -1263,16 +1322,21 @@
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
       "title": "Why a straight line runs through Scotland",
-      "summary": "How the Great Glen Fault formed over hundreds of millions of years.",
+      "summary": "Explains how the collision of two ancient continents and later ice ages created the Great Glen Fault and its straight valley of lochs.",
       "rooms": [
         "outdoors"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 180,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 149,
+          "end_s": 169
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1280,7 +1344,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate geology explainer, but it has a Patreon plug to cut and sits loosely in the Outdoors room."
     },
     {
       "id": "yt:Q1blQRrM4TA",
@@ -1288,13 +1352,13 @@
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
       "title": "Why we do not throw trash into volcanoes",
-      "summary": "Why dumping garbage in volcanoes would not work.",
+      "summary": "Explains why dumping garbage into volcanoes is costly, dangerous and unpredictable, including food scraps exploding in lava.",
       "rooms": [
         "outdoors"
       ],
       "age_fit": "10+",
       "depth": "intro",
-      "stimulation": "calm",
+      "stimulation": "lively",
       "duration_s": 184,
       "made_for_kids": false,
       "sponsor_segments": [],
@@ -1305,24 +1369,29 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Safe and accurate, but it sits in the Outdoors room where it does not fit."
     },
     {
       "id": "yt:WD1UUMpMPVY",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
-      "title": "Why the Rocky Mountains are in the wrong place",
-      "summary": "The geology behind the Rocky Mountains.",
+      "title": "Why the Rocky Mountains formed so far inland",
+      "summary": "Geologists' four competing ideas for why the Rockies rose far from a plate boundary: retroarc thrusting, orogenic float, transpressional collision and flat-slab subduction.",
       "rooms": [
         "outdoors"
       ],
-      "age_fit": "10+",
-      "depth": "curious",
+      "age_fit": "12+",
+      "depth": "deep",
       "stimulation": "calm",
       "duration_s": 417,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 381,
+          "end_s": 406
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1330,24 +1399,29 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A good but fairly technical geology explainer about how the Rockies formed; it belongs in a science room rather than Outdoors."
     },
     {
       "id": "yt:W-G8lvsrdf0",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
-      "title": "Fool's gold and other minerals",
-      "summary": "Pyrite and how it relates to getting real gold and other minerals.",
+      "title": "Fool's gold: what pyrite is and how it is used",
+      "summary": "Explains what pyrite is, its history in early firearms, how it yields sulfur and helps recover copper, and how it may help find or extract real gold.",
       "rooms": [
         "outdoors"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 448,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 413,
+          "end_s": 436
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1355,7 +1429,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good SciShow mineral explainer, but the closing subscription-box plug (413-436 s) should be cut and depth is closer to curious."
     }
   ]
 }

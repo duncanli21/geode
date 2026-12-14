@@ -8,7 +8,7 @@
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
       "title": "The prisoner hat riddle",
-      "summary": "Ten captives must work together on a logic riddle about hats to prove how clever humans are.",
+      "summary": "Ten captives must guess their own hat colours, and the video explains a parity strategy that lets nine of them answer correctly.",
       "duration_s": 275,
       "rooms": [
         "mysteries-and-puzzles"
@@ -25,15 +25,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear logic puzzle in cartoon form; the 'eaten by aliens' premise is mild."
     },
     {
       "id": "yt:7SWvDHvWXok",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "Questions no one knows the answers to",
-      "summary": "A narrator shares the odd questions he wondered about as a boy that still seem to have no answers.",
+      "title": "Two questions no one knows the answer to",
+      "summary": "A speaker lists big unanswered questions, then explores how many universes there might be and why we see no evidence of alien life.",
       "duration_s": 728,
       "rooms": [
         "mysteries-and-puzzles"
@@ -50,7 +50,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, curiosity-driven talk on the multiverse and alien life with nothing inappropriate."
     },
     {
       "id": "yt:Uj3_KqkI9Zo",
@@ -58,13 +58,13 @@
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
       "title": "The infinite hotel paradox",
-      "summary": "A thought experiment about a hotel with an infinite number of rooms, and what it shows about infinity.",
+      "summary": "Hilbert's thought experiment of a hotel with infinite rooms shows how countable infinities work, using prime powers, and contrasts them with real numbers.",
       "duration_s": 360,
       "rooms": [
         "mysteries-and-puzzles"
       ],
       "age_fit": "10+",
-      "depth": "curious",
+      "depth": "deep",
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
@@ -75,7 +75,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A good animated math puzzle, but harder than the catalog depth suggests; depth should be raised."
     },
     {
       "id": "yt:98TQv5IAtY8",
@@ -83,7 +83,7 @@
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
       "title": "The green-eyed logic puzzle",
-      "summary": "One hundred logicians held on an island can only go free by solving a famously hard puzzle.",
+      "summary": "A TED-Ed animation works through a puzzle about 100 logicians who can only escape an island by deducing their own eye colour, and explains common knowledge.",
       "duration_s": 282,
       "rooms": [
         "mysteries-and-puzzles"
@@ -100,15 +100,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-explained logic puzzle in cartoon style with only a mild fictional threat."
     },
     {
       "id": "yt:ZKh6z0X6KRw",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "The virus riddle",
-      "summary": "A lab puzzle: destroy every spilled sample of an ancient virus before the vents open.",
+      "title": "The virus lab grid puzzle and Hamiltonian paths",
+      "summary": "A grid-path puzzle about visiting every lab room once, followed by an explanation of Hamiltonian paths and a checkerboard colouring argument for why the obvious routes fail.",
       "duration_s": 313,
       "rooms": [
         "mysteries-and-puzzles"
@@ -125,7 +125,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm TED-Ed logic puzzle with a clear explanation; the pandemic framing is light and fictional."
     },
     {
       "id": "yt:mmkCS5eA4f8",
@@ -133,7 +133,7 @@
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
       "title": "The wizard standoff riddle",
-      "summary": "A three-way wizard duel puzzle: choose a wand and a plan that is sure to win.",
+      "summary": "A logic puzzle about a three-way wizard duel, working out which wand and strategy give the best odds of winning using probability.",
       "duration_s": 326,
       "rooms": [
         "mysteries-and-puzzles"
@@ -141,7 +141,12 @@
       "age_fit": "10+",
       "depth": "curious",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 256,
+          "end_s": 326
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
@@ -150,7 +155,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good kid-safe probability riddle; the final minute, marked as a sponsor, should be cut."
     },
     {
       "id": "yt:LKvjIsyYng8",
@@ -158,7 +163,7 @@
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
       "title": "The three gods riddle",
-      "summary": "A logic puzzle: win over the three alien rulers of a planet to get your crew home.",
+      "summary": "Presents a famously hard logic puzzle with three alien lords who answer truthfully, falsely or randomly, and walks through the question-asking solution.",
       "duration_s": 294,
       "rooms": [
         "mysteries-and-puzzles"
@@ -175,15 +180,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clever logic puzzle with a clear walkthrough and nothing objectionable."
     },
     {
       "id": "yt:1rDVz_Fb6HQ",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "Einstein's riddle",
-      "summary": "A logic puzzle with a long list of clues: work out which suspect took a stolen fish.",
+      "title": "Solving Einstein's riddle step by step",
+      "summary": "Presents the classic five-house logic puzzle about a stolen fish, then solves it with a grid and elimination, noting Einstein probably didn't write it.",
       "duration_s": 313,
       "rooms": [
         "mysteries-and-puzzles"
@@ -200,15 +205,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, well-explained logic puzzle; cigar brands appear only as neutral clue details."
     },
     {
       "id": "yt:Mc6VA7Q1vXQ",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "The pirate riddle",
-      "summary": "Five pirates must share 100 gold coins by the pirate code: what should the captain propose?",
+      "title": "The pirate riddle: sharing 100 gold coins",
+      "summary": "A game-theory puzzle where five logical pirates vote on how to split 100 coins, solved by working backwards from the last two pirates.",
       "duration_s": 324,
       "rooms": [
         "mysteries-and-puzzles"
@@ -225,15 +230,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm animated logic puzzle with only cartoon pirate play-acting and no real violence."
     },
     {
       "id": "yt:vIdStMTgNl0",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "The prisoner boxes riddle",
-      "summary": "A band must find their lost instruments in a set of boxes, using a plan that beats the odds.",
+      "title": "The band instrument boxes riddle",
+      "summary": "A riddle about ten musicians who must each find their instrument in one of ten boxes, solved with a loop strategy and a probability explanation.",
       "duration_s": 292,
       "rooms": [
         "mysteries-and-puzzles"
@@ -250,15 +255,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A well-explained, light logic puzzle that fits the Mysteries and Puzzles room."
     },
     {
       "id": "yt:nSbvlktToSY",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "The temple riddle",
-      "summary": "An escape puzzle: use maths to get your expedition out of an ancient temple in time.",
+      "title": "The temple riddle: escaping with a liar puzzle",
+      "summary": "A logic puzzle about splitting an expedition into groups to find a temple exit when two members may lie.",
       "duration_s": 253,
       "rooms": [
         "mysteries-and-puzzles"
@@ -275,15 +280,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-explained logic puzzle with no concerning content."
     },
     {
       "id": "yt:7yDmGnA8Hw0",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "Can you solve the bridge riddle?",
-      "summary": "A logic riddle about crossing a bridge under a set of rules.",
+      "title": "The rope bridge and lantern riddle",
+      "summary": "A logic riddle about getting four people across a bridge with one lantern before time runs out, followed by a step-by-step solution.",
       "rooms": [
         "mysteries-and-puzzles"
       ],
@@ -300,7 +305,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A well-explained logic puzzle with a lightly spooky cartoon zombie theme and no gore."
     },
     {
       "id": "yt:NKmGVE85GUU",
@@ -308,7 +313,7 @@
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
       "title": "Why you cannot divide by zero",
-      "summary": "Explains why dividing by zero breaks the rules of arithmetic.",
+      "summary": "Uses multiplicative inverses and a thought experiment with infinity to show why dividing by zero breaks the rules of arithmetic.",
       "rooms": [
         "mysteries-and-puzzles"
       ],
@@ -325,20 +330,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-explained maths puzzle that is suitable for 10 to 14."
     },
     {
       "id": "yt:c18GjbnZXMw",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "Can you solve the locker riddle?",
-      "summary": "A logic riddle about lockers and a will.",
+      "title": "The locker riddle: perfect squares and primes",
+      "summary": "A TED-Ed riddle about 100 heirs toggling lockers, solved using factors, perfect squares and prime numbers.",
       "rooms": [
         "mysteries-and-puzzles"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 230,
       "made_for_kids": false,
@@ -350,19 +355,19 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-explained math riddle suitable for 10 to 14, with only a light joke about nasty relatives."
     },
     {
       "id": "yt:8NS4CbBJQ84",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "The world's most mysterious book",
-      "summary": "Introduces the Voynich manuscript and the attempts to read it.",
+      "title": "The Voynich manuscript, history's unreadable book",
+      "summary": "Describes the 15th-century Voynich manuscript, who found it, and three main theories about its unreadable writing.",
       "rooms": [
         "mysteries-and-puzzles"
       ],
-      "age_fit": "12+",
+      "age_fit": "10+",
       "depth": "curious",
       "stimulation": "calm",
       "duration_s": 283,
@@ -375,20 +380,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-explained history mystery that suits 10 to 14."
     },
     {
       "id": "yt:4peuImhJj44",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "Can you solve the unstoppable blob riddle?",
-      "summary": "A puzzle about stopping a growing blob with geometry.",
+      "title": "The unstoppable blob geometry riddle",
+      "summary": "A TED-Ed puzzle about cutting a blob shaped like an obtuse triangle into acute triangles using seven cuts, solved with a pentagon.",
       "rooms": [
         "mysteries-and-puzzles"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "curious",
       "stimulation": "lively",
       "duration_s": 223,
       "made_for_kids": false,
@@ -400,20 +405,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Playful geometry riddle with a cartoon blob and nothing concerning."
     },
     {
       "id": "yt:tE2dZLDJSjA",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "Can you solve the counterfeit coin riddle?",
-      "summary": "A puzzle about finding a fake coin with a limited number of weighings.",
+      "title": "The twelve-coin counterfeit riddle",
+      "summary": "A puzzle about finding one fake coin among twelve using a balance scale only three times, with a full worked solution.",
       "rooms": [
         "mysteries-and-puzzles"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 275,
       "made_for_kids": false,
@@ -425,24 +430,29 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-explained logic puzzle that fits the room."
     },
     {
       "id": "yt:NGtt7GJ1uiM",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "Can you solve the egg drop riddle?",
-      "summary": "A puzzle about a jewel thief and a building of Faberge eggs.",
+      "title": "The egg drop riddle: finding the critical floor",
+      "summary": "A puzzle where a jewel thief tests two replica eggs to find the highest floor of a 100-story building from which an egg survives a drop.",
       "rooms": [
         "mysteries-and-puzzles"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 287,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 269,
+          "end_s": 278
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -450,20 +460,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good puzzle; just trim the short end-card self-promotion."
     },
     {
       "id": "yt:ADR7dUoVh_c",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "Can you solve the river crossing riddle?",
-      "summary": "A puzzle about getting animals across a river with one raft.",
+      "title": "The lions and wildebeest river crossing riddle",
+      "summary": "Walks through a logic puzzle about getting three lions and three wildebeest across a river on a two-seat raft without the lions outnumbering the wildebeest.",
       "rooms": [
         "mysteries-and-puzzles"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 259,
       "made_for_kids": false,
@@ -475,20 +485,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm animated logic puzzle; the animal-danger framing is cartoonish and mild."
     },
     {
       "id": "yt:dzrwnwOx0fw",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "Can you solve the airplane riddle?",
-      "summary": "A logic puzzle about flying planes around the world.",
+      "title": "The airplane fuel-sharing riddle",
+      "summary": "A logic puzzle in which three planes share fuel in midair so one can fly nonstop around the world, followed by the step-by-step solution.",
       "rooms": [
         "mysteries-and-puzzles"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 278,
       "made_for_kids": false,
@@ -500,7 +510,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-explained logic puzzle with a clear solution and no concerning content."
     },
     {
       "id": "yt:6sBB-gRhfjE",
@@ -508,16 +518,21 @@
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
       "title": "Can you solve the penniless pilgrim riddle?",
-      "summary": "A puzzle about a pilgrim and a temple with a number rule.",
+      "summary": "A logic puzzle about walking through a city grid where each direction changes a tax, and how looping counterclockwise can reduce the bill to zero.",
       "rooms": [
         "mysteries-and-puzzles"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 285,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 266,
+          "end_s": 285
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -525,20 +540,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A good logic puzzle with a clear solution; the last 19 seconds flagged as a sponsor should be checked and cut."
     },
     {
       "id": "yt:lLOALyWls2k",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "Can you solve the fish riddle?",
-      "summary": "A puzzle about a storm and a cargo of fish tanks.",
+      "title": "The fish tank riddle",
+      "summary": "A logic puzzle about recovering fish tanks lost overboard in a storm, solved with a table of possible shark and tank counts.",
       "rooms": [
         "mysteries-and-puzzles"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 290,
       "made_for_kids": false,
@@ -550,15 +565,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A cartoon logic puzzle with a clear worked solution, fine for 10 and up."
     },
     {
       "id": "yt:Nx3Uu1hfl6Q",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UC-3SbfTPJsL8fJAPKiVqBLg",
-      "title": "Slime molds that solve problems",
-      "summary": "Slime molds are simple organisms that can find efficient paths.",
+      "title": "How slime molds move",
+      "summary": "Explains how slime molds pulse and squeeze themselves forward, and how scientists track the calcium that drives it.",
       "rooms": [
         "mysteries-and-puzzles"
       ],
@@ -567,7 +582,12 @@
       "stimulation": "calm",
       "duration_s": 186,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 155,
+          "end_s": 186
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -575,21 +595,21 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good science video but about movement, not problem solving, and ends with a channel plug."
     },
     {
       "id": "yt:7omxmCDpW7U",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
-      "title": "Using properties to solve a mystery",
-      "summary": "Shows how properties of objects can be used to work out what caused an event.",
+      "title": "Using properties to identify a mystery object",
+      "summary": "A host measures length, width, height and mass in metric units to work out what object she tripped over in the dark.",
       "rooms": [
         "mysteries-and-puzzles"
       ],
       "age_fit": "10+",
-      "depth": "curious",
-      "stimulation": "calm",
+      "depth": "intro",
+      "stimulation": "lively",
       "duration_s": 225,
       "made_for_kids": true,
       "sponsor_segments": [],
@@ -600,15 +620,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Friendly metric-measurement lesson framed as a small mystery, fine for 10 and up."
     },
     {
       "id": "yt:XjR2B3YJH9U",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
-      "title": "Making inferences",
-      "summary": "Explains how to make inferences from background knowledge and story evidence.",
+      "title": "Making inferences using Charlotte's Web",
+      "summary": "A detective-themed lesson on combining background knowledge with clues from a story to make inferences, using Charlotte's Web as the example.",
       "rooms": [
         "mysteries-and-puzzles"
       ],
@@ -625,15 +645,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, friendly reading-skills lesson built on a classic children's book."
     },
     {
       "id": "yt:R-ES5NN5aMQ",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
-      "title": "Five mysteries explained by science",
-      "summary": "Five long-standing mysteries and the science that has explained them.",
+      "title": "Six mysteries that science has explained",
+      "summary": "Covers the Kentucky meat shower, Easter Island hats, earthquake lights, sailing stones, the Bloop and will-o'-the-wisps, and the science behind each.",
       "rooms": [
         "mysteries-and-puzzles"
       ],
@@ -642,7 +662,16 @@
       "stimulation": "lively",
       "duration_s": 854,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 0,
+          "end_s": 5
+        },
+        {
+          "start_s": 738,
+          "end_s": 844
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -650,7 +679,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good mystery science for 10 to 14; cut the Skillshare sponsor segments and fix the title count."
     },
     {
       "id": "yt:wTlw7fNcO-0",
@@ -668,14 +697,12 @@
       "duration_s": 200,
       "made_for_kids": false,
       "sponsor_segments": [],
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
-        "deep-pull",
-        "ai-first-pass",
-        "owner"
+        "transcript-review"
       ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "decided_at": "2026-12-14",
+      "review_notes": "Rejected by the transcript review: Incestuous bunnies and taking turns quips are mating innuendo jokes, a clear owner-bar match. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:FXe5a-CuiyQ",
@@ -683,7 +710,7 @@
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
       "title": "Seven unsolved mysteries of science",
-      "summary": "Seven phenomena that scientists have not fully explained.",
+      "summary": "Covers ball lightning, skyquakes, fast radio bursts, star jelly, forest rings, Hessdalen lights and desert varnish, with the main hypotheses for each.",
       "rooms": [
         "mysteries-and-puzzles"
       ],
@@ -700,24 +727,29 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Accurate, engaging overview of unsolved science puzzles with nothing inappropriate."
     },
     {
       "id": "yt:zMInC0Dk9l0",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
-      "title": "How pi shows up everywhere",
-      "summary": "Uses of pi in math and physics.",
+      "title": "How pi appears in astronomy and physics",
+      "summary": "Explains pi as the circle ratio and shows how it is used for exoplanet detection, electric fields and Einstein's general relativity.",
       "rooms": [
         "mysteries-and-puzzles"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 294,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 275,
+          "end_s": 284
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -725,7 +757,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Safe and informative pi explainer; only the short subscribe plug at the end should be cut."
     },
     {
       "id": "yt:2wimiRUHMI4",
@@ -733,13 +765,13 @@
       "source": "youtube",
       "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
       "title": "Why the world did not end in 2012",
-      "summary": "NASA Science explains why the Mayan calendar predictions were wrong.",
+      "summary": "NASA scientists explain the Maya Long Count calendar and why no asteroid, planet or solar event threatened Earth on December 21, 2012.",
       "rooms": [
         "mysteries-and-puzzles"
       ],
       "age_fit": "10+",
       "depth": "intro",
-      "stimulation": "lively",
+      "stimulation": "calm",
       "duration_s": 261,
       "made_for_kids": false,
       "sponsor_segments": [],
@@ -750,15 +782,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm NASA explainer that debunks a myth; no concerns."
     },
     {
       "id": "yt:xbZ4MlTw2JA",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
-      "title": "Did Earth once have two Moons?",
-      "summary": "Researchers suggest Earth may once have had a second moon, and NASA's GRAIL data may help test it.",
+      "title": "Did Earth once have two moons?",
+      "summary": "NASA explains a proposed theory that a second small moon once crashed into the Moon, forming its far-side highlands, and how the GRAIL mission could test it.",
       "rooms": [
         "mysteries-and-puzzles"
       ],
@@ -775,7 +807,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Short, calm NASA explainer on a proposed two-moons theory, clearly labelled as unproven."
     },
     {
       "id": "yt:dvHQ1vV21i0",
@@ -783,7 +815,7 @@
       "source": "youtube",
       "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
       "title": "The supermoon of May 2012",
-      "summary": "ScienceCasts explains the supermoon and some Moon myths.",
+      "summary": "Explains why a perigee full moon looks bigger and brighter, the moon illusion, and why full-moon folklore about crime and tides is mostly myth.",
       "rooms": [
         "mysteries-and-puzzles"
       ],
@@ -800,7 +832,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate NASA explainer on supermoons and moon myths with nothing unsuitable."
     }
   ]
 }

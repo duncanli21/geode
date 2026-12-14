@@ -93,12 +93,12 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
-        "duncanli21",
-        "claude-draft"
+        "transcript-review"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-14",
+      "review_notes": "Rejected by the transcript review: A 24-year-old cousin secretly kissing and proposing to 14-year-old Sophia, told with a wink (4:02), within a matchmaking story that ends on a part-1 cliffhanger, fails the owner's no-romance and stand-alone bar, so remove is defensible. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:fgQahGsYokU",
@@ -141,12 +141,12 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
-        "duncanli21",
-        "claude-draft"
+        "transcript-review"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-14",
+      "review_notes": "Rejected by the transcript review: 'The wit and the stones' (7:39) is the 'balls of steel' idiom the owner removed; add the Charlie Sheen cigarette 'WINNING' meme (sheet 06), 'freakin'', and a 43 s sponsor intro, and remove is correct. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:H5K4tq-9osc",
@@ -154,59 +154,71 @@
       "source": "youtube",
       "channel": "yt:UC22BdTgxefuvUivrjesETjg",
       "title": "Why Russia owns Kaliningrad",
-      "summary": "A short animated history of how a German city became part of Russia.",
+      "summary": "An animated map history of how the Prussian city of Königsberg passed from Germany to the Soviet Union and stayed Russian after 1991.",
       "duration_s": 240,
       "rooms": [
         "history"
       ],
-      "age_fit": "10+",
+      "age_fit": "12+",
       "depth": "curious",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 216,
+          "end_s": 239
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate animated history of Kaliningrad, but the political detail suits 12+ and the Patreon credits should be cut."
     },
     {
       "id": "yt:obzqMCu8vGs",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UC22BdTgxefuvUivrjesETjg",
-      "title": "World War One in ten minutes",
-      "summary": "A quick look at the alliances and decisions that led to the First World War.",
+      "title": "The First World War from start to finish",
+      "summary": "A fast, map-based overview of the First World War: its causes, the July crisis, trench warfare, the main fronts and battles, the armistices and the peace treaties.",
       "duration_s": 600,
       "rooms": [
         "history"
       ],
       "age_fit": "10+",
       "depth": "curious",
-      "stimulation": "calm",
-      "sponsor_segments": [],
+      "stimulation": "lively",
+      "sponsor_segments": [
+        {
+          "start_s": 579,
+          "end_s": 599
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A quick, cartoon-and-map history of the whole First World War, told without gore; summary and pace rating need correcting."
     },
     {
       "id": "yt:uifyFUL22PA",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UC22BdTgxefuvUivrjesETjg",
-      "title": "The British Empire after America",
-      "summary": "How the British Empire grew after losing its American colonies.",
+      "title": "The British Empire after America's independence",
+      "summary": "A fast cartoon overview of the British Empire from 1783 to decolonisation, covering conquests, the Sepoy revolt, famines, the scramble for Africa and independence movements.",
       "duration_s": 600,
       "rooms": [
         "history"
       ],
-      "age_fit": "10+",
-      "depth": "curious",
+      "age_fit": "12+",
+      "depth": "deep",
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
@@ -215,7 +227,8 @@
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, balanced history survey with brief mentions of torture, famine and massacres; better rated 12+ and deep."
     },
     {
       "id": "yt:_uk_6vfqwTA",
@@ -310,7 +323,8 @@
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "A person should watch this: Captions end at 1:05 of 15:33 and the sheets show repeated cartoon blood, a slashed bloody face and bodies on the battlefield, so a person must watch the narration before keeping it. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:Xifl_sz8i6k",
@@ -341,8 +355,8 @@
       "type": "video",
       "source": "youtube",
       "channel": "yt:UC510QYlOlKNyhy_zdQxnGYw",
-      "title": "The Korean War",
-      "summary": "A short animated overview of the Korean War and how it ended.",
+      "title": "The Korean War from 1950 to 1953",
+      "summary": "A short animated timeline of the Korean War, from the division at the 38th Parallel and the UN intervention through Chinese entry to the 1953 armistice.",
       "duration_s": 271,
       "rooms": [
         "history"
@@ -350,14 +364,20 @@
       "age_fit": "12+",
       "depth": "curious",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 242,
+          "end_s": 271
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, factual cartoon overview of the Korean War with no gore; the closing Patreon appeal should be cut."
     },
     {
       "id": "yt:DV7hop4m0YQ",
@@ -365,7 +385,7 @@
       "source": "youtube",
       "channel": "yt:UCHwNa3lAjzbxRR2pbbZUE2A",
       "title": "Making butter the Victorian way",
-      "summary": "A dairy maid at a Victorian country house makes butter for the kitchen.",
+      "summary": "A costumed dairy maid at Audley End House shows how cream was churned, drained, washed and shaped into plain and thyme butter for a Victorian household.",
       "duration_s": 489,
       "rooms": [
         "history"
@@ -382,7 +402,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate demonstration of Victorian butter-making with one very brief mild gross-out remark."
     },
     {
       "id": "yt:iquQBqD2Gs4",
@@ -456,7 +476,7 @@
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
       "title": "A short history of cheese",
-      "summary": "How cheesemaking began with farmers around 8000 BCE, long before writing.",
+      "summary": "Traces cheesemaking from Neolithic farmers around 8000 BCE through Mesopotamia, Rome and medieval monasteries to the present, with regional cheeses.",
       "duration_s": 334,
       "rooms": [
         "history"
@@ -473,7 +493,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate animated history of cheese with nothing unsuitable."
     },
     {
       "id": "yt:YeB-1F-UKO0",
@@ -481,7 +501,7 @@
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
       "title": "A short history of chess",
-      "summary": "How chess travelled from 7th-century India to the computer programs of today.",
+      "summary": "Traces chess from its legendary origin in Gupta India through Persia, the Arab world, Asia and Europe to Deep Blue and modern chess software.",
       "duration_s": 340,
       "rooms": [
         "history"
@@ -498,7 +518,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate short history of chess suitable for 10 to 14."
     },
     {
       "id": "yt:Qytj-DbXMKQ",
@@ -506,12 +526,12 @@
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
       "title": "How Thor got his hammer",
-      "summary": "A Norse myth in which the trickster Loki has dwarves make gifts for the gods, including Thor's hammer.",
+      "summary": "The Norse myth of Loki's prank on Sif and the dwarf-made gifts for the gods, including Thor's hammer Mjolnir.",
       "duration_s": 292,
       "rooms": [
         "history"
       ],
-      "age_fit": "10+",
+      "age_fit": "12+",
       "depth": "intro",
       "stimulation": "calm",
       "sponsor_segments": [],
@@ -523,15 +543,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm animated Norse myth, but it ends with a brief mention of Loki's mouth being sewn shut."
     },
     {
       "id": "yt:juWYhMoDTN0",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "A teenager's life in ancient Rome",
-      "summary": "The life of a 17-year-old in Rome in 73 AD, with its festivals, baths and arranged marriages.",
+      "title": "A day in the life of a Roman teenager",
+      "summary": "Follows a 17-year-old in Rome in 73 AD through a festival, his brother's coming of age, a visit to the baths and a dinner, ending on the threat of Domitian's reign.",
       "duration_s": 395,
       "rooms": [
         "history"
@@ -548,7 +568,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Mostly engaging history, but it shows drunk teens and a vomit gag, mentions a child bride and ends on a cliffhanger."
     },
     {
       "id": "yt:3NXC4Q_4JVg",
@@ -577,8 +597,8 @@
       "type": "video",
       "source": "youtube",
       "channel": "yt:UClZbmi9JzfnB2CEb0fG8iew",
-      "title": "The chess machine that fooled everyone",
-      "summary": "The story of the Turk, a chess-playing machine from the 1700s that beat the best players of its day.",
+      "title": "The Turk, the chess machine that fooled Europe",
+      "summary": "Tells the story of the 1700s chess-playing Turk, its famous opponents, and how a hidden chess master secretly operated it.",
       "duration_s": 595,
       "rooms": [
         "history"
@@ -586,7 +606,16 @@
       "age_fit": "10+",
       "depth": "curious",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 226,
+          "end_s": 310
+        },
+        {
+          "start_s": 553,
+          "end_s": 595
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
@@ -595,15 +624,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good calm history story, but needs the Ground News ad and the giveaway at the end cut."
     },
     {
       "id": "yt:P5e7cl19Ha0",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "A day in the life of a Roman soldier",
-      "summary": "Describes daily life for a soldier in the Roman army.",
+      "title": "A day in the life of a Roman legionary",
+      "summary": "Follows a fictional Roman soldier in 15 CE through a long march, army structure and camp life, ending with the burial of soldiers lost at the Teutoburg Forest.",
       "rooms": [
         "history"
       ],
@@ -612,7 +641,12 @@
       "stimulation": "calm",
       "duration_s": 300,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 287,
+          "end_s": 297
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -620,7 +654,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-told look at a Roman soldier's life; only the short end-card promo needs trimming."
     },
     {
       "id": "yt:RQMgLxVxsrw",
@@ -638,14 +672,12 @@
       "duration_s": 519,
       "made_for_kids": false,
       "sponsor_segments": [],
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
-        "deep-pull",
-        "ai-first-pass",
-        "owner"
+        "transcript-review"
       ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "decided_at": "2026-12-14",
+      "review_notes": "Rejected by the transcript review: Calm TED-Ed animation, but cartoon nude mixed bathing on screen, prostitutes, betrothed ten-year-olds, a pregnant 15-year-old and slaves awaiting whipping and torture add up to a clear miss on the owner's bar. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:A9fQPzZ1-hg",
@@ -653,7 +685,7 @@
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
       "title": "The rise and fall of the Berlin Wall",
-      "summary": "Covers how the Berlin Wall was built, lasted and came down.",
+      "summary": "Traces why the Berlin Wall was built in 1961, how it divided the city, and how it came down in 1989.",
       "rooms": [
         "history"
       ],
@@ -670,15 +702,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear animated history of the Berlin Wall with brief, factual mentions of deaths at the border."
     },
     {
       "id": "yt:Hhk4N9A0oCA",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "What makes a hero?",
-      "summary": "Explores the steps that shape a hero in stories, based on the hero's journey.",
+      "title": "The hero's journey in stories and in life",
+      "summary": "Explains Joseph Campbell's twelve-stage hero's journey, tests it on The Hunger Games, and asks viewers to spot the pattern in their own lives.",
       "rooms": [
         "history"
       ],
@@ -695,15 +727,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Safe and calm, but a story-structure lesson about fiction does not match the History room; a person should decide whether to re-room or drop it."
     },
     {
       "id": "yt:may2s9j4RLk",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "The myth behind the Chinese zodiac",
-      "summary": "Retells the myth that explains the Chinese zodiac animals.",
+      "title": "The Great Race myth and the Chinese zodiac",
+      "summary": "Retells the myth of the Jade Emperor's Great Race that ordered the twelve zodiac animals, then explains the 60-year cycle and how other Asian cultures changed the zodiac.",
       "rooms": [
         "history"
       ],
@@ -720,7 +752,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm animated retelling of the Chinese zodiac myth and how its 60-year calendar works."
     },
     {
       "id": "yt:pMdJxVjZMRI",
@@ -728,7 +760,7 @@
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
       "title": "The myth of Pandora's box",
-      "summary": "Retells the Greek myth of Pandora and her box.",
+      "summary": "An animated retelling of the Greek myth of Pandora, the box of evils, and hope, ending on curiosity.",
       "rooms": [
         "history"
       ],
@@ -737,7 +769,12 @@
       "stimulation": "calm",
       "duration_s": 250,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 228,
+          "end_s": 249
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -745,15 +782,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm animated myth with brief stylised monsters; cut the TED student talks promo at the end."
     },
     {
       "id": "yt:O3YJMaL55TM",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "Mansa Musa, one of the wealthiest people who ever lived",
-      "summary": "Covers the wealth and reign of Mansa Musa of the Mali Empire.",
+      "title": "Mansa Musa and the golden age of Mali",
+      "summary": "Describes Mansa Musa's rule of the Mali Empire, his pilgrimage to Mecca, his wealth, and his building of mosques and a university in Timbuktu.",
       "rooms": [
         "history"
       ],
@@ -770,15 +807,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm animated history of Mansa Musa with only a passing mention of slaves."
     },
     {
       "id": "yt:e6XeP9gQPmg",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "The myth of Thor's journey to the land of giants",
-      "summary": "Retells a Norse myth of Thor and the giants.",
+      "title": "Thor's journey to the land of the giants",
+      "summary": "A retelling of the Norse myth in which Thor, Loki and Thjalfi lose a series of contests to the giant king, then learn each challenge was an illusion.",
       "rooms": [
         "history"
       ],
@@ -787,7 +824,12 @@
       "stimulation": "calm",
       "duration_s": 318,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 294,
+          "end_s": 318
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -795,7 +837,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, funny animated Norse myth fine for 10-year-olds; only the end credits marked as sponsor should be trimmed."
     },
     {
       "id": "yt:nn8YGPZdCvA",
@@ -803,7 +845,7 @@
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
       "title": "The myth of King Midas and his golden touch",
-      "summary": "Retells the myth of King Midas and his golden touch.",
+      "summary": "Animated retelling of King Midas, his wish for a golden touch, his daughter turned to gold, and his donkey ears, with the myth's lesson about greed.",
       "rooms": [
         "history"
       ],
@@ -820,7 +862,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm animated myth with a clear moral; only passing mentions of wine and donkey ears."
     },
     {
       "id": "yt:Okph9wt8I0A",
@@ -828,11 +870,11 @@
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
       "title": "The rise and fall of the Byzantine Empire",
-      "summary": "Traces the history of the Byzantine Empire.",
+      "summary": "Traces the medieval Roman Empire from Constantine's move to Constantinople through its culture, the 1204 Crusader sack and the 1453 Ottoman conquest.",
       "rooms": [
         "history"
       ],
-      "age_fit": "12+",
+      "age_fit": "10+",
       "depth": "curious",
       "stimulation": "calm",
       "duration_s": 321,
@@ -845,7 +887,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm animated history overview; war and a killing are mentioned briefly and without detail."
     },
     {
       "id": "yt:0dYk99S98Jc",
@@ -863,22 +905,20 @@
       "duration_s": 322,
       "made_for_kids": false,
       "sponsor_segments": [],
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
-        "deep-pull",
-        "ai-first-pass",
-        "owner"
+        "transcript-review"
       ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "decided_at": "2026-12-14",
+      "review_notes": "Rejected by the transcript review: Calm sanitation history, but the sheets confirm a recurring smiling cartoon poop mascot plus winks ('Groom's... intimate relationship', the 'crap' pun), so the treatment is toilet humour under the owner's bar. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:lGH4MK9O2J0",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "When we tamed fire",
-      "summary": "Explores when and how early humans began using fire and what it changed for them.",
+      "title": "When and how early humans first used fire",
+      "summary": "Reviews the archaeological evidence for early hominin fire use and cooking, and how it may have shaped human evolution and migration.",
       "rooms": [
         "history"
       ],
@@ -887,7 +927,16 @@
       "stimulation": "calm",
       "duration_s": 777,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 0,
+          "end_s": 28
+        },
+        {
+          "start_s": 729,
+          "end_s": 777
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -895,15 +944,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A good calm deep-time explainer; the merch pitch at the start and end plugs should be cut."
     },
     {
       "id": "yt:xmboVmtqNJc",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "When we took over the world",
-      "summary": "Traces the spread of early humans from Africa across the world.",
+      "title": "How early humans spread across the world",
+      "summary": "Traces where and when Homo sapiens arose in Africa and spread to Asia, Australia, Europe and the Americas, using fossils and genetics.",
       "rooms": [
         "history"
       ],
@@ -912,7 +961,12 @@
       "stimulation": "calm",
       "duration_s": 763,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 0,
+          "end_s": 25
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -920,24 +974,33 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, strong human-migration explainer; cut the 25-second Patreon plug at the start."
     },
     {
       "id": "yt:FFI50iSPWeI",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCzR-rom72PHN9Zg7RML9EbA",
-      "title": "When we first made tools",
-      "summary": "Looks at the earliest tools made by human ancestors and what they reveal.",
+      "title": "The earliest stone tools and how they changed us",
+      "summary": "Surveys Lomekwian, Oldowan and Acheulean stone tools and how toolmaking and meat-eating may have shaped human brains, hands and bodies.",
       "rooms": [
         "history"
       ],
-      "age_fit": "10+",
+      "age_fit": "12+",
       "depth": "deep",
       "stimulation": "calm",
       "duration_s": 610,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 0,
+          "end_s": 4
+        },
+        {
+          "start_s": 551,
+          "end_s": 610
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -945,7 +1008,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, solid human-origins explainer; cut the sponsor and Patreon segments, and rate it 12+ for its density."
     },
     {
       "id": "yt:o0A9M5wHBA4",
@@ -963,22 +1026,20 @@
       "duration_s": 1875,
       "made_for_kids": false,
       "sponsor_segments": [],
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
-        "deep-pull",
-        "ai-first-pass",
-        "owner"
+        "transcript-review"
       ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "decided_at": "2026-12-14",
+      "review_notes": "Rejected by the transcript review: The Jessica Rabbit 'indescribably hot' joke is sexual innuendo that the owner's bar removes even as a joke, and the 31-minute run with a dense particle-physics half and two ad reads offers no reason to make an exception. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:kBTa41cK4wM",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
-      "title": "The first ancient city",
-      "summary": "Archaeologists debate where and when the first cities were built.",
+      "title": "Where and when the first cities began",
+      "summary": "Tours early settlements such as Göbekli Tepe, Çatalhöyük, Uruk and Mohenjo-daro, and why many early cities failed, with radiocarbon dating explained.",
       "rooms": [
         "history"
       ],
@@ -987,7 +1048,12 @@
       "stimulation": "calm",
       "duration_s": 1517,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 761,
+          "end_s": 815
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -995,21 +1061,21 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good calm history video; cut the DeleteMe sponsor read (12:41 to 13:35)."
     },
     {
       "id": "yt:Ar7CNsJUm58",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
-      "title": "The history of Arabic numerals",
-      "summary": "How the numbers we use today spread around the world.",
+      "title": "Al-Khwarizmi and the history of Arabic numerals",
+      "summary": "Profiles the Persian scholar al-Khwarizmi, his work on algebra and Hindu numerals, and how those numbers reached Europe through Fibonacci and merchants.",
       "rooms": [
         "history"
       ],
       "age_fit": "10+",
       "depth": "curious",
-      "stimulation": "calm",
+      "stimulation": "lively",
       "duration_s": 282,
       "made_for_kids": false,
       "sponsor_segments": [],
@@ -1020,15 +1086,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A clear, light history of where our numbers came from; only a brief subscribe outro."
     },
     {
       "id": "yt:hmpBODRtwfw",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
-      "title": "Skills humans have lost",
-      "summary": "Ancient skills, such as Roman concrete, that people have forgotten.",
+      "title": "Four ancient skills people forgot, and how we relearned them",
+      "summary": "Covers Roman concrete, Dhaka muslin, Greek fire and Han purple, and why each technique was lost and how scientists study them.",
       "rooms": [
         "history"
       ],
@@ -1037,7 +1103,16 @@
       "stimulation": "calm",
       "duration_s": 695,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 0,
+          "end_s": 9
+        },
+        {
+          "start_s": 643,
+          "end_s": 684
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -1045,7 +1120,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good calm history-of-technology explainer; needs two Linode sponsor segments cut or flagged."
     },
     {
       "id": "yt:kMf8hFBJylA",
@@ -1070,15 +1145,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "A person should watch this: First three minutes are clean and the sponsor segment (522-560s) is correctly listed, but the unreviewed remainder means a person must watch it before keeping. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:ZOmt0GFXjzg",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
-      "title": "The longest experiments ever",
-      "summary": "Six of the longest-running experiments ever conducted.",
+      "title": "Six of the longest-running experiments",
+      "summary": "Describes long-running experiments including the Oxford bell, buried weed seeds, the pitch drop, the Framingham study, a bacteria evolution study and a 500-year microbe study.",
       "rooms": [
         "history"
       ],
@@ -1095,20 +1170,20 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm and engaging account of long-running science experiments with only a trivial rave joke and a short end plug."
     },
     {
       "id": "yt:mjiJrZD6_qY",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCWqPRUsJlZaDp-PVbqEch9g",
-      "title": "Egyptologists open a newly found pyramid",
-      "summary": "Archaeologists explore a newly found pyramid at Dahshur in Egypt.",
+      "title": "Opening a newly found pyramid at Dahshur",
+      "summary": "Egyptologist Chris Naunton visits a newly found pyramid at Dahshur, watches its capstone being raised and finds a burial chamber that ancient robbers had already disturbed.",
       "rooms": [
         "history"
       ],
       "age_fit": "10+",
-      "depth": "curious",
+      "depth": "intro",
       "stimulation": "calm",
       "duration_s": 221,
       "made_for_kids": false,
@@ -1120,7 +1195,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm documentary clip about opening a pyramid; it ends on an open question but is safe and interesting."
     },
     {
       "id": "yt:6HH0EOsscVg",
@@ -1152,13 +1227,13 @@
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCWqPRUsJlZaDp-PVbqEch9g",
-      "title": "Ancient Egyptian discoveries",
-      "summary": "A long compilation of facts about ancient Egypt.",
+      "title": "Ancient Egypt: the first zoo and Cleopatra's famine",
+      "summary": "A compilation of documentary segments on Egypt's earliest zoo, a giant statue of Psamtik I, a royal tomb in the Valley of the Kings, and a volcano's effect on Cleopatra's Egypt.",
       "rooms": [
         "history"
       ],
-      "age_fit": "10+",
-      "depth": "intro",
+      "age_fit": "12+",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 2285,
       "made_for_kids": false,
@@ -1170,15 +1245,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Substantial and calm Egypt documentary excerpts, but with brief mass-sacrifice and mummy-remains material that suits 12+, plus a cliffhanger ending."
     },
     {
       "id": "yt:r5jUHCDF3MM",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCWqPRUsJlZaDp-PVbqEch9g",
-      "title": "A beached submarine and a maritime archaeologist",
-      "summary": "A maritime archaeologist studies a rusted submarine found on a beach.",
+      "title": "Finding the world's first successful submarine",
+      "summary": "A marine archaeologist identifies a rusted wreck on a Panamanian island as the Explorer, an 1860s submarine built by Julius Kroehl, using an old blueprint and a newspaper report.",
       "rooms": [
         "history"
       ],
@@ -1195,15 +1270,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm history mystery about identifying an old submarine, with only a passing mention of a 'suicide mission' rumour."
     },
     {
       "id": "yt:m68zyXyeYG0",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCWqPRUsJlZaDp-PVbqEch9g",
-      "title": "How the Great Wall of China was built",
-      "summary": "A look at the construction of the Great Wall and its role in defence.",
+      "title": "How the Great Wall of China was first built",
+      "summary": "Explains why ancient China built walls against Xiongnu horse raiders and how rammed earth and reeds were used to build and defend them.",
       "rooms": [
         "history"
       ],
@@ -1220,15 +1295,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm documentary excerpt about ancient wall building and defence with no graphic content."
     },
     {
       "id": "yt:-7aYij-RuBU",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCWqPRUsJlZaDp-PVbqEch9g",
-      "title": "Possibly the world's first city",
-      "summary": "Spy satellite images help reveal Tell Brak, an ancient city in Syria.",
+      "title": "Spy satellite photos reveal a possible first city",
+      "summary": "Old Corona spy photos help archaeologists find Tell Brak in Syria, and the end of the ice age explains how farming led people to settle in towns and cities.",
       "rooms": [
         "history"
       ],
@@ -1245,15 +1320,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, factual history clip about how old satellite photos revealed ancient settlements and how farming led to the first cities."
     },
     {
       "id": "yt:wEKXMHIGmrQ",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCWqPRUsJlZaDp-PVbqEch9g",
-      "title": "The first self-made female millionaire",
-      "summary": "Madam C.J. Walker builds a hair product business in the early 1900s.",
+      "title": "Madam C.J. Walker and her hair care business",
+      "summary": "Documentary excerpt on Sarah Breedlove, who built a hair product company in the early 1900s, became a self-made millionaire and funded civil rights causes.",
       "rooms": [
         "history"
       ],
@@ -1270,7 +1345,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, factual biography; one brief mention of lynching-era violence handled seriously."
     },
     {
       "id": "yt:jJzhR2u34r4",
@@ -1288,22 +1363,20 @@
       "duration_s": 260,
       "made_for_kids": false,
       "sponsor_segments": [],
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
-        "deep-pull",
-        "ai-first-pass",
-        "owner"
+        "transcript-review"
       ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "decided_at": "2026-12-14",
+      "review_notes": "Rejected by the transcript review: A Smithsonian excerpt built around a romance hook ('fall madly in love') and social climbing that stops mid-story at 3:56 without teaching much, so remove is fair even though some of Sonnet's concerns are overflags. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:Bvj2URpgRc8",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCWqPRUsJlZaDp-PVbqEch9g",
-      "title": "Mount Rushmore's original design",
-      "summary": "The Mount Rushmore sculptors changed the design during carving.",
+      "title": "How Mount Rushmore was planned and carved",
+      "summary": "Describes how the Mount Rushmore monument was conceived, why the site and subjects were chosen, and how the carving changed over 14 years, ending with a Hitchcock film anecdote.",
       "rooms": [
         "history"
       ],
@@ -1320,15 +1393,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, factual short history of the carving of Mount Rushmore with nothing objectionable."
     },
     {
       "id": "yt:FcgL0Is-pVU",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCWqPRUsJlZaDp-PVbqEch9g",
-      "title": "The Great Sphinx's head",
-      "summary": "Archaeologists debate why the Sphinx's head looks small for its body.",
+      "title": "Was the Great Sphinx first carved as a lion?",
+      "summary": "Egyptologists argue the Sphinx's small head was recut and the monument may originally have been a lion.",
       "rooms": [
         "history"
       ],
@@ -1345,7 +1418,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm history documentary clip with no objectionable content."
     },
     {
       "id": "yt:mywcfs5sF3U",
@@ -1377,8 +1450,8 @@
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCWqPRUsJlZaDp-PVbqEch9g",
-      "title": "The pharaoh who found the Sphinx",
-      "summary": "The legend of Thutmose IV and the Great Sphinx.",
+      "title": "How Thutmose IV rescued the Sphinx from the sand",
+      "summary": "Archaeologists find a wall and a dream stela showing that Thutmose IV cleared the buried Sphinx rather than building it.",
       "rooms": [
         "history"
       ],
@@ -1395,7 +1468,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, factual archaeology story suitable for 10 to 14."
     },
     {
       "id": "yt:5M3zrltqZjY",
@@ -1428,13 +1501,13 @@
       "source": "youtube",
       "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
       "title": "Apollo 15 and the first Moon rover",
-      "summary": "The Apollo 15 crew drives the Lunar Roving Vehicle across the Moon's surface.",
+      "summary": "A NASA retrospective on Apollo 15: the lunar rover, science on the Moon, a falling-objects test, records set, and a hard parachute landing.",
       "rooms": [
         "history"
       ],
       "age_fit": "10+",
       "depth": "curious",
-      "stimulation": "lively",
+      "stimulation": "calm",
       "duration_s": 308,
       "made_for_kids": false,
       "sponsor_segments": [],
@@ -1445,7 +1518,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, factual NASA look at Apollo 15 with archive footage and nothing unsuitable."
     },
     {
       "id": "yt:l7MMTm1-DAA",
@@ -1453,7 +1526,7 @@
       "source": "youtube",
       "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
       "title": "Apollo 14 and the Moon",
-      "summary": "The story of Apollo 14, the third crewed landing on the Moon.",
+      "summary": "NASA recounts Apollo 14: a difficult docking, a landing after the Apollo 13 scare, a cart-assisted moonwalk and the science from the samples returned.",
       "rooms": [
         "history"
       ],
@@ -1470,15 +1543,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm NASA account of the Apollo 14 mission and what its Moon samples taught us."
     },
     {
       "id": "yt:Rq8cyvmJMNQ",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
-      "title": "Apollo 10 and the Moon rehearsal",
-      "summary": "The story of Apollo 10, a full crewed rehearsal of a Moon landing without landing.",
+      "title": "Apollo 10: the dress rehearsal for the Moon landing",
+      "summary": "Archive footage and astronaut interviews describe Apollo 10, the 1969 crewed flight that tested every step of a Moon landing except touching down.",
       "rooms": [
         "history"
       ],
@@ -1495,15 +1568,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate NASA history of Apollo 10 with archive footage and interviews; nothing objectionable."
     },
     {
       "id": "yt:PTeM4ZqEKR4",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
-      "title": "LRO photographs Apollo landing sites",
-      "summary": "NASA's LRO orbiter captures close images of Apollo landing sites on the Moon.",
+      "title": "Orbiter photos of the Apollo landing sites",
+      "summary": "A NASA scientist describes close Lunar Reconnaissance Orbiter photos of the Apollo 12, 14 and 17 sites, showing rover tracks, footprints and left-behind experiments.",
       "rooms": [
         "history"
       ],
@@ -1520,15 +1593,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Safe and calm NASA footage of the Apollo landing sites, but it is short on explanation and sits in the wrong room."
     },
     {
       "id": "yt:nJhJyZo6h38",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
-      "title": "From Apollo to Artemis",
-      "summary": "NASA reflects on Apollo and the return to the Moon as Orion sets a deep-space distance record.",
+      "title": "From Apollo to Artemis: returning to the Moon",
+      "summary": "NASA veterans and engineers recall the Apollo Moon landings and describe how Artemis will build on them to return people to the Moon.",
       "rooms": [
         "history"
       ],
@@ -1545,15 +1618,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm NASA retrospective on Apollo and Artemis, suitable for 10-year-olds."
     },
     {
       "id": "yt:OfIlau2VVp4",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
-      "title": "Apollo 8 Christmas around the Moon",
-      "summary": "The story of Apollo 8's Christmas Eve orbit around the Moon.",
+      "title": "Apollo 8 and the first Christmas orbit of the Moon",
+      "summary": "NASA's administrator explains the risky decision to send Apollo 8 around the Moon in 1968 and the Christmas Eve broadcast from lunar orbit.",
       "rooms": [
         "history"
       ],
@@ -1570,15 +1643,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm NASA history of Apollo 8 with only a brief mention of the Apollo 1 deaths."
     },
     {
       "id": "yt:hG6lWYAFeCQ",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCLA_DiR1FfKNvjuUpBHmylQ",
-      "title": "Apollo 9 tests the Moon lander",
-      "summary": "Apollo 9 tests the Moon landing spacecraft in Earth orbit.",
+      "title": "Apollo 9 tests the Moon lander in Earth orbit",
+      "summary": "Apollo 9 astronauts describe testing the Lunar Module, docking and a spacewalk transfer in Earth orbit before the Moon landings.",
       "rooms": [
         "history"
       ],
@@ -1595,7 +1668,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm NASA history clip about testing the Moon lander; one mild idiom ('hell of a ride') at the very end."
     }
   ]
 }

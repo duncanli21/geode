@@ -18,12 +18,12 @@
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
-        "duncanli21",
-        "claude-draft"
+        "transcript-review"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-14",
+      "review_notes": "Rejected by the transcript review: Strong design essay but swearing (crap x2, son of a mother) plus DOOM/Devil May Cry gore clips break the owner bar. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:8geGHbWIMXA",
@@ -52,8 +52,8 @@
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCqJ-Xo29CKyLTjn6z2XwYAw",
-      "title": "Two kinds of randomness in games",
-      "summary": "The difference between luck that happens before you act and luck after, and why it matters.",
+      "title": "Input and output randomness in game design",
+      "summary": "Explains the two kinds of randomness in games, luck before a choice and luck after it, with examples from Slay the Spire, XCOM, Spelunky, Pandemic and Tetris.",
       "duration_s": 1158,
       "rooms": [
         "game-design"
@@ -69,7 +69,8 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "game": "minecraft"
+      "game": "minecraft",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, substantial explainer on randomness in game design; the only blemish is a brief censored swear in an on-screen forum screenshot."
     },
     {
       "id": "yt:BlkmrwqttJs",
@@ -87,13 +88,13 @@
       "stimulation": "lively",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
-        "duncanli21",
-        "claude-draft"
+        "transcript-review"
       ],
-      "decided_at": "2026-12-11",
-      "game": "minecraft"
+      "decided_at": "2026-12-14",
+      "game": "minecraft",
+      "review_notes": "Rejected by the transcript review: Grian's list of in-game pranks (trapping a friend in an obsidian spawn box, swapping their pet, 'deny it') is harmless but off-topic for Game Design and mostly goofing, so removal is right. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:L-QDus6rq6Y",
@@ -111,21 +112,21 @@
       "stimulation": "lively",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
-        "duncanli21",
-        "claude-draft"
+        "transcript-review"
       ],
-      "decided_at": "2026-12-11",
-      "game": "minecraft"
+      "decided_at": "2026-12-14",
+      "game": "minecraft",
+      "review_notes": "Rejected by the transcript review: A rapid list of 101 Minecraft decorating tricks with a subscribe plea at the end; it says nothing about how games are made, so it does not fit Game Design and is weak for the session, and removal is right. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:HUzggMjVze8",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCR9Gcq0CMm6YgTzsDxAxjOQ",
-      "title": "Common Minecraft building mistakes",
-      "summary": "Grian shows building mistakes people often make in Minecraft and how to fix them.",
+      "title": "Common Minecraft building mistakes and how to fix them",
+      "summary": "A Minecraft builder shows common design mistakes such as flat walls, boxy shapes, plain trees and flat roofs, and how to improve each one.",
       "duration_s": 732,
       "rooms": [
         "game-design"
@@ -141,15 +142,16 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "game": "minecraft"
+      "game": "minecraft",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A friendly Minecraft building-design tutorial with no content concerns."
     },
     {
       "id": "yt:_d3jk-xD7eI",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UChFur_NwVSbUozOcF_F2kMg",
-      "title": "Building a high-security Minecraft house",
-      "summary": "Mumbo builds a Minecraft house full of redstone security gadgets.",
+      "title": "Building a high-security Minecraft house with redstone",
+      "summary": "Mumbo builds a Minecraft safe house defended by blaze turrets, creeper launchers, a lava moat, trapdoors and a key card entrance.",
       "duration_s": 813,
       "rooms": [
         "game-design"
@@ -165,7 +167,8 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "game": "minecraft"
+      "game": "minecraft",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A light, funny Minecraft redstone build with only cartoon trap deaths and a brief subscribe ask."
     },
     {
       "id": "yt:8H3NuWeHAXY",
@@ -183,21 +186,21 @@
       "stimulation": "lively",
       "sponsor_segments": [],
       "made_for_kids": false,
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
-        "duncanli21",
-        "claude-draft"
+        "transcript-review"
       ],
-      "decided_at": "2026-12-11",
-      "game": "minecraft"
+      "decided_at": "2026-12-14",
+      "game": "minecraft",
+      "review_notes": "Rejected by the transcript review: Blooper list off-topic for Game Design, with 'moron' and rants insulting commenters; remove is correct. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:0uawGEzuA1E",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UChFur_NwVSbUozOcF_F2kMg",
-      "title": "The fastest way to travel in Minecraft",
-      "summary": "Mumbo tests travel methods in Minecraft to find the quickest one.",
+      "title": "Testing the fastest ways to travel in Minecraft",
+      "summary": "Times many Minecraft travel methods over a 500-block course, such as ice paths, boats, elytra and minecarts, and compares their speed and cost.",
       "duration_s": 745,
       "rooms": [
         "game-design"
@@ -213,15 +216,16 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "game": "minecraft"
+      "game": "minecraft",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A clean, lively Minecraft experiment video with no concerning content beyond a short end plug."
     },
     {
       "id": "yt:I0-izyq6q5s",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCmtyQOKKmrMVaKuRXz02jbQ",
-      "title": "How computers remember",
-      "summary": "Building computer memory from simple logic: latches, flip-flops and registers.",
+      "title": "How computers remember: latches and flip-flops",
+      "summary": "Builds one-bit memory from logic gates in a simulator and on a breadboard, then adds a clock to make registers.",
       "duration_s": 1172,
       "rooms": [
         "game-design"
@@ -236,15 +240,16 @@
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, clear computing lesson for curious older kids, with no concerns beyond its technical depth."
     },
     {
       "id": "yt:QZwneRb-zqA",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCmtyQOKKmrMVaKuRXz02jbQ",
-      "title": "Exploring how computers work",
-      "summary": "Logic gates and binary, built up step by step into the basics of a computer.",
+      "title": "Building a computer's adding unit from logic gates",
+      "summary": "Starting from switches and transistors, the video builds logic gates in a simulator, then a binary adder and a unit that adds and subtracts.",
       "duration_s": 1092,
       "rooms": [
         "game-design"
@@ -259,21 +264,22 @@
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. An excellent, calm computing explainer for older kids, but it belongs in a computing room, not game design."
     },
     {
       "id": "yt:PGk0rnyTa1U",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCmtyQOKKmrMVaKuRXz02jbQ",
-      "title": "Making a small game in a week",
-      "summary": "Sebastian builds and finishes a small game about vacuuming in one week.",
+      "title": "Making a small game in one week",
+      "summary": "A developer recounts building a small vacuum-cleaning superhero game in a week, covering rope and cloth simulation, instanced particles and compute shaders.",
       "duration_s": 1071,
       "rooms": [
         "game-design"
       ],
       "age_fit": "12+",
-      "depth": "curious",
+      "depth": "deep",
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
@@ -282,7 +288,8 @@
         "duncanli21",
         "claude-draft"
       ],
-      "decided_at": "2026-12-11"
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, substantive game-dev diary that suits curious older kids who already code."
     },
     {
       "id": "yt:7M-DnOIeasA",
@@ -311,8 +318,8 @@
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCv1DvRY5PyHHt3KN9ghunuw",
-      "title": "Why games pause for big moments",
-      "summary": "How a tiny freeze called hit stop makes big moments in a game feel stronger.",
+      "title": "Why games freeze briefly at big moments",
+      "summary": "Masahiro Sakurai explains hit stop, the short freeze on impact, and how adding screen shake and slow motion changes how a hit feels.",
       "duration_s": 259,
       "rooms": [
         "game-design"
@@ -329,7 +336,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, focused explanation of a game-design technique with clear on-screen examples."
     },
     {
       "id": "yt:Rjdmi7628GM",
@@ -337,13 +344,13 @@
       "source": "youtube",
       "channel": "yt:UCv1DvRY5PyHHt3KN9ghunuw",
       "title": "What frame rate means in games",
-      "summary": "What a frame rate is, and why it matters when designing a game.",
+      "summary": "Game designer Masahiro Sakurai explains frames per second, 60 versus 30 fps, variable frame rates and the old NTSC and PAL differences.",
       "duration_s": 240,
       "rooms": [
         "game-design"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "curious",
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
@@ -354,21 +361,21 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear lesson on frame rate by a game designer; Japanese audio with English subtitles."
     },
     {
       "id": "yt:PBRt2D2YN44",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCv1DvRY5PyHHt3KN9ghunuw",
-      "title": "How Kirby's Dream Land came about",
-      "summary": "Masahiro Sakurai looks back at where the ideas for his first game, Kirby's Dream Land, came from.",
+      "title": "How Kirby's Dream Land was designed",
+      "summary": "Masahiro Sakurai explains the risk-and-reward ideas behind Kirby's inhale and flight, and why the first game was made easy for beginners.",
       "duration_s": 317,
       "rooms": [
         "game-design"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "curious",
       "stimulation": "calm",
       "sponsor_segments": [],
       "made_for_kids": false,
@@ -379,23 +386,28 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, substantive designer talk fit for Game Design; spoken in Japanese with English subtitles."
     },
     {
       "id": "yt:M1c5TcdITVs",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCawsI_mlmPA7Cfld-qZhBQA",
-      "title": "Making a 3D maze game in Scratch, part 1",
-      "summary": "The first part of a Scratch tutorial that builds a maze and codes how the player moves.",
+      "title": "Scratch maze game: level and player movement",
+      "summary": "Part 1 of a Scratch series draws a top-down maze level and codes turning, walking, wall collisions with a hitbox, and strafing, in preparation for raycasting.",
       "duration_s": 1113,
       "rooms": [
         "game-design"
       ],
       "age_fit": "10+",
-      "depth": "deep",
+      "depth": "curious",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 1073,
+          "end_s": 1100
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
@@ -404,7 +416,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Strong Scratch tutorial with a short like, subscribe and membership plug at the end that could be cut."
     },
     {
       "id": "yt:GJd32WCt7Qg",
@@ -412,7 +424,7 @@
       "source": "youtube",
       "channel": "yt:UCawsI_mlmPA7Cfld-qZhBQA",
       "title": "Making Flappy Bird in Scratch Jr",
-      "summary": "A Scratch expert takes a challenge to build a Flappy Bird style game in the simpler Scratch Jr app.",
+      "summary": "A Scratch expert rebuilds Flappy Bird in the simpler Scratch Jr app, working around its limited blocks, grid movement and sprite quirks.",
       "duration_s": 1182,
       "rooms": [
         "game-design"
@@ -429,23 +441,28 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A friendly, clean build-along about making a game within tight limits, with only a short subscribe ask at the end."
     },
     {
       "id": "yt:sqsNb0s7Oq4",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCawsI_mlmPA7Cfld-qZhBQA",
-      "title": "Coding a space shooter in Scratch, part 1",
-      "summary": "The first of three Scratch lessons on a space shooter, covering how the ship moves and fires.",
+      "title": "Scratch space shooter, part 1: moving and firing",
+      "summary": "Builds a ship sprite in Scratch with smooth momentum movement, mouse aiming and laser clones, explains a common clone-doubling bug, and adds a fire-rate limit.",
       "duration_s": 993,
       "rooms": [
         "game-design"
       ],
       "age_fit": "10+",
       "depth": "curious",
-      "stimulation": "calm",
-      "sponsor_segments": [],
+      "stimulation": "lively",
+      "sponsor_segments": [
+        {
+          "start_s": 955,
+          "end_s": 993
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
@@ -454,7 +471,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A useful Scratch coding tutorial for a space shooter; trim the subscribe and membership plug at the end."
     },
     {
       "id": "yt:KWZldY-Xtpw",
@@ -462,37 +479,12 @@
       "source": "youtube",
       "channel": "yt:UCawsI_mlmPA7Cfld-qZhBQA",
       "title": "Outline and shadow effects in Scratch",
-      "summary": "How to use Scratch's pen and stamp tools to give sprites an outline and a shadow.",
+      "summary": "Step-by-step Scratch tutorial using the brightness and ghost effects with Pen stamping to draw a drop shadow and outline around sprites and levels.",
       "duration_s": 973,
       "rooms": [
         "game-design"
       ],
       "age_fit": "10+",
-      "depth": "deep",
-      "stimulation": "calm",
-      "sponsor_segments": [],
-      "made_for_kids": false,
-      "decision": "approved",
-      "decided_by": [
-        "add-video-tool",
-        "ai-first-pass",
-        "owner"
-      ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
-    },
-    {
-      "id": "yt:k1hFnjUFSsY",
-      "type": "video",
-      "source": "youtube",
-      "channel": "yt:UCNOVwMpD-5A1xzcQGbIHNeA",
-      "title": "What makes a good giant boss",
-      "summary": "The camera, movement and animation problems a huge boss causes, and how games work around them.",
-      "duration_s": 1084,
-      "rooms": [
-        "game-design"
-      ],
-      "age_fit": "12+",
       "depth": "curious",
       "stimulation": "calm",
       "sponsor_segments": [],
@@ -504,7 +496,37 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Clear, friendly Scratch tutorial with only a brief like and subscribe request."
+    },
+    {
+      "id": "yt:k1hFnjUFSsY",
+      "type": "video",
+      "source": "youtube",
+      "channel": "yt:UCNOVwMpD-5A1xzcQGbIHNeA",
+      "title": "What makes a good giant boss in games",
+      "summary": "A game designer explains how huge bosses strain movement, camera and combat design, and how games like Cross Code and Solar Ash work around it.",
+      "duration_s": 1084,
+      "rooms": [
+        "game-design"
+      ],
+      "age_fit": "12+",
+      "depth": "curious",
+      "stimulation": "calm",
+      "sponsor_segments": [
+        {
+          "start_s": 59,
+          "end_s": 122
+        }
+      ],
+      "made_for_kids": false,
+      "decision": "approved",
+      "decided_by": [
+        "add-video-tool",
+        "ai-first-pass",
+        "owner"
+      ],
+      "decided_at": "2026-12-11",
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good game-design analysis with mild fantasy game clips; the Opera GX sponsor read should be cut."
     },
     {
       "id": "yt:ZwGeYw6hslk",
@@ -534,15 +556,20 @@
       "source": "youtube",
       "channel": "yt:UCNOVwMpD-5A1xzcQGbIHNeA",
       "title": "What makes a good secret boss",
-      "summary": "How hidden boss fights add depth to a game, and the different ways games hide them.",
+      "summary": "Looks at how video games hide secret bosses behind puzzles, dialogue or completion, with examples from Cuphead, Persona, Final Fantasy IX, Kirby and Deltarune.",
       "duration_s": 1173,
       "rooms": [
         "game-design"
       ],
       "age_fit": "12+",
       "depth": "curious",
-      "stimulation": "calm",
-      "sponsor_segments": [],
+      "stimulation": "lively",
+      "sponsor_segments": [
+        {
+          "start_s": 59,
+          "end_s": 147
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
@@ -551,15 +578,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good game design video, but it has a 90-second skincare sponsor read that should be cut."
     },
     {
       "id": "yt:ktogjiX3eI4",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCNOVwMpD-5A1xzcQGbIHNeA",
-      "title": "How to improve turn-based combat",
-      "summary": "Common problems in turn-based battles, and how games can fix them.",
+      "title": "How to make turn-based combat less slow",
+      "summary": "Looks at common complaints about turn-based RPG battles, such as waiting, menus and grinding, and how games like Persona 5 and Child of Light address them.",
       "duration_s": 1063,
       "rooms": [
         "game-design"
@@ -567,7 +594,12 @@
       "age_fit": "12+",
       "depth": "curious",
       "stimulation": "calm",
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 63,
+          "end_s": 122
+        }
+      ],
       "made_for_kids": false,
       "decision": "approved",
       "decided_by": [
@@ -576,21 +608,21 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner from an AI draft (title and the start of the description only), listed in docs/review/2026-12-new-rooms.md. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, useful game-design talk, but it contains a one-minute Milanote sponsor read that should be cut."
     },
     {
       "id": "yt:9HVSgmD72Mo",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCO_DaPp4ifhMAmiyybSLx9w",
-      "title": "Wildlife of the Mario games",
-      "summary": "A presenter looks at the real animals that inspired characters in the Mario games.",
+      "title": "Real animals behind the Mario games",
+      "summary": "A presenter links Mario characters like Donkey Kong, Yoshi, Bowser and piranha plants to real gorillas, chameleons, turtles and carnivorous plants.",
       "rooms": [
         "game-design"
       ],
       "age_fit": "10+",
-      "depth": "curious",
-      "stimulation": "calm",
+      "depth": "intro",
+      "stimulation": "lively",
       "duration_s": 540,
       "made_for_kids": true,
       "sponsor_segments": [],
@@ -601,15 +633,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, friendly look at the real animals behind Mario characters with only one brief, mild toilet-style joke."
     },
     {
       "id": "yt:UTnRjFs_-Jk",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCO_DaPp4ifhMAmiyybSLx9w",
-      "title": "Animals of Pokemon",
-      "summary": "A presenter looks at which Pokemon are based on real animals and how evolution works in the games.",
+      "title": "The real animals behind Pokemon",
+      "summary": "A presenter shows which original Pokemon were inspired by real animals, myths like the salamander and fire, metamorphosis, royal jelly and fossils such as ammonites and trilobites.",
       "rooms": [
         "game-design"
       ],
@@ -626,7 +658,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Safe, light and accurate, but it is about wildlife rather than game design, so a person should confirm the room."
     },
     {
       "id": "yt:8Qhol9AN13M",
@@ -644,22 +676,20 @@
       "duration_s": 455,
       "made_for_kids": true,
       "sponsor_segments": [],
-      "decision": "approved",
+      "decision": "rejected",
       "decided_by": [
-        "deep-pull",
-        "ai-first-pass",
-        "owner"
+        "transcript-review"
       ],
-      "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "decided_at": "2026-12-14",
+      "review_notes": "Rejected by the transcript review: The played-up 'most aggressive, wait for it, pooper' hippo gag matches the owner's toilet-humour bar, and the video is animal trivia that doesn't fit the Game Design room. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
     },
     {
       "id": "yt:n8xKxQOuWFQ",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCO_DaPp4ifhMAmiyybSLx9w",
-      "title": "Playing as animals in games",
-      "summary": "A presenter explores how games like Lost Ember and Shelter let you play as animals.",
+      "title": "Playing as animals in video games",
+      "summary": "A presenter looks at animals in the games Lost Ember and Shelter and compares them with real armadillos, ibex, bison, lynx and elephants.",
       "rooms": [
         "game-design"
       ],
@@ -676,7 +706,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm and clean, but it is mainly animal facts rather than game design, so it may belong in Animals."
     },
     {
       "id": "yt:4TYLXqrdUMw",
@@ -684,12 +714,12 @@
       "source": "youtube",
       "channel": "yt:UCONtPx56PSebXJOxbFv-2jQ",
       "title": "How games teach engineering",
-      "summary": "Shows how solving a game or puzzle uses the same variable-testing skills as engineering.",
+      "summary": "Uses a slingshot puzzle game to show why engineers identify variables and change only one at a time to understand outcomes.",
       "rooms": [
         "game-design"
       ],
       "age_fit": "10+",
-      "depth": "curious",
+      "depth": "intro",
       "stimulation": "lively",
       "duration_s": 198,
       "made_for_kids": true,
@@ -701,15 +731,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Friendly, clear explanation of testing one variable at a time through a game."
     },
     {
       "id": "yt:MHS-htjGgSY",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
-      "title": "Game theory and decision making",
-      "summary": "How game theory uses mathematics to study the choices people make when they interact.",
+      "title": "Game theory: the Prisoner's Dilemma and fair sharing",
+      "summary": "Introduces competitive and cooperative game theory using the Prisoner's Dilemma, Nash equilibrium and the Shapley value, with a cookie-baking example.",
       "rooms": [
         "game-design"
       ],
@@ -718,7 +748,12 @@
       "stimulation": "lively",
       "duration_s": 590,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 538,
+          "end_s": 578
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -726,7 +761,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A safe, clear game theory explainer, but it is only loosely about game design, has a Patreon plug to cut, and is somewhat abstract for 10-year-olds."
     }
   ]
 }

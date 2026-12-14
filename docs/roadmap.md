@@ -90,8 +90,12 @@ needed, big buttons under the player, and paused time not counting toward the se
 - Recorded voice lines, to replace the device's built-in speech. First decide who records them.
 
 ### Review pipeline
-- Run AI review drafts as part of the pipeline, once who pays is decided. Transcripts aren't
-  available within YouTube's terms, so it stays on metadata and creator-published transcripts.
+- Run AI review drafts as part of the pipeline, once who pays is decided. The one-off
+  [transcript review](review/2026-12-transcript-review.md) read captions and preview frames
+  fetched with yt-dlp; whether new videos get the same review is an open question in the
+  decisions log.
+- Act on the transcript review's leftovers: the 6 videos left for a person to watch, and the 25
+  it suggests moving to another room.
 - Make the [comment review](review/2026-12-comment-review.md) a repeatable tool, and run it on new
   videos before they're approved. It was done once by hand in December 2026. Videos made for kids
   have comments turned off, so they get no signal from it.

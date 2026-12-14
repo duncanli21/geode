@@ -8,7 +8,7 @@
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
       "title": "The history of chocolate",
-      "summary": "Traces how chocolate developed from a bitter drink to modern bars.",
+      "summary": "Traces chocolate from Mesoamerican cacao drinks through European fashion and industrial milk chocolate to today's cocoa farms and child labour.",
       "rooms": [
         "food-and-cooking"
       ],
@@ -25,15 +25,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm history of chocolate; brief aphrodisiac and child-labour mentions are told in a measured way."
     },
     {
       "id": "yt:s6TXDFp1EcM",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCsooa4yRKGN_zEE8iknghZA",
-      "title": "Which type of milk is best for you?",
-      "summary": "Compares dairy and plant milks for health and the planet.",
+      "title": "Comparing dairy, soy, almond and oat milk",
+      "summary": "Compares the nutrition and environmental cost of dairy, almond, soy and oat milk, covering land, water and greenhouse gases.",
       "rooms": [
         "food-and-cooking"
       ],
@@ -42,7 +42,12 @@
       "stimulation": "calm",
       "duration_s": 326,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 304,
+          "end_s": 326
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -50,15 +55,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good calm explainer; only a passing 'farting' mention and a short end self-promo to trim."
     },
     {
       "id": "yt:sH4bi60alZU",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
-      "title": "Are GMOs bad for you",
-      "summary": "What science says about the safety of genetically modified foods.",
+      "title": "Are GMOs bad for you? What the science says",
+      "summary": "Hank Green explains how genetically modified crops are made, why they were developed, and what studies show about their safety and the economic debates around them.",
       "rooms": [
         "food-and-cooking"
       ],
@@ -75,15 +80,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate science explainer on GMO crops with nothing inappropriate; suits 12+ for its density."
     },
     {
       "id": "yt:3kr7C2L6AUA",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
-      "title": "Foods that are hard to farm",
-      "summary": "Why some popular foods are difficult to grow or harvest on farms.",
+      "title": "Why some popular foods are hard to farm",
+      "summary": "Explains why huckleberries, bluefin tuna and truffles are hard to cultivate, and how overfishing and habitat loss affect them.",
       "rooms": [
         "food-and-cooking"
       ],
@@ -92,7 +97,16 @@
       "stimulation": "calm",
       "duration_s": 446,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 0,
+          "end_s": 6
+        },
+        {
+          "start_s": 380,
+          "end_s": 436
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -100,24 +114,29 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good explainer, but Brilliant sponsor segments at the start and end should be cut."
     },
     {
       "id": "yt:jpcBgYYFS8o",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
-      "title": "The truth about avocados",
-      "summary": "How avocados are thought to have spread and what scientists know about their history.",
+      "title": "Giant ground sloths and the avocado seed myth",
+      "summary": "Shows there is no evidence that giant ground sloths spread avocados and explains how early Mesoamerican farmers likely bred larger avocado pits.",
       "rooms": [
         "food-and-cooking"
       ],
       "age_fit": "10+",
-      "depth": "intro",
+      "depth": "curious",
       "stimulation": "calm",
       "duration_s": 563,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 519,
+          "end_s": 562
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -125,21 +144,21 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good myth-busting explainer; trim the Patreon plug at the end and note the mild poop talk."
     },
     {
       "id": "yt:dS5TmfOwBnw",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
-      "title": "How artificial sweeteners work",
-      "summary": "How sweeteners differ from sugar in the body.",
+      "title": "Sugar, sweeteners and lead: a SciShow compilation",
+      "summary": "A compilation on why we love sugar, high fructose corn syrup, how artificial sweeteners work, lead as an old sweetener, and whether sugar makes kids hyper.",
       "rooms": [
         "food-and-cooking"
       ],
       "age_fit": "12+",
       "depth": "curious",
-      "stimulation": "calm",
+      "stimulation": "lively",
       "duration_s": 1484,
       "made_for_kids": false,
       "sponsor_segments": [],
@@ -150,15 +169,15 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Informative, but its rude jokes ('snack hole', 'face holes', 'spazzy') fall under the owner's no-crude-jokes bar."
     },
     {
       "id": "yt:GXRouroc_ZY",
       "type": "video",
       "source": "youtube",
       "channel": "yt:UCZYTClx2T1of7BRZ86-8fow",
-      "title": "Baking powder and baking soda",
-      "summary": "How the two leavening agents differ and why they are not interchangeable.",
+      "title": "Baking soda versus baking powder",
+      "summary": "Explains how yeast, baking soda and baking powder make dough rise, how baking powder was invented, and why the two cannot always be swapped.",
       "rooms": [
         "food-and-cooking"
       ],
@@ -167,7 +186,12 @@
       "stimulation": "calm",
       "duration_s": 308,
       "made_for_kids": false,
-      "sponsor_segments": [],
+      "sponsor_segments": [
+        {
+          "start_s": 265,
+          "end_s": 286
+        }
+      ],
       "decision": "approved",
       "decided_by": [
         "deep-pull",
@@ -175,7 +199,7 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Approved by the owner on trust in the channel, from an AI first pass (Claude Haiku) of the title and description only. Not watched yet."
+      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A good baking science explainer, but the last 40 seconds are a merch plug and an unrelated teaser to trim."
     }
   ]
 }
