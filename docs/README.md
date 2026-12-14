@@ -16,6 +16,7 @@
 | [Roadmap](roadmap.md) | What we plan to build, now, next and later |
 | [Decisions log](decisions.md) | What the owner has decided, and what's still open |
 | [Brand](brand.md) | The logo, colours and type, and how to redraw the app icons |
+| [Recorded voice lines](voice-lines.md) | Anyone recording the fixed lines kids hear, and adding them to the app |
 
 The parent-facing lockdown guide lives inside the app (Parent settings → Lockdown guide), in
 `apps/web/src/screens/LockdownGuide.tsx`.
