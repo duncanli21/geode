@@ -42,7 +42,7 @@ You need Node.js 22 and pnpm 10.
 
     pnpm install
     pnpm dev      # the app at http://localhost:5173
-    pnpm check    # catalog check, lint, type check, unit tests and production build
+    pnpm check    # catalog check, icon check, lint, type check, unit tests and production build
     pnpm e2e      # browser and accessibility tests
 
 Before opening a pull request, run `pnpm check` and `pnpm e2e`. CI runs both.
