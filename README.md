@@ -90,7 +90,8 @@ The first time you run `pnpm e2e` you may need `pnpm --filter web exec playwrigh
 | Folder | What it holds |
 | --- | --- |
 | `apps/web/` | The kid and parent app (React + TypeScript, Vite, installable PWA) |
-| `packages/shared/` | Types, session rules, puzzle logic, PIN hashing and the catalog checker, with unit tests. Also the add-video, shortlist and AI review tools |
+| `packages/shared/` | The logic the app runs: types, session rules, puzzle logic, PIN hashing and catalog filtering, with unit tests |
+| `packages/catalog-tools/` | Tools that run on a computer, never in the app: the catalog checker and the add-video, shortlist and AI review tools, with unit tests |
 | `catalog/rooms.json` | The 18 rooms as data: names, blurbs, icons, challenges, age bands and starting set, and games for Game Design |
 | `catalog/channels/` | One file per channel |
 | `catalog/videos/` | One file per room, listing its videos: approved, pending and rejected |

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { CHAPTER_SPLIT_NOTE, draftParts, EVEN_SPLIT_NOTE, parseChapters } from './part-drafts';
-import { checkParts } from './parts';
+import { checkParts } from '@geode/shared';
 
 /** A description with chapters at the given minutes. */
 const withChapters = (minutes: number[]) =>

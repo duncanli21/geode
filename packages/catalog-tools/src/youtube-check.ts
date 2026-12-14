@@ -3,7 +3,7 @@
  * says about the video, and draft a catalog entry for a person to finish and approve.
  * No network code here, so it is easy to test.
  */
-import type { Channel, VideoEntry } from './types';
+import type { Channel, VideoEntry } from '@geode/shared';
 import { draftParts } from './part-drafts';
 
 const ID = /^[A-Za-z0-9_-]{11}$/;

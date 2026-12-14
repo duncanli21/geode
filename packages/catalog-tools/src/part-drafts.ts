@@ -4,8 +4,7 @@
  * own chapters begin. With no usable chapters it is split evenly at about 15-minute marks, with a
  * review note saying the breaks need checking. A person checks every draft before approving it.
  */
-import type { VideoPart } from './types';
-import { PART_MAX_S } from './parts';
+import { PART_MAX_S, type VideoPart } from '@geode/shared';
 
 /** One chapter from a video's description: where it starts and what the creator called it. */
 export interface Chapter {

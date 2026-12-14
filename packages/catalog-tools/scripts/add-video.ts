@@ -13,6 +13,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { formatPosition, localDay, type Channel, type RoomsFile, type VideosFile } from '@geode/shared';
 import {
   channelFileName,
   checkVideo,
@@ -20,9 +21,7 @@ import {
   draftEntry,
   parseYouTubeLink,
   type ApiVideo,
-} from '@geode/shared/tools';
-import { formatPosition, localDay } from '../src/time';
-import type { Channel, RoomsFile, VideosFile } from '../src/types';
+} from '../src/youtube-check';
 
 const API = 'https://youtube.googleapis.com/youtube/v3';
 const here = path.dirname(fileURLToPath(import.meta.url));
