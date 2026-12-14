@@ -23,7 +23,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Strong design essay but swearing (crap x2, son of a mother) plus DOOM/Devil May Cry gore clips break the owner bar. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Strong design essay but swearing (crap x2, son of a mother) plus DOOM/Devil May Cry gore clips break the owner bar."
     },
     {
       "id": "yt:8geGHbWIMXA",
@@ -97,7 +100,10 @@
       ],
       "decided_at": "2026-12-14",
       "game": "minecraft",
-      "review_notes": "Rejected by the transcript review: Grian's list of in-game pranks (trapping a friend in an obsidian spawn box, swapping their pet, 'deny it') is harmless but off-topic for Game Design and mostly goofing, so removal is right. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Grian's list of in-game pranks (trapping a friend in an obsidian spawn box, swapping their pet, 'deny it') is harmless but off-topic for Game Design and mostly goofing, so removal is right."
     },
     {
       "id": "yt:L-QDus6rq6Y",
@@ -121,7 +127,10 @@
       ],
       "decided_at": "2026-12-14",
       "game": "minecraft",
-      "review_notes": "Rejected by the transcript review: A rapid list of 101 Minecraft decorating tricks with a subscribe plea at the end; it says nothing about how games are made, so it does not fit Game Design and is weak for the session, and removal is right. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: A rapid list of 101 Minecraft decorating tricks with a subscribe plea at the end; it says nothing about how games are made, so it does not fit Game Design and is weak for the session, and removal is right."
     },
     {
       "id": "yt:HUzggMjVze8",
@@ -201,7 +210,10 @@
       ],
       "decided_at": "2026-12-14",
       "game": "minecraft",
-      "review_notes": "Rejected by the transcript review: Blooper list off-topic for Game Design, with 'moron' and rants insulting commenters; remove is correct. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Blooper list off-topic for Game Design, with 'moron' and rants insulting commenters; remove is correct."
     },
     {
       "id": "yt:0uawGEzuA1E",
@@ -738,7 +750,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: The played-up 'most aggressive, wait for it, pooper' hippo gag matches the owner's toilet-humour bar, and the video is animal trivia that doesn't fit the Game Design room. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: The played-up 'most aggressive, wait for it, pooper' hippo gag matches the owner's toilet-humour bar, and the video is animal trivia that doesn't fit the Game Design room."
     },
     {
       "id": "yt:n8xKxQOuWFQ",

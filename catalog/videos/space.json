@@ -2118,7 +2118,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: This is a 28-minute internal stowage report full of jargon, with no teaching value for kids: remove because it is weak and would take the place of a better video. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: This is a 28-minute internal stowage report full of jargon, with no teaching value for kids: remove because it is weak and would take the place of a better video."
     },
     {
       "id": "yt:bfw4G59j9uw",

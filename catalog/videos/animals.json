@@ -173,7 +173,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Repeated innuendo ('abdomen of steel'/'abs of steel' echoing 'balls of steel', 'enthusiastic party poppers', 'ahem, body count') matches the owner's bar exactly, plus a ~60 s Opera ad, so remove is right. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Repeated innuendo ('abdomen of steel'/'abs of steel' echoing 'balls of steel', 'enthusiastic party poppers', 'ahem, body count') matches the owner's bar exactly, plus a ~60 s Opera ad, so remove is right."
     },
     {
       "id": "yt:3n1DC_Q-2Ng",
@@ -353,7 +356,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Pervasive poop and fart jokes plus jokes about relatives running off with women clearly break the crude-humour bar. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Pervasive poop and fart jokes plus jokes about relatives running off with women clearly break the crude-humour bar."
     },
     {
       "id": "yt:w2zH2pOWZaE",
@@ -647,7 +653,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: A newborn tiger cub that is not breathing for about two minutes is played as suspense, with anxious keepers and the sac shown on camera; this matches the young-animal-in-distress rule, so remove. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: A newborn tiger cub that is not breathing for about two minutes is played as suspense, with anxious keepers and the sac shown on camera; this matches the young-animal-in-distress rule, so remove."
     },
     {
       "id": "yt:XNTMfax5Q5w",
@@ -736,7 +745,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Voiced first-person cub story with little real teaching and a cub falling into a hippo pool crying 'Somebody help me. Please.' (4:00) matches the owner's young-animal-in-distress and too-young bars. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Voiced first-person cub story with little real teaching and a cub falling into a hippo pool crying 'Somebody help me. Please.' (4:00) matches the owner's young-animal-in-distress and too-young bars."
     },
     {
       "id": "yt:mdCa20EKTcY",
@@ -1234,7 +1246,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Frames 05-06 show repeated close-ups of bloody torn salmon in bears' mouths, matching the gruesome nature bar. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Frames 05-06 show repeated close-ups of bloody torn salmon in bears' mouths, matching the gruesome nature bar."
     },
     {
       "id": "yt:IvkfpgjBt5k",
@@ -1257,7 +1272,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Whole clip is penguin chicks stalked and one grabbed by a giant petrel (0:46), a young animal in danger shown as drama per the owner bar. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Whole clip is penguin chicks stalked and one grabbed by a giant petrel (0:46), a young animal in danger shown as drama per the owner bar."
     },
     {
       "id": "yt:DOuRH-8OoXo",
@@ -2018,7 +2036,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Sheets 06 and 08 show a long close-up of a live earthworm being engulfed and swallowed, framed as 'revolting table manners': the owner's 'animals eaten alive' close-up rule, not calm hunting. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Sheets 06 and 08 show a long close-up of a live earthworm being engulfed and swallowed, framed as 'revolting table manners': the owner's 'animals eaten alive' close-up rule, not calm hunting."
     },
     {
       "id": "yt:GjPIvvxIQME",
@@ -2853,7 +2874,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: A duckling swept away in rapids while its parents search frantically (14:00-17:00, confirmed in the sheets) is the owner's own young-animal-in-danger example, so remove. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: A duckling swept away in rapids while its parents search frantically (14:00-17:00, confirmed in the sheets) is the owner's own young-animal-in-danger example, so remove."
     },
     {
       "id": "yt:oXIZS7Cna9Q",
@@ -2932,7 +2956,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: CBeebies-style cub-voice story ('best mama in the whole wide world', 'Are we there yet?') with almost no facts is made for preschoolers; the frames show no peril. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: CBeebies-style cub-voice story ('best mama in the whole wide world', 'Are we there yet?') with almost no facts is made for preschoolers; the frames show no peril."
     },
     {
       "id": "yt:eklKUHyI9gI",
@@ -2955,7 +2982,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Long BBC compilation with extended young-animal-in-peril drama (lost chicks, 'desperation can turn to violence' kidnapping at 4:30, 'it will perish' at 5:30, abandoned eggs and 'will he be too late?' at 10:00-12:00); the frames show lone chicks in snow, so this matches the owner's cub-in-danger rule. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Long BBC compilation with extended young-animal-in-peril drama (lost chicks, 'desperation can turn to violence' kidnapping at 4:30, 'it will perish' at 5:30, abandoned eggs and 'will he be too late?' at 10:00-12:00); the frames show lone chicks in snow, so this matches the owner's cub-in-danger rule."
     },
     {
       "id": "yt:bIPd3AV6LRg",
@@ -2978,7 +3008,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Gentle but made for preschoolers: a toddler-voiced cub counts his family 'to practice my numbers', giggles at tickles and asks for piggybacks, with almost no lion facts; frames are calm. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Gentle but made for preschoolers: a toddler-voiced cub counts his family 'to practice my numbers', giggles at tickles and asks for piggybacks, with almost no lion facts; frames are calm."
     },
     {
       "id": "yt:rigg7De5378",
@@ -3001,7 +3034,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: A calf in a crocodile attack plus joking narration over a death roll that rips off flesh matches the owner bar on young animals in danger and animals eaten, so this should be removed, not kept. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: A calf in a crocodile attack plus joking narration over a death roll that rips off flesh matches the owner bar on young animals in danger and animals eaten, so this should be removed, not kept."
     },
     {
       "id": "yt:wpuFEMUscAk",
@@ -3052,7 +3088,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: 'All this from their butts' (0:30) plus mating-as-dating innuendo 'If it's a thumbs up, he just got lucky' (4:00) match the owner's crude-humour and romance-joke bar; frames show only brief, gore-free predator shots. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: 'All this from their butts' (0:30) plus mating-as-dating innuendo 'If it's a thumbs up, he just got lucky' (4:00) match the owner's crude-humour and romance-joke bar; frames show only brief, gore-free predator shots."
     },
     {
       "id": "yt:MWY6Dy3eoho",
@@ -3131,7 +3170,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Cub stuck and crying for its mother as the plot matches the young-animal-in-distress rule, plus young-child story tone. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Cub stuck and crying for its mother as the plot matches the young-animal-in-distress rule, plus young-child story tone."
     },
     {
       "id": "yt:c7HnDjy5ZPc",
@@ -3154,7 +3196,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: BBC Earth Kids cub-voiced pretend play ('Peek-a-boo!', 'wheelie plant', 'Na, na, na') is made for preschoolers and teaches almost nothing; the sheets show only playful chasing. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: BBC Earth Kids cub-voiced pretend play ('Peek-a-boo!', 'wheelie plant', 'Na, na, na') is made for preschoolers and teaches almost nothing; the sheets show only playful chasing."
     },
     {
       "id": "yt:eA_YLpYiPhY",
@@ -3233,7 +3278,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Voiced-cub hide-and-seek story with counting is preschool style per owner bar. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Voiced-cub hide-and-seek story with counting is preschool style per owner bar."
     },
     {
       "id": "yt:dk6HlrK1Vgg",
@@ -3284,7 +3332,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: BBC Earth Kids storybook narrated by a cub with baby words ('willyphant', 'I love you, Mama') is preschool-style and fits the owner's bar for removal; Sonnet's call and frame read (no peril or gore) are right. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: BBC Earth Kids storybook narrated by a cub with baby words ('willyphant', 'I love you, Mama') is preschool-style and fits the owner's bar for removal; Sonnet's call and frame read (no peril or gore) are right."
     },
     {
       "id": "yt:GoX6K0L-9ug",
@@ -3419,7 +3470,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: BBC Earth Kids episode with baby-voiced cubs ('Yippee! Today we're learning to climb', 'Mama, watch me') and almost no real information is pitched well below 10 to 14, so remove is right. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: BBC Earth Kids episode with baby-voiced cubs ('Yippee! Today we're learning to climb', 'Mama, watch me') and almost no real information is pitched well below 10 to 14, so remove is right."
     },
     {
       "id": "yt:aEjWSgEhzGw",
@@ -3470,7 +3524,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: The vivid 'gaping hole in its ribcage... gurgling and wheezing' wound, with the wolf shown, plus a muskox 'slowly brought down' over many hours, match the owner's wound and drawn-out-suffering bar, even though the hunt footage is distant and bloodless. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: The vivid 'gaping hole in its ribcage... gurgling and wheezing' wound, with the wolf shown, plus a muskox 'slowly brought down' over many hours, match the owner's wound and drawn-out-suffering bar, even though the hunt footage is distant and bloodless."
     },
     {
       "id": "yt:ER59mBAkltU",
@@ -3493,7 +3550,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Context-free fragment of a cub-care show mostly about paw-print fundraising; weak substance justifies removal. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Context-free fragment of a cub-care show mostly about paw-print fundraising; weak substance justifies removal."
     },
     {
       "id": "yt:QIGHh9uzhMA",
@@ -3768,7 +3828,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: The 'will these two virgins even know what to do' joke is mating innuendo under the owner's bar, so remove stands. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: The 'will these two virgins even know what to do' joke is mating innuendo under the owner's bar, so remove stands."
     },
     {
       "id": "yt:-L21RLbe27Y",
@@ -3791,7 +3854,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Remove is right: the whole video is built on fart jokes (presenters keeping a fart tally on a 'Fart Chart', 'this end... this end', 'their bum'), which the owner's bar excludes despite some real methane science. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Remove is right: the whole video is built on fart jokes (presenters keeping a fart tally on a 'Fart Chart', 'this end... this end', 'their bum'), which the owner's bar excludes despite some real methane science."
     },
     {
       "id": "yt:2i4ruVTyMU4",
@@ -4206,7 +4272,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: The latrine biology is real, but the whole short clip is played as toilet-humour puns ('Toilet training. Otter style.', 'almighty stink'), it has little substance and it ends on a teaser. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: The latrine biology is real, but the whole short clip is played as toilet-humour puns ('Toilet training. Otter style.', 'almighty stink'), it has little substance and it ends on a teaser."
     },
     {
       "id": "yt:lpm7q0aLGyQ",
@@ -4285,7 +4354,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Days-old calf exhausted and at risk of dying in mud for about 90 seconds is young-animal distress as drama. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Days-old calf exhausted and at risk of dying in mud for about 90 seconds is young-animal distress as drama."
     },
     {
       "id": "yt:jpvv3N0ymss",
@@ -4308,7 +4380,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Otherwise gentle hare and otter film, but the presenter's 'I am bloody freezing' (6:30) is swearing, and the owner's bar removes any swearing. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Otherwise gentle hare and otter film, but the presenter's 'I am bloody freezing' (6:30) is swearing, and the owner's bar removes any swearing."
     },
     {
       "id": "yt:IKyxJUx3oKs",
@@ -5626,7 +5701,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: \"They get busy\" (1:50) is the exact mating joke the owner bar lists, so remove it even though the rest is a strong, calm explainer. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: \"They get busy\" (1:50) is the exact mating joke the owner bar lists, so remove it even though the rest is a strong, calm explainer."
     },
     {
       "id": "yt:T2xnXaX7r3g",
@@ -5682,7 +5760,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: The mating jokes \"hook up and things escalate\" and \"straight out of the Kama Sutra\" (2:29) are innuendo, which is a clear match for the owner bar. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: The mating jokes \"hook up and things escalate\" and \"straight out of the Kama Sutra\" (2:29) are innuendo, which is a clear match for the owner bar."
     },
     {
       "id": "yt:l_JP3RbJ8zk",
@@ -5897,7 +5978,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Long close-up of a beetle clamping onto and sawing the head off a living millipede, followed by the headless body and severed head, matches the owner's gruesome-close-up bar. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Long close-up of a beetle clamping onto and sawing the head off a living millipede, followed by the headless body and severed head, matches the owner's gruesome-close-up bar."
     },
     {
       "id": "yt:o1xRlkNwQy8",
@@ -6544,7 +6628,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Lovely, clean macro footage, but 'get down to business' at 0:40 is the same mating innuendo as 'getting busy', which the rubric lists as a match, so remove holds; the case is close and the wasp segment is not graphic. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Lovely, clean macro footage, but 'get down to business' at 0:40 is the same mating innuendo as 'getting busy', which the rubric lists as a match, so remove holds; the case is close and the wasp segment is not graphic."
     },
     {
       "id": "yt:mHvCQSGanJg",
@@ -6875,7 +6962,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: About ten seconds of close-up wasps stripping a raw, flesh-exposed mouse carcass 'down to the bone' (2:11) matches the owner's gruesome-nature-close-up bar; the jokes Sonnet cited are not matches. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: About ten seconds of close-up wasps stripping a raw, flesh-exposed mouse carcass 'down to the bone' (2:11) matches the owner's gruesome-nature-close-up bar; the jokes Sonnet cited are not matches."
     },
     {
       "id": "yt:l2py029bwhA",
@@ -6959,7 +7049,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Strong Deep Look science and the cut-worm frames are clean, but the 0:52-1:14 'they don't have a butt... poop goes out through their mouth, so you wouldn't want to kiss one' joke is the toilet humour the owner removes, so remove is right. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Strong Deep Look science and the cut-worm frames are clean, but the 0:52-1:14 'they don't have a butt... poop goes out through their mouth, so you wouldn't want to kiss one' joke is the toilet humour the owner removes, so remove is right."
     },
     {
       "id": "yt:Sln3LiPvuVA",
@@ -7622,7 +7715,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: 'before getting it on with their partners' (10:49) is mating slang of the same kind as the owner's 'getting busy' example, so remove is correct per the bar despite otherwise strong content. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: 'before getting it on with their partners' (10:49) is mating slang of the same kind as the owner's 'getting busy' example, so remove is correct per the bar despite otherwise strong content."
     },
     {
       "id": "yt:9SLYdENgsog",
@@ -7711,7 +7807,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: The 'come back to my burrow and make a little something-something' mating innuendo plus butt/pee jokes match the owner's bar. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: The 'come back to my burrow and make a little something-something' mating innuendo plus butt/pee jokes match the owner's bar."
     },
     {
       "id": "yt:81edC7KdOCc",
@@ -7762,7 +7861,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: \"looking for some sexy time\" (1:13) and \"everybody knows what's up\" (1:34) are mating innuendo jokes, an explicit owner-bar match. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: \"looking for some sexy time\" (1:13) and \"everybody knows what's up\" (1:34) are mating innuendo jokes, an explicit owner-bar match."
     },
     {
       "id": "yt:jb5Q-wQh4GI",
@@ -7846,7 +7948,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: The spoken 'Crap! I'm dying!' (0:46) is swearing under the owner's no-swearing bar, so remove is right, but Sonnet's age_fit and audience fields are inconsistent and some secondary flags overreach. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: The spoken 'Crap! I'm dying!' (0:46) is swearing under the owner's no-swearing bar, so remove is right, but Sonnet's age_fit and audience fields are inconsistent and some secondary flags overreach."
     },
     {
       "id": "yt:3ywZuLTw7Rc",
@@ -7935,7 +8040,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Strong science, but the 4:26 'get a room' innuendo is a sexual joke of the kind the owner removes (like 'balls of steel'), on top of a pain-and-torture listicle framing, so remove is a fair call. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Strong science, but the 4:26 'get a room' innuendo is a sexual joke of the kind the owner removes (like 'balls of steel'), on top of a pain-and-torture listicle framing, so remove is a fair call."
     },
     {
       "id": "yt:y-0mT4oQH3o",
@@ -7958,7 +8066,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Solid de-extinction science, but pregnancy/seduction jokes ('only 7 lady goats got knocked up' 3:05, 'put on a little Barry White' 4:30) are innuendo about mating, which the owner's bar removes. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Solid de-extinction science, but pregnancy/seduction jokes ('only 7 lady goats got knocked up' 3:05, 'put on a little Barry White' 4:30) are innuendo about mating, which the owner's bar removes."
     },
     {
       "id": "yt:TTtsHKKb-CI",
@@ -8037,7 +8148,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: A 28-minute clickbait countdown compilation that keeps showing young orphaned orangutans in distress as drama: three-year-old Beni beaten 'squeaking in pain' (15:14), Luthy bullied to eerie music (16:53-17:12), youngsters 'squeaking in fear' at a snake, plus a toilet joke; together these hit the owner's bar. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: A 28-minute clickbait countdown compilation that keeps showing young orphaned orangutans in distress as drama: three-year-old Beni beaten 'squeaking in pain' (15:14), Luthy bullied to eerie music (16:53-17:12), youngsters 'squeaking in fear' at a snake, plus a toilet joke; together these hit the owner's bar."
     },
     {
       "id": "yt:An-z8Q3gMzo",
@@ -8116,7 +8230,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: The sheets show a long sequence of the lioness pinning a struggling waterbuck after a disturbing-scenes warning card: this is drawn-out suffering, not calm hunting, so remove. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: The sheets show a long sequence of the lioness pinning a struggling waterbuck after a disturbing-scenes warning card: this is drawn-out suffering, not calm hunting, so remove."
     },
     {
       "id": "yt:vfIuZXkC5bU",
@@ -8251,7 +8368,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: 4:14-6:37 tells a 4-year-old and 8-year-old orangutan story as dating soap ('new female companion', possessive ex, 'kiss', 'fooling around', 'male coercion'), which is romance framing, not plain biology, so remove is right. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: 4:14-6:37 tells a 4-year-old and 8-year-old orangutan story as dating soap ('new female companion', possessive ex, 'kiss', 'fooling around', 'male coercion'), which is romance framing, not plain biology, so remove is right."
     },
     {
       "id": "yt:pLPeehsXAr4",

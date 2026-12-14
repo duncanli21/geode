@@ -195,7 +195,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Removal is right: a rambling family vlog with little teaching, plus a 10:04-10:21 close-up of gill lice 'wiggling', a fish being killed ('Bonk it?') and filleting on the beach, which match the owner's gruesome-close-up bar. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Removal is right: a rambling family vlog with little teaching, plus a 10:04-10:21 close-up of gill lice 'wiggling', a fish being killed ('Bonk it?') and filleting on the beach, which match the owner's gruesome-close-up bar."
     },
     {
       "id": "yt:tHLsiHvOPto",
@@ -218,7 +221,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: A rambling family vlog of a cabin sleepover and sledding with mostly chatter, unclear audio and no outdoor skills taught, plus a vomit joke and a like-and-subscribe ending; too weak for the Outdoors room. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: A rambling family vlog of a cabin sleepover and sledding with mostly chatter, unclear audio and no outdoor skills taught, plus a vomit joke and a like-and-subscribe ending; too weak for the Outdoors room."
     },
     {
       "id": "yt:WmYCUljsrDg",
@@ -516,7 +522,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "A person should watch this: Only about 8 stray lines over 15 minutes and no storyboard, so the content can't be judged and a person must watch it. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A person should watch this: Only about 8 stray lines over 15 minutes and no storyboard, so the content can't be judged and a person must watch it."
     },
     {
       "id": "yt:LbTJan-zHjw",
@@ -636,7 +645,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Remove is right: a long close-up feeding sequence on a bloody elk carcass, a mating innuendo joke at 31:55 ('other important bits of anatomy'), and a 37-minute wildlife film that doesn't fit the Outdoors camping/skills room. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Remove is right: a long close-up feeding sequence on a bloody elk carcass, a mating innuendo joke at 31:55 ('other important bits of anatomy'), and a 37-minute wildlife film that doesn't fit the Outdoors camping/skills room."
     },
     {
       "id": "yt:6VGTUz9LSy0",
@@ -818,7 +830,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: The 'doing it' (0:37) and 'getting busy' (2:44) jokes are brief but deliberate sex innuendo, the kind of mild joke the owner has removed before, and the video is in the wrong room as well, so remove holds even though some of Sonnet's smaller flags are overdone. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: The 'doing it' (0:37) and 'getting busy' (2:44) jokes are brief but deliberate sex innuendo, the kind of mild joke the owner has removed before, and the video is in the wrong room as well, so remove holds even though some of Sonnet's smaller flags are overdone."
     },
     {
       "id": "yt:FN6QX43QB4g",

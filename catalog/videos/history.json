@@ -98,7 +98,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: A 24-year-old cousin secretly kissing and proposing to 14-year-old Sophia, told with a wink (4:02), within a matchmaking story that ends on a part-1 cliffhanger, fails the owner's no-romance and stand-alone bar, so remove is defensible. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: A 24-year-old cousin secretly kissing and proposing to 14-year-old Sophia, told with a wink (4:02), within a matchmaking story that ends on a part-1 cliffhanger, fails the owner's no-romance and stand-alone bar, so remove is defensible."
     },
     {
       "id": "yt:fgQahGsYokU",
@@ -146,7 +149,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: 'The wit and the stones' (7:39) is the 'balls of steel' idiom the owner removed; add the Charlie Sheen cigarette 'WINNING' meme (sheet 06), 'freakin'', and a 43 s sponsor intro, and remove is correct. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: 'The wit and the stones' (7:39) is the 'balls of steel' idiom the owner removed; add the Charlie Sheen cigarette 'WINNING' meme (sheet 06), 'freakin'', and a 43 s sponsor intro, and remove is correct."
     },
     {
       "id": "yt:H5K4tq-9osc",
@@ -333,7 +339,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "A person should watch this: Captions end at 1:05 of 15:33 and the sheets show repeated cartoon blood, a slashed bloody face and bodies on the battlefield, so a person must watch the narration before keeping it. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A person should watch this: Captions end at 1:05 of 15:33 and the sheets show repeated cartoon blood, a slashed bloody face and bodies on the battlefield, so a person must watch the narration before keeping it."
     },
     {
       "id": "yt:Xifl_sz8i6k",
@@ -710,7 +719,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Calm TED-Ed animation, but cartoon nude mixed bathing on screen, prostitutes, betrothed ten-year-olds, a pregnant 15-year-old and slaves awaiting whipping and torture add up to a clear miss on the owner's bar. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Calm TED-Ed animation, but cartoon nude mixed bathing on screen, prostitutes, betrothed ten-year-olds, a pregnant 15-year-old and slaves awaiting whipping and torture add up to a clear miss on the owner's bar."
     },
     {
       "id": "yt:A9fQPzZ1-hg",
@@ -967,7 +979,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Calm sanitation history, but the sheets confirm a recurring smiling cartoon poop mascot plus winks ('Groom's... intimate relationship', the 'crap' pun), so the treatment is toilet humour under the owner's bar. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Calm sanitation history, but the sheets confirm a recurring smiling cartoon poop mascot plus winks ('Groom's... intimate relationship', the 'crap' pun), so the treatment is toilet humour under the owner's bar."
     },
     {
       "id": "yt:lGH4MK9O2J0",
@@ -1097,7 +1112,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: The Jessica Rabbit 'indescribably hot' joke is sexual innuendo that the owner's bar removes even as a joke, and the 31-minute run with a dense particle-physics half and two ad reads offers no reason to make an exception. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: The Jessica Rabbit 'indescribably hot' joke is sexual innuendo that the owner's bar removes even as a joke, and the 31-minute run with a dense particle-physics half and two ad reads offers no reason to make an exception."
     },
     {
       "id": "yt:kBTa41cK4wM",
@@ -1220,7 +1238,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "A person should watch this: First three minutes are clean and the sponsor segment (522-560s) is correctly listed, but the unreviewed remainder means a person must watch it before keeping. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A person should watch this: First three minutes are clean and the sponsor segment (522-560s) is correctly listed, but the unreviewed remainder means a person must watch it before keeping."
     },
     {
       "id": "yt:ZOmt0GFXjzg",
@@ -1464,7 +1485,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: A Smithsonian excerpt built around a romance hook ('fall madly in love') and social climbing that stops mid-story at 3:56 without teaching much, so remove is fair even though some of Sonnet's concerns are overflags. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: A Smithsonian excerpt built around a romance hook ('fall madly in love') and social climbing that stops mid-story at 3:56 without teaching much, so remove is fair even though some of Sonnet's concerns are overflags."
     },
     {
       "id": "yt:Bvj2URpgRc8",

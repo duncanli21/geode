@@ -446,7 +446,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Strong science story, but the 'Goldilocks on cocaine' drug joke (12:22) and the cut-off 'this is bull okay' (13:37) are crude remarks under the owner's bar, on top of an 86 s BetterHelp therapy ad (284-370 s). Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Strong science story, but the 'Goldilocks on cocaine' drug joke (12:22) and the cut-off 'this is bull okay' (13:37) are crude remarks under the owner's bar, on top of an 86 s BetterHelp therapy ad (284-370 s)."
     },
     {
       "id": "yt:pnbJEg9r1o8",
@@ -2159,7 +2162,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: The pee joke isn't a one-off: it is the hook (0:00), comes back at 2:30, 3:00 and 3:30 ('George Washington's pee'), and a 'glass of no pee' title card makes it a running toilet-humour bit, so remove under the owner's bar. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: The pee joke isn't a one-off: it is the hook (0:00), comes back at 2:30, 3:00 and 3:30 ('George Washington's pee'), and a 'glass of no pee' title card makes it a running toilet-humour bit, so remove under the owner's bar."
     },
     {
       "id": "yt:nlSemv2fLN8",
@@ -2546,7 +2552,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Remove is right: the opening line 'redheads take a lot crap' is swearing under the owner's bar, and the intro's flippant 'burning ginger virgins' and 'fat of a flame-haired man' jokes add to it despite solid MC1R genetics later. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Remove is right: the opening line 'redheads take a lot crap' is swearing under the owner's bar, and the intro's flippant 'burning ginger virgins' and 'fat of a flame-haired man' jokes add to it despite solid MC1R genetics later."
     },
     {
       "id": "yt:uhkvihpdkRE",
@@ -2719,7 +2728,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Unbleeped 'damn' (7:04), 'all hell breaks loose' and a childbirth 'pass a dictionary through that little pipe' joke match the owner's no-swearing/no-crude-jokes bar, so remove is correct. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Unbleeped 'damn' (7:04), 'all hell breaks loose' and a childbirth 'pass a dictionary through that little pipe' joke match the owner's no-swearing/no-crude-jokes bar, so remove is correct."
     },
     {
       "id": "yt:WgxO7vhlF7A",
@@ -2873,7 +2885,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Coursework-level chemistry with a confirmed pH ratio error, weak room fit and a marijuana end-card promo justify remove. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Coursework-level chemistry with a confirmed pH ratio error, weak room fit and a marijuana end-card promo justify remove."
     },
     {
       "id": "yt:Jn4g_IsXZms",

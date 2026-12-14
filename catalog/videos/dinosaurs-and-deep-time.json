@@ -477,7 +477,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Sheets confirm a dramatised CGI Skorpiovenator roaring at a nest and carrying a hatchling in its jaws; this matches the young-animal-in-danger rule despite the calm growth facts that follow, so remove. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Sheets confirm a dramatised CGI Skorpiovenator roaring at a nest and carrying a hatchling in its jaws; this matches the young-animal-in-danger rule despite the calm growth facts that follow, so remove."
     },
     {
       "id": "yt:cubdagTiRHE",
@@ -752,7 +755,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Gag-heavy cartoon pageant with an insult and a butt joke and little teaching; under the owner's bar it is a remove, not a human check. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Gag-heavy cartoon pageant with an insult and a butt joke and little teaching; under the owner's bar it is a remove, not a human check."
     },
     {
       "id": "yt:QUixxO5yxp4",
@@ -803,7 +809,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Remove holds: a wrestling-style dino fight with a fart/bum toilet joke (1:30-2:00) and a light insult, carrying only a handful of facts. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Remove holds: a wrestling-style dino fight with a fart/bum toilet joke (1:30-2:00) and a light insult, carrying only a handful of facts."
     },
     {
       "id": "yt:-2PSwzLuwb0",
@@ -826,7 +835,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Fart, bum and butt gags plus repeated insults between characters match the owner's crude-humour bar; cartoon fighting itself is bloodless. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Fart, bum and butt gags plus repeated insults between characters match the owner's crude-humour bar; cartoon fighting itself is bloodless."
     },
     {
       "id": "yt:Nxz6jRcRr0o",
@@ -877,7 +889,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: 38-minute kill-focused compilation (massacre, cannibalism, hatchlings preyed on, nesting parents buried alive) with a misleading catalog title; remove is correct. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: 38-minute kill-focused compilation (massacre, cannibalism, hatchlings preyed on, nesting parents buried alive) with a misleading catalog title; remove is correct."
     },
     {
       "id": "yt:BTPcq2HczVY",
@@ -1469,7 +1484,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "A person should watch this: Strong PBS Eons science; the one 'hell of a weird frog' (0:00) and a recurring painted frog-swallowing-baby-dinosaur illustration (no gore) are genuine owner-bar judgment calls, so needs-human is right. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A person should watch this: Strong PBS Eons science; the one 'hell of a weird frog' (0:00) and a recurring painted frog-swallowing-baby-dinosaur illustration (no gore) are genuine owner-bar judgment calls, so needs-human is right."
     },
     {
       "id": "yt:pt9tBtQoAHo",
@@ -4128,7 +4146,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Good SciShow content, but the 10:19 'get it on with each other' and 10:37 'great night within a cave' sex innuendo plus 'beat the crap out of each other' clearly hit the owner's bar; the frames show only fossils and the host. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Good SciShow content, but the 10:19 'get it on with each other' and 10:37 'great night within a cave' sex innuendo plus 'beat the crap out of each other' clearly hit the owner's bar; the frames show only fossils and the host."
     },
     {
       "id": "yt:TxmkZBYDPOQ",

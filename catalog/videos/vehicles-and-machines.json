@@ -297,7 +297,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: An unbleeped 'Oh, shit!' at 5:43 is a clear match for the owner's no-swearing bar, so remove is right even though the rest is a calm simulator walkthrough. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: An unbleeped 'Oh, shit!' at 5:43 is a clear match for the owner's no-swearing bar, so remove is right even though the rest is a calm simulator walkthrough."
     },
     {
       "id": "yt:R9oqi6HteJg",

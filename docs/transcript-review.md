@@ -53,8 +53,8 @@ Each video that went through a review lists it in its `reviews` field, for examp
 `"reviews": ["2026-12-transcript"]` for the December 2026 run. What that run did is written once,
 in the catalog's schema (`catalog/schema/videos.schema.json`): what it read, which models did it,
 that a second model checked every removal and a sample of the rest, and that nobody watched the
-video. Before this field, the same sentence saying all that was at the start of every reviewed
-video's `review_notes`. Now `review_notes` holds only what the review said about that one video.
+video. Before this field, the same sentence saying all that was in every reviewed video's
+`review_notes`. Now `review_notes` holds only what the review said about that one video.
 Like `review_notes`, `reviews` is never sent to tablets.
 
 A review is a check, not a decision. `decided_by` still says who approved or rejected a video;

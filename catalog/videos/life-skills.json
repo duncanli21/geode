@@ -73,7 +73,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Under the owner's strict no-swearing/toilet-humour bar the 0:38 'crap' plus the 0:18 'flushed' toilet pun justify removal, though the how-to itself is useful and this is close to the line. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Under the owner's strict no-swearing/toilet-humour bar the 0:38 'crap' plus the 0:18 'flushed' toilet pun justify removal, though the how-to itself is useful and this is close to the line."
     },
     {
       "id": "yt:V2s-RJdNkok",
@@ -452,7 +455,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Remove is right under the owner's bar: it quotes a president's 'sexual relations' denial and spends ~40s on John Edwards denying fathering a baby, real-person adult scandals used as main examples. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Remove is right under the owner's bar: it quotes a president's 'sexual relations' denial and spends ~40s on John Edwards denying fathering a baby, real-person adult scandals used as main examples."
     },
     {
       "id": "yt:xyQY8a-ng6g",
@@ -882,7 +888,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Solid TED-Ed dream-theory survey, but the attractive-neighbour/reproductive-instinct joke with 'FLIRT' and 'LUST' visuals matches the owner's adult-romance bar, and it doesn't fit the Life Skills room. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Solid TED-Ed dream-theory survey, but the attractive-neighbour/reproductive-instinct joke with 'FLIRT' and 'LUST' visuals matches the owner's adult-romance bar, and it doesn't fit the Life Skills room."
     },
     {
       "id": "yt:v-t1Z5-oPtU",
@@ -907,7 +916,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "A person should watch this: Calm, accurate TED-Ed explainer; the single clinical 'sexual dysfunction' word (3:53) is the only owner-bar issue and a human call is reasonable, frames are benign cartoons. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A person should watch this: Calm, accurate TED-Ed explainer; the single clinical 'sexual dysfunction' word (3:53) is the only owner-bar issue and a human call is reasonable, frames are benign cartoons."
     },
     {
       "id": "yt:W9H3gvnN468",
@@ -1248,7 +1260,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Remove is right: 'old farts over 60' is a crude joke under the owner's bar and the talk is mostly the speaker's own story with the eight traits only listed at the end, a poor fit for Life Skills. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Remove is right: 'old farts over 60' is a crude joke under the owner's bar and the talk is mostly the speaker's own story with the eight traits only listed at the end, a poor fit for Life Skills."
     },
     {
       "id": "yt:D9N7QaIOkG8",
@@ -1523,7 +1538,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Bloopers reel with no lesson, filed in Life Skills where it has no fit; remove for weak substance and room, not for 'Oh, God'. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Bloopers reel with no lesson, filed in Life Skills where it has no fit; remove for weak substance and room, not for 'Oh, God'."
     },
     {
       "id": "yt:ML2oX207Mwc",
@@ -1574,7 +1592,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Removal is right on quality and room fit (a four-minute blooper reel with no teaching, filed in Life Skills), not on age. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Removal is right on quality and room fit (a four-minute blooper reel with no teaching, filed in Life Skills), not on age."
     },
     {
       "id": "yt:pKyHX0zqynk",

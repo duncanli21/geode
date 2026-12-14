@@ -23,7 +23,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: The 3:48 'Damn you, liar.' is a clear spoken swear, so removal under the owner's any-swearing bar is right, and it also ends on an unresolved 'help me figure out what the heck just happened' cliffhanger. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: The 3:48 'Damn you, liar.' is a clear spoken swear, so removal under the owner's any-swearing bar is right, and it also ends on an unresolved 'help me figure out what the heck just happened' cliffhanger."
     },
     {
       "id": "yt:F_bZV7hdHMQ",
@@ -73,7 +76,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: A GeoGuessr banter bonus clip with 'Damn it' at 1:13, wrongly cataloged as a maglev engineering challenge and with little teaching, so remove. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: A GeoGuessr banter bonus clip with 'Damn it' at 1:13, wrongly cataloged as a maglev engineering challenge and with little teaching, so remove."
     },
     {
       "id": "yt:ZQy89tZ-mRU",
@@ -416,7 +422,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Cut-off swear at 0:19 and repeated fart-spray gag (7:42-8:01) meet the owner bar on swearing and crude jokes, plus long CrunchLabs plugs. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Cut-off swear at 0:19 and repeated fart-spray gag (7:42-8:01) meet the owner bar on swearing and crude jokes, plus long CrunchLabs plugs."
     },
     {
       "id": "yt:bY1E2IkvQ3k",
@@ -623,7 +632,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Uncensored 'fucking' (1:42, 3:35) and 'motherfuckers' (4:24), 'GODDAMN GRAVITY' title card, 'queef' and 'asstronaut' merch plug: clear removal. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Uncensored 'fucking' (1:42, 3:35) and 'motherfuckers' (4:24), 'GODDAMN GRAVITY' title card, 'queef' and 'asstronaut' merch plug: clear removal."
     },
     {
       "id": "yt:2VVRUckX5UU",
@@ -668,7 +680,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Four [ __ ] swears (2:53, 3:10, 10:25, 11:19) match the owner's no-swearing bar; the sponsor and Patreon plugs are secondary. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Four [ __ ] swears (2:53, 3:10, 10:25, 11:19) match the owner's no-swearing bar; the sponsor and Patreon plugs are secondary."
     },
     {
       "id": "yt:myO8fxhDRW0",
@@ -1136,7 +1151,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: A Crash Course Kids season-finale recap that only lists topics from past episodes, mostly life and earth science, so it teaches little on its own and barely fits Engineering. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: A Crash Course Kids season-finale recap that only lists topics from past episodes, mostly life and earth science, so it teaches little on its own and barely fits Engineering."
     },
     {
       "id": "yt:eB7GTjAFaE4",
@@ -1393,7 +1411,10 @@
         "transcript-review"
       ],
       "decided_at": "2026-12-14",
-      "review_notes": "Rejected by the transcript review: Remove is right, but because it is rambling astronaut-training footage with frank anatomical and waste-handling detail aimed at adult crew, not because it is a joke video. Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Rejected by the transcript review: Remove is right, but because it is rambling astronaut-training footage with frank anatomical and waste-handling detail aimed at adult crew, not because it is a joke video."
     },
     {
       "id": "yt:Gc_XtRnVLQ8",
