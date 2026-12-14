@@ -62,7 +62,9 @@ for the 84 videos the December run rejected, that is `transcript-review`.
 
 A future run gets its own id, such as `2027-03-transcript`, even if it works the same way. Add the
 id to the list in the schema, with a description of what the run read, which models did it and
-whether anyone watched the videos, and add it to `reviews` on every video it checked. Don't write
+whether anyone watched the videos, and add it to `reviews` on every video it checked. Add the id to
+`ReviewId` in `packages/shared/src/types.ts` and to the `reviews` table in
+`packages/shared/src/catalog-schema.test.ts` too; `pnpm check` fails until all three agree. Don't write
 that description into each video's `review_notes`.
 
 YouTube's official API doesn't give captions or preview pictures for other people's videos, so

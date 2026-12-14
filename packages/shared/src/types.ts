@@ -1,4 +1,8 @@
-/** Types shared by the catalog files, the validator and the web app. */
+/**
+ * Types shared by the catalog files, the validator and the web app. The catalog types here must
+ * match the JSON Schemas in catalog/schema/: change a field or an enum in both places.
+ * catalog-schema.test.ts checks that they agree.
+ */
 
 export type AgeFit = '10+' | '12+' | 'excluded';
 export type Depth = 'intro' | 'curious' | 'deep';
