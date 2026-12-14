@@ -5,9 +5,9 @@ import builtCatalog from 'virtual:geode-catalog';
 // loaded from outside the app are YouTube's video player and the still frames shown on video
 // cards, which come from YouTube's image server (i.ytimg.com; see components/Still.tsx).
 //
-// It is put together by vite.config.ts from the files in catalog/: only approved videos go in,
-// and fields only reviewers need (who decided, when, their notes) are left out. Pending videos
-// never reach the app at all.
+// It is put together by vite.config.ts from the files in catalog/, using shippedCatalog in
+// packages/shared/src/shipped-catalog.ts: only approved videos go in, and fields only reviewers
+// need (who decided, when, their notes) are left out. Pending videos never reach the app at all.
 //
 // Builds made with VITE_SAMPLE_CATALOG=true (the browser tests, and previews that can't reach
 // YouTube) use catalog/samples instead: placeholder videos that play without YouTube.

@@ -29,6 +29,8 @@
 
 # The code that keeps unapproved videos and reviewers' notes off tablets, and the catalog checks.
 /apps/web/vite.config.ts            @duncanli21
+/packages/shared/src/shipped-catalog.ts @duncanli21
+/packages/shared/src/shipped-catalog.test.ts @duncanli21
 /apps/web/src/catalog.ts            @duncanli21
 /packages/shared/src/catalog.ts     @duncanli21
 /packages/catalog-tools/src/catalog-checks.ts @duncanli21
