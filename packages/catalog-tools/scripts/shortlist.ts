@@ -25,9 +25,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { checkVideo, draftEntry, fitsMaxMinutes, readMaxMinutes, searchLengths, type ApiVideo } from '@geode/shared/tools';
-import { localDay } from '../src/time';
-import type { Channel, RoomsFile, VideoEntry, VideosFile } from '../src/types';
+import { localDay, type Channel, type RoomsFile, type VideoEntry, type VideosFile } from '@geode/shared';
+import { checkVideo, draftEntry, fitsMaxMinutes, readMaxMinutes, searchLengths, type ApiVideo } from '../src/youtube-check';
 
 const API = 'https://youtube.googleapis.com/youtube/v3';
 const here = path.dirname(fileURLToPath(import.meta.url));

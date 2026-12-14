@@ -5,7 +5,7 @@
  * creator published, if a reviewer saved one. It never watches the video. A person decides.
  */
 import { z } from 'zod';
-import type { AgeFit, Depth, SponsorSegment, Stimulation } from './types';
+import type { AgeFit, Depth, SponsorSegment, Stimulation } from '@geode/shared';
 
 /** Cheapest current model, and plenty for sorting short metadata into fixed categories. */
 export const AI_REVIEW_MODEL = 'claude-haiku-5-5';

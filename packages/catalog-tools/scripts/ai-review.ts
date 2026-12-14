@@ -22,6 +22,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import Anthropic from '@anthropic-ai/sdk';
+import { localDay, type Channel, type RoomsFile, type VideoEntry, type VideosFile } from '@geode/shared';
 import { reviewWithClaude } from '../src/ai-review-claude';
 import {
   AI_REVIEW_MODEL,
@@ -33,8 +34,6 @@ import {
   type ReviewInput,
 } from '../src/ai-review-prompt';
 import { renderJson, renderMarkdown, type ReviewResult } from '../src/ai-review-report';
-import { localDay } from '../src/time';
-import type { Channel, RoomsFile, VideoEntry, VideosFile } from '../src/types';
 import { parseIsoDuration } from '../src/youtube-check';
 import { fetchVideoMetadata } from '../src/youtube-api';
 

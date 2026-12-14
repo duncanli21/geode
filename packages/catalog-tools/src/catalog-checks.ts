@@ -1,5 +1,4 @@
-import type { Channel, RoomsFile, VideosFile } from './types';
-import { checkParts } from './parts';
+import { checkParts, type Channel, type RoomsFile, type VideosFile } from '@geode/shared';
 
 export interface LoadedCatalog {
   rooms: RoomsFile | undefined;
