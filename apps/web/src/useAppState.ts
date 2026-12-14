@@ -6,20 +6,19 @@ import {
   defaultRoomsFor,
   DEFAULT_PALETTE,
   defaultSettings,
+  emptyData,
   forgetPosition,
-  freshUsage,
   giveBackSession,
+  loadState,
   localDay,
   markPuzzleUsed,
   recordWatch,
   rememberPosition,
-  restoreSession,
   rollUsage,
   sessionMinutes,
-  SETTINGS_VERSION,
   startSession,
-  upgradeSettings,
   type ActiveSession,
+  type AgeBand,
   type PuzzleResult,
   type ResumeMap,
   type Settings,
@@ -28,8 +27,9 @@ import {
 } from '@geode/shared';
 import {
   clearWatchData,
-  loadAll,
+  loadRaw,
   saveBests,
+  saveData,
   saveHistory,
   saveResume,
   saveSession,
@@ -58,8 +58,8 @@ export type View =
   | { name: 'guide'; back: View }
   | { name: 'about'; back: View };
 
-/** The puzzle level a brand-new tablet starts on. */
-const FIRST_TOWER: TowerLevel = { disks: 3, solvedInARow: 0 };
+/** Settings defaults for an age band, from this app's catalog. */
+const settingsDefaults = (ageBand: AgeBand) => defaultSettings(defaultRoomsFor(catalog, ageBand), defaultGames, allRoomIds);
 
 /** Re-render on a timer so quiet hours and the session clock stay current. */
 function useNow(ms = 20_000) {
@@ -85,12 +85,13 @@ export function useAppState() {
   const now = useNow();
   const [view, setViewRaw] = useState<View>({ name: 'loading' });
   const [settings, setSettings] = useState<Settings>();
-  const [usage, setUsage] = useState<Usage>(() => freshUsage(localDay(new Date())));
-  const [session, setSession] = useState<ActiveSession>();
-  const [tower, setTower] = useState<TowerLevel>(FIRST_TOWER);
-  const [bests, setBests] = useState<Bests>({});
-  const [history, setHistory] = useState<WatchRecord[]>([]);
-  const [resume, setResume] = useState<ResumeMap>({});
+  const [first] = useState(() => emptyData(localDay(new Date())));
+  const [usage, setUsage] = useState<Usage>(first.usage);
+  const [session, setSession] = useState<ActiveSession | undefined>(first.session);
+  const [tower, setTower] = useState<TowerLevel>(first.tower);
+  const [bests, setBests] = useState<Bests>(first.bests);
+  const [history, setHistory] = useState<WatchRecord[]>(first.history);
+  const [resume, setResume] = useState<ResumeMap>(first.resume);
 
   /** Go to another screen: stop any reading aloud and start at the top of the page. */
   const setView = useCallback((v: View) => {
@@ -99,32 +100,21 @@ export function useAppState() {
     window.scrollTo(0, 0);
   }, []);
 
-  // Opening the app: read everything saved, tidy it up, and pick the first screen.
+  // Opening the app: read everything saved, check and tidy it up, and pick the first screen.
   useEffect(() => {
     // If this browser blocks storage (some private modes), run from memory instead of getting stuck.
-    const empty = { usage: freshUsage(localDay(new Date())), tower: FIRST_TOWER, bests: {}, history: [], resume: {} };
-    void loadAll(new Date()).catch(() => empty).then((s: Awaited<ReturnType<typeof loadAll>>) => {
-      setUsage(s.usage);
-      setTower(s.tower);
-      setBests(s.bests);
-      setHistory(s.history);
-      setResume(s.resume);
-      // A session from an earlier day, or one already finished and counted, is cleared:
-      // the kid starts at home. (loadAll has already reset usage to today.)
-      const active = restoreSession(s.session, s.usage.day);
-      if (s.session && !active) void saveSession(undefined);
-      setSession(active);
-      // Saved settings without a PIN can't be used (the parent could never get back in), so
-      // they count as no settings and setup runs again.
-      const saved = s.settings && typeof s.settings.pinHash === 'string' ? s.settings : undefined;
-      // Settings saved by an older version get defaults for anything added since, and anything
-      // broken is repaired. If that changed them, save them so the upgrade only happens once.
-      const upgraded = saved
-        ? upgradeSettings(saved, defaultSettings(defaultRoomsFor(catalog, saved.ageBand), defaultGames, allRoomIds))
-        : undefined;
-      if (saved && upgraded && saved.settingsVersion !== SETTINGS_VERSION) void saveSettings(upgraded);
-      setSettings(upgraded);
-      setViewRaw(!upgraded ? { name: 'setup' } : active ? { name: 'session' } : { name: 'home' });
+    void loadRaw().catch(() => ({})).then((raw) => {
+      const { data, rewrite } = loadState(raw, new Date(), settingsDefaults);
+      setUsage(data.usage);
+      setTower(data.tower);
+      setBests(data.bests);
+      setHistory(data.history);
+      setResume(data.resume);
+      setSession(data.session);
+      setSettings(data.settings);
+      // Save what loading changed (upgraded settings, an ended or counted session), together.
+      if (rewrite.length) void saveData(Object.fromEntries(rewrite.map((k) => [k, data[k]])));
+      setViewRaw(!data.settings ? { name: 'setup' } : data.session ? { name: 'session' } : { name: 'home' });
     });
   }, []);
 
