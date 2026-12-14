@@ -20,8 +20,8 @@ import {
   draftChannel,
   draftEntry,
   parseYouTubeLink,
-  type ApiVideo,
 } from '../src/youtube-check';
+import type { ApiVideo } from '../src/youtube-api';
 
 const API = 'https://youtube.googleapis.com/youtube/v3';
 const here = path.dirname(fileURLToPath(import.meta.url));
