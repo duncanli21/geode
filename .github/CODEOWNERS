@@ -40,4 +40,4 @@
 /packages/shared/src/pin.ts         @duncanli21
 /packages/shared/src/session.ts     @duncanli21
 /packages/shared/src/time.ts        @duncanli21
-/packages/shared/src/defaults.ts    @duncanli21
+/packages/shared/src/settings.ts    @duncanli21

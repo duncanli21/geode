@@ -1,7 +1,7 @@
 // Settings saved by an older version of the app: what changes when they are loaded again.
 // (Repairing broken or tampered settings is covered in settings-safety.test.ts.)
 import { describe, expect, it } from 'vitest';
-import { defaultSettings, SETTINGS_VERSION, upgradeSettings } from './defaults';
+import { defaultSettings, SETTINGS_VERSION, upgradeSettings } from './settings';
 
 describe('upgrading saved settings', () => {
   it('turns sponsor skipping on for settings saved before it was the default', () => {

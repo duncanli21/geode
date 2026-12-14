@@ -10,8 +10,8 @@ import {
   readMaxMinutes,
   searchLengths,
   shortTitle,
-  type ApiVideo,
 } from './youtube-check';
+import type { ApiVideo } from './youtube-api';
 
 const ok: ApiVideo = {
   id: 'abcdefghijk',

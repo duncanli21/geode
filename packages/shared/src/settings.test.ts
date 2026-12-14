@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { DEFAULT_PALETTE, defaultSettings, LIMITS, sanitizeSettings, SETTINGS_VERSION } from './defaults';
+import { DEFAULT_PALETTE, defaultSettings, LIMITS, sanitizeSettings, SETTINGS_VERSION } from './settings';
 import { isValidClock } from './time';
 
 describe('defaultSettings', () => {
