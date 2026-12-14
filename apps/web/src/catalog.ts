@@ -1,7 +1,9 @@
 import { playItems, type Catalog, type PlayItem } from '@geode/shared';
 import builtCatalog from 'virtual:geode-catalog';
 
-// The catalog is bundled into the app at build time, so it works offline. The only things
+// The catalog is built with the app and shipped as a file of its own, catalog.js, which the
+// service worker keeps with the app code, so it works offline. Being its own file, a new video
+// doesn't make tablets download the app code again (see vite.config.ts). The only things
 // loaded from outside the app are YouTube's video player and the still frames shown on video
 // cards, which come from YouTube's image server (i.ytimg.com; see components/Still.tsx).
 //
