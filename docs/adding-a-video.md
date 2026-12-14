@@ -75,7 +75,7 @@ describe. Every report says so. That's what the [transcript review](transcript-r
 it reads captions and preview pictures on the owner's computer, and is the main check before a
 video is approved. Its tools aren't in the repo.
 
-**What you get.** A report in `docs/review/` with one table per room, like the
+**What you get.** A report in `.cache/ai-review/` with one table per room, like the
 [December shortlist review](review/2026-12-shortlist.md), and details for each video:
 
 - a calm suggested title and a one-sentence summary
@@ -98,7 +98,9 @@ only. Never put either in a file in the repo.
 - `--room space` or `--video yt:VIDEO_ID` narrows it (it reviews every pending video by default).
 - `--transcript yt:VIDEO_ID=transcript.txt` passes a creator-published transcript. Repeat it for
   more videos.
-- `--out file.md` picks where the report goes (default `docs/review/ai-review-<date>.md`).
+- `--out file.md` picks where the report goes (default `.cache/ai-review/ai-review-<date>.md`).
+  That folder is never committed. To keep a report, write it to `docs/review/` with `--out`, or
+  move it there, once a person has checked it.
 - `--dry-run` prints exactly what would be sent to Claude, and a token estimate, without calling it.
 
 It prints an estimated token count and cost first, then reviews one video at a time. It uses
