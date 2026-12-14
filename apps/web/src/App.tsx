@@ -32,8 +32,6 @@ import { LockdownGuide } from './screens/LockdownGuide';
 import { About } from './screens/About';
 import { ErrorBoundary } from './components/ErrorBoundary';
 
-export type { View } from './useAppState';
-
 /** The whole app, inside a safety net that shows a calm screen if something breaks. */
 export function App() {
   return (

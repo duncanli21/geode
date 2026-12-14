@@ -65,5 +65,3 @@ export function speak(what: Utterance | Utterance[]) {
   }
   void queue.reduce((chain, step) => chain.then(step), Promise.resolve());
 }
-
-export const canSpeak = () => typeof window !== 'undefined' && 'speechSynthesis' in window;

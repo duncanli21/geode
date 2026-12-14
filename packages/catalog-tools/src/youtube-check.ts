@@ -57,7 +57,7 @@ export interface VideoCheck {
 }
 
 /** The shortest video the catalog allows (also the YouTube Shorts limit). */
-export const MIN_DURATION_S = 180;
+const MIN_DURATION_S = 180;
 
 export function checkVideo(v: ApiVideo, link: ParsedLink): VideoCheck {
   const blockers: string[] = [];
@@ -114,7 +114,7 @@ export function fitsMaxMinutes(durationS: number | null, maxMinutes: number): bo
 }
 
 /** Placeholder text a person must replace. The tool reports entries that still contain it. */
-export const NEEDS_SUMMARY = 'TODO: one plain sentence about the video, written by a person.';
+const NEEDS_SUMMARY = 'TODO: one plain sentence about the video, written by a person.';
 
 /** Cuts a title to the catalog's limit at a word boundary. */
 export function shortTitle(title: string): string {

@@ -3,7 +3,7 @@
  * The key goes in the X-Goog-Api-Key header, so it never shows up in a URL or a log line.
  * `fetch` can be swapped out, so tests never touch the network.
  */
-export const YOUTUBE_API = 'https://youtube.googleapis.com/youtube/v3';
+const YOUTUBE_API = 'https://youtube.googleapis.com/youtube/v3';
 
 type Fetch = typeof fetch;
 

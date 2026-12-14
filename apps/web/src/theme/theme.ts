@@ -9,7 +9,7 @@ import { paletteById } from './palettes';
  * Older versions stored `{ mode, css }`, with the theme's whole CSS. index.html ignores the `css`
  * part, and the next call to applyTheme replaces the saved value with the new form.
  */
-export const THEME_KEY = 'geode-theme';
+const THEME_KEY = 'geode-theme';
 
 /** Tells the browser the page's background colour, for the bar around the page on phones. */
 function setThemeColor(paletteId: PaletteId) {
