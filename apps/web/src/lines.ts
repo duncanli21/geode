@@ -1,6 +1,7 @@
 /**
  * Fixed lines kids hear. Each has an id so a human voice recording can replace the
  * synthetic stand-in: put public/voice/<id>.mp3 in place and list the id in RECORDED.
+ * See docs/voice-lines.md.
  */
 export const LINES = {
   'home.title': 'Pick a room. Then pick your videos.',
