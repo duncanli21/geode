@@ -63,6 +63,9 @@ importers:
       '@playwright/test':
         specifier: 1.63.0
         version: 1.63.0
+      '@types/node':
+        specifier: ^26.6.12
+        version: 26.6.12
       '@types/react':
         specifier: ^19.3.3
         version: 19.3.3
@@ -81,6 +84,9 @@ importers:
       vite-plugin-pwa:
         specifier: ^1.3.0
         version: 1.3.0(vite@7.3.8(@types/node@26.6.12)(terser@5.51.4)(tsx@4.23.15))(workbox-build@7.4.1(@types/babel__core@7.20.5))(workbox-window@7.4.1)
+      vitest:
+        specifier: ^3.2.7
+        version: 3.2.7(@types/node@26.6.12)(terser@5.51.4)(tsx@4.23.15)
 
   packages/catalog-tools:
     dependencies:
