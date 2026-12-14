@@ -175,7 +175,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate animated history of Kaliningrad, but the political detail suits 12+ and the Patreon credits should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, accurate animated history of Kaliningrad, but the political detail suits 12+ and the Patreon credits should be cut."
     },
     {
       "id": "yt:obzqMCu8vGs",
@@ -204,7 +207,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A quick, cartoon-and-map history of the whole First World War, told without gore; summary and pace rating need correcting."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A quick, cartoon-and-map history of the whole First World War, told without gore; summary and pace rating need correcting."
     },
     {
       "id": "yt:uifyFUL22PA",
@@ -228,7 +234,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, balanced history survey with brief mentions of torture, famine and massacres; better rated 12+ and deep."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, balanced history survey with brief mentions of torture, famine and massacres; better rated 12+ and deep."
     },
     {
       "id": "yt:_uk_6vfqwTA",
@@ -377,7 +386,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, factual cartoon overview of the Korean War with no gore; the closing Patreon appeal should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, factual cartoon overview of the Korean War with no gore; the closing Patreon appeal should be cut."
     },
     {
       "id": "yt:DV7hop4m0YQ",
@@ -402,7 +414,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate demonstration of Victorian butter-making with one very brief mild gross-out remark."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, accurate demonstration of Victorian butter-making with one very brief mild gross-out remark."
     },
     {
       "id": "yt:iquQBqD2Gs4",
@@ -493,7 +508,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate animated history of cheese with nothing unsuitable."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, accurate animated history of cheese with nothing unsuitable."
     },
     {
       "id": "yt:YeB-1F-UKO0",
@@ -518,7 +536,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate short history of chess suitable for 10 to 14."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, accurate short history of chess suitable for 10 to 14."
     },
     {
       "id": "yt:Qytj-DbXMKQ",
@@ -543,7 +564,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm animated Norse myth, but it ends with a brief mention of Loki's mouth being sewn shut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm animated Norse myth, but it ends with a brief mention of Loki's mouth being sewn shut."
     },
     {
       "id": "yt:juWYhMoDTN0",
@@ -568,7 +592,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Mostly engaging history, but it shows drunk teens and a vomit gag, mentions a child bride and ends on a cliffhanger."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Mostly engaging history, but it shows drunk teens and a vomit gag, mentions a child bride and ends on a cliffhanger."
     },
     {
       "id": "yt:3NXC4Q_4JVg",
@@ -624,7 +651,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good calm history story, but needs the Ground News ad and the giveaway at the end cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good calm history story, but needs the Ground News ad and the giveaway at the end cut."
     },
     {
       "id": "yt:P5e7cl19Ha0",
@@ -654,7 +684,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-told look at a Roman soldier's life; only the short end-card promo needs trimming."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, well-told look at a Roman soldier's life; only the short end-card promo needs trimming."
     },
     {
       "id": "yt:RQMgLxVxsrw",
@@ -702,7 +735,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear animated history of the Berlin Wall with brief, factual mentions of deaths at the border."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, clear animated history of the Berlin Wall with brief, factual mentions of deaths at the border."
     },
     {
       "id": "yt:Hhk4N9A0oCA",
@@ -727,7 +763,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Safe and calm, but a story-structure lesson about fiction does not match the History room; a person should decide whether to re-room or drop it."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Safe and calm, but a story-structure lesson about fiction does not match the History room; a person should decide whether to re-room or drop it."
     },
     {
       "id": "yt:may2s9j4RLk",
@@ -752,7 +791,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm animated retelling of the Chinese zodiac myth and how its 60-year calendar works."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm animated retelling of the Chinese zodiac myth and how its 60-year calendar works."
     },
     {
       "id": "yt:pMdJxVjZMRI",
@@ -782,7 +824,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm animated myth with brief stylised monsters; cut the TED student talks promo at the end."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm animated myth with brief stylised monsters; cut the TED student talks promo at the end."
     },
     {
       "id": "yt:O3YJMaL55TM",
@@ -807,7 +852,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm animated history of Mansa Musa with only a passing mention of slaves."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm animated history of Mansa Musa with only a passing mention of slaves."
     },
     {
       "id": "yt:e6XeP9gQPmg",
@@ -837,7 +885,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, funny animated Norse myth fine for 10-year-olds; only the end credits marked as sponsor should be trimmed."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, funny animated Norse myth fine for 10-year-olds; only the end credits marked as sponsor should be trimmed."
     },
     {
       "id": "yt:nn8YGPZdCvA",
@@ -862,7 +913,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm animated myth with a clear moral; only passing mentions of wine and donkey ears."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm animated myth with a clear moral; only passing mentions of wine and donkey ears."
     },
     {
       "id": "yt:Okph9wt8I0A",
@@ -887,7 +941,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm animated history overview; war and a killing are mentioned briefly and without detail."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm animated history overview; war and a killing are mentioned briefly and without detail."
     },
     {
       "id": "yt:0dYk99S98Jc",
@@ -944,7 +1001,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A good calm deep-time explainer; the merch pitch at the start and end plugs should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A good calm deep-time explainer; the merch pitch at the start and end plugs should be cut."
     },
     {
       "id": "yt:xmboVmtqNJc",
@@ -974,7 +1034,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, strong human-migration explainer; cut the 25-second Patreon plug at the start."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, strong human-migration explainer; cut the 25-second Patreon plug at the start."
     },
     {
       "id": "yt:FFI50iSPWeI",
@@ -1008,7 +1071,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, solid human-origins explainer; cut the sponsor and Patreon segments, and rate it 12+ for its density."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, solid human-origins explainer; cut the sponsor and Patreon segments, and rate it 12+ for its density."
     },
     {
       "id": "yt:o0A9M5wHBA4",
@@ -1061,7 +1127,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good calm history video; cut the DeleteMe sponsor read (12:41 to 13:35)."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good calm history video; cut the DeleteMe sponsor read (12:41 to 13:35)."
     },
     {
       "id": "yt:Ar7CNsJUm58",
@@ -1086,7 +1155,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A clear, light history of where our numbers came from; only a brief subscribe outro."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A clear, light history of where our numbers came from; only a brief subscribe outro."
     },
     {
       "id": "yt:hmpBODRtwfw",
@@ -1120,7 +1192,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good calm history-of-technology explainer; needs two Linode sponsor segments cut or flagged."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good calm history-of-technology explainer; needs two Linode sponsor segments cut or flagged."
     },
     {
       "id": "yt:kMf8hFBJylA",
@@ -1170,7 +1245,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm and engaging account of long-running science experiments with only a trivial rave joke and a short end plug."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm and engaging account of long-running science experiments with only a trivial rave joke and a short end plug."
     },
     {
       "id": "yt:mjiJrZD6_qY",
@@ -1195,7 +1273,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm documentary clip about opening a pyramid; it ends on an open question but is safe and interesting."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm documentary clip about opening a pyramid; it ends on an open question but is safe and interesting."
     },
     {
       "id": "yt:6HH0EOsscVg",
@@ -1245,7 +1326,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Substantial and calm Egypt documentary excerpts, but with brief mass-sacrifice and mummy-remains material that suits 12+, plus a cliffhanger ending."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Substantial and calm Egypt documentary excerpts, but with brief mass-sacrifice and mummy-remains material that suits 12+, plus a cliffhanger ending."
     },
     {
       "id": "yt:r5jUHCDF3MM",
@@ -1270,7 +1354,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm history mystery about identifying an old submarine, with only a passing mention of a 'suicide mission' rumour."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm history mystery about identifying an old submarine, with only a passing mention of a 'suicide mission' rumour."
     },
     {
       "id": "yt:m68zyXyeYG0",
@@ -1295,7 +1382,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm documentary excerpt about ancient wall building and defence with no graphic content."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm documentary excerpt about ancient wall building and defence with no graphic content."
     },
     {
       "id": "yt:-7aYij-RuBU",
@@ -1320,7 +1410,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, factual history clip about how old satellite photos revealed ancient settlements and how farming led to the first cities."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, factual history clip about how old satellite photos revealed ancient settlements and how farming led to the first cities."
     },
     {
       "id": "yt:wEKXMHIGmrQ",
@@ -1345,7 +1438,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, factual biography; one brief mention of lynching-era violence handled seriously."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, factual biography; one brief mention of lynching-era violence handled seriously."
     },
     {
       "id": "yt:jJzhR2u34r4",
@@ -1393,7 +1489,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, factual short history of the carving of Mount Rushmore with nothing objectionable."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, factual short history of the carving of Mount Rushmore with nothing objectionable."
     },
     {
       "id": "yt:FcgL0Is-pVU",
@@ -1418,7 +1517,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm history documentary clip with no objectionable content."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm history documentary clip with no objectionable content."
     },
     {
       "id": "yt:mywcfs5sF3U",
@@ -1468,7 +1570,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, factual archaeology story suitable for 10 to 14."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, factual archaeology story suitable for 10 to 14."
     },
     {
       "id": "yt:5M3zrltqZjY",
@@ -1518,7 +1623,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, factual NASA look at Apollo 15 with archive footage and nothing unsuitable."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, factual NASA look at Apollo 15 with archive footage and nothing unsuitable."
     },
     {
       "id": "yt:l7MMTm1-DAA",
@@ -1543,7 +1651,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm NASA account of the Apollo 14 mission and what its Moon samples taught us."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm NASA account of the Apollo 14 mission and what its Moon samples taught us."
     },
     {
       "id": "yt:Rq8cyvmJMNQ",
@@ -1568,7 +1679,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate NASA history of Apollo 10 with archive footage and interviews; nothing objectionable."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate NASA history of Apollo 10 with archive footage and interviews; nothing objectionable."
     },
     {
       "id": "yt:PTeM4ZqEKR4",
@@ -1593,7 +1707,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Safe and calm NASA footage of the Apollo landing sites, but it is short on explanation and sits in the wrong room."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Safe and calm NASA footage of the Apollo landing sites, but it is short on explanation and sits in the wrong room."
     },
     {
       "id": "yt:nJhJyZo6h38",
@@ -1618,7 +1735,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm NASA retrospective on Apollo and Artemis, suitable for 10-year-olds."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm NASA retrospective on Apollo and Artemis, suitable for 10-year-olds."
     },
     {
       "id": "yt:OfIlau2VVp4",
@@ -1643,7 +1763,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm NASA history of Apollo 8 with only a brief mention of the Apollo 1 deaths."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm NASA history of Apollo 8 with only a brief mention of the Apollo 1 deaths."
     },
     {
       "id": "yt:hG6lWYAFeCQ",
@@ -1668,7 +1791,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm NASA history clip about testing the Moon lander; one mild idiom ('hell of a ride') at the very end."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm NASA history clip about testing the Moon lander; one mild idiom ('hell of a ride') at the very end."
     }
   ]
 }

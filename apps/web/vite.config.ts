@@ -13,7 +13,7 @@ const catalogDir = fileURLToPath(new URL('../../catalog/', import.meta.url));
 
 // Fields that only matter to the people reviewing videos and channels. The app never shows them,
 // so they are left out of what gets sent to tablets.
-const REVIEW_ONLY_FIELDS = ['$schema', 'decided_by', 'decided_at', 'review_notes', 'last_reviewed'];
+const REVIEW_ONLY_FIELDS = ['$schema', 'decided_by', 'decided_at', 'reviews', 'review_notes', 'last_reviewed'];
 
 const readJson = (file: string) => JSON.parse(readFileSync(file, 'utf8')) as Record<string, unknown>;
 const withoutReviewFields = (entry: Record<string, unknown>) =>

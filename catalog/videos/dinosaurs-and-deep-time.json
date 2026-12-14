@@ -30,7 +30,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A clear, calm explainer on an ancient rainy period that helped dinosaurs spread, with a short poster plug at the end to cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A clear, calm explainer on an ancient rainy period that helped dinosaurs spread, with a short poster plug at the end to cut."
     },
     {
       "id": "yt:CYPJzQppANo",
@@ -60,7 +63,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-researched history of how cats came to live with people; trim the Patreon plug at the end."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, well-researched history of how cats came to live with people; trim the Patreon plug at the end."
     },
     {
       "id": "yt:wvfR3XLXPvw",
@@ -90,7 +96,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good, calm science explainer; the Patreon plug at the end (6:39 to 7:19) should be trimmed."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good, calm science explainer; the Patreon plug at the end (6:39 to 7:19) should be trimmed."
     },
     {
       "id": "yt:vb11oOHYNXM",
@@ -124,7 +133,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A solid evolution explainer for this age, but it carries a sponsor read at the start and a long one at the end that should be trimmed."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A solid evolution explainer for this age, but it carries a sponsor read at the start and a long one at the end that should be trimmed."
     },
     {
       "id": "yt:v3ZJdgXV4fk",
@@ -154,7 +166,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, informative look at an ancient giant fungus; trim the short Patreon plug at the end."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, informative look at an ancient giant fungus; trim the short Patreon plug at the end."
     },
     {
       "id": "yt:Ywzqs5qbgWE",
@@ -184,7 +199,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate evolution explainer; only the end Patreon plug should be trimmed."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate evolution explainer; only the end Patreon plug should be trimmed."
     },
     {
       "id": "yt:IzzrddQm_OM",
@@ -214,7 +232,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate bear evolution lesson; only a brief end patron plug to trim."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate bear evolution lesson; only a brief end patron plug to trim."
     },
     {
       "id": "yt:ldLBoErAhz4",
@@ -248,7 +269,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Strong, calm deep-time climate episode; just trim the CuriosityStream sponsor spots."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Strong, calm deep-time climate episode; just trim the CuriosityStream sponsor spots."
     },
     {
       "id": "yt:rWp5ZpJAIAE",
@@ -278,7 +302,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good calm overview of geologic time; trim the closing channel promo."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good calm overview of geologic time; trim the closing channel promo."
     },
     {
       "id": "yt:JDnQmBFxIfE",
@@ -308,7 +335,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A thoughtful history of how scientists and artists have pictured dinosaurs; one brief joke about an old fossil name and an end plug."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A thoughtful history of how scientists and artists have pictured dinosaurs; one brief joke about an old fossil name and an end plug."
     },
     {
       "id": "yt:ZW7p1Qb-1F4",
@@ -338,7 +368,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, substantive deep-time video; only a short patron thank-you to cut and mild 'creepy' spider framing."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, substantive deep-time video; only a short patron thank-you to cut and mild 'creepy' spider framing."
     },
     {
       "id": "yt:hO5N70tUfvM",
@@ -363,7 +396,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, detailed look at the mammal ancestors that ruled before the dinosaurs; better rated as deep."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, detailed look at the mammal ancestors that ruled before the dinosaurs; better rated as deep."
     },
     {
       "id": "yt:whtxvHYmbXE",
@@ -393,7 +429,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate-sounding fossil explainer; only the closing Patreon plug should be trimmed."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate-sounding fossil explainer; only the closing Patreon plug should be trimmed."
     },
     {
       "id": "yt:ZzXGSFVbVvU",
@@ -463,7 +502,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, suitable dinosaur clip, but the title does not match it and depth is lighter than listed."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, suitable dinosaur clip, but the title does not match it and depth is lighter than listed."
     },
     {
       "id": "yt:bP3JkC0FyMI",
@@ -488,7 +530,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm documentary clip about flying reptiles and their courtship displays, with nothing unsuitable."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm documentary clip about flying reptiles and their courtship displays, with nothing unsuitable."
     },
     {
       "id": "yt:P5B_GyTnQVQ",
@@ -513,7 +558,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, short look at a giant Jurassic sea reptile and the dig to recover its skull."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, short look at a giant Jurassic sea reptile and the dig to recover its skull."
     },
     {
       "id": "yt:EdA8SA2CQOk",
@@ -538,7 +586,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm BBC dinosaur clip that suits 10 and up, but the title should change because most of it is about Diplodocus, not Brachiosaurus."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm BBC dinosaur clip that suits 10 and up, but the title should change because most of it is about Diplodocus, not Brachiosaurus."
     },
     {
       "id": "yt:RIdSCTbNS2s",
@@ -563,7 +614,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm documentary excerpt on sauropod growth and herd life; the one predator mention is brief and nothing is shown."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm documentary excerpt on sauropod growth and herd life; the one predator mention is brief and nothing is shown."
     },
     {
       "id": "yt:bbP5NVsITXw",
@@ -588,7 +642,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, short Triassic animal clip with no gore or distress; fine for 10 and up."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, short Triassic animal clip with no gore or distress; fine for 10 and up."
     },
     {
       "id": "yt:GzievBrEtQM",
@@ -613,7 +670,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, bloodless dinosaur-era sea reptile footage; peril flag was not borne out in the frames."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, bloodless dinosaur-era sea reptile footage; peril flag was not borne out in the frames."
     },
     {
       "id": "yt:vmwxbF836fE",
@@ -638,7 +698,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate nature documentary clip about pterosaurs with nothing unsuitable."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate nature documentary clip about pterosaurs with nothing unsuitable."
     },
     {
       "id": "yt:BR7jPwwLzPw",
@@ -663,7 +726,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, harmless dinosaur clip about how sauropods shape forests and digest food."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, harmless dinosaur clip about how sauropods shape forests and digest food."
     },
     {
       "id": "yt:qY45ATnG8vg",
@@ -711,7 +777,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Harmless cartoon dinosaur race with some real facts, but it is jokey and lively, so stimulation should be raised."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Harmless cartoon dinosaur race with some real facts, but it is jokey and lively, so stimulation should be raised."
     },
     {
       "id": "yt:bh0SAXwHajY",
@@ -782,7 +851,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm BBC explainer with a good fit for the room; one passing mild poop joke."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm BBC explainer with a good fit for the room; one passing mild poop joke."
     },
     {
       "id": "yt:3UqTN9Pw5NA",
@@ -830,7 +902,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-explained look at why the giant shark Megalodon died out, with only a short end plug."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, well-explained look at why the giant shark Megalodon died out, with only a short end plug."
     },
     {
       "id": "yt:QTK_bC00ilg",
@@ -860,7 +935,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Strong, calm explainer; cut the final ~1:07 poster/Patreon outro and trailing outtakes."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Strong, calm explainer; cut the final ~1:07 poster/Patreon outro and trailing outtakes."
     },
     {
       "id": "yt:1qW256pUdYg",
@@ -885,7 +963,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear fossil explainer with nothing concerning; a brief subscribe prompt at the end is minor."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, clear fossil explainer with nothing concerning; a brief subscribe prompt at the end is minor."
     },
     {
       "id": "yt:jdYwMLSNHnU",
@@ -915,7 +996,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Strong, calm hominin science; trim the Patreon outro and note a couple of winking phrases about interbreeding."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Strong, calm hominin science; trim the Patreon outro and note a couple of winking phrases about interbreeding."
     },
     {
       "id": "yt:X31g5TB-MRo",
@@ -949,7 +1033,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A strong science explainer; cut the short CuriosityStream sponsor segments at the start and end."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A strong science explainer; cut the short CuriosityStream sponsor segments at the start and end."
     },
     {
       "id": "yt:HooZ84rpovQ",
@@ -979,7 +1066,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate deep-time story; only the final app and Patreon plug should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate deep-time story; only the final app and Patreon plug should be cut."
     },
     {
       "id": "yt:SDk1Ft50bsI",
@@ -1009,7 +1099,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, informative look at the biggest land mammal ever; only the end channel plugs need trimming."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, informative look at the biggest land mammal ever; only the end channel plugs need trimming."
     },
     {
       "id": "yt:yR8cR75iKGU",
@@ -1039,7 +1132,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A strong, calm Cenozoic overview; only the end poster and subscribe plug should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A strong, calm Cenozoic overview; only the end poster and subscribe plug should be cut."
     },
     {
       "id": "yt:S4vxoP-IF2M",
@@ -1069,7 +1165,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate evolution video; only the closing subscribe and channel plug should be marked."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate evolution video; only the closing subscribe and channel plug should be marked."
     },
     {
       "id": "yt:sZhxCUay5ks",
@@ -1103,7 +1202,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-made fossil history of giant prehistoric dogs; only the sponsor reads need trimming."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, well-made fossil history of giant prehistoric dogs; only the sponsor reads need trimming."
     },
     {
       "id": "yt:moxu_uTemNg",
@@ -1141,7 +1243,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate deep-time explainer; only the sponsor read and end promo need cutting."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate deep-time explainer; only the sponsor read and end promo need cutting."
     },
     {
       "id": "yt:_ANNQKKwWGk",
@@ -1171,7 +1276,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate PBS Eons lesson but dense for 10-year-olds (12+ fit), with a short Patreon plug at the end to cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate PBS Eons lesson but dense for 10-year-olds (12+ fit), with a short Patreon plug at the end to cut."
     },
     {
       "id": "yt:T-hDNbM-WLk",
@@ -1201,7 +1309,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-explained look at the giant fossil snake Titanoboa with nothing unsuitable; only a short Patreon plug at the end."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, well-explained look at the giant fossil snake Titanoboa with nothing unsuitable; only a short Patreon plug at the end."
     },
     {
       "id": "yt:E76vqlhmBlc",
@@ -1231,7 +1342,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, solid evolution explainer; trim the Patreon outro."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, solid evolution explainer; trim the Patreon outro."
     },
     {
       "id": "yt:eCW0zyDGuXc",
@@ -1261,7 +1375,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-explained look at the evolution of speech; the closing Patreon plug should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, well-explained look at the evolution of speech; the closing Patreon plug should be cut."
     },
     {
       "id": "yt:ZQP-7BPvvq0",
@@ -1291,7 +1408,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-made look at the green Sahara; only the last 50 seconds of promos should be trimmed."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, well-made look at the green Sahara; only the last 50 seconds of promos should be trimmed."
     },
     {
       "id": "yt:cC4WiBCoVeo",
@@ -1321,7 +1441,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good deep-time video, but the last 80 seconds are survey, show and Patreon plugs that should be cut or marked."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good deep-time video, but the last 80 seconds are survey, show and Patreon plugs that should be cut or marked."
     },
     {
       "id": "yt:5nCPbPPrQxQ",
@@ -1376,7 +1499,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate sloth evolution video; only the closing Patreon plug should be marked."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate sloth evolution video; only the closing Patreon plug should be marked."
     },
     {
       "id": "yt:772GiBXnWoQ",
@@ -1410,7 +1536,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good T. rex explainer, but it has a long Patreon plug at the end to trim and one mild 'in the act' wink."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good T. rex explainer, but it has a long Patreon plug at the end to trim and one mild 'in the act' wink."
     },
     {
       "id": "yt:LhyQ5z5f-m8",
@@ -1444,7 +1573,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good explainer on the fossil record; the Squarespace ad reads should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good explainer on the fossil record; the Squarespace ad reads should be cut."
     },
     {
       "id": "yt:vMehbbPpIL4",
@@ -1478,7 +1610,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, strong deep-time episode; trim the intro teaser and the long end promotions."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, strong deep-time episode; trim the intro teaser and the long end promotions."
     },
     {
       "id": "yt:Aji2VnQFUCs",
@@ -1503,7 +1638,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, well-explained history of trilobites and mass extinctions."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, well-explained history of trilobites and mass extinctions."
     },
     {
       "id": "yt:ZoHO3fAj_78",
@@ -1533,7 +1671,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate Mesozoic overview that is fine for 10 to 14; only the end plug for another channel should be trimmed."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, accurate Mesozoic overview that is fine for 10 to 14; only the end plug for another channel should be trimmed."
     },
     {
       "id": "yt:a-UZXBF63z4",
@@ -1563,7 +1704,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate fossil explainer suitable for 10 to 14; only the closing Patreon and subscribe plug (12:11 to 12:36) should be trimmed."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, accurate fossil explainer suitable for 10 to 14; only the closing Patreon and subscribe plug (12:11 to 12:36) should be trimmed."
     },
     {
       "id": "yt:_OSRKtT_9vw",
@@ -1597,7 +1741,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A solid whale evolution explainer, but it has a sponsor ad that should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A solid whale evolution explainer, but it has a sponsor ad that should be cut."
     },
     {
       "id": "yt:-wQLKMUWANg",
@@ -1631,7 +1778,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Solid calm explainer on giant prehistoric insects; sponsor segments should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Solid calm explainer on giant prehistoric insects; sponsor segments should be cut."
     },
     {
       "id": "yt:ENK245mtPTo",
@@ -1656,7 +1806,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate explainer on why dinosaurs got so large, with only a brief subscribe ask at the end."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, accurate explainer on why dinosaurs got so large, with only a brief subscribe ask at the end."
     },
     {
       "id": "yt:DI6SemRT2iY",
@@ -1686,7 +1839,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate deep-time explainer with nothing unsuitable; just trim the promo in the last minute."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, accurate deep-time explainer with nothing unsuitable; just trim the promo in the last minute."
     },
     {
       "id": "yt:STn0CxdMIKk",
@@ -1716,7 +1872,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A clear, calm story of how scientists worked out what Spinosaurus was; trim the poster and subscribe plug at the end."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A clear, calm story of how scientists worked out what Spinosaurus was; trim the poster and subscribe plug at the end."
     },
     {
       "id": "yt:Pz1fccY3S84",
@@ -1746,7 +1905,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Interesting fossil mystery, but it repeats poop jokes several times and ends with a long Patreon and podcast pitch."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Interesting fossil mystery, but it repeats poop jokes several times and ends with a long Patreon and podcast pitch."
     },
     {
       "id": "yt:5Ier8c9WFzE",
@@ -1776,7 +1938,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm dinosaur explainer; only the closing social and Patreon plug should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm dinosaur explainer; only the closing social and Patreon plug should be cut."
     },
     {
       "id": "yt:Mto0ih2pvC8",
@@ -1806,7 +1971,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Strong, calm deep-time explainer; only the last 100 seconds of promo should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Strong, calm deep-time explainer; only the last 100 seconds of promo should be cut."
     },
     {
       "id": "yt:aGJ7tg0ifmo",
@@ -1836,7 +2004,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, substantive evolution video; trim the roughly 1.5-minute promo/Patreon outro."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, substantive evolution video; trim the roughly 1.5-minute promo/Patreon outro."
     },
     {
       "id": "yt:rK2nvNxAuk4",
@@ -1870,7 +2041,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, detailed fossil story with no gore; only the metadata needs fixing and the end sponsor read should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, detailed fossil story with no gore; only the metadata needs fixing and the end sponsor read should be cut."
     },
     {
       "id": "yt:6R_NAV8Ieuo",
@@ -1900,7 +2074,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Safe and accurate, but very dense; rate 12+ and cut the end Patreon plug."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Safe and accurate, but very dense; rate 12+ and cut the end Patreon plug."
     },
     {
       "id": "yt:KtsOhmBb92E",
@@ -1934,7 +2111,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, solid Ice Age bear science; the opening merch plug and closing Patreon plug should be cut or marked."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, solid Ice Age bear science; the opening merch plug and closing Patreon plug should be cut or marked."
     },
     {
       "id": "yt:fLjXIFvafSE",
@@ -1964,7 +2144,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good calm fossil explainer; only the closing promo for another show should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good calm fossil explainer; only the closing promo for another show should be cut."
     },
     {
       "id": "yt:KfYn9KVya-Q",
@@ -1989,7 +2172,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, clear Earth-history explainer with only a brief end plug."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, clear Earth-history explainer with only a brief end plug."
     },
     {
       "id": "yt:plYuvU2VZkE",
@@ -2023,7 +2209,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, well-told science history; trim the calendar plug at the start and the Patreon outro."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, well-told science history; trim the calendar plug at the start and the Patreon outro."
     },
     {
       "id": "yt:gIvrGtgVtr8",
@@ -2048,7 +2237,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-explained look at snake evolution that suits 10 to 14."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, well-explained look at snake evolution that suits 10 to 14."
     },
     {
       "id": "yt:ITEMAKa4-lc",
@@ -2078,7 +2270,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, detailed whale evolution video; only the closing Patreon plug and outtake should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, detailed whale evolution video; only the closing Patreon plug and outtake should be cut."
     },
     {
       "id": "yt:vCad77_c-LU",
@@ -2108,7 +2303,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good calm extinction explainer fine for 10+, with a short Patreon plug at the end to cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good calm extinction explainer fine for 10+, with a short Patreon plug at the end to cut."
     },
     {
       "id": "yt:gMdv3JlPizw",
@@ -2138,7 +2336,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-explained deep-time video on sponges; only the closing Patreon plug should be trimmed."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, well-explained deep-time video on sponges; only the closing Patreon plug should be trimmed."
     },
     {
       "id": "yt:xvAvN5xn5oY",
@@ -2168,7 +2369,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, well-made deep-time explainer; the animal-peril flags were illustrations only. End plug should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, well-made deep-time explainer; the animal-peril flags were illustrations only. End plug should be cut."
     },
     {
       "id": "yt:HxA38gH8Gj4",
@@ -2206,7 +2410,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good calm paleontology video; cut the FOREO ad and Patreon plug."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good calm paleontology video; cut the FOREO ad and Patreon plug."
     },
     {
       "id": "yt:kZoTvXvV02A",
@@ -2236,7 +2443,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-explained horse evolution video with a short end plug for a survey and Patreon that should be trimmed."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, well-explained horse evolution video with a short end plug for a survey and Patreon that should be trimmed."
     },
     {
       "id": "yt:2y_wA6GTp2Q",
@@ -2266,7 +2476,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A good, calm paleontology story; only the closing Patreon plug should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A good, calm paleontology story; only the closing Patreon plug should be cut."
     },
     {
       "id": "yt:pk213XSSktQ",
@@ -2304,7 +2517,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm and substantive but dense, with a few channel cross-promos and a subscribe ask that should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm and substantive but dense, with a few channel cross-promos and a subscribe ask that should be cut."
     },
     {
       "id": "yt:4ONwQV26L-k",
@@ -2334,7 +2550,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate earth-history explainer; just trim the brief Patreon plug at the end."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate earth-history explainer; just trim the brief Patreon plug at the end."
     },
     {
       "id": "yt:gWP_tFJmC40",
@@ -2364,7 +2583,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate science explainer fit for 10+, but the catalog summary is wrong and a short Patreon plug at the end should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate science explainer fit for 10+, but the catalog summary is wrong and a short Patreon plug at the end should be cut."
     },
     {
       "id": "yt:QGR5yOrChMA",
@@ -2394,7 +2616,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A strong, calm paleontology episode; only the ReInventors promo near the end should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A strong, calm paleontology episode; only the ReInventors promo near the end should be cut."
     },
     {
       "id": "yt:G0oKBPZODhM",
@@ -2428,7 +2653,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-researched fossil story; cut the end-of-video channel and Patreon plugs."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, well-researched fossil story; cut the end-of-video channel and Patreon plugs."
     },
     {
       "id": "yt:E1h4kgt2520",
@@ -2458,7 +2686,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good calm fossil explainer; only the closing Patreon plug should be trimmed."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good calm fossil explainer; only the closing Patreon plug should be trimmed."
     },
     {
       "id": "yt:gUdtcx-6OBE",
@@ -2492,7 +2723,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate and well explained, but it has sponsor and promo segments at the start and end that should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate and well explained, but it has sponsor and promo segments at the start and end that should be cut."
     },
     {
       "id": "yt:M6_7Q7uUhmU",
@@ -2522,7 +2756,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate deep-time science; only the Patreon end plug should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate deep-time science; only the Patreon end plug should be cut."
     },
     {
       "id": "yt:T2kURaqzCdA",
@@ -2556,7 +2793,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm fossil detective story about two animals found together in a burrow; the flood death is told briefly and gently."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm fossil detective story about two animals found together in a burrow; the flood death is told briefly and gently."
     },
     {
       "id": "yt:-8W26SiCylI",
@@ -2586,7 +2826,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-made fossil explainer suitable for 10 to 14; only the closing Patreon outro (10:03 to 10:51) should be trimmed."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, well-made fossil explainer suitable for 10 to 14; only the closing Patreon outro (10:03 to 10:51) should be trimmed."
     },
     {
       "id": "yt:S5GHg27wYLI",
@@ -2611,7 +2854,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate fossil mystery; only a brief subscribe request at the end."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, accurate fossil mystery; only a brief subscribe request at the end."
     },
     {
       "id": "yt:scAp-fncp64",
@@ -2645,7 +2891,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate pterosaur explainer, fine for 10+, but the Curiosity Stream sponsor reads should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, accurate pterosaur explainer, fine for 10+, but the Curiosity Stream sponsor reads should be cut."
     },
     {
       "id": "yt:tdfFoSC8_7k",
@@ -2670,7 +2919,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-explained fossil mystery with nothing unsuitable; only a brief end plug."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, well-explained fossil mystery with nothing unsuitable; only a brief end plug."
     },
     {
       "id": "yt:rGthtRZl8B0",
@@ -2704,7 +2956,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm fossil documentary suitable for 10 to 14; cut the sponsor intro and outro plugs."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm fossil documentary suitable for 10 to 14; cut the sponsor intro and outro plugs."
     },
     {
       "id": "yt:oPJnqWke5n8",
@@ -2738,7 +2993,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good calm paleontology video for 10+, but it needs the two ExpressVPN ad segments cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good calm paleontology video for 10+, but it needs the two ExpressVPN ad segments cut."
     },
     {
       "id": "yt:5pVTZH1LyTw",
@@ -2768,7 +3026,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, solid fossil-fish explainer; just the final plug at the end should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, solid fossil-fish explainer; just the final plug at the end should be cut."
     },
     {
       "id": "yt:lJNoAE0UHzY",
@@ -2798,7 +3059,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate fossil story; just a short Patreon plug at the end to trim."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate fossil story; just a short Patreon plug at the end to trim."
     },
     {
       "id": "yt:YWZgfPGtQEs",
@@ -2836,7 +3100,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good, calm geology story, but the metadata describes the wrong lake and a sponsor read and Patreon plug should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good, calm geology story, but the metadata describes the wrong lake and a sponsor read and Patreon plug should be cut."
     },
     {
       "id": "yt:1sQXTXbuLYo",
@@ -2870,7 +3137,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good, calm fossil explainer; cut the Audible sponsor reads and brief Patreon plug."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good, calm fossil explainer; cut the Audible sponsor reads and brief Patreon plug."
     },
     {
       "id": "yt:zWeYCULC0UQ",
@@ -2900,7 +3170,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, substantive bat-evolution video; only the closing Patreon plug should be marked."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, substantive bat-evolution video; only the closing Patreon plug should be marked."
     },
     {
       "id": "yt:Do-ihwWeS3Y",
@@ -2934,7 +3207,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A thoughtful, calm look at how fossils may have shaped monster myths; only the promo and Patreon pitch at the end need cutting."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A thoughtful, calm look at how fossils may have shaped monster myths; only the promo and Patreon pitch at the end need cutting."
     },
     {
       "id": "yt:34BhCFmE12c",
@@ -2964,7 +3240,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm and educational; only the closing show promo and Patreon plug should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm and educational; only the closing show promo and Patreon plug should be cut."
     },
     {
       "id": "yt:dyiZaHIRM6w",
@@ -2998,7 +3277,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good evolution explainer, but the Smithsonian livestream and TV-special promos at the start and end should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good evolution explainer, but the Smithsonian livestream and TV-special promos at the start and end should be cut."
     },
     {
       "id": "yt:HMArjGQwLvY",
@@ -3032,7 +3314,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, strong penguin evolution episode; the sponsor read and end plugs should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, strong penguin evolution episode; the sponsor read and end plugs should be cut."
     },
     {
       "id": "yt:8ZEYcbhcLsw",
@@ -3062,7 +3347,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, solid look at the extinct Irish elk; only a short Patreon plug at the end to trim."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, solid look at the extinct Irish elk; only a short Patreon plug at the end to trim."
     },
     {
       "id": "yt:SR3OOP9mImI",
@@ -3096,7 +3384,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good calm explainer on Dimetrodon and early mammal relatives, but it has a sponsor read that should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good calm explainer on Dimetrodon and early mammal relatives, but it has a sponsor read that should be cut."
     },
     {
       "id": "yt:vgqs_9BBX10",
@@ -3126,7 +3417,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-illustrated prehistoric reptile explainer; cut the show promo and Patreon plug at the end."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, well-illustrated prehistoric reptile explainer; cut the show promo and Patreon plug at the end."
     },
     {
       "id": "yt:xbmLqrnxH2w",
@@ -3156,7 +3450,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, informative prehistoric-predator episode; only a brief Patreon plug at the end to cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, informative prehistoric-predator episode; only a brief Patreon plug at the end to cut."
     },
     {
       "id": "yt:LZiHLKAymdM",
@@ -3190,7 +3487,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A strong, calm science video about how fossils are dated, with sponsor and channel plugs to trim."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A strong, calm science video about how fossils are dated, with sponsor and channel plugs to trim."
     },
     {
       "id": "yt:3bFtotU0of4",
@@ -3224,7 +3524,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Strong calm human-evolution explainer; the CuriosityStream sponsor read and Patreon/merch plug should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Strong calm human-evolution explainer; the CuriosityStream sponsor read and Patreon/merch plug should be cut."
     },
     {
       "id": "yt:NzOPAoRWOLg",
@@ -3254,7 +3557,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good calm deep-time explainer; the Study Hall ad and Patreon plug at the end should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good calm deep-time explainer; the Study Hall ad and Patreon plug at the end should be cut."
     },
     {
       "id": "yt:w6YX8AWXrCA",
@@ -3288,7 +3594,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A good calm deep-time explainer, but it has a short sponsor read and Patreon plug to cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A good calm deep-time explainer, but it has a short sponsor read and Patreon plug to cut."
     },
     {
       "id": "yt:PGBf4Q2XWZo",
@@ -3318,7 +3627,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, solid fossil-science video with only a short end-of-video Patreon plug to trim."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, solid fossil-science video with only a short end-of-video Patreon plug to trim."
     },
     {
       "id": "yt:hbjIhPHRZgc",
@@ -3343,7 +3655,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-explained look at sabertooth evolution; kill details are brief and shown only as illustrations."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, well-explained look at sabertooth evolution; kill details are brief and shown only as illustrations."
     },
     {
       "id": "yt:_nJdWqtMljs",
@@ -3373,7 +3688,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate fossil DNA explainer; only a brief Patreon plug at the end should be trimmed."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate fossil DNA explainer; only a brief Patreon plug at the end should be trimmed."
     },
     {
       "id": "yt:h777yfE39O8",
@@ -3403,7 +3721,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, thoughtful fossil story, fine for 10+; only the closing merch and Patreon plug (9:02 to 9:34) should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, thoughtful fossil story, fine for 10+; only the closing merch and Patreon plug (9:02 to 9:34) should be cut."
     },
     {
       "id": "yt:PUDvZYXxMuQ",
@@ -3433,7 +3754,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, substantive deep-time video; only the end promo segment needs cutting."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, substantive deep-time video; only the end promo segment needs cutting."
     },
     {
       "id": "yt:sWGYZDiHoXY",
@@ -3463,7 +3787,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A strong, calm deep-time explainer for curious kids; only the end calendar and Patreon plug needs trimming."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A strong, calm deep-time explainer for curious kids; only the end calendar and Patreon plug needs trimming."
     },
     {
       "id": "yt:eQPAH9KuxhY",
@@ -3493,7 +3820,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good calm paleontology episode; fix the misleading 'giant ants' title and trim the closing Patreon plug."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good calm paleontology episode; fix the misleading 'giant ants' title and trim the closing Patreon plug."
     },
     {
       "id": "yt:pwW40Dj5Sro",
@@ -3523,7 +3853,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, well-made evolution explainer; only the closing Patreon plug needs trimming."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, well-made evolution explainer; only the closing Patreon plug needs trimming."
     },
     {
       "id": "yt:knh8skpSQLs",
@@ -3553,7 +3886,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm fossil explainer; only the outro Patreon plug should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm fossil explainer; only the outro Patreon plug should be cut."
     },
     {
       "id": "yt:aOeFRg_1_Yg",
@@ -3583,7 +3919,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate PBS Eons explainer on feathered dinosaurs; the fossil images are not gory and the end promo is brief."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, accurate PBS Eons explainer on feathered dinosaurs; the fossil images are not gory and the end promo is brief."
     },
     {
       "id": "yt:IIA-k_bBcL0",
@@ -3608,7 +3947,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-explained science idea that is honest about being speculation."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, well-explained science idea that is honest about being speculation."
     },
     {
       "id": "yt:-Wfu0GR-mE8",
@@ -3638,7 +3980,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A strong, calm deep-time compilation; trim the closing channel plug."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A strong, calm deep-time compilation; trim the closing channel plug."
     },
     {
       "id": "yt:ly8K257P2BI",
@@ -3668,7 +4013,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Accurate, lively dinosaur explainer; cut the closing Subbable and channel plug."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Accurate, lively dinosaur explainer; cut the closing Subbable and channel plug."
     },
     {
       "id": "yt:1iNcRJGzzxs",
@@ -3698,7 +4046,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A clear science explainer on why the dinosaurs died out; just trim the short end plug and mark it as lively."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A clear science explainer on why the dinosaurs died out; just trim the short end plug and mark it as lively."
     },
     {
       "id": "yt:QHe1wmEaYWo",
@@ -3723,7 +4074,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear short explainer on why land mammals are smaller than dinosaurs, with nothing unsuitable."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, clear short explainer on why land mammals are smaller than dinosaurs, with nothing unsuitable."
     },
     {
       "id": "yt:xpo8SdY1JSw",
@@ -3748,7 +4102,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A short, calm and accurate explainer on why the ladder picture of evolution is wrong, with a brief subscribe plug."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A short, calm and accurate explainer on why the ladder picture of evolution is wrong, with a brief subscribe plug."
     },
     {
       "id": "yt:ROwKq3kxPEA",
@@ -3801,7 +4158,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate SciShow countdown of the oldest fossils that suits the room and age."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, accurate SciShow countdown of the oldest fossils that suits the room and age."
     },
     {
       "id": "yt:dC_2WXyORGA",
@@ -3831,7 +4191,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, well-explained look at Earth's past climates; only a short end-of-video subscribe plug to trim."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, well-explained look at Earth's past climates; only a short end-of-video subscribe plug to trim."
     },
     {
       "id": "yt:iZkVBCgmZ_E",
@@ -3856,7 +4219,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate fossil story about a giant prehistoric seabird with nothing objectionable."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, accurate fossil story about a giant prehistoric seabird with nothing objectionable."
     },
     {
       "id": "yt:0vLSNk5nZQY",
@@ -3881,7 +4247,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm Smithsonian clip about the discovery of Homo naledi fossils; the ending is a teaser but it stands alone."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm Smithsonian clip about the discovery of Homo naledi fossils; the ending is a teaser but it stands alone."
     }
   ]
 }

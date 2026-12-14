@@ -25,7 +25,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm accurate explainer on how muscles grow, with only a brief clinical hormone mention."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm accurate explainer on how muscles grow, with only a brief clinical hormone mention."
     },
     {
       "id": "yt:g1pb2aK2we4",
@@ -50,7 +53,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate animated explainer on stretching with nothing unsuitable."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate animated explainer on stretching with nothing unsuitable."
     },
     {
       "id": "yt:eEWa7cpiyD8",
@@ -80,7 +86,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, useful walking explainer; only the end funder credit may be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, useful walking explainer; only the end funder credit may be cut."
     },
     {
       "id": "yt:wUEl8KrMz14",
@@ -105,7 +114,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm animated health explainer on why moving matters, fine for 10 and up."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm animated health explainer on why moving matters, fine for 10 and up."
     }
   ]
 }

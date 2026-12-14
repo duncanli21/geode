@@ -30,7 +30,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm art demo of coloring a realistic eye with several media; only a brief plug for the artist's own books at the end."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm art demo of coloring a realistic eye with several media; only a brief plug for the artist's own books at the end."
     },
     {
       "id": "yt:PMerSm2ToFY",
@@ -55,7 +58,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm and substantive, but dense university-level turbulence maths and a brief mention of Van Gogh mutilating his ear make it better for 12 and up."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm and substantive, but dense university-level turbulence maths and a brief mention of Van Gogh mutilating his ear make it better for 12 and up."
     },
     {
       "id": "yt:IplXimG5nUc",

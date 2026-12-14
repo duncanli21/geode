@@ -25,7 +25,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate ship-paint explainer; depth is nearer 'curious' than 'intro'."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate ship-paint explainer; depth is nearer 'curious' than 'intro'."
     },
     {
       "id": "yt:A2QfV11XYD8",
@@ -50,7 +53,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear animated explanation of ship stabilisers with only a passing champagne example and a brief subscribe ask."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, clear animated explanation of ship stabilisers with only a passing champagne example and a brief subscribe ask."
     },
     {
       "id": "yt:URgSFglbl5g",
@@ -75,7 +81,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-explained look at ship hull speed, fine for 10 and up."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, well-explained look at ship hull speed, fine for 10 and up."
     },
     {
       "id": "yt:5Z7bTmZVPTI",
@@ -100,7 +109,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Factual, calm engineering explainer on ship wastewater; only a very mild closing quip."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Factual, calm engineering explainer on ship wastewater; only a very mild closing quip."
     },
     {
       "id": "yt:8AbtCE-sePc",
@@ -130,7 +142,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A good calm story of an Arctic submarine expedition, but the last 2.5 minutes are a Nebula ad that should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A good calm story of an Arctic submarine expedition, but the last 2.5 minutes are a Nebula ad that should be cut."
     },
     {
       "id": "yt:pW0eZRoQ86g",
@@ -164,7 +179,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A good calm engineering story, but the opening and the final minute are sponsor ads that should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A good calm engineering story, but the opening and the final minute are sponsor ads that should be cut."
     },
     {
       "id": "yt:W1L1sU0uI0o",
@@ -216,7 +234,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, informative aircraft history that suits 10 to 14; only the Audible ad at the end needs cutting."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, informative aircraft history that suits 10 to 14; only the Audible ad at the end needs cutting."
     },
     {
       "id": "yt:1venL93QmXA",
@@ -250,7 +271,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. The sleeping-quarters content is fine, but repeated sponsor and giveaway pushes with a newsletter signup make it engagement bait for kids."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "The sleeping-quarters content is fine, but repeated sponsor and giveaway pushes with a newsletter signup make it engagement bait for kids."
     },
     {
       "id": "yt:lw6mjVIdbbc",
@@ -307,7 +331,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good, calm aviation explainer, but it carries two Skillshare sponsor reads that should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good, calm aviation explainer, but it carries two Skillshare sponsor reads that should be cut."
     },
     {
       "id": "yt:9CGh1v-lWRs",
@@ -366,7 +393,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A clear, calm explainer on a gyroscope monorail, but it has a mid-video ad and an end giveaway that should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A clear, calm explainer on a gyroscope monorail, but it has a mid-video ad and an end giveaway that should be cut."
     },
     {
       "id": "yt:0GMBJFqgHfc",
@@ -391,7 +421,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A friendly, simple introduction to the engineering process through a robot design challenge, fine for 10 and up."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A friendly, simple introduction to the engineering process through a robot design challenge, fine for 10 and up."
     },
     {
       "id": "yt:lSdaf8_Mr8E",
@@ -416,7 +449,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Safe and clear, but it is a general engineering-process lesson that sits poorly in the Vehicles and Machines room."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Safe and clear, but it is a general engineering-process lesson that sits poorly in the Vehicles and Machines room."
     },
     {
       "id": "yt:kgi450L7Kcs",
@@ -441,7 +477,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm look at how a cruise ship is steered into port."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm look at how a cruise ship is steered into port."
     },
     {
       "id": "yt:m37z5R2rJ5E",
@@ -466,7 +505,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Short calm explainer on lightning protection for aircraft; nothing unsuitable."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Short calm explainer on lightning protection for aircraft; nothing unsuitable."
     }
   ]
 }

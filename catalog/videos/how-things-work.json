@@ -24,7 +24,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A clear, calm animated explainer of flash storage; dense but suited to a curious 12+, with only a short subscribe ask at the end."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A clear, calm animated explainer of flash storage; dense but suited to a curious 12+, with only a short subscribe ask at the end."
     },
     {
       "id": "yt:SAaESb4wTCM",
@@ -53,7 +56,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Excellent calm explainer; trim the PCBWay sponsor and end asks."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Excellent calm explainer; trim the PCBWay sponsor and end asks."
     },
     {
       "id": "yt:9DnnxvS6BBQ",
@@ -90,7 +96,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A high-quality but advanced electron microscope explainer; rate 12+ and cut the sponsor segments."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A high-quality but advanced electron microscope explainer; rate 12+ and cut the sponsor segments."
     },
     {
       "id": "yt:PenTzO3t2T8",
@@ -114,7 +123,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. An inspiring, calm astronaut-training and launch story with only a very mild word."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "An inspiring, calm astronaut-training and launch story with only a very mild word."
     },
     {
       "id": "yt:MjBBWqeB5ko",
@@ -143,7 +155,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A safe, clear bubble experiment; only the closing book plug should be trimmed."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A safe, clear bubble experiment; only the closing book plug should be trimmed."
     },
     {
       "id": "yt:sRXpz3_FPJo",
@@ -172,7 +187,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear kitchen science experiment explaining vinegar reactions and osmosis, with only a brief book plug at the end."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, clear kitchen science experiment explaining vinegar reactions and osmosis, with only a brief book plug at the end."
     },
     {
       "id": "yt:SdL55HWNPRM",
@@ -218,7 +236,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear animated explanation of how a DC motor works."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, clear animated explanation of how a DC motor works."
     },
     {
       "id": "yt:cFBRawYov00",
@@ -242,7 +263,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-explained 3D tour of how the Space Shuttle was built and flown, suitable for 10 and up."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, well-explained 3D tour of how the Space Shuttle was built and flown, suitable for 10 and up."
     },
     {
       "id": "yt:IrdYueB9pY4",
@@ -315,7 +339,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, clear DNA extraction demo with good science; only a short end Patreon plug to trim, and tasting is harmless."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, clear DNA extraction demo with good science; only a short end Patreon plug to trim, and tasting is harmless."
     },
     {
       "id": "yt:oIkhgagvrjI",
@@ -366,7 +393,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Safe and friendly cake-cutting demo; 12+ rating is unneeded and the closing book plug should be trimmed."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Safe and friendly cake-cutting demo; 12+ rating is unneeded and the closing book plug should be trimmed."
     },
     {
       "id": "yt:w-I6XTVZXww",
@@ -390,7 +420,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Fun maths puzzle for curious teens, but it presents a debated 'proof' without caveats, so 12+ and deep."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Fun maths puzzle for curious teens, but it presents a debated 'proof' without caveats, so 12+ and deep."
     },
     {
       "id": "yt:JFFhD5HeByM",
@@ -437,7 +470,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Curious, calm physics demo with nothing unsuitable."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Curious, calm physics demo with nothing unsuitable."
     },
     {
       "id": "yt:PCuyCJocJWg",
@@ -466,7 +502,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good calm science explainer for this age; only the closing Patreon pitch (9:48 to 11:17) should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good calm science explainer for this age; only the closing Patreon pitch (9:48 to 11:17) should be cut."
     },
     {
       "id": "yt:ckSoDW2-wrc",
@@ -517,7 +556,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate ocean-science list suitable for 10 to 14; only the closing Patreon plug should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate ocean-science list suitable for 10 to 14; only the closing Patreon plug should be cut."
     },
     {
       "id": "yt:LK5cPn6eGbc",
@@ -550,7 +592,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A good explainer on sharpness; the two Linode sponsor reads should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A good explainer on sharpness; the two Linode sponsor reads should be cut."
     },
     {
       "id": "yt:kxLoycj4pJY",
@@ -623,7 +668,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A clear, friendly experiment about how brains learn; only a short Audible plug at the end needs cutting."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A clear, friendly experiment about how brains learn; only a short Audible plug at the end needs cutting."
     },
     {
       "id": "yt:jJL0XoNBaac",
@@ -660,7 +708,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good science explainer with a long KiwiCo ad and a brief poison-joke framing; cut the ad."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good science explainer with a long KiwiCo ad and a brief poison-joke framing; cut the ad."
     },
     {
       "id": "yt:wCxRHueX6jQ",
@@ -689,7 +740,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A good, calm explanation of how a Wirtz pump works, but the Incogni sponsor segment near the end should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A good, calm explanation of how a Wirtz pump works, but the Incogni sponsor segment near the end should be cut."
     },
     {
       "id": "yt:DAUl6upA3q4",
@@ -722,7 +776,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Solid science video but chemistry is dense for 10-year-olds and it has a Wondrium sponsor read and Patreon plugs to cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Solid science video but chemistry is dense for 10-year-olds and it has a Wondrium sponsor read and Patreon plugs to cut."
     },
     {
       "id": "yt:9Bqg-6nzkzw",
@@ -751,7 +808,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A good demo-and-explain video with only a short subscribe and merch plug at the end to trim."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A good demo-and-explain video with only a short subscribe and merch plug at the end to trim."
     },
     {
       "id": "yt:ZPw9dSV6y2c",
@@ -780,7 +840,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A good calm ant experiment, but the final minute is a subscription-box pitch that should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A good calm ant experiment, but the final minute is a subscription-box pitch that should be cut."
     },
     {
       "id": "yt:rvVF5QWSYF4",
@@ -804,7 +867,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Short, calm, accurate demo of equilibrium and the gömböc; only a brief subscribe ask at the end."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Short, calm, accurate demo of equilibrium and the gömböc; only a brief subscribe ask at the end."
     },
     {
       "id": "yt:uxPdPpi5W4o",
@@ -828,7 +894,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good, calm science explainer that is fine for a 10-year-old, so the catalog's 12+ rating can be lowered to 10+."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good, calm science explainer that is fine for a 10-year-old, so the catalog's 12+ rating can be lowered to 10+."
     },
     {
       "id": "yt:AeJ9q45PfD0",
@@ -852,7 +921,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Well-explained science demo; lab flame experiment is supervised and the only caution is the 12+ density."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Well-explained science demo; lab flame experiment is supervised and the only caution is the 12+ density."
     },
     {
       "id": "yt:GcdB5bFwio4",
@@ -876,7 +948,10 @@
         "claude-draft"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Interesting aerogel science, but a blowtorch-on-skin demo and dense chemistry make it 12+ with a person checking the risk."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Interesting aerogel science, but a blowtorch-on-skin demo and dense chemistry make it 12+ with a person checking the risk."
     },
     {
       "id": "yt:R-Iak3Wvh9c",
@@ -901,7 +976,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Clear short explainer with nothing unsuitable."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Clear short explainer with nothing unsuitable."
     },
     {
       "id": "yt:YbAWny7FV3w",
@@ -926,7 +1004,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A clear, friendly weather versus climate explainer for upper-elementary level."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A clear, friendly weather versus climate explainer for upper-elementary level."
     },
     {
       "id": "yt:21bZx0vBI9s",
@@ -951,7 +1032,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate narration of lava reaching the sea with no unsuitable content."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate narration of lava reaching the sea with no unsuitable content."
     },
     {
       "id": "yt:DHyohubBwqM",
@@ -976,7 +1060,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A friendly, safe photosynthesis demo; only the stimulation rating should be lively."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A friendly, safe photosynthesis demo; only the stimulation rating should be lively."
     },
     {
       "id": "yt:dQ47ocCsUPs",
@@ -1001,7 +1088,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A clear, calm science explainer on gravity and air resistance with nothing inappropriate."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A clear, calm science explainer on gravity and air resistance with nothing inappropriate."
     },
     {
       "id": "yt:oT_fd03fz_A",
@@ -1026,7 +1116,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate short explainer about measuring mountain heights."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate short explainer about measuring mountain heights."
     },
     {
       "id": "yt:ZpgBX5oKwaM",
@@ -1051,7 +1144,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Clear, friendly explainer on how cave formations grow, with no concerns."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Clear, friendly explainer on how cave formations grow, with no concerns."
     },
     {
       "id": "yt:C6sjS4rdgi0",
@@ -1076,7 +1172,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, friendly science video with simple brain illusions and no content problems for ages 10 to 14."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, friendly science video with simple brain illusions and no content problems for ages 10 to 14."
     },
     {
       "id": "yt:vUA39d3_y_o",
@@ -1101,7 +1200,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear science explainer about geysers with nothing objectionable."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, clear science explainer about geysers with nothing objectionable."
     },
     {
       "id": "yt:xKxrkht7CpY",
@@ -1126,7 +1228,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate science explainer with nothing concerning; a little technical in the middle."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate science explainer with nothing concerning; a little technical in the middle."
     },
     {
       "id": "yt:9iMGFqMmUFs",
@@ -1151,7 +1256,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm TED-Ed health explainer; brief clinical words only."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm TED-Ed health explainer; brief clinical words only."
     },
     {
       "id": "yt:Y6e_m9iq-4Q",
@@ -1176,7 +1284,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate animated explanation of floaters and related eye effects, suitable for 10 and up."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, accurate animated explanation of floaters and related eye effects, suitable for 10 and up."
     },
     {
       "id": "yt:A-QgGXbDyR0",
@@ -1201,7 +1312,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear animated explainer on energy laws, suitable for 10 and up."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, clear animated explainer on energy laws, suitable for 10 and up."
     },
     {
       "id": "yt:Og5xAdC8EUI",
@@ -1231,7 +1345,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clinical digestion explainer fine for 10+; a short end self-promo segment should be trimmed."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, clinical digestion explainer fine for 10+; a short end self-promo segment should be trimmed."
     },
     {
       "id": "yt:x6DUOokXZAo",
@@ -1256,7 +1373,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate animated explainer on why dandruff happens, suitable for 10 to 14."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, accurate animated explainer on why dandruff happens, suitable for 10 to 14."
     },
     {
       "id": "yt:TGLYcYCm2FM",
@@ -1281,7 +1401,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-explained animation on why left-handedness persists, with nothing inappropriate."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, well-explained animation on why left-handedness persists, with nothing inappropriate."
     },
     {
       "id": "yt:Wx9vPv-T51I",
@@ -1306,7 +1429,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, factual animated explainer on tsunamis; death tolls are mentioned without graphic detail."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, factual animated explainer on tsunamis; death tolls are mentioned without graphic detail."
     },
     {
       "id": "yt:WuyPuH9ojCE",
@@ -1331,7 +1457,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, useful explainer on stress and the brain; only the depth rating should change to deep."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, useful explainer on stress and the brain; only the depth rating should change to deep."
     },
     {
       "id": "yt:PzfLDi-sL3w",
@@ -1356,7 +1485,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear animated health explainer suitable for 10 to 14."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, clear animated health explainer suitable for 10 to 14."
     },
     {
       "id": "yt:jf_4z4AKwJg",
@@ -1381,7 +1513,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm animated explanation of how gold forms in exploding stars; only the depth rating needs raising."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm animated explanation of how gold forms in exploding stars; only the depth rating needs raising."
     },
     {
       "id": "yt:4OpBylwH9DU",
@@ -1406,7 +1541,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate animated history of how cell theory developed, with nothing unsuitable for 10 to 14."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate animated history of how cell theory developed, with nothing unsuitable for 10 to 14."
     },
     {
       "id": "yt:yQP4UJhNn0I",
@@ -1431,7 +1569,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-made animated explainer on atom size that suits ages 10 to 14."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, well-made animated explainer on atom size that suits ages 10 to 14."
     },
     {
       "id": "yt:R3tbVHlsKhs",
@@ -1461,7 +1602,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-made physics explainer suitable for 10 to 14; only a trailing end-card segment is marked for trimming."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, well-made physics explainer suitable for 10 to 14; only a trailing end-card segment is marked for trimming."
     },
     {
       "id": "yt:zGoBFU1q4g0",
@@ -1486,7 +1630,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm cartoon dental-health explainer suitable for ages 10 and up."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm cartoon dental-health explainer suitable for ages 10 and up."
     },
     {
       "id": "yt:AmFMJC45f1Q",
@@ -1511,7 +1658,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear maths lesson on doubling; fine for 10+, but it belongs in a maths room rather than How Things Work."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, clear maths lesson on doubling; fine for 10+, but it belongs in a maths room rather than How Things Work."
     },
     {
       "id": "yt:W0GpIMNTPYg",
@@ -1536,7 +1686,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clinical animated explainer on kidney stones, suitable for 10 to 14."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, clinical animated explainer on kidney stones, suitable for 10 to 14."
     },
     {
       "id": "yt:keMF8YzQoRM",
@@ -1561,7 +1714,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good science, but the story is a cartoon dating and breakup, which may fall under the owner's no-romance rule."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good science, but the story is a cartoon dating and breakup, which may fall under the owner's no-romance rule."
     },
     {
       "id": "yt:XPDVmBg5DeE",
@@ -1586,7 +1742,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm animated explainer on vision problems and LASIK; surgery description is clinical and not graphic."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm animated explainer on vision problems and LASIK; surgery description is clinical and not graphic."
     },
     {
       "id": "yt:7bUVjJWA6Vw",
@@ -1611,7 +1770,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, well-made TED-Ed history of measurement units suited to 10 to 14."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, well-made TED-Ed history of measurement units suited to 10 to 14."
     },
     {
       "id": "yt:TLVwELDMDWs",
@@ -1636,7 +1798,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, cartoon-animated explainer of wound healing with no gore."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, cartoon-animated explainer of wound healing with no gore."
     },
     {
       "id": "yt:_GLb0s-FfZU",
@@ -1674,7 +1839,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, well-made science story about fire and life on Earth; the VPN ad and end plugs should be cut and the room may need changing."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, well-made science story about fire and life on Earth; the VPN ad and end plugs should be cut and the room may need changing."
     },
     {
       "id": "yt:PzshAqowsyI",
@@ -1708,7 +1876,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Well-told science on plant caffeine; cut the sponsor read and promos at the end."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Well-told science on plant caffeine; cut the sponsor read and promos at the end."
     },
     {
       "id": "yt:29Ts7CsJDpg",
@@ -1733,7 +1904,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate look at how butterfly wings make blue without pigment."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, accurate look at how butterfly wings make blue without pigment."
     },
     {
       "id": "yt:Gojddrb70N8",
@@ -1758,7 +1932,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good calm science explainer; only the depth rating should drop from deep to curious."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good calm science explainer; only the depth rating should drop from deep to curious."
     },
     {
       "id": "yt:5UCQoFO9dIk",
@@ -1788,7 +1965,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. An excellent calm explainer on insect vision; only the brief end promo for other episodes could be trimmed."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "An excellent calm explainer on insect vision; only the brief end promo for other episodes could be trimmed."
     },
     {
       "id": "yt:ELchwUIlWa8",
@@ -1813,7 +1993,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A cheerful, safe and clear intro to states of matter, good for the younger end of the range."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A cheerful, safe and clear intro to states of matter, good for the younger end of the range."
     },
     {
       "id": "yt:ljRlB6TuMOU",
@@ -1838,7 +2021,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Simple, accurate gravity explainer suitable for ages 10 to 14."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Simple, accurate gravity explainer suitable for ages 10 to 14."
     },
     {
       "id": "yt:37pir0ej_SE",
@@ -1863,7 +2049,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate Crash Course Kids explainer on chemical changes; the lit match is brief and warned against copying."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate Crash Course Kids explainer on chemical changes; the lit match is brief and warned against copying."
     },
     {
       "id": "yt:jA0PzblYPUM",
@@ -1888,7 +2077,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear Crash Course Kids explainer on mixtures and solutions that fits a 10-year-old."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, clear Crash Course Kids explainer on mixtures and solutions that fits a 10-year-old."
     },
     {
       "id": "yt:npv74D2MO6Q",
@@ -1913,7 +2105,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A friendly upper-elementary introduction to particles and states of matter."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A friendly upper-elementary introduction to particles and states of matter."
     },
     {
       "id": "yt:z5G4NCwWUxY",
@@ -1938,7 +2133,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate water-cycle explainer with a simple home experiment."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate water-cycle explainer with a simple home experiment."
     },
     {
       "id": "yt:o_bbQ0m3wuM",
@@ -1986,7 +2184,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Friendly upper-elementary science lesson with nothing unsuitable."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Friendly upper-elementary science lesson with nothing unsuitable."
     },
     {
       "id": "yt:3lHHOiTdmK4",
@@ -2011,7 +2212,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, clear science explainer with nothing unsuitable for 10 to 14."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, clear science explainer with nothing unsuitable for 10 to 14."
     },
     {
       "id": "yt:Fnd-2jetT1w",
@@ -2036,7 +2240,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A friendly, accurate science explainer with a safe kitchen activity."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A friendly, accurate science explainer with a safe kitchen activity."
     },
     {
       "id": "yt:tGfLhPslEjQ",
@@ -2061,7 +2268,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Friendly upper-elementary science explainer on improving materials, with no concerns."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Friendly upper-elementary science explainer on improving materials, with no concerns."
     },
     {
       "id": "yt:dN2VDcmuTl4",
@@ -2086,7 +2296,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, upper-elementary science explainer on physical properties of materials."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, upper-elementary science explainer on physical properties of materials."
     },
     {
       "id": "yt:EstPeBt9CyU",
@@ -2111,7 +2324,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Clear, friendly photosynthesis explainer suitable for 10 and up."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Clear, friendly photosynthesis explainer suitable for 10 and up."
     },
     {
       "id": "yt:V6D5UvJv1Zo",
@@ -2136,7 +2352,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Safe, clear short lesson on conservation of mass, pitched a little young but acceptable."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Safe, clear short lesson on conservation of mass, pitched a little young but acceptable."
     },
     {
       "id": "yt:dxcx35x5L9Y",
@@ -2161,7 +2380,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A clear, accurate physics explainer with a safe home experiment."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A clear, accurate physics explainer with a safe home experiment."
     },
     {
       "id": "yt:MraHoI-Yik4",
@@ -2186,7 +2408,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate explainer on lab-grown diamonds with nothing objectionable."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate explainer on lab-grown diamonds with nothing objectionable."
     },
     {
       "id": "yt:zD7W5O0BH7g",
@@ -2211,7 +2436,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Simple, accurate science explainer on grouping materials by properties."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Simple, accurate science explainer on grouping materials by properties."
     },
     {
       "id": "yt:YCQXDegwnoE",
@@ -2236,7 +2464,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Clear, calm upper-elementary science explainer, suitable for 10 and up."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Clear, calm upper-elementary science explainer, suitable for 10 and up."
     },
     {
       "id": "yt:T7hK6OMpvbE",
@@ -2261,7 +2492,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Crash Course Kids science explainer; one brief mild pee joke."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Crash Course Kids science explainer; one brief mild pee joke."
     },
     {
       "id": "yt:TuliHTVEZXI",
@@ -2286,7 +2520,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Plain science of beard growth; fine for 10 and up, so the 12+ rating can be lowered."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Plain science of beard growth; fine for 10 and up, so the 12+ rating can be lowered."
     },
     {
       "id": "yt:QNJkcr7u2TY",
@@ -2339,7 +2576,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Solid, calm physics explainer that is dense for 10-year-olds (12+); only a short Patreon plug to cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Solid, calm physics explainer that is dense for 10-year-olds (12+); only a short Patreon plug to cut."
     },
     {
       "id": "yt:EHQ4n980evI",
@@ -2364,7 +2604,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm clinical health explainer; the only blemishes are two brief, mild toilet nods."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm clinical health explainer; the only blemishes are two brief, mild toilet nods."
     },
     {
       "id": "yt:DRLkDafQbP8",
@@ -2394,7 +2637,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, solid psychology explainer suited to 12+, with a Patreon plug at the end that should be cut."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, solid psychology explainer suited to 12+, with a Patreon plug at the end that should be cut."
     },
     {
       "id": "yt:GhbuhT1GDpI",
@@ -2419,7 +2665,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Real demo but the explanation is high-school chemistry delivered at a fast, lively pace with a muddled step."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Real demo but the explanation is high-school chemistry delivered at a fast, lively pace with a muddled step."
     },
     {
       "id": "yt:2MDNvKXdLEM",
@@ -2444,7 +2693,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate psychology explainer with a brief Patreon plug, but more suited to 12+ and only loosely fits How Things Work."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate psychology explainer with a brief Patreon plug, but more suited to 12+ and only loosely fits How Things Work."
     },
     {
       "id": "yt:kp1bZEUgqVI",
@@ -2501,7 +2753,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good, calm physics explainer; trim the two Brilliant sponsor reads."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good, calm physics explainer; trim the two Brilliant sponsor reads."
     },
     {
       "id": "yt:pwNMvUXTgDY",
@@ -2526,7 +2781,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A solid, calm science explainer on sleep with only trivial passing references."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A solid, calm science explainer on sleep with only trivial passing references."
     },
     {
       "id": "yt:TNUDBdv3jWI",
@@ -2556,7 +2814,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate science explainer; only the closing subscribe plug needs trimming."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate science explainer; only the closing subscribe plug needs trimming."
     },
     {
       "id": "yt:tO8Kk0wIsrI",
@@ -2586,7 +2847,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good science, but it covers scientific racism and slavery and a head injury; suggest 12+ and trimming the end plug."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good science, but it covers scientific racism and slavery and a head injury; suggest 12+ and trimming the end plug."
     },
     {
       "id": "yt:GrPQv6QEI8Y",
@@ -2643,7 +2907,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A strong magnet explainer, but it has two Brilliant ad reads to cut and one mild crude phrase ('butt-load')."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A strong magnet explainer, but it has two Brilliant ad reads to cut and one mild crude phrase ('butt-load')."
     },
     {
       "id": "yt:EP0rH8IR22c",
@@ -2668,7 +2935,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate science explainer with one brief, mild teen-flavoured joke near the end."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, accurate science explainer with one brief, mild teen-flavoured joke near the end."
     },
     {
       "id": "yt:zJblFBwqjPo",
@@ -2702,7 +2972,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Good, calm physics explainer but it needs the Brilliant sponsor spots cut and is advanced for 10 year olds."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Good, calm physics explainer but it needs the Brilliant sponsor spots cut and is advanced for 10 year olds."
     },
     {
       "id": "yt:qwQzTKHIkb4",
@@ -2732,7 +3005,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A clear science explainer on nearsightedness and time outdoors; only the short Patreon plug at the end needs trimming."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A clear science explainer on nearsightedness and time outdoors; only the short Patreon plug at the end needs trimming."
     },
     {
       "id": "yt:FOiV6pUF6lI",
@@ -2762,7 +3038,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate science explainer; only a short supporter plug at the end to trim."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate science explainer; only a short supporter plug at the end to trim."
     },
     {
       "id": "yt:LaNlfOCn0Uc",
@@ -2792,7 +3071,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Coursework-style chemistry aimed at high school and older viewers, too advanced for 10 to 14."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Coursework-style chemistry aimed at high school and older viewers, too advanced for 10 to 14."
     },
     {
       "id": "yt:cbN37yRV-ZY",
@@ -2822,7 +3104,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Calm, accurate chemistry explainer; only the closing Patreon plug (4:28 to end) needs cutting."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Calm, accurate chemistry explainer; only the closing Patreon plug (4:28 to end) needs cutting."
     },
     {
       "id": "yt:hV2RYhXBWu4",
@@ -2852,7 +3137,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Solid science survey suitable for 12+, with a brief Patreon plug at the end to trim."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Solid science survey suitable for 12+, with a brief Patreon plug at the end to trim."
     },
     {
       "id": "yt:FX-FwK0IIrE",
@@ -2882,7 +3170,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. A calm, accurate acne explainer fit for 12+, with a short Patreon outro that should be trimmed."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "A calm, accurate acne explainer fit for 12+, with a short Patreon outro that should be trimmed."
     },
     {
       "id": "yt:eR4EuCdnPEc",
@@ -2912,7 +3203,10 @@
         "owner"
       ],
       "decided_at": "2026-12-11",
-      "review_notes": "Transcript review, December 2026: Claude Sonnet 5.5 read the full captions (or a local speech-to-text transcript) and YouTube's storyboard frames; Claude Opus 5.5 checked every removal and a sample of the rest. Nobody has watched it. Solid memory-science explainer with one brief mild toilet anecdote and a short Patreon plug to trim."
+      "reviews": [
+        "2026-12-transcript"
+      ],
+      "review_notes": "Solid memory-science explainer with one brief mild toilet anecdote and a short Patreon plug to trim."
     }
   ]
 }

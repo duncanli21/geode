@@ -27,6 +27,8 @@ export const SUPPLIES = [
 export type Supply = (typeof SUPPLIES)[number];
 /** How hard a follow-along video is to keep up with. */
 export type Difficulty = 'easy' | 'medium' | 'challenge';
+/** A catalog-wide review a video went through. catalog/schema/videos.schema.json says what each one did. */
+export type ReviewId = '2026-12-transcript';
 
 export interface Room {
   id: string;
@@ -120,6 +122,11 @@ export interface VideoEntry {
   supplies?: Supply[];
   /** How hard a follow-along video is to keep up with. */
   difficulty?: Difficulty;
+  /**
+   * The catalog-wide reviews this video went through (see docs/transcript-review.md). A check,
+   * not a decision: who decided is decided_by. Never sent to tablets.
+   */
+  reviews?: ReviewId[];
   /** Notes for reviewers, like "check the part breaks". Never sent to tablets. */
   review_notes?: string;
   /** Placeholder entry: there is no real video behind it. */
